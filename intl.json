@@ -176,54 +176,6 @@
  },
  "calendar": [
   {
-   "date": "2026-11-29",
-   "time": "18:50",
-   "kind": "intl",
-   "cc": "JP",
-   "name": "Japon · Production industrielle MoM préliminaire (octobre)",
-   "unit": "%",
-   "prev": 2.0,
-   "f": null,
-   "a": null,
-   "assets": {
-    "usdjpy": 1,
-    "eurjpy": 1
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "20:05",
-   "kind": "intl",
-   "cc": "JP",
-   "name": "Japon · Discours du gouverneur Ueda (Nagoya)",
-   "note": "Devant des dirigeants d'entreprise",
-   "prev": null,
-   "f": null,
-   "a": null,
-   "assets": {
-    "usdjpy": 1,
-    "eurjpy": 1
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "02:00",
-   "kind": "intl",
-   "cc": "DE",
-   "name": "Allemagne · Ventes au détail MoM (octobre)",
-   "unit": "%",
-   "prev": -2.0,
-   "f": 1.6,
-   "a": null,
-   "assets": {
-    "eurusd": 1,
-    "eurjpy": 1,
-    "eurgbp": 1,
-    "eurcad": 1,
-    "eurchf": 1
-   }
-  },
-  {
    "date": "2026-11-30",
    "time": "08:00",
    "kind": "intl",
@@ -239,39 +191,6 @@
     "eurgbp": 2,
     "eurcad": 2,
     "eurchf": 2
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "09:30",
-   "kind": "intl",
-   "cc": "EU",
-   "name": "Zone euro · Lagarde devant la commission ECON du Parlement européen",
-   "prev": null,
-   "f": null,
-   "a": null,
-   "assets": {
-    "eurusd": 1,
-    "eurjpy": 1,
-    "eurgbp": 1,
-    "eurcad": 1,
-    "eurchf": 1
-   }
-  },
-  {
-   "date": "2026-11-30",
-   "time": "18:30",
-   "kind": "intl",
-   "cc": "JP",
-   "key": "jp_unemp",
-   "name": "Japon · Taux de chômage (octobre)",
-   "unit": "%",
-   "prev": 2.4,
-   "f": 2.4,
-   "a": null,
-   "assets": {
-    "usdjpy": 1,
-    "eurjpy": 1
    }
   },
   {
@@ -294,74 +213,6 @@
    }
   },
   {
-   "date": "2026-12-01",
-   "time": "19:30",
-   "kind": "intl",
-   "cc": "AU",
-   "name": "Australie · PIB QoQ (T3)",
-   "unit": "%",
-   "prev": 0.4,
-   "f": 0.5,
-   "a": null,
-   "assets": {
-    "audusd": 1
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "time": "03:40",
-   "kind": "intl",
-   "cc": "EU",
-   "name": "Zone euro · Discours de Lagarde (Amsterdam)",
-   "prev": null,
-   "f": null,
-   "a": null,
-   "assets": {
-    "eurusd": 1,
-    "eurjpy": 1,
-    "eurgbp": 1,
-    "eurcad": 1,
-    "eurchf": 1
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "time": "05:00",
-   "kind": "intl",
-   "cc": "EU",
-   "key": "eu_unemp",
-   "name": "Zone euro · Taux de chômage (octobre)",
-   "unit": "%",
-   "prev": 6.5,
-   "f": 6.5,
-   "a": null,
-   "assets": {
-    "eurusd": 1,
-    "eurjpy": 1,
-    "eurgbp": 1,
-    "eurcad": 1,
-    "eurchf": 1
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "time": "05:00",
-   "kind": "intl",
-   "cc": "EU",
-   "name": "Zone euro · Ventes au détail MoM (octobre)",
-   "unit": "%",
-   "prev": -0.7,
-   "f": 0.4,
-   "a": null,
-   "assets": {
-    "eurusd": 1,
-    "eurjpy": 1,
-    "eurgbp": 1,
-    "eurcad": 1,
-    "eurchf": 1
-   }
-  },
-  {
    "date": "2026-12-07",
    "time": "18:50",
    "kind": "intl",
@@ -376,22 +227,6 @@
    "assets": {
     "usdjpy": 2,
     "eurjpy": 2
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "time": "02:00",
-   "kind": "intl",
-   "cc": "GB",
-   "key": "gb_gdp",
-   "name": "Royaume-Uni · PIB MoM (octobre)",
-   "unit": "%",
-   "prev": 0.2,
-   "f": null,
-   "a": null,
-   "assets": {
-    "gbpusd": 1,
-    "eurgbp": 1
    }
   }
  ]

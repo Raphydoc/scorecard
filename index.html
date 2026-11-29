@@ -2374,11 +2374,20 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     Object.entries(j.crowd||{}).forEach(([k,v])=>{ if(state.assets && state.assets[k] && v && v.long!=null){ state.assets[k].crowdLong = v.long; if(v.u) state.assets[k].uCrowd = v.u; } });
     mergeIntlCal();
   }
+  // calendrier : seulement les publications étrangères importantes de la zone euro et du Japon (demande de Raphaël)
+  // zone euro / Allemagne : inflation (CPI) flash ou préliminaire, PMI flash, PIB; Japon : inflation nationale et de Tokyo, PIB, Tankan
+  function intlImportant(x){
+    const n = String(x.name||'');
+    if(x.cc==='EU' || x.cc==='DE') return /inflation|cpi|pmi|pib|gdp/i.test(n) && !/finale?\b/i.test(n);
+    if(x.cc==='JP') return /inflation|cpi|pib|gdp|tankan/i.test(n);
+    return false;
+  }
+  const calKeep = x => !x || x.kind!=='intl' || intlImportant(x);
   function mergeIntlCal(){
     const J = state.intl; if(!J || !Array.isArray(J.calendar)) return;
-    const base = (state.calendar||[]).filter(x=>!x._intl), norm = t => String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
+    const base = (state.calendar||[]).filter(x=>!x._intl && calKeep(x)), norm = t => String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
     const seen = new Set(base.map(x=>x.date+'|'+norm(x.name)));
-    const add = J.calendar.filter(x=>x && x.date && !seen.has(x.date+'|'+norm(x.name)) && !base.some(y=>y.date===x.date && y.key && y.key===x.key)).map(x=>Object.assign({}, x, {_intl:true, kind:x.kind||'intl'}));
+    const add = J.calendar.filter(x=>x && x.date && intlImportant(x) && !seen.has(x.date+'|'+norm(x.name)) && !base.some(y=>y.date===x.date && y.key && y.key===x.key)).map(x=>Object.assign({}, x, {_intl:true, kind:x.kind||'intl'}));
     state.calendar = base.concat(add);
   }
   function loadIntl(){
@@ -2389,9 +2398,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     return state._intlP;
   }
   function cbItems(){
-    return ((state.ts||{}).cbanks||[]).filter(c=>CB_CAL[c.cb] && /^\d{4}-\d{2}-\d{2}$/.test(c.next||'')).map(c=>{ const [cc, fr, en, time, shift, assets] = CB_CAL[c.cb];
+    return ((state.ts||{}).cbanks||[]).filter(c=>CB_CAL[c.cb] && ['EUR','JPY'].includes(c.ccy) && /^\d{4}-\d{2}-\d{2}$/.test(c.next||'')).map(c=>{ const [cc, fr, en, time, shift, assets] = CB_CAL[c.cb];
       const date = shift ? addDays(c.next, shift) : c.next;
-      const pr = [c.cut, c.hold, c.hike].every(x=>x!=null) ? ` · ${L('marché','market')} : ${L('baisse','cut')} ${c.cut} %, ${L('statu quo','hold')} ${c.hold} %, ${L('hausse','hike')} ${c.hike} %` : '';
+      const pr = false && [c.cut, c.hold, c.hike].every(x=>x!=null) ? ` · ${L('marché','market')} : ${L('baisse','cut')} ${c.cut} %, ${L('statu quo','hold')} ${c.hold} %, ${L('hausse','hike')} ${c.hike} %` : '';
       return {date, time, kind:'cb', cc, assets, name:L(`Décision de taux · ${fr}`, `Rate decision · ${en}`), note:L(`Taux actuel ${c.rate} %`, `Current rate ${c.rate}%`)+pr+(shift ? L(' · heure de l’Est (le lendemain sur place)',' · Eastern time (next day locally)') : '')}; });
   }
   function renderCalendar(){
@@ -5684,7 +5693,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       state.assets[k] = {...blankAsset(), ...((d.assets||{})[k]||{}), trend:(state.mk && state.mk.trend && state.mk.trend[k] && state.mk.trend[k].t) || ((t[k]||{}).trend) || 'neutral'};
     });
     state.history = Array.isArray(d.history) ? d.history.slice(-60) : [];
-    state.calendar = Array.isArray(d.calendar) ? d.calendar : [];
+    state.calendar = (Array.isArray(d.calendar) ? d.calendar : []).filter(calKeep);
     if(state.intl) applyIntl(state.intl);
     state.fed = d.fed || null;
     state.intl = d.intl || state.intl || null;
