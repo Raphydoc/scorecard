@@ -1,1 +1,398 @@
-{"asOf":"2026-11-29T21:00:00Z","note":"Données étrangères pour le score des devises (rempli par la tâche « Données étrangères »)","values":{},"crowd":{},"calendar":[]}
+{
+ "asOf": "2026-11-29T21:43:31Z",
+ "values": {
+  "eu_cpi": {
+   "a": 4.0,
+   "f": 4.0,
+   "d": "2026-11-04",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "eu_core": {
+   "a": 2.5,
+   "f": 2.5,
+   "d": "2026-11-04",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "eu_pmi": {
+   "a": 51.7,
+   "f": 51.9,
+   "d": "2026-11-23",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "novembre"
+  },
+  "eu_gdp": {
+   "a": 0.4,
+   "f": 0.4,
+   "d": "2026-11-13",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "T3"
+  },
+  "eu_unemp": {
+   "a": 6.5,
+   "f": 6.4,
+   "d": "2026-10-30",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "septembre"
+  },
+  "gb_cpi": {
+   "a": 3.6,
+   "f": 3.7,
+   "d": "2026-11-18",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "gb_pmi": {
+   "a": 52.3,
+   "f": 51.9,
+   "d": "2026-11-23",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "novembre"
+  },
+  "gb_gdp": {
+   "a": 0.2,
+   "f": 0.0,
+   "d": "2026-11-12",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "septembre"
+  },
+  "gb_unemp": {
+   "a": 4.6,
+   "f": 4.7,
+   "d": "2026-11-17",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "3 mois à septembre"
+  },
+  "jp_cpi": {
+   "a": 2.3,
+   "f": 2.5,
+   "d": "2026-11-19",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "jp_tokyo": {
+   "a": 2.8,
+   "f": 3.0,
+   "d": "2026-11-26",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "novembre"
+  },
+  "jp_gdp": {
+   "a": 0.0,
+   "f": 0.1,
+   "d": "2026-11-15",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "T3 (préliminaire)"
+  },
+  "jp_unemp": {
+   "a": 2.4,
+   "f": 2.5,
+   "d": "2026-10-29",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "septembre"
+  },
+  "ca_cpi": {
+   "a": 3.1,
+   "f": 3.2,
+   "d": "2026-11-16",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "ca_jobs": {
+   "a": -4.7,
+   "f": 13.6,
+   "d": "2026-11-06",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "ca_gdp": {
+   "a": 0.0,
+   "f": 0.2,
+   "d": "2026-10-30",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "août"
+  },
+  "ca_unemp": {
+   "a": 6.7,
+   "f": 6.5,
+   "d": "2026-11-06",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "au_jobs": {
+   "a": -43.5,
+   "f": 25,
+   "d": "2026-11-18",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "au_unemp": {
+   "a": 4.9,
+   "f": 4.7,
+   "d": "2026-11-18",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  },
+  "nz_cpi": {
+   "a": 0.7,
+   "f": 0.8,
+   "d": "2026-10-21",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "T3"
+  },
+  "nz_jobs": {
+   "a": -0.1,
+   "f": 0.4,
+   "d": "2026-11-03",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "T3"
+  },
+  "ch_cpi": {
+   "a": 1.5,
+   "f": 1.3,
+   "d": "2026-11-03",
+   "u": "2026-11-29T21:43:31Z",
+   "p": "octobre"
+  }
+ },
+ "crowd": {
+  "eurgbp": {
+   "long": 74,
+   "u": "2026-11-29T21:43:31Z"
+  },
+  "eurjpy": {
+   "long": 45,
+   "u": "2026-11-29T21:43:31Z"
+  },
+  "eurchf": {
+   "long": 71,
+   "u": "2026-11-29T21:43:31Z"
+  },
+  "eurcad": {
+   "long": 50,
+   "u": "2026-11-29T21:43:31Z"
+  }
+ },
+ "calendar": [
+  {
+   "date": "2026-11-29",
+   "time": "18:50",
+   "kind": "intl",
+   "cc": "JP",
+   "name": "Japon · Production industrielle MoM préliminaire (octobre)",
+   "unit": "%",
+   "prev": 2.0,
+   "f": null,
+   "a": null,
+   "assets": {
+    "usdjpy": 1,
+    "eurjpy": 1
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "time": "20:05",
+   "kind": "intl",
+   "cc": "JP",
+   "name": "Japon · Discours du gouverneur Ueda (Nagoya)",
+   "note": "Devant des dirigeants d'entreprise",
+   "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "usdjpy": 1,
+    "eurjpy": 1
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "02:00",
+   "kind": "intl",
+   "cc": "DE",
+   "name": "Allemagne · Ventes au détail MoM (octobre)",
+   "unit": "%",
+   "prev": -2.0,
+   "f": 1.6,
+   "a": null,
+   "assets": {
+    "eurusd": 1,
+    "eurjpy": 1,
+    "eurgbp": 1,
+    "eurcad": 1,
+    "eurchf": 1
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "08:00",
+   "kind": "intl",
+   "cc": "DE",
+   "name": "Allemagne · Inflation (CPI) YoY préliminaire (novembre)",
+   "unit": "%",
+   "prev": 2.8,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 2,
+    "eurjpy": 2,
+    "eurgbp": 2,
+    "eurcad": 2,
+    "eurchf": 2
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:30",
+   "kind": "intl",
+   "cc": "EU",
+   "name": "Zone euro · Lagarde devant la commission ECON du Parlement européen",
+   "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 1,
+    "eurjpy": 1,
+    "eurgbp": 1,
+    "eurcad": 1,
+    "eurchf": 1
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "time": "18:30",
+   "kind": "intl",
+   "cc": "JP",
+   "key": "jp_unemp",
+   "name": "Japon · Taux de chômage (octobre)",
+   "unit": "%",
+   "prev": 2.4,
+   "f": 2.4,
+   "a": null,
+   "assets": {
+    "usdjpy": 1,
+    "eurjpy": 1
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "time": "05:00",
+   "kind": "intl",
+   "cc": "EU",
+   "key": "eu_core",
+   "name": "Zone euro · Inflation de base YoY flash (novembre)",
+   "unit": "%",
+   "prev": 2.6,
+   "f": 2.7,
+   "a": null,
+   "assets": {
+    "eurusd": 2,
+    "eurjpy": 2,
+    "eurgbp": 2,
+    "eurcad": 2,
+    "eurchf": 2
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "time": "19:30",
+   "kind": "intl",
+   "cc": "AU",
+   "name": "Australie · PIB QoQ (T3)",
+   "unit": "%",
+   "prev": 0.4,
+   "f": 0.5,
+   "a": null,
+   "assets": {
+    "audusd": 1
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "time": "03:40",
+   "kind": "intl",
+   "cc": "EU",
+   "name": "Zone euro · Discours de Lagarde (Amsterdam)",
+   "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 1,
+    "eurjpy": 1,
+    "eurgbp": 1,
+    "eurcad": 1,
+    "eurchf": 1
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "time": "05:00",
+   "kind": "intl",
+   "cc": "EU",
+   "key": "eu_unemp",
+   "name": "Zone euro · Taux de chômage (octobre)",
+   "unit": "%",
+   "prev": 6.5,
+   "f": 6.5,
+   "a": null,
+   "assets": {
+    "eurusd": 1,
+    "eurjpy": 1,
+    "eurgbp": 1,
+    "eurcad": 1,
+    "eurchf": 1
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "time": "05:00",
+   "kind": "intl",
+   "cc": "EU",
+   "name": "Zone euro · Ventes au détail MoM (octobre)",
+   "unit": "%",
+   "prev": -0.7,
+   "f": 0.4,
+   "a": null,
+   "assets": {
+    "eurusd": 1,
+    "eurjpy": 1,
+    "eurgbp": 1,
+    "eurcad": 1,
+    "eurchf": 1
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "time": "18:50",
+   "kind": "intl",
+   "cc": "JP",
+   "key": "jp_gdp",
+   "name": "Japon · PIB QoQ révisé (T3)",
+   "note": "Estimation préliminaire : 0,0 %",
+   "unit": "%",
+   "prev": 0.0,
+   "f": 0.0,
+   "a": null,
+   "assets": {
+    "usdjpy": 2,
+    "eurjpy": 2
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "time": "02:00",
+   "kind": "intl",
+   "cc": "GB",
+   "key": "gb_gdp",
+   "name": "Royaume-Uni · PIB MoM (octobre)",
+   "unit": "%",
+   "prev": 0.2,
+   "f": null,
+   "a": null,
+   "assets": {
+    "gbpusd": 1,
+    "eurgbp": 1
+   }
+  }
+ ]
+}
