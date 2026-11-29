@@ -1596,6 +1596,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
             <option value="audusd">AUDUSD · Dollar australien / US</option>
             <option value="usdchf">USDCHF · Dollar US / franc suisse</option>
             <option value="nzdusd">NZDUSD · Dollar néo-zélandais / US</option>
+            <option value="eurcad">EURCAD · Euro / dollar canadien</option>
+            <option value="eurgbp">EURGBP · Euro / livre</option>
+            <option value="eurjpy">EURJPY · Euro / yen</option>
+            <option value="eurchf">EURCHF · Euro / franc suisse</option>
           </optgroup>
           <optgroup label="Énergie">
             <option value="usoil">USOIL · Pétrole WTI</option>
@@ -1665,6 +1669,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       <li><strong>Taille de la surprise :</strong> une surprise trop petite (sous le seuil de la donnée, ex. moins de 25k pour le NFP, moins de 0,1 point pour le CPI) ne compte pas; une grosse surprise (ex. 75k et plus pour le NFP) compte double.</li>
       <li><strong>Âge de la donnée :</strong> une donnée compte au complet pendant 14 jours après sa publication, puis son poids baisse peu à peu jusqu’à 50 % (après 45 jours), jusqu’à la publication suivante.</li>
       <li><strong>Poids dans la macro :</strong> les données les plus importantes pour chaque actif comptent plus (×2, indiqué à côté du nom) à l’intérieur du bloc macroéconomie; les autres valent ×1. Exemple : le CPI vaut ×2 pour tous les actifs. Tous les actifs ont les mêmes données.</li>
+      <li><strong>Devises :</strong> chaque paire compte aussi les banques centrales des deux devises (hausse de taux attendue à 60 % et plus = devise plus forte, ×2) et les données de l’autre pays (inflation ×2, emploi, PIB, PMI : plus haut que prévu = devise plus forte; chômage : l’inverse). Les paires croisées (EUR/CAD, EUR/GBP, EUR/JPY, EUR/CHF) n’utilisent aucune donnée américaine.</li>
       <li><strong>Score sur 100 :</strong> chaque bloc a toujours le même poids, peu importe le nombre de données : macroéconomie 50 points, technique 30 points, sentiment 20 points. Chaque bloc est ramené à son poids (ex. technique +2 sur 3 = +20 sur 30). Total de −100 à +100 : +15 à +39 = haussier, +40 et plus = très haussier (même chose en négatif), entre −14 et +14 = neutre. Les scores de tous les actifs se comparent donc directement.</li>
     </ul>
     <p class="foot">Les données économiques, le COT et le sentiment retail se mettent à jour automatiquement. La saisonnalité (mois en cours) change toute seule au début de chaque mois. La tendance de la semaine et le taux 10 ans (5 séances) se calculent tout seuls (environ chaque minute). Outil d'information seulement : ce n'est pas un signal d'achat ou de vente.</p>
@@ -1703,6 +1708,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
           <button type="button" data-ca="rut" aria-pressed="false">Russell</button>
           <button type="button" data-ca="sox" aria-pressed="false">SOX</button>
           <button type="button" data-ca="gdx" aria-pressed="false">GDX</button>
+          <button type="button" data-ca="eurcad" aria-pressed="false">EUR/CAD</button>
+          <button type="button" data-ca="eurgbp" aria-pressed="false">EUR/GBP</button>
+          <button type="button" data-ca="eurjpy" aria-pressed="false">EUR/JPY</button>
+          <button type="button" data-ca="eurchf" aria-pressed="false">EUR/CHF</button>
           <button type="button" data-ca="usoil" aria-pressed="false">Pétrole</button>
           <button type="button" data-ca="btcusd" aria-pressed="false">Bitcoin</button>
           <button type="button" data-ca="eurusd" aria-pressed="false">EUR/USD</button>
@@ -1794,6 +1803,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     rut:{name:'Russell 2000', hint:'Croissance forte = haussier, inflation chaude = baissier'},
     sox:{name:'SOX · Semi-conducteurs', hint:'Croissance forte = haussier, inflation chaude = baissier'},
     gdx:{name:'GDX · Mines d’or', hint:'Données fortes = baissier pour l’or et les mines'},
+    eurcad:{name:'EURCAD · Euro / dollar canadien', hint:'Données étrangères et banques centrales seulement (aucune donnée US)'},
+    eurgbp:{name:'EURGBP · Euro / livre', hint:'Données étrangères et banques centrales seulement (aucune donnée US)'},
+    eurjpy:{name:'EURJPY · Euro / yen', hint:'Données étrangères et banques centrales seulement (aucune donnée US)'},
+    eurchf:{name:'EURCHF · Euro / franc suisse', hint:'Données étrangères et banques centrales seulement (aucune donnée US)'},
     eurusd:{name:'EURUSD · Euro / dollar US', hint:'Données américaines fortes = baissier pour EUR/USD'},
     usdjpy:{name:'USDJPY · Dollar US / yen', hint:'Données américaines fortes = haussier pour USD/JPY'},
     usdcad:{name:'USDCAD · Dollar US / canadien', hint:'Données américaines fortes = haussier pour USD/CAD'},
@@ -1808,7 +1821,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   const state = {
     asset:'xauusd', edit:false, canWrite:null, db:null,
     econ:{values:{}, yield2y:'flat', updatedAt:null},
-    assets:{xauusd:blankAsset(), nasdaq:blankAsset(), spx500:blankAsset(), us30:blankAsset(), usd:blankAsset(), xagusd:blankAsset(), btcusd:blankAsset(), usoil:blankAsset(), rut:blankAsset(), sox:blankAsset(), gdx:blankAsset(), eurusd:blankAsset(), usdjpy:blankAsset(), usdcad:blankAsset(), gbpusd:blankAsset(), audusd:blankAsset(), usdchf:blankAsset(), nzdusd:blankAsset()},
+    assets:{xauusd:blankAsset(), nasdaq:blankAsset(), spx500:blankAsset(), us30:blankAsset(), usd:blankAsset(), xagusd:blankAsset(), btcusd:blankAsset(), usoil:blankAsset(), rut:blankAsset(), sox:blankAsset(), gdx:blankAsset(), eurcad:blankAsset(), eurgbp:blankAsset(), eurjpy:blankAsset(), eurchf:blankAsset(), eurusd:blankAsset(), usdjpy:blankAsset(), usdcad:blankAsset(), gbpusd:blankAsset(), audusd:blankAsset(), usdchf:blankAsset(), nzdusd:blankAsset()},
     history:[], loaded:false
   };
   try{ const a = localStorage.getItem('sc-asset'); if(a && ASSETS[a]) state.asset = a; }catch(e){}
@@ -1830,6 +1843,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     rut:{cpi:2,nfp:2,yield10:2,pce:2,retail:2},
     sox:{cpi:2,yield10:2,nfp:2,pce:2},
     gdx:{cpi:2,nfp:2,yield10:2,pce:2,unemp:2},
+    // paires croisées : aucune donnée américaine ne compte (ni le dollar ni la Fed ne sont dans la paire)
+    eurcad:{gdp:0,pmi_mfg:0,pmi_srv:0,retail:0,conf:0,cpi:0,ppi:0,pce:0,nfp:0,unemp:0,claims:0,adp:0,jolts:0,yield10:0}, eurgbp:{gdp:0,pmi_mfg:0,pmi_srv:0,retail:0,conf:0,cpi:0,ppi:0,pce:0,nfp:0,unemp:0,claims:0,adp:0,jolts:0,yield10:0}, eurjpy:{gdp:0,pmi_mfg:0,pmi_srv:0,retail:0,conf:0,cpi:0,ppi:0,pce:0,nfp:0,unemp:0,claims:0,adp:0,jolts:0,yield10:0}, eurchf:{gdp:0,pmi_mfg:0,pmi_srv:0,retail:0,conf:0,cpi:0,ppi:0,pce:0,nfp:0,unemp:0,claims:0,adp:0,jolts:0,yield10:0},
     eurusd:{cpi:2,nfp:2,yield10:2,pce:2,unemp:2},
     usdjpy:{cpi:2,nfp:2,yield10:2,pce:2,unemp:2},
     usdcad:{cpi:2,nfp:2,yield10:2,pce:2,unemp:2},
@@ -1861,6 +1876,56 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const M = econMeta(ind); if(!M) return null;
     return impact(asset, ind.cat, sgn(M.d) * ind.dir * M.mag);
   }
+
+  // ---------- devises : banques centrales et données étrangères ----------
+  // chaque paire = devise de base contre devise de cotation; les données US du dollar sont déjà dans le bloc macro habituel
+  const CUR_OF = {eurusd:['EUR','USD'], gbpusd:['GBP','USD'], audusd:['AUD','USD'], nzdusd:['NZD','USD'], usdjpy:['USD','JPY'], usdcad:['USD','CAD'], usdchf:['USD','CHF'],
+    eurcad:['EUR','CAD'], eurgbp:['EUR','GBP'], eurjpy:['EUR','JPY'], eurchf:['EUR','CHF']};
+  const CCY_CC = {EUR:'EU', GBP:'GB', JPY:'JP', CAD:'CA', AUD:'AU', NZD:'NZ', CHF:'CH', USD:'US'};
+  const CCY_N = {EUR:['zone euro','euro area'], GBP:['Royaume-Uni','UK'], JPY:['Japon','Japan'], CAD:['Canada','Canada'], AUD:['Australie','Australia'], NZD:['Nouvelle-Zélande','New Zealand'], CHF:['Suisse','Switzerland'], USD:['États-Unis','US']};
+  // données étrangères qui comptent : clé, devise, nom, catégorie, sens (+1 = chiffre plus haut que prévu = devise plus forte), poids
+  const FX_IND = [
+    ['eu_cpi','EUR','Inflation (CPI) YoY flash','infl',1,2], ['eu_core','EUR','Inflation de base YoY flash','infl',1,1], ['eu_pmi','EUR','PMI composite flash','gro',1,1], ['eu_gdp','EUR','PIB QoQ','gro',1,1], ['eu_unemp','EUR','Taux de chômage','jobs',-1,1],
+    ['gb_cpi','GBP','Inflation (CPI) YoY','infl',1,2], ['gb_pmi','GBP','PMI composite flash','gro',1,1], ['gb_gdp','GBP','PIB MoM','gro',1,1], ['gb_unemp','GBP','Taux de chômage','jobs',-1,1],
+    ['jp_cpi','JPY','Inflation nationale (CPI) YoY','infl',1,2], ['jp_tokyo','JPY','Inflation de Tokyo (CPI) YoY','infl',1,1], ['jp_gdp','JPY','PIB QoQ','gro',1,1], ['jp_unemp','JPY','Taux de chômage','jobs',-1,1],
+    ['ca_cpi','CAD','Inflation (CPI) YoY','infl',1,2], ['ca_jobs','CAD','Emploi (variation)','jobs',1,2], ['ca_gdp','CAD','PIB MoM','gro',1,1], ['ca_unemp','CAD','Taux de chômage','jobs',-1,1],
+    ['au_cpi','AUD','Inflation (CPI)','infl',1,2], ['au_jobs','AUD','Emploi (variation)','jobs',1,1], ['au_unemp','AUD','Taux de chômage','jobs',-1,1],
+    ['nz_cpi','NZD','Inflation (CPI) QoQ','infl',1,2], ['nz_jobs','NZD','Emploi QoQ','jobs',1,1],
+    ['ch_cpi','CHF','Inflation (CPI) YoY','infl',1,2]
+  ].map(([k,c,n,cat,dir,w])=>({k,c,n,cat,dir,w}));
+  const CB_W = 2;
+  // valeurs : data.json → intl.values, complétées par le calendrier (éléments « key » avec réel et prévu)
+  function intlVals(){
+    const V = Object.assign({}, (state.intl && state.intl.values) || {});
+    (state.calendar||[]).forEach(x=>{ if(!x.key || x.a==null || x.f==null) return; const o = V[x.key]; if(!o || !o.d || x.date >= o.d) V[x.key] = {a:x.a, f:x.f, d:x.date, name:x.name}; });
+    return V;
+  }
+  function fxMeta(ind, V){
+    const v = V[ind.k]; if(!v) return null; const a = num(v.a), f = num(v.f); if(a===null || f===null || !v.d) return null;
+    const age = Math.max(0, (Date.now() - Date.parse(v.d+'T12:00:00'))/864e5); if(age > 75) return null;
+    const decay = age <= 14 ? 1 : Math.max(0.5, 1 - (age-14)/62), d = Math.round((a-f)*10000)/10000;
+    return {a, f, d, date:v.d, age:Math.round(age), decay:Math.round(decay*100)/100, sig:Math.sign(d)*ind.dir};
+  }
+  // banque centrale : marché qui attend une hausse (≥ 60 %) = devise soutenue (+1); une baisse (≥ 60 %) = devise affaiblie (−1)
+  function cbOf(ccy){
+    if(ccy==='USD'){ const F = state.fed; if(!F || !F.probs) return null; return {cb:'Fed', rate:F.rate, next:F.next, hike:F.probs.hike, cut:F.probs.cut, hold:F.probs.hold}; }
+    const C = ((state.ts||{}).cbanks||[]).find(x=>x.ccy===ccy); return C || null;
+  }
+  const cbSig = C => !C ? 0 : (+C.hike||0) >= 60 ? 1 : (+C.cut||0) >= 60 ? -1 : 0;
+  function fxBlock(asset){
+    const P = CUR_OF[asset]; if(!P) return null;
+    const V = intlVals(), rows = [], dataRows = [];
+    let data = 0, cb = 0, maxD = 0, maxC = 0;
+    P.forEach((ccy, side)=>{ const sgnSide = side===0 ? 1 : -1;
+      // banque centrale de chaque devise (Fed comprise)
+      const C = cbOf(ccy), s0 = cbSig(C); cb += sgnSide*s0*CB_W; maxC += CB_W;
+      rows.push({ccy, C, sig:sgnSide*s0});
+      if(ccy==='USD') return; // les données US sont déjà dans le bloc macro
+      FX_IND.filter(i=>i.c===ccy).forEach(ind=>{ maxD += ind.w; const M = fxMeta(ind, V); if(!M) { dataRows.push({ind, M:null, side:sgnSide}); return; }
+        const v = sgnSide*M.sig*ind.w*M.decay; data += v; dataRows.push({ind, M, side:sgnSide, v}); });
+    });
+    return {data:Math.round(data*10)/10, cb, maxD, maxC, rows, dataRows};
+  }
   function compute(asset){
     const A = state.assets[asset] || blankAsset();
     const r = {};
@@ -1884,13 +1949,14 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const tech = r.trend + r.dtrend + r.season;
     const inst = r.cotNet + r.cotChg;
     const sent = inst + r.crowd;
-    const macro = cats.growth + cats.infl + cats.jobs + cats.spec;
+    const FB = fxBlock(asset); cats.fx = FB ? FB.data : 0; cats.cb = FB ? FB.cb : 0; r._fx = FB;
+    const macro = cats.growth + cats.infl + cats.jobs + cats.spec + cats.fx + cats.cb;
     const N = scoreNorm(asset, tech, sent, macro);
     return {rows:r, cats:{tech, inst, crowd:r.crowd, ...cats}, tech, sent, macro, pTech:N.t, pSent:N.s, pMacro:N.m, total:N.total, raw:r.trend + r.season + sent + legacy};
   }
   // score de −100 à +100 : chaque bloc pèse toujours pareil, peu importe le nombre de données (macro 50, technique 30, sentiment 20)
   const SW = {macro:50, tech:30, sent:20};
-  function macroMax(asset){ let m = wOf(asset,'yield10'); INDICATORS.forEach(ind=>{ if(!ind.only || ind.only===asset) m += wOf(asset,ind.id); }); return m || 1; }
+  function macroMax(asset){ let m = wOf(asset,'yield10'); INDICATORS.forEach(ind=>{ if(!ind.only || ind.only===asset) m += wOf(asset,ind.id); }); const FB = CUR_OF[asset] ? fxBlock(asset) : null; if(FB) m += FB.maxD + FB.maxC; return m || 1; }
   function scoreNorm(asset, tech, sent, macro){
     const t = SW.tech*tech/4, s = SW.sent*sent/3, m = Math.max(-SW.macro, Math.min(SW.macro, SW.macro*macro/macroMax(asset)));
     return {t:Math.round(t), s:Math.round(s), m:Math.round(m), total:Math.round(t+s+m)};
@@ -2011,6 +2077,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const groups = [['growth','Croissance économique'],['infl','Inflation'],['jobs','Marché de l’emploi']];
     groups.forEach(([cat,title])=>{
       if(!INDICATORS.some(i=>i.cat===cat && (!i.only||i.only===asset))) return;
+      if(INDICATORS.every(i=>wOf(asset,i.id)===0)) return;
       h += head(title, catChip(C.cats[cat],3), ['Réel','Prévision','Surprise','Date']);
       INDICATORS.filter(i=>i.cat===cat && (!i.only||i.only===asset)).forEach(ind=>{
         const v = state.econ.values[ind.id] || {};
@@ -2033,6 +2100,18 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
           : (y10==='falling'?'Le 10 ans baisse : taux réels et dollar sous pression':y10==='rising'?'Le 10 ans monte : coût d’opportunité plus élevé pour l’or':y10==='flat'?'Le 10 ans est stable':'Pas encore de donnée')}</td></tr>`;
       }
     });
+    if(r._fx){ const FB = r._fx, sgCls = v => v>0?'pos':v<0?'neg':'';
+      h += head(L('Banques centrales · hausse attendue (60 % +) = devise plus forte','Central banks · hike expected (60%+) = stronger currency'), catChip(FB.cb, 4), [L('Taux','Rate'), L('Hausse %','Hike %'), L('Baisse %','Cut %'), L('Réunion','Meeting')]);
+      FB.rows.forEach(x=>{ const C = x.C;
+        h += `<tr><td class="name">${esc(C ? C.cb : x.ccy)} <small>${esc(L(CCY_N[x.ccy][0],CCY_N[x.ccy][1]))} · ${x.ccy}</small></td><td class="sig">${C ? chip(x.sig) : chip(null)}</td>
+          <td class="num">${C && C.rate ? esc(String(C.rate)) : '—'}</td><td class="num">${C && C.hike!=null ? fmt(C.hike,'%') : '—'}</td><td class="num">${C && C.cut!=null ? fmt(C.cut,'%') : '—'}</td><td class="num">${C && C.next ? fmtDate(C.next) : '—'}</td></tr>`; });
+      const ccys = (CUR_OF[asset]||[]).filter(c=>c!=='USD');
+      ccys.forEach(ccy=>{ const rows = FB.dataRows.filter(x=>x.ind.c===ccy); if(!rows.length) return; const tot = rows.reduce((a,x)=>a+(x.v||0),0);
+        h += head(L('Données','Data')+' · '+L(CCY_N[ccy][0],CCY_N[ccy][1]), catChip(Math.round(tot*10)/10, 4), ['Réel','Prévision','Surprise','Date']);
+        rows.forEach(x=>{ const M = x.M;
+          h += `<tr${M?'':' class="muted"'}><td class="name">${esc(x.ind.n)}${x.ind.w>1?` <span class="wt">×${x.ind.w}</span>`:''}${M && M.decay<1 ? ` <span class="info">${L(`poids ${Math.round(M.decay*100)} % (il y a ${M.age} j)`,`weight ${Math.round(M.decay*100)}% (${M.age} d ago)`)}</span>` : ''}${!M ? ` <span class="info">${L('pas encore de donnée','no data yet')}</span>` : ''}</td><td class="sig">${M ? chip(x.side*M.sig) : chip(null)}</td>
+            <td class="num">${M ? fmt(M.a,'') : '—'}</td><td class="num">${M ? fmt(M.f,'') : '—'}</td><td class="num ${M?sgCls(x.side*M.sig):''}">${M ? fmt(M.d,'',true) : '—'}</td><td class="num">${M ? fmtDate(M.date) : '—'}</td></tr>`; }); });
+    }
     $('tbl').innerHTML = h;
   }
 
@@ -2091,7 +2170,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   function renderAll(){ if(typeof renderTape==='function') renderTape(); renderSummary(); renderTable(); renderHistory(); renderCalendar(); renderFed(); renderTop(); if(typeof renderEarn==='function') renderEarn(); if(typeof renderP2==='function') renderP2(); }
 
   // ---------- editing ----------
-  let dirty = {econ:false, xauusd:false, nasdaq:false, spx500:false, us30:false, usd:false, xagusd:false, btcusd:false, usoil:false, rut:false, sox:false, gdx:false, eurusd:false, usdjpy:false, usdcad:false, gbpusd:false, audusd:false, usdchf:false, nzdusd:false}, saveTimer = null, chain = Promise.resolve();
+  let dirty = {econ:false, xauusd:false, nasdaq:false, spx500:false, us30:false, usd:false, xagusd:false, btcusd:false, usoil:false, rut:false, sox:false, gdx:false, eurcad:false, eurgbp:false, eurjpy:false, eurchf:false, eurusd:false, usdjpy:false, usdcad:false, gbpusd:false, audusd:false, usdchf:false, nzdusd:false}, saveTimer = null, chain = Promise.resolve();
   function note(msg){ const n=$('note'); if(msg){ n.textContent=msg; n.hidden=false; } else n.hidden=true; }
 
   $('tbl').addEventListener('input', onEdit);
@@ -2161,7 +2240,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     {k:'nfp', h:'NFP', g:3}, {k:'unemp', h:'Chômage', g:3}, {k:'claims', h:'Demandes chômage', g:3},
     {k:'adp', h:'ADP', g:3}, {k:'jolts', h:'JOLTS', g:3}
   ];
-  const TOP_NAMES = {xauusd:'XAUUSD', xagusd:'SILVER', nasdaq:'NASDAQ', spx500:'SPX500', us30:'DOW', rut:'RUSSELL', sox:'SOX', gdx:'GDX', usd:'US-DOLLAR', usoil:'USOIL', btcusd:'BITCOIN', eurusd:'EURUSD', usdjpy:'USDJPY', usdcad:'USDCAD', gbpusd:'GBPUSD', audusd:'AUDUSD', usdchf:'USDCHF', nzdusd:'NZDUSD'};
+  const TOP_NAMES = {xauusd:'XAUUSD', xagusd:'SILVER', nasdaq:'NASDAQ', spx500:'SPX500', us30:'DOW', rut:'RUSSELL', sox:'SOX', gdx:'GDX', eurcad:'EURCAD', eurgbp:'EURGBP', eurjpy:'EURJPY', eurchf:'EURCHF', usd:'US-DOLLAR', usoil:'USOIL', btcusd:'BITCOIN', eurusd:'EURUSD', usdjpy:'USDJPY', usdcad:'USDCAD', gbpusd:'GBPUSD', audusd:'AUDUSD', usdchf:'USDCHF', nzdusd:'NZDUSD'};
   function topCell(asset, C, col){
     if(col.v) return col.v(C);
     const s = C.rows[col.k];
@@ -2214,8 +2293,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 
 
   // filtres de la page Top Setups
-  const TOP_CAT = {sox:'ind', gdx:'met', xauusd:'met', xagusd:'met', nasdaq:'ind', spx500:'ind', us30:'ind', rut:'ind', usd:'fx', usoil:'nrg', btcusd:'cry', eurusd:'fx', usdjpy:'fx', usdcad:'fx', gbpusd:'fx', audusd:'fx', usdchf:'fx', nzdusd:'fx'};
-  const TOP_LABEL = {sox:'sox semi-conducteurs semiconductors puces chips', gdx:'gdx mines d’or gold miners mines', xauusd:'xauusd or gold', xagusd:'xagusd silver argent', nasdaq:'nasdaq', spx500:'spx500 s&p 500', us30:'dow jones us30', rut:'russell 2000 rut', usd:'us-dollar dollar dxy usd', usoil:'usoil oil pétrole petrole wti crude', btcusd:'bitcoin btc btcusd crypto', eurusd:'eurusd eur/usd euro fiber', usdjpy:'usdjpy usd/jpy yen japon', usdcad:'usdcad usd/cad loonie huard canadien canada', gbpusd:'gbpusd gbp/usd cable livre sterling pound', audusd:'audusd aud/usd aussie australien australia', usdchf:'usdchf usd/chf swissie franc suisse', nzdusd:'nzdusd nzd/usd kiwi néo-zélandais new zealand'};
+  const TOP_CAT = {sox:'ind', gdx:'met', eurcad:'fx', eurgbp:'fx', eurjpy:'fx', eurchf:'fx', xauusd:'met', xagusd:'met', nasdaq:'ind', spx500:'ind', us30:'ind', rut:'ind', usd:'fx', usoil:'nrg', btcusd:'cry', eurusd:'fx', usdjpy:'fx', usdcad:'fx', gbpusd:'fx', audusd:'fx', usdchf:'fx', nzdusd:'fx'};
+  const TOP_LABEL = {eurcad:'eurcad eur/cad euro canadien', eurgbp:'eurgbp eur/gbp euro livre', eurjpy:'eurjpy eur/jpy euro yen', eurchf:'eurchf eur/chf euro franc suisse', sox:'sox semi-conducteurs semiconductors puces chips', gdx:'gdx mines d’or gold miners mines', xauusd:'xauusd or gold', xagusd:'xagusd silver argent', nasdaq:'nasdaq', spx500:'spx500 s&p 500', us30:'dow jones us30', rut:'russell 2000 rut', usd:'us-dollar dollar dxy usd', usoil:'usoil oil pétrole petrole wti crude', btcusd:'bitcoin btc btcusd crypto', eurusd:'eurusd eur/usd euro fiber', usdjpy:'usdjpy usd/jpy yen japon', usdcad:'usdcad usd/cad loonie huard canadien canada', gbpusd:'gbpusd gbp/usd cable livre sterling pound', audusd:'audusd aud/usd aussie australien australia', usdchf:'usdchf usd/chf swissie franc suisse', nzdusd:'nzdusd nzd/usd kiwi néo-zélandais new zealand'};
   function topPass(a, C){
     const g = id => { const el = $(id); return el ? el.value : ''; };
     const q = (g('fSym')||'').trim().toLowerCase();
@@ -2287,6 +2366,29 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   const CB_CAL = {BCE:['EU','Banque centrale européenne','European Central Bank','08:15',0,{eurusd:2,usd:1}], BoE:['GB','Banque d’Angleterre','Bank of England','07:00',0,{gbpusd:2}],
     BoJ:['JP','Banque du Japon','Bank of Japan','22:00',-1,{usdjpy:2}], BoC:['CA','Banque du Canada','Bank of Canada','09:45',0,{usdcad:2}], RBA:['AU','Banque de réserve d’Australie','Reserve Bank of Australia','22:30',-1,{audusd:2}],
     RBNZ:['NZ','Banque de réserve de Nouvelle-Zélande','Reserve Bank of New Zealand','20:00',-1,{nzdusd:2}], BNS:['CH','Banque nationale suisse','Swiss National Bank','03:30',0,{usdchf:2}]};
+
+  // ---------- intl.json : données étrangères (devises), sentiment IG des paires croisées et calendrier zone euro / Japon ----------
+  // écrit par la tâche « Données étrangères »; fichier à part pour que les autres tâches n'y touchent jamais
+  function applyIntl(j){
+    if(!j) return; state.intl = j;
+    // sentiment de la foule des paires croisées
+    Object.entries(j.crowd||{}).forEach(([k,v])=>{ if(state.assets && state.assets[k] && v && v.long!=null){ state.assets[k].crowdLong = v.long; if(v.u) state.assets[k].uCrowd = v.u; } });
+    mergeIntlCal();
+  }
+  function mergeIntlCal(){
+    const J = state.intl; if(!J || !Array.isArray(J.calendar)) return;
+    const base = (state.calendar||[]).filter(x=>!x._intl), norm = t => String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
+    const seen = new Set(base.map(x=>x.date+'|'+norm(x.name)));
+    const add = J.calendar.filter(x=>x && x.date && !seen.has(x.date+'|'+norm(x.name)) && !base.some(y=>y.date===x.date && y.key && y.key===x.key)).map(x=>Object.assign({}, x, {_intl:true, kind:x.kind||'intl'}));
+    state.calendar = base.concat(add);
+  }
+  function loadIntl(){
+    if(state._intlP) return state._intlP;
+    state._intlP = fetch('intl.json?t='+Math.floor(Date.now()/3e5)).then(r=>r.ok?r.json():null).catch(()=>null)
+      .then(j=>j || fetch('https://raw.githubusercontent.com/Raphydoc/scorecard/main/intl.json?t='+Math.floor(Date.now()/3e5)).then(r=>r.ok?r.json():null).catch(()=>null))
+      .then(j=>{ state._intlP = null; if(j){ applyIntl(j); if(typeof renderAll==='function') renderAll(); } return j; });
+    return state._intlP;
+  }
   function cbItems(){
     return ((state.ts||{}).cbanks||[]).filter(c=>CB_CAL[c.cb] && /^\d{4}-\d{2}-\d{2}$/.test(c.next||'')).map(c=>{ const [cc, fr, en, time, shift, assets] = CB_CAL[c.cb];
       const date = shift ? addDays(c.next, shift) : c.next;
@@ -2511,9 +2613,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   const sg2 = (v, d=1) => (v===null || isNaN(v)) ? '—' : (v>0?'+':v<0?'−':'') + Math.abs(v).toLocaleString(LOC(), {minimumFractionDigits:d, maximumFractionDigits:d});
   const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim() || '#888';
   const GH_URL = 'https://raphydoc.github.io/scorecard/';
-  const ASSET_LBL = {xauusd:['Or','Gold'], xagusd:['Argent','Silver'], nasdaq:['Nasdaq 100','Nasdaq 100'], spx500:['S&P 500','S&P 500'], us30:['Dow Jones','Dow Jones'], rut:['Russell 2000','Russell 2000'], sox:['Semi-conducteurs (SOX)','Semiconductors (SOX)'], gdx:['Mines d’or (GDX)','Gold miners (GDX)'], usd:['Dollar US (DXY)','US Dollar (DXY)'], usoil:['Pétrole WTI','WTI Crude'], btcusd:['Bitcoin','Bitcoin'], eurusd:['Euro / dollar US','Euro / US dollar'], usdjpy:['Dollar US / yen','US dollar / yen'], usdcad:['Dollar US / canadien','US dollar / Canadian dollar'], gbpusd:['Livre / dollar US','Pound / US dollar'], audusd:['Dollar australien / US','Australian / US dollar'], usdchf:['Dollar US / franc suisse','US dollar / Swiss franc'], nzdusd:['Dollar néo-zélandais / US','New Zealand / US dollar']};
+  const ASSET_LBL = {xauusd:['Or','Gold'], xagusd:['Argent','Silver'], nasdaq:['Nasdaq 100','Nasdaq 100'], spx500:['S&P 500','S&P 500'], us30:['Dow Jones','Dow Jones'], rut:['Russell 2000','Russell 2000'], sox:['Semi-conducteurs (SOX)','Semiconductors (SOX)'], eurcad:['EUR/CAD','EUR/CAD'], eurgbp:['EUR/GBP','EUR/GBP'], eurjpy:['EUR/JPY','EUR/JPY'], eurchf:['EUR/CHF','EUR/CHF'], gdx:['Mines d’or (GDX)','Gold miners (GDX)'], usd:['Dollar US (DXY)','US Dollar (DXY)'], usoil:['Pétrole WTI','WTI Crude'], btcusd:['Bitcoin','Bitcoin'], eurusd:['Euro / dollar US','Euro / US dollar'], usdjpy:['Dollar US / yen','US dollar / yen'], usdcad:['Dollar US / canadien','US dollar / Canadian dollar'], gbpusd:['Livre / dollar US','Pound / US dollar'], audusd:['Dollar australien / US','Australian / US dollar'], usdchf:['Dollar US / franc suisse','US dollar / Swiss franc'], nzdusd:['Dollar néo-zélandais / US','New Zealand / US dollar']};
   const aName = a => (ASSET_LBL[a]||[a,a])[isEN()?1:0];
-  const TV_SYM = {xauusd:'OANDA:XAUUSD', xagusd:'OANDA:XAGUSD', nasdaq:'OANDA:NAS100USD', spx500:'OANDA:SPX500USD', us30:'OANDA:US30USD', rut:'OANDA:US2000USD', sox:'NASDAQ:SOX', gdx:'AMEX:GDX', usd:'CAPITALCOM:DXY', usoil:'TVC:USOIL', btcusd:'BITSTAMP:BTCUSD', eurusd:'FX:EURUSD', usdjpy:'FX:USDJPY', usdcad:'FX:USDCAD', gbpusd:'FX:GBPUSD', audusd:'FX:AUDUSD', usdchf:'FX:USDCHF', nzdusd:'FX:NZDUSD', us10y:'TVC:US10Y', vix:'TVC:VIX'};
+  const TV_SYM = {xauusd:'OANDA:XAUUSD', xagusd:'OANDA:XAGUSD', nasdaq:'OANDA:NAS100USD', spx500:'OANDA:SPX500USD', us30:'OANDA:US30USD', rut:'OANDA:US2000USD', sox:'NASDAQ:SOX', gdx:'AMEX:GDX', eurcad:'FX:EURCAD', eurgbp:'FX:EURGBP', eurjpy:'FX:EURJPY', eurchf:'FX:EURCHF', usd:'CAPITALCOM:DXY', usoil:'TVC:USOIL', btcusd:'BITSTAMP:BTCUSD', eurusd:'FX:EURUSD', usdjpy:'FX:USDJPY', usdcad:'FX:USDCAD', gbpusd:'FX:GBPUSD', audusd:'FX:AUDUSD', usdchf:'FX:USDCHF', nzdusd:'FX:NZDUSD', us10y:'TVC:US10Y', vix:'TVC:VIX'};
   const MON_FR = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
   const MON_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function perLbl(p){ // '2026-09' → 'sept. 2026' ; '2026-Q3' → 'T3 2026' ; '2026-11-05' → '5 nov. 2026'
@@ -3063,7 +3165,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   state.tech = state.tech || null; state.techSel = state.techSel || 'xauusd'; state.techCat = state.techCat || 'all';
   state.seasA = state.seasA || 'xauusd';
   const RM = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const T_CAT = {sox:'ind', gdx:'met', xauusd:'met', xagusd:'met', nasdaq:'ind', spx500:'ind', us30:'ind', rut:'ind', usd:'fx', eurusd:'fx', usdjpy:'fx', usdcad:'fx', gbpusd:'fx', audusd:'fx', usdchf:'fx', nzdusd:'fx', usoil:'nrg', btcusd:'cry'};
+  const T_CAT = {sox:'ind', gdx:'met', eurcad:'fx', eurgbp:'fx', eurjpy:'fx', eurchf:'fx', xauusd:'met', xagusd:'met', nasdaq:'ind', spx500:'ind', us30:'ind', rut:'ind', usd:'fx', eurusd:'fx', usdjpy:'fx', usdcad:'fx', gbpusd:'fx', audusd:'fx', usdchf:'fx', nzdusd:'fx', usoil:'nrg', btcusd:'cry'};
   const T_CATS = [['all',['Tous','All']],['ind',['Indices','Indices']],['met',['Métaux','Metals']],['fx',['Devises','FX']],['nrg',['Énergie','Energy']],['cry',['Crypto','Crypto']]];
   const pxFmt = v => v==null ? '—' : nf(v, v<10 ? 4 : v<1000 ? 2 : 0);
   // chiffres qui défilent
@@ -4142,7 +4244,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 
   // ---------- « Mon choix » : compare toi-même les actifs du scorecard (lignes en % depuis la 1re barre à l'écran) ----------
   const CMP_NAMES = Object.assign({}, TOP_NAMES, {sox:'SOX', gdx:'GDX'});
-  const CMP_GR = [['idx',['Indices','Indices'],['nasdaq','spx500','us30','rut','sox']],['met',['Métaux','Metals'],['xauusd','xagusd','gdx']],['fx',['Devises','Currencies'],['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf']],['nrg',['Énergie','Energy'],['usoil']],['cry',['Crypto','Crypto'],['btcusd']]];
+  const CMP_GR = [['idx',['Indices','Indices'],['nasdaq','spx500','us30','rut','sox']],['met',['Métaux','Metals'],['xauusd','xagusd','gdx']],['fx',['Devises','Currencies'],['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf','eurcad','eurgbp','eurjpy','eurchf']],['nrg',['Énergie','Energy'],['usoil']],['cry',['Crypto','Crypto'],['btcusd']]];
   const CMP_MAX = 8;
   function cmpSel(){
     if(!state.cmpSel){ let v = null; try{ v = JSON.parse(localStorage.getItem('sc-cmp')||'null'); }catch(e){} state.cmpSel = Array.isArray(v) && v.length ? v.filter(k=>CMP_NAMES[k]) : ['xauusd','nasdaq','usd','btcusd']; }
@@ -4602,7 +4704,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 
   // ---------- Session Recap ----------
   const SESW = {tok:{n:['Tokyo','Tokyo'], cc:'JP', f:-5, t:1.5}, lon:{n:['Londres','London'], cc:'GB', f:3, t:11.5}, ny:{n:['New York','New York'], cc:'US', f:9.5, t:16}}; // heures de Toronto (f<0 = la veille)
-  const RGRP = [['INDICES',['nasdaq','spx500','us30','rut','sox'],'indices'],['MÉTAUX',['xauusd','xagusd','gdx'],'metals'],['FOREX',['usd','eurusd','usdjpy','usdcad','gbpusd','audusd','usdchf','nzdusd'],'forex'],['CRYPTO',['btcusd'],'crypto'],['ÉNERGIE',['usoil'],'energy']];
+  const RGRP = [['INDICES',['nasdaq','spx500','us30','rut','sox'],'indices'],['MÉTAUX',['xauusd','xagusd','gdx'],'metals'],['FOREX',['usd','eurusd','usdjpy','usdcad','gbpusd','audusd','usdchf','nzdusd','eurcad','eurgbp','eurjpy','eurchf'],'forex'],['CRYPTO',['btcusd'],'crypto'],['ÉNERGIE',['usoil'],'energy']];
   function recapSessions(O){
     const tz = 'America/Toronto', ref = (O.h1||{}).eurusd || (O.h1||{}).xauusd || []; if(!ref.length) return [];
     const days = [...new Set(ref.map(r=>{ const p = tzParts(tz, new Date(r[0]*1000)); return `${p.y}-${String(p.mo).padStart(2,'0')}-${String(p.d).padStart(2,'0')}`; }))];
@@ -4847,7 +4949,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   // ================= Évolution du score, « pourquoi » et corrélations =================
   // tendance technique d'un actif à une date passée (mêmes règles que le scorecard), à partir des chandelles journalières
   // date de séance d'une barre journalière : les barres forex de Yahoo sont datées du lendemain (vérifié par corrélation avec l'indice dollar)
-  const FXK = ['eurusd','usdjpy','usdcad','gbpusd','audusd','usdchf','nzdusd'];
+  const FXK = ['eurusd','usdjpy','usdcad','gbpusd','audusd','usdchf','nzdusd','eurcad','eurgbp','eurjpy','eurchf'];
   const barDate = (k, t) => nyDate((t + (FXK.includes(k) ? -43200 : 43200))*1000);
   const _bd = new WeakMap();
   function barDates(asset, rows){ let a = _bd.get(rows); if(!a){ a = rows.map(r=>barDate(asset, r[0])); _bd.set(rows, a); } return a; }
@@ -4910,6 +5012,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     if(r.yield10) out.push({pts:SW.macro*r.yield10*wOf(asset,'yield10')/mm, t:state.econ.yield10y==='falling'?L('taux 10 ans en baisse','10-year yield falling'):L('taux 10 ans en hausse','10-year yield rising')});
     if(r.trend) out.push({pts:SW.tech*r.trend/4, t:r.trend>0?L('tendance de la semaine haussière','weekly trend up'):L('tendance de la semaine baissière','weekly trend down')});
     if(r.dtrend) out.push({pts:SW.tech*r.dtrend/4, t:r.dtrend>0?L('tendance de fond haussière','underlying trend up'):L('tendance de fond baissière','underlying trend down')});
+    if(r._fx){ r._fx.rows.forEach(x=>{ if(!x.sig) return; const C = x.C; out.push({pts:SW.macro*x.sig*CB_W/mm, t:`${C.cb} : ${(+C.hike||0)>=60 ? L('hausse de taux attendue','rate hike expected') : L('baisse de taux attendue','rate cut expected')} (${x.ccy})`}); });
+      r._fx.dataRows.forEach(x=>{ if(!x.M || !x.v) return; out.push({pts:SW.macro*x.v/mm, t:`${L(CCY_N[x.ind.c][0],CCY_N[x.ind.c][1])} · ${x.ind.n} ${x.M.d>0?L('plus haut','higher'):L('plus bas','lower')} ${L('que prévu','than expected')}`}); }); }
     if(r.season) out.push({pts:SW.tech*r.season/4, t:r.season>0?L('mois historiquement favorable','historically strong month'):L('mois historiquement faible','historically weak month')});
     if(r.cotNet) out.push({pts:SW.sent*r.cotNet/3, t:r.cotNet>0?L('fonds acheteurs (COT)','funds long (COT)'):L('fonds vendeurs (COT)','funds short (COT)')});
     if(r.crowd) out.push({pts:SW.sent*r.crowd/3, t:r.crowd<0?L('foule trop acheteuse','crowd too long'):L('foule trop vendeuse','crowd too short')});
@@ -4987,7 +5091,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   state.wyF = state.wyF || 'all';
   const whenT = t => { const d = new Date(t), dd = d.toLocaleDateString('en-CA',{timeZone:'America/Toronto'}), hm = d.toLocaleTimeString(LOC(),{hour:'2-digit', minute:'2-digit', timeZone:'America/Toronto'});
     return dd===torontoToday() ? hm : d.toLocaleDateString(LOC(),{weekday:'short', timeZone:'America/Toronto'})+' '+hm; };
-  const WHY_GR = [['Actions','Stocks',['nasdaq','spx500','us30','rut','sox']],['Métaux','Metals',['xauusd','xagusd','gdx']],['Dollar et devises','Dollar and currencies',['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf']],['Pétrole et crypto','Oil and crypto',['usoil','btcusd']]];
+  const WHY_GR = [['Actions','Stocks',['nasdaq','spx500','us30','rut','sox']],['Métaux','Metals',['xauusd','xagusd','gdx']],['Dollar et devises','Dollar and currencies',['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf','eurcad','eurgbp','eurjpy','eurchf']],['Pétrole et crypto','Oil and crypto',['usoil','btcusd']]];
   function renderWhy(){
     const box = $('p2why'); if(!box) return;
     box.classList.toggle('noanim', !!state.noAnim); state.noAnim = false;
@@ -5021,7 +5125,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
 
   // ================= Fiche actif : tout sur un actif, au même endroit =================
-  const BK_OF = {xauusd:'XAU/USD', xagusd:'XAG/USD', eurusd:'EUR/USD', gbpusd:'GBP/USD', usdjpy:'USD/JPY', usdcad:'USD/CAD', audusd:'AUD/USD', usdchf:'USD/CHF', nzdusd:'NZD/USD', usd:'DXY', spx500:'S&P 500', nasdaq:'Nasdaq 100', us30:'Dow Jones', rut:'Russell 2000', usoil:'WTI', btcusd:'BTC/USD'};
+  const BK_OF = {eurcad:'EUR/CAD', eurgbp:'EUR/GBP', eurjpy:'EUR/JPY', eurchf:'EUR/CHF', xauusd:'XAU/USD', xagusd:'XAG/USD', eurusd:'EUR/USD', gbpusd:'GBP/USD', usdjpy:'USD/JPY', usdcad:'USD/CAD', audusd:'AUD/USD', usdchf:'USD/CHF', nzdusd:'NZD/USD', usd:'DXY', spx500:'S&P 500', nasdaq:'Nasdaq 100', us30:'Dow Jones', rut:'Russell 2000', usoil:'WTI', btcusd:'BTC/USD'};
   const _cr = {};
   function corrRow(asset, n){
     const O = state.ohlc && state.ohlc.d1; if(!O || !O[asset]) return null;
@@ -5145,10 +5249,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
 
   // ---------- sélecteur d'actifs : tous les actifs visibles, un clic pour changer ----------
-  const PICK_GR = [['Actions','Stocks',['nasdaq','spx500','us30','rut','sox']],['Métaux','Metals',['xauusd','xagusd','gdx']],['Dollar et devises','Dollar and FX',['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf']],['Pétrole et crypto','Oil and crypto',['usoil','btcusd']]];
+  const PICK_GR = [['Actions','Stocks',['nasdaq','spx500','us30','rut','sox']],['Métaux','Metals',['xauusd','xagusd','gdx']],['Dollar et devises','Dollar and FX',['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf','eurcad','eurgbp','eurjpy','eurchf']],['Pétrole et crypto','Oil and crypto',['usoil','btcusd']]];
   function pickHtml(){
     const cur = state.asset, has = k => state.assets && state.assets[k];
-    const G = [['idx',L('Indices','Indices'),['nasdaq','spx500','us30','rut','sox']],['met',L('Métaux','Metals'),['xauusd','xagusd','gdx']],['fx',L('Devises','Currencies'),['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf']],['nrg',L('Énergie','Energy'),['usoil']],['cry',L('Crypto','Crypto'),['btcusd']]];
+    const G = [['idx',L('Indices','Indices'),['nasdaq','spx500','us30','rut','sox']],['met',L('Métaux','Metals'),['xauusd','xagusd','gdx']],['fx',L('Devises','Currencies'),['usd','eurusd','gbpusd','usdjpy','usdcad','audusd','nzdusd','usdchf','eurcad','eurgbp','eurjpy','eurchf']],['nrg',L('Énergie','Energy'),['usoil']],['cry',L('Crypto','Crypto'),['btcusd']]];
     return `<div class="apick" role="tablist" aria-label="${L('Choisir un actif','Choose an asset')}">${G.map(([c,t,ks])=>{ ks = ks.filter(has); if(!ks.length) return '';
       return `<div class="apg c${c}"><span class="apgt">${t}</span><div class="apgl">${ks.map(k=>`<button type="button" role="tab" class="apb c${c} ${k===cur?'on':''}" aria-selected="${k===cur}" data-ap="${k}"><b>${esc(TOP_NAMES[k])}</b></button>`).join('')}</div></div>`; }).join('')}</div>`;
   }
@@ -5231,7 +5335,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
 
   // ---------- Plan du jour : tout ce qui compte aujourd’hui sur un écran ----------
-  const PSYM = {xauusd:'GC=F', xagusd:'SI=F', nasdaq:'^NDX', spx500:'^GSPC', us30:'^DJI', rut:'^RUT', sox:'^SOX', gdx:'GDX', usd:'DX-Y.NYB', usoil:'CL=F', btcusd:'BTC-USD', eurusd:'EURUSD=X', usdjpy:'JPY=X', usdcad:'CAD=X', gbpusd:'GBPUSD=X', audusd:'AUDUSD=X', usdchf:'CHF=X', nzdusd:'NZDUSD=X'};
+  const PSYM = {xauusd:'GC=F', xagusd:'SI=F', nasdaq:'^NDX', spx500:'^GSPC', us30:'^DJI', rut:'^RUT', sox:'^SOX', gdx:'GDX', eurcad:'EURCAD=X', eurgbp:'EURGBP=X', eurjpy:'EURJPY=X', eurchf:'EURCHF=X', usd:'DX-Y.NYB', usoil:'CL=F', btcusd:'BTC-USD', eurusd:'EURUSD=X', usdjpy:'JPY=X', usdcad:'CAD=X', gbpusd:'GBPUSD=X', audusd:'AUDUSD=X', usdchf:'CHF=X', nzdusd:'NZDUSD=X'};
   const NYF = new Intl.DateTimeFormat('en-CA', {timeZone:'America/New_York', year:'numeric', month:'2-digit', day:'2-digit'});
   const nyDate = ms => NYF.format(new Date(ms));
   function nextWeekday(d){ const x = new Date(d+'T12:00:00Z'); do{ x.setUTCDate(x.getUTCDate()+1); }while(x.getUTCDay()===0 || x.getUTCDay()===6); return x.toISOString().slice(0,10); }
@@ -5582,7 +5686,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     });
     state.history = Array.isArray(d.history) ? d.history.slice(-60) : [];
     state.calendar = Array.isArray(d.calendar) ? d.calendar : [];
+    if(state.intl) applyIntl(state.intl);
     state.fed = d.fed || null;
+    state.intl = d.intl || state.intl || null;
     state.news = Array.isArray(d.news) ? d.news : [];
     if(d.cbgold) state.cbgold = d.cbgold;
     if(d.tech) state.tech = d.tech;
@@ -5603,6 +5709,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     }
   }
   refresh();
+  setTimeout(loadIntl, 1500); setInterval(loadIntl, 15*60*1000);
   setInterval(refresh, 30*60*1000);
   setInterval(()=>{ if(state.page==='why' && !document.hidden && !state.edit) refresh(); }, 5*60*1000);
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') refresh(); });
