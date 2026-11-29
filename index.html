@@ -1669,7 +1669,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       <li><strong>Taille de la surprise :</strong> une surprise trop petite (sous le seuil de la donnée, ex. moins de 25k pour le NFP, moins de 0,1 point pour le CPI) ne compte pas; une grosse surprise (ex. 75k et plus pour le NFP) compte double.</li>
       <li><strong>Âge de la donnée :</strong> une donnée compte au complet pendant 14 jours après sa publication, puis son poids baisse peu à peu jusqu’à 50 % (après 45 jours), jusqu’à la publication suivante.</li>
       <li><strong>Poids dans la macro :</strong> les données les plus importantes pour chaque actif comptent plus (×2, indiqué à côté du nom) à l’intérieur du bloc macroéconomie; les autres valent ×1. Exemple : le CPI vaut ×2 pour tous les actifs. Tous les actifs ont les mêmes données.</li>
-      <li><strong>Devises :</strong> chaque paire compte aussi les banques centrales des deux devises (hausse de taux attendue à 60 % et plus = devise plus forte, ×2) et les données de l’autre pays (inflation ×2, emploi, PIB, PMI : plus haut que prévu = devise plus forte; chômage : l’inverse). Les paires croisées (EUR/CAD, EUR/GBP, EUR/JPY, EUR/CHF) n’utilisent aucune donnée américaine.</li>
+      <li><strong>Devises :</strong> chaque paire compte aussi les données de l’autre pays (inflation ×2, emploi, PIB, PMI : plus haut que prévu = devise plus forte; chômage : l’inverse). Les paires croisées (EUR/CAD, EUR/GBP, EUR/JPY, EUR/CHF) n’utilisent aucune donnée américaine.</li>
       <li><strong>Score sur 100 :</strong> chaque bloc a toujours le même poids, peu importe le nombre de données : macroéconomie 50 points, technique 30 points, sentiment 20 points. Chaque bloc est ramené à son poids (ex. technique +2 sur 3 = +20 sur 30). Total de −100 à +100 : +15 à +39 = haussier, +40 et plus = très haussier (même chose en négatif), entre −14 et +14 = neutre. Les scores de tous les actifs se comparent donc directement.</li>
     </ul>
     <p class="foot">Les données économiques, le COT et le sentiment retail se mettent à jour automatiquement. La saisonnalité (mois en cours) change toute seule au début de chaque mois. La tendance de la semaine et le taux 10 ans (5 séances) se calculent tout seuls (environ chaque minute). Outil d'information seulement : ce n'est pas un signal d'achat ou de vente.</p>
@@ -1918,8 +1918,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     let data = 0, cb = 0, maxD = 0, maxC = 0;
     P.forEach((ccy, side)=>{ const sgnSide = side===0 ? 1 : -1;
       // banque centrale de chaque devise (Fed comprise)
-      const C = cbOf(ccy), s0 = cbSig(C); cb += sgnSide*s0*CB_W; maxC += CB_W;
-      rows.push({ccy, C, sig:sgnSide*s0});
+      rows.push({ccy, C:null, sig:0});
       if(ccy==='USD') return; // les données US sont déjà dans le bloc macro
       FX_IND.filter(i=>i.c===ccy).forEach(ind=>{ maxD += ind.w; const M = fxMeta(ind, V); if(!M) { dataRows.push({ind, M:null, side:sgnSide}); return; }
         const v = sgnSide*M.sig*ind.w*M.decay; data += v; dataRows.push({ind, M, side:sgnSide, v}); });
@@ -2101,8 +2100,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       }
     });
     if(r._fx){ const FB = r._fx, sgCls = v => v>0?'pos':v<0?'neg':'';
-      h += head(L('Banques centrales · hausse attendue (60 % +) = devise plus forte','Central banks · hike expected (60%+) = stronger currency'), catChip(FB.cb, 4), [L('Taux','Rate'), L('Hausse %','Hike %'), L('Baisse %','Cut %'), L('Réunion','Meeting')]);
-      FB.rows.forEach(x=>{ const C = x.C;
+      if(false) h += head(L('Banques centrales · hausse attendue (60 % +) = devise plus forte','Central banks · hike expected (60%+) = stronger currency'), catChip(FB.cb, 4), [L('Taux','Rate'), L('Hausse %','Hike %'), L('Baisse %','Cut %'), L('Réunion','Meeting')]);
+      if(false) FB.rows.forEach(x=>{ const C = x.C;
         h += `<tr><td class="name">${esc(C ? C.cb : x.ccy)} <small>${esc(L(CCY_N[x.ccy][0],CCY_N[x.ccy][1]))} · ${x.ccy}</small></td><td class="sig">${C ? chip(x.sig) : chip(null)}</td>
           <td class="num">${C && C.rate ? esc(String(C.rate)) : '—'}</td><td class="num">${C && C.hike!=null ? fmt(C.hike,'%') : '—'}</td><td class="num">${C && C.cut!=null ? fmt(C.cut,'%') : '—'}</td><td class="num">${C && C.next ? fmtDate(C.next) : '—'}</td></tr>`; });
       const ccys = (CUR_OF[asset]||[]).filter(c=>c!=='USD');
