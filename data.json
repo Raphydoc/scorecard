@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:47:38Z",
+  "updatedAt": "2026-11-30T02:42:46Z",
   "econ": {
     "values": {
       "adp": {
@@ -1717,6 +1717,23 @@
   "news": [
     {
       "date": "2026-11-29",
+      "time": "20:52",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "audusd",
+        "nzdusd",
+        "usoil",
+        "xauusd"
+      ],
+      "title": "Chine : l'activité manufacturière se contracte un deuxième mois, l'indice composite revient à 50",
+      "title_en": "China factory activity contracts for second month as composite gauge returns to 50",
+      "summary": "L'indice PMI manufacturier officiel de la Chine s'établit à 49,4 en novembre (49,3 en octobre), conforme aux prévisions et sous 50 pour un deuxième mois. L'indice composite remonte à 50,0 (49,7 en octobre), au-dessus des 49,6 attendus; le CSI 300 recule de 0,7 %. La demande chinoise pèse sur les devises liées aux matières premières (AUD, NZD) et sur le pétrole.",
+      "summary_en": "China's official manufacturing PMI came in at 49.4 in November (49.3 in October), in line with forecasts and below 50 for a second month. The composite index rose back to 50.0 (49.7 in October), above the expected 49.6; the CSI 300 fell 0.7%. Chinese demand matters for commodity currencies (AUD, NZD) and oil.",
+      "url": "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809"
+    },
+    {
+      "date": "2026-11-29",
       "time": "20:37",
       "source": "CNBC",
       "impact": "med",
@@ -1742,6 +1759,25 @@
       "summary": "Selon le titre d'Investing.com, le pétrole se dirige vers sa première baisse mensuelle depuis juin, alors que les exportations du golfe Persique se rétablissent et qu'un surplus d'offre se profile. Ça pèse sur le WTI malgré les tensions au Moyen-Orient. (Résumé basé sur le titre seulement; l'article n'a pas pu être lu.)",
       "summary_en": "According to Investing.com's headline, oil is heading for its first monthly drop since June as Gulf exports recover and a supply surplus looms. This weighs on WTI despite Middle East tensions. (Summary based on the headline only; the article could not be read.)",
       "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "20:07",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500",
+        "xauusd",
+        "usdjpy",
+        "eurusd",
+        "usoil"
+      ],
+      "title": "Les Bourses d'Asie prolongent leur rallye; Nvidia reste un risque",
+      "title_en": "Asia shares extend rally, Nvidia remains a risk",
+      "summary": "Le Nikkei gagne 1,6 % et les contrats à terme du S&P 500 et du Nasdaq montent de 0,5 % et 0,8 % en ouverture de semaine; l'or grimpe de 1,0 % à 3 689 $ l'once. Le dollar se négocie à 159,57 yens, près du seuil de 160 surveillé pour une intervention, et l'euro est stable à 1,0940 $. Les marchés voient 99 % de chances d'une hausse de taux de la Fed la semaine prochaine, avant le rapport sur l'emploi de vendredi (consensus +90 000).",
+      "summary_en": "The Nikkei rose 1.6% and S&P 500 and Nasdaq futures gained 0.5% and 0.8% at the start of the week; gold climbed 1.0% to $3,689 an ounce. The dollar traded at 159.57 yen, near the 160 level watched for intervention, and the euro was flat at $1.0940. Markets see a 99% chance of a Fed rate hike next week, ahead of Friday's jobs report (consensus +90,000).",
+      "url": "https://www.investing.com/news/economy-news/asia-shares-extend-rally-nvidia-remains-a-risk-5054790"
     },
     {
       "date": "2026-11-29",
@@ -2287,35 +2323,6 @@
       "title": "Tokyo clôture en hausse : le Nikkei 225 gagne 0,84 %, Kioxia bondit de 12,6 %",
       "title_en": "Japan stocks close higher; Nikkei 225 up 0.84%, Kioxia jumps 12.6%",
       "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-084-5052126"
-    },
-    {
-      "assets": [
-        "btcusd"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "CoinDesk",
-      "summary": "Selon un rapport de Braiins, un attaquant a utilisé de fausses annonces de routage (BGP) pour rediriger le travail de minage et empocher les récompenses; le 20 novembre, plus de 1 000 sites, surtout en Europe, ont perdu leur connexion en une seconde, l'attaque atteignant jusqu'à 1,9 EH/s. CoinDesk estime les revenus touchés à moins de 17 000 $, mais l'incident relance les craintes sur la sécurité du protocole Stratum V1, alors que le bitcoin se négocie près de 59 000 $.",
-      "summary_en": "According to a Braiins report, an attacker used fake routing announcements (BGP) to redirect mining work and collect the rewards; on Nov. 20 more than 1,000 sites, mostly in Europe, lost their connection in one second, with the attack reaching up to 1.9 EH/s. CoinDesk estimates affected revenue at under $17,000, but the incident revives security concerns about the Stratum V1 protocol, with bitcoin trading near $59,000.",
-      "time": "01:19",
-      "title": "Plus de 1 000 sites de minage de bitcoin détournés au profit d'un pirate par une fausse route Internet",
-      "title_en": "Over 1,000 Bitcoin miners were tricked into working for a thief by a fake internet route",
-      "url": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Selon le Financial Times, Nvidia a demandé à ses partenaires comme Dell et Supermicro de bloquer les livraisons de serveurs d'IA vers la Malaisie, Singapour, la Thaïlande et l'Indonésie, sur fond de contrôles américains à l'exportation plus stricts. La région servait de porte dérobée aux développeurs chinois via des contrats infonuagiques; le département du Commerce donne maintenant 90 jours aux fournisseurs asiatiques pour prouver que leurs services n'atteignent pas d'entités visées. Une nouvelle pression sur Nvidia et les semi-conducteurs, poids lourds du Nasdaq.",
-      "summary_en": "According to the Financial Times, Nvidia told partners such as Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand and Indonesia amid tighter U.S. export controls. The region had served as a loophole for Chinese developers via cloud contracts; the Commerce Department now gives Asian cloud providers 90 days to prove their services do not reach restricted entities. Fresh pressure on Nvidia and chipmakers, Nasdaq heavyweights.",
-      "time": "01:02",
-      "title": "Nvidia cesse d'expédier des serveurs d'IA vers quatre pays d'Asie du Sud-Est (FT)",
-      "title_en": "Nvidia stops shipping AI servers to 4 Southeast Asian countries - FT",
-      "url": "https://ca.investing.com/news/stock-market-news/nvidia-stops-shipping-ai-servers-to-4-southeast-asian-countries-ft-4982115"
     }
   ],
   "live": {
