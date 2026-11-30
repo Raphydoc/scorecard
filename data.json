@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:47:48Z",
+  "updatedAt": "2026-11-30T12:16:19Z",
   "econ": {
     "values": {
       "adp": {
@@ -38593,293 +38593,300 @@
     ]
   },
   "why": {
-    "asOf": "2026-11-26T22:15:06Z",
+    "asOf": "2026-11-30T12:16:19Z",
     "summary": {
-      "fr": "Journée calme : Wall Street est fermée pour l'Action de grâce. L'Europe rebondit fort, soulagée par des tarifs américains moins durs que prévu, et les contrats à terme américains visent des gains vendredi. Les métaux précieux et le pétrole montent (nouvelles attaques à Ormuz), et le bitcoin remonte un peu malgré des sorties record des FNB.",
-      "en": "A quiet day: Wall Street is closed for Thanksgiving. Europe rebounds strongly, relieved by less damaging U.S. tariffs, and U.S. futures point to gains on Friday. Precious metals and oil climb (new Hormuz attacks), and bitcoin edges up despite record ETF outflows.",
+      "fr": "Les marchés boursiers prolongent le rebond de l'IA de vendredi : l'Asie bondit (Taïwan +4 %) et les contrats à terme américains montent. Le dollar se raffermit, car une hausse de taux de la Fed le 9 décembre est presque certaine avant le rapport sur l'emploi de vendredi, ce qui pèse sur l'aussie, le kiwi et le bitcoin. L'or et le pétrole montent un peu avec les attaques des Houthis sur l'Arabie saoudite.",
+      "en": "Stocks extend Friday's AI rebound: Asia jumps (Taiwan +4%) and U.S. futures rise. The dollar firms as a Fed hike on Dec. 9 is nearly certain ahead of Friday's jobs report, weighing on the Aussie, the kiwi and bitcoin. Gold and oil edge up on Houthi attacks on Saudi Arabia.",
       "src": [
         [
-          "Investing.com : les Bourses européennes montent",
-          "https://www.investing.com/news/stock-market-news/european-shares-as-benign-us-tariffs-and-thanksgiving-lull-offer-relief-5052089"
+          "Investing.com : les contrats à terme montent avec l'IA",
+          "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
         ],
         [
-          "MarketWatch : les contrats à terme visent des gains vendredi",
-          "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories"
+          "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+          "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
         ],
         [
-          "Investing.com : nouvelles attaques à Ormuz",
-          "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-attacks-threaten-supply-recovery-inventory-build-weighs-5051937"
+          "Investing.com : Taïwan +4,1 %, rebond des titres IA",
+          "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-413-5054948"
         ]
       ]
     },
     "items": {
       "nasdaq": {
-        "move": "−0,6 %",
-        "fr": "Wall Street est fermée aujourd'hui (Action de grâce); le chiffre est celui de la séance de mercredi. Le Nasdaq a fini en baisse, plombé par Nvidia et les puces, et ce matin une nouvelle du FT (Nvidia cesse d'envoyer des serveurs IA dans 4 pays d'Asie du Sud-Est) garde la pression sur la techno, même si les contrats à terme pointent vers des gains vendredi.",
-        "en": "Wall Street is closed today (Thanksgiving); the figure is Wednesday's session. The Nasdaq closed lower, weighed by Nvidia and chipmakers; this morning an FT report that Nvidia halted AI server shipments to 4 Southeast Asian countries keeps pressure on tech, even as futures point to gains on Friday.",
+        "move": "+2,6 %",
+        "fr": "Chiffre de la séance écourtée de vendredi : le Nasdaq a bondi grâce au retour des acheteurs sur les titres de l'IA après la débâcle de novembre. Ce matin, les contrats à terme montent encore, portés par le rebond des puces en Asie et le rapport du WSJ sur des pourparlers de fusion SpaceX-Tesla.",
+        "en": "Figure from Friday's shortened session: the Nasdaq jumped as buyers returned to AI stocks after November's rout. This morning futures are higher again, helped by Asia's chip rebound and a WSJ report on SpaceX-Tesla merger talks.",
         "src": [
           [
-            "AP : Wall Street efface une chute brutale",
-            "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070"
+            "Yahoo Finance : Wall Street finit la semaine en hausse, rebond de l'IA",
+            "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
           ],
           [
-            "Investing.com (FT) : Nvidia cesse ses livraisons en Asie du Sud-Est",
-            "https://ca.investing.com/news/stock-market-news/nvidia-stops-shipping-ai-servers-to-4-southeast-asian-countries-ft-4982115"
+            "Investing.com : les contrats à terme montent avec l'IA",
+            "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
           ],
           [
-            "MarketWatch : les contrats à terme visent des gains vendredi",
-            "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories"
+            "Investing.com : SpaceX et Tesla près d'une fusion (WSJ)",
+            "https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864"
           ]
         ]
       },
       "spx500": {
-        "move": "−0,2 %",
-        "fr": "Wall Street est fermée aujourd'hui (Action de grâce); le chiffre est celui de la séance de mercredi. Le S&P 500 a fini légèrement en baisse après avoir effacé une forte chute causée par l'IA et les tarifs. Ce matin, les contrats à terme montent : les marchés mondiaux saluent la résilience de l'économie américaine et les tarifs proposés semblent moins durs que prévu.",
-        "en": "Wall Street is closed today (Thanksgiving); the figure is Wednesday's session. The S&P 500 closed slightly lower after erasing a steep AI- and tariff-driven drop. This morning futures are higher as global markets welcome U.S. economic resilience and the proposed tariffs look less damaging than feared.",
+        "move": "+1,6 %",
+        "fr": "Chiffre de vendredi : le S&P 500 a fini la semaine de l'Action de grâce en hausse avec le rebond des titres de l'IA, et des ventes en ligne record au Vendredi fou (13,1 G$) rassurent sur le consommateur. Les contrats à terme montent encore ce matin, même si le mois reste perdant.",
+        "en": "Friday's figure: the S&P 500 ended Thanksgiving week higher on the AI-stock rebound, and record Black Friday online sales ($13.1B) eased worries about consumers. Futures are up again this morning, though the month is still a loss.",
         "src": [
           [
-            "AP : Wall Street efface une chute brutale",
-            "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070"
+            "Yahoo Finance : Wall Street finit la semaine en hausse, rebond de l'IA",
+            "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
           ],
           [
-            "MarketWatch : les contrats à terme visent des gains vendredi",
-            "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories"
+            "Investing.com : ventes en ligne record au Vendredi fou",
+            "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489"
           ],
           [
-            "Investing.com : les Bourses européennes montent",
-            "https://www.investing.com/news/stock-market-news/european-shares-as-benign-us-tariffs-and-thanksgiving-lull-offer-relief-5052089"
+            "Investing.com : les contrats à terme montent avec l'IA",
+            "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
           ]
         ]
       },
       "us30": {
-        "move": "+0,3 %",
-        "fr": "Wall Street est fermée aujourd'hui (Action de grâce); le chiffre est celui de la séance de mercredi. Le Dow a fini en hausse grâce aux achats sur les titres hors techno. Les contrats à terme pointent vers une hausse pour la séance écourtée de vendredi.",
-        "en": "Wall Street is closed today (Thanksgiving); the figure is Wednesday's session. The Dow closed higher on buying in non-tech names. Futures point higher for Friday's shortened session.",
+        "move": "+1,2 %",
+        "fr": "Chiffre de vendredi : le Dow a suivi la remontée générale menée par la techno et l'IA. Les contrats à terme du Dow gagnent encore un peu ce matin, des chasseurs d'aubaines revenant après la correction de novembre.",
+        "en": "Friday's figure: the Dow followed the broad tech- and AI-led rebound. Dow futures edge higher again this morning as bargain hunters return after November's pullback.",
         "src": [
           [
-            "AP : Wall Street efface une chute brutale",
-            "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070"
+            "Yahoo Finance : Wall Street finit la semaine en hausse, rebond de l'IA",
+            "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
           ],
           [
-            "MarketWatch : les contrats à terme visent des gains vendredi",
-            "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories"
+            "Investing.com : les contrats à terme montent avec l'IA",
+            "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
           ]
         ]
       },
       "rut": {
-        "move": "+0,7 %",
-        "fr": "Wall Street est fermée aujourd'hui (Action de grâce); le chiffre est celui de la séance de mercredi. Les petites capitalisations ont profité de la rotation hors des géants de la techno et de la baisse des taux obligataires, qui allège le coût d'emprunt des petites entreprises.",
-        "en": "Wall Street is closed today (Thanksgiving); the figure is Wednesday's session. Small caps benefited from the rotation out of mega-cap tech and from falling Treasury yields, which ease borrowing costs for smaller companies.",
+        "move": "+1,7 %",
+        "fr": "Chiffre de vendredi : les petites capitalisations ont monté avec l'ensemble du marché, aidées par des ventes record du Vendredi fou qui montrent un consommateur encore solide.",
+        "en": "Friday's figure: small caps rose with the broad market, helped by record Black Friday sales that point to a still-solid consumer.",
         "src": [
           [
-            "AP : Wall Street efface une chute brutale",
-            "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070"
+            "Yahoo Finance : Wall Street finit la semaine en hausse, rebond de l'IA",
+            "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
           ],
           [
-            "CNBC : le taux 10 ans recule malgré l'inflation",
-            "https://www.cnbc.com/2026/11/25/treasury-yields-bonds-inflation.html"
+            "Investing.com : ventes en ligne record au Vendredi fou",
+            "https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489"
           ]
         ]
       },
       "sox": {
-        "move": "−0,7 %",
-        "fr": "Wall Street est fermée aujourd'hui (Action de grâce); le chiffre est celui de la séance de mercredi. Les puces ont reculé avec Nvidia. Nouvelles pressions ce matin : Nvidia arrête ses livraisons de serveurs IA vers la Malaisie, Singapour, la Thaïlande et l'Indonésie, et Reuters rapporte un resserrement américain contre l'accès de la Chine aux puces.",
-        "en": "Wall Street is closed today (Thanksgiving); the figure is Wednesday's session. Chip stocks fell with Nvidia. Fresh pressure this morning: Nvidia halted AI server shipments to Malaysia, Singapore, Thailand and Indonesia, and Reuters reports tighter U.S. curbs on China's access to chips.",
+        "move": "+4,7 %",
+        "fr": "Chiffre de vendredi : les puces ont mené le rebond de l'IA après leur pire passage en des années. Ce matin, Taïwan bondit de 4 % et Microchip annonce la scission de sa division de centres de données en relevant sa prévision de ventes, ce qui garde le secteur en hausse.",
+        "en": "Friday's figure: chips led the AI rebound after their worst stretch in years. This morning Taiwan jumps 4% and Microchip announces a spin-off of its data-center unit while raising its sales outlook, keeping the sector bid.",
         "src": [
           [
-            "Investing.com (FT) : Nvidia cesse ses livraisons en Asie du Sud-Est",
-            "https://ca.investing.com/news/stock-market-news/nvidia-stops-shipping-ai-servers-to-4-southeast-asian-countries-ft-4982115"
+            "Yahoo Finance : Wall Street finit la semaine en hausse, rebond de l'IA",
+            "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
           ],
           [
-            "Reuters : restrictions américaines sur les puces",
-            "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154"
+            "Investing.com : Taïwan +4,1 %, rebond des titres IA",
+            "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-413-5054948"
+          ],
+          [
+            "Investing.com : Microchip va scinder sa division centres de données",
+            "https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753"
           ]
         ]
       },
       "gdx": {
-        "move": "+3,5 %",
-        "fr": "Wall Street est fermée aujourd'hui (Action de grâce); le chiffre est celui de la séance de mercredi. Les minières d'or ont bondi avec la remontée de l'or, aidée par le recul du dollar et des taux obligataires. L'or continue de monter ce matin, ce qui reste favorable pour les minières.",
-        "en": "Wall Street is closed today (Thanksgiving); the figure is Wednesday's session. Gold miners jumped as gold rebounded, helped by a softer dollar and lower Treasury yields. Gold keeps rising this morning, still supportive for miners.",
+        "move": "+7,2 %",
+        "fr": "Chiffre de vendredi : les minières d'or ont explosé avec la remontée de l'or, qui a gagné plus de 3 % la semaine dernière depuis un creux de 15 mois. Les minières amplifient les mouvements du métal, car leurs profits grimpent plus vite que le prix de l'or.",
+        "en": "Friday's figure: gold miners surged with bullion's recovery, which gained more than 3% last week from a 15-month low. Miners amplify gold's moves since their profits rise faster than the metal price.",
         "src": [
           [
-            "Investing.com : l'or remonte, le dollar fait demi-tour",
-            "https://www.investing.com/news/commodities-news/gold-holds-near-15mth-lows-on-fed-hike-bets-pce-inflation-awaited-5049591"
-          ],
-          [
-            "Investing.com : le FTSE 100 monte, métaux en hausse",
-            "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-as-tech-rebound-offsets-tariff-worries-5052207"
+            "Investing.com : l'or prolonge sa reprise avant l'emploi américain",
+            "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852"
           ]
         ]
       },
       "xauusd": {
-        "move": "+0,8 %",
-        "fr": "L'or monte dans un marché mince (congé américain) : la chute des taux obligataires dans le monde réduit l'avantage du dollar. La hausse reste limitée, car l'inflation tenace rend une hausse de taux de la Fed en décembre presque certaine.",
-        "en": "Gold rises in thin holiday trading: the global drop in bond yields erodes the dollar's yield advantage. Gains stay limited as sticky inflation makes a December Fed hike almost certain.",
+        "move": "+0,2 %",
+        "fr": "L'or prolonge sa reprise près de 3 680 $, aidé par les tensions au Moyen-Orient (attaques des Houthis sur l'Arabie saoudite). Les gains restent limités : le dollar monte et une hausse de taux de la Fed le 9 décembre est presque certaine avant le rapport sur l'emploi de vendredi.",
+        "en": "Gold extends its recovery near $3,680, helped by Middle East tensions (Houthi attacks on Saudi Arabia). Gains stay limited as the dollar firms and a Fed hike on Dec. 9 is nearly certain ahead of Friday's jobs report.",
         "src": [
           [
-            "Investing.com : le FTSE 100 monte, métaux en hausse",
-            "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-as-tech-rebound-offsets-tariff-worries-5052207"
+            "Investing.com : l'or prolonge sa reprise avant l'emploi américain",
+            "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852"
           ],
           [
-            "Investing.com : la Fed devrait hausser en décembre",
-            "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104"
-          ],
-          [
-            "Investing.com : l'or au comptant glisse, le dollar se raffermit",
-            "https://www.investing.com/news/commodities-news/gold-eases-as-us-inflation-data-reinforces-fed-ratehike-bets-5051964"
+            "Investing.com : missiles des Houthis sur Riyad",
+            "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416"
           ]
         ]
       },
       "xagusd": {
-        "move": "+3,0 %",
-        "fr": "L'argent suit l'or et grimpe beaucoup plus fort que lui, avec le platine et le palladium aussi en hausse, dans un marché aux volumes réduits par le congé américain.",
-        "en": "Silver tracks gold and climbs more sharply, with platinum and palladium also higher, in holiday-thinned trading.",
+        "move": "+0,6 %",
+        "fr": "L'argent suit l'or à la hausse, près de 44 $, dans la reprise des métaux précieux avant les données sur l'emploi américain.",
+        "en": "Silver follows gold higher, near $44, as precious metals recover ahead of U.S. jobs data.",
         "src": [
           [
-            "Investing.com : le FTSE 100 monte, métaux en hausse",
-            "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-as-tech-rebound-offsets-tariff-worries-5052207"
+            "Investing.com : l'or prolonge sa reprise avant l'emploi américain",
+            "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852"
           ]
         ]
       },
       "usoil": {
-        "move": "+1,5 %",
-        "fr": "Le pétrole monte encore : trois autres navires ont été touchés par des projectiles dans le détroit d'Ormuz, où le passage tourne à environ la moitié de la normale. La hausse est freinée par une 3e hausse d'affilée des stocks américains de brut, avant la réunion de l'OPEP+ dimanche.",
-        "en": "Oil is still climbing: three more ships were hit by projectiles in the Strait of Hormuz, where traffic runs at about half of normal. Gains are capped by a third straight weekly build in U.S. crude stocks, ahead of Sunday's OPEC+ meeting.",
+        "move": "+0,4 %",
+        "fr": "Le pétrole monte un peu : les Houthis disent avoir visé l'aéroport de Riyad et des sites énergétiques saoudiens, ce qui ajoute une prime de risque. La hausse reste modeste, car les exportations du Golfe reprennent et des divisions apparaissent à la réunion de l'OPEP+, en route vers une 1re baisse mensuelle depuis juin.",
+        "en": "Oil edges up: the Houthis say they targeted Riyadh airport and Saudi energy sites, adding a risk premium. Gains are modest as Gulf exports recover and rifts emerge at the OPEC+ meeting, with crude heading for its first monthly drop since June.",
         "src": [
           [
-            "Investing.com : les attaques à Ormuz menacent l'offre",
-            "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-attacks-threaten-supply-recovery-inventory-build-weighs-5051937"
+            "CNBC : divisions à la réunion de l'OPEP+",
+            "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
           ],
           [
-            "Reuters : l'Iran affirme avoir miné des navires",
-            "https://www.investing.com/news/commodities-news/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-5051949"
+            "Investing.com : missiles des Houthis sur Riyad",
+            "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416"
           ]
         ]
       },
       "btcusd": {
-        "move": "+0,3 %",
-        "fr": "Le bitcoin remonte un peu, autour de 60 600 $, dans un marché tranquille (congé américain), porté par un rebond des jetons DeFi. Mais la hausse reste mince : les FNB bitcoin américains vivent leurs pires sorties mensuelles de l'histoire (5,4 G$ en novembre), et la brèche chez Zodia Custody (Standard Chartered) plus la fermeture d'Auros pèsent sur la confiance avant l'échéance de 7 G$ d'options vendredi.",
-        "en": "Bitcoin edges up to around $60,600 in quiet holiday trading, helped by a bounce in DeFi tokens. Gains stay thin: U.S. bitcoin ETFs are on track for their worst monthly outflows ever ($5.4B in November), and a breach at Zodia Custody (Standard Chartered) plus Auros winding down weigh on sentiment ahead of Friday's $7B options expiry.",
+        "move": "−1,2 %",
+        "fr": "Le bitcoin glisse vers 59 000 $ malgré le rebond des Bourses : les FNB bitcoin américains ont eu un record de 5,8 G$ de sorties en novembre, les options de vente à 58 000 $ dominent, et l'effondrement d'un fonds de prêt crypto lié à World Liberty (famille Trump) mine la confiance.",
+        "en": "Bitcoin slips toward $59,000 despite the stock rebound: U.S. bitcoin ETFs saw a record $5.8B of outflows in November, $58,000 puts dominate, and the collapse of a World Liberty-linked crypto lending pool (Trump family) hurts confidence.",
         "src": [
           [
-            "CoinDesk : bitcoin stable, la DeFi rebondit",
-            "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving"
+            "CoinDesk : le bitcoin vers une chute en novembre",
+            "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
           ],
           [
-            "CoinDesk : les FNB bitcoin saignent",
-            "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help"
-          ],
-          [
-            "Investing.com : brèche chez Zodia Custody",
-            "https://www.investing.com/news/stock-market-news/exclusivestancharts-crypto-unit-zodia-custody-hit-by-security-breach-some-client-data-exposed-5052481"
+            "CNBC : le fonds de World Liberty laisse les prêteurs à sec",
+            "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
           ]
         ]
       },
       "usd": {
-        "move": "+0,11 %",
-        "fr": "Le dollar reste dans une fourchette étroite avec le congé américain. La pause de la remontée des obligations lui donne un petit appui, et la Fed devrait hausser ses taux de 0,25 point le 9 décembre.",
-        "en": "The dollar holds a tight range on the U.S. holiday. A pause in the bond rally gives it slight support, with the Fed expected to hike 25 bp on Dec. 9.",
+        "move": "+0,2 %",
+        "fr": "Le dollar monte près de ses sommets de 22 mois : les marchés voient une hausse de taux de la Fed le 9 décembre comme presque certaine, et les attentes d'un rapport sur l'emploi solide vendredi l'appuient. Il vise un 3e gain mensuel d'affilée.",
+        "en": "The dollar rises near 22-month highs: markets see a Fed hike on Dec. 9 as nearly certain, and expectations of a solid jobs report Friday support it. It's on track for a third straight monthly gain.",
         "src": [
           [
-            "Investing.com : la livre stable, congé américain",
-            "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-holds-range-on-us-holiday-5052307"
+            "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+            "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
           ],
           [
-            "Investing.com : la Fed devrait hausser en décembre",
-            "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104"
+            "Investing.com : la livre glisse, le dollar appuyé par l'emploi",
+            "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301"
           ]
         ]
       },
       "eurusd": {
-        "move": "−0,01 %",
-        "fr": "L'euro bouge à peine sous 1,10 $ : les procès-verbaux de la BCE montrent un appétit pour d'autres hausses de taux et l'Espagnol Pablo Hernández de Cos s'en va à la tête de la BCE, mais comme une hausse en décembre est aussi attendue à la Fed, aucune devise ne prend l'avantage.",
-        "en": "The euro barely moves below $1.10: ECB minutes show appetite for further hikes and Spain's Pablo Hernández de Cos is set to lead the ECB, but with a December hike also expected from the Fed, neither currency gains the upper hand.",
+        "move": "−0,2 %",
+        "fr": "L'euro recule sous 1,092 $ face à un dollar soutenu par la hausse de taux attendue à la Fed. Les paris sur une BCE plus dure limitent la baisse, avant les chiffres d'inflation de la zone euro et les discours de Lagarde, Lane et Schnabel cette semaine.",
+        "en": "The euro slips below $1.092 against a dollar supported by the expected Fed hike. Bets on a more hawkish ECB limit the drop ahead of euro-zone inflation data and remarks from Lagarde, Lane and Schnabel this week.",
         "src": [
           [
-            "Investing.com : De Cos en voie de diriger la BCE",
-            "https://www.investing.com/news/economy-news/instant-view-spains-de-cos-set-to-be-nominated-by-eu-leaders-as-next-ecb-chief-5052548"
+            "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+            "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
           ],
           [
-            "FXStreet : les procès-verbaux de la BCE penchent vers d'autres hausses",
-            "https://www.fxstreet.com/news/euro-ticks-higher-as-ecb-minutes-reveal-appetite-for-further-tightening-202611261440"
-          ],
-          [
-            "Investing.com : la Fed haussera en décembre",
-            "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104"
+            "Investing.com : paris sur une BCE plus dure",
+            "https://www.investing.com/news/forex-news/german-bunds-eye-second-monthly-rally-as-hawkish-ecb-bets-pressure-front-end-5055141"
           ]
         ]
       },
       "gbpusd": {
-        "move": "+0,02 %",
-        "fr": "La livre est stable face au dollar : sans Wall Street, les volumes sont faibles et le dollar reste dans sa fourchette.",
-        "en": "Sterling is steady against the dollar: with Wall Street shut, volumes are thin and the dollar stays in its range.",
+        "move": "−0,3 %",
+        "fr": "La livre glisse vers 1,306 $ : la perspective d'un marché de l'emploi américain solide renforce le dollar et les paris d'une hausse de taux de la Fed.",
+        "en": "Sterling slips toward $1.306: the prospect of a solid U.S. job market boosts the dollar and bets on a Fed hike.",
         "src": [
           [
-            "Investing.com : la livre stable, congé américain",
-            "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-holds-range-on-us-holiday-5052307"
-          ],
-          [
-            "Investing.com : le FTSE 100 monte, métaux en hausse",
-            "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-as-tech-rebound-offsets-tariff-worries-5052207"
-          ]
-        ]
-      },
-      "usdchf": {
-        "move": "0,00 %",
-        "fr": "La nouvelle séance de change vient d'ouvrir (17 h HE) et la paire est stable. Pendant la journée, le franc avait reculé : le fort rebond des Bourses européennes, soulagées par des tarifs américains moins durs que prévu, a réduit la demande pour les valeurs refuges.",
-        "en": "The new FX session just opened (5 p.m. ET) and the pair is flat. During the day the franc had slipped: Europe's strong stock rebound, relieved by less damaging U.S. tariffs, cut demand for safe havens.",
-        "src": [
-          [
-            "Investing.com : les Bourses européennes montent",
-            "https://www.investing.com/news/stock-market-news/european-shares-as-benign-us-tariffs-and-thanksgiving-lull-offer-relief-5052089"
-          ]
-        ]
-      },
-      "usdjpy": {
-        "move": "0,00 %",
-        "fr": "Le dollar-yen bouge peu, près de 159,2, dans un marché mince : la pause de la remontée mondiale des obligations donne un léger appui au dollar.",
-        "en": "USD/JPY is little changed near 159.2 in thin trading: a pause in the global bond rally gives the dollar slight support.",
-        "src": [
-          [
-            "Investing.com : la Fed devrait hausser en décembre",
-            "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104"
-          ]
-        ]
-      },
-      "usdcad": {
-        "move": "−0,02 %",
-        "fr": "La paire est à peu près stable à l'ouverture de la nouvelle séance de change. Pendant la journée, les marchés ont pesé une hausse de taux de la Fed en décembre contre celle de la Banque du Canada; Tiff Macklem a dit que l'inflation pourrait finir l'année sous la prévision de la BdC, ce qui a limité l'appui du pétrole au huard.",
-        "en": "The pair is roughly flat as the new FX session opens. During the day, markets weighed a December Fed hike against a Bank of Canada one; Tiff Macklem said inflation could end the year below the BoC forecast, limiting oil's support for the loonie.",
-        "src": [
-          [
-            "FXStreet : le dollar canadien recule, Fed et BdC en vue",
-            "https://www.fxstreet.com/news/canadian-dollar-weakens-as-markets-weigh-fed-and-boc-rate-hike-prospects-202611261732"
-          ],
-          [
-            "Investing.com : le TSX et l'avertissement de Macklem",
-            "https://www.investing.com/news/stock-market-news/canadas-tsx-futures-flat-in-holidaythinned-trade--and-macklems-warning-5052325"
-          ]
-        ]
-      },
-      "nzdusd": {
-        "move": "−0,03 %",
-        "fr": "Le kiwi perd son élan sous 0,5490 : l'inflation PCE de base américaine, plus forte que prévu (3,3 %), renforce les paris d'une hausse de la Fed en décembre, ce qui favorise le dollar. L'attente d'une hausse de la RBNZ en décembre n'offre qu'un faible appui.",
-        "en": "The kiwi loses steam below 0.5490: hotter-than-expected U.S. core PCE (3.3%) strengthens bets on a December Fed hike, favoring the dollar. Expectations of a December RBNZ hike offer only limited support.",
-        "src": [
-          [
-            "FXStreet : le dollar néo-zélandais peine à prolonger sa reprise",
-            "https://fxstreet.de.com/news/neuseelandischer-dollar-hat-muhe-die-erholung-gegenuber-dem-us-dollar-uber-0-5490-hinaus-auszuweiten-202611260315"
+            "Investing.com : la livre glisse, le dollar appuyé par l'emploi",
+            "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301"
           ]
         ]
       },
       "audusd": {
-        "move": "+0,03 %",
-        "fr": "L'aussie bouge à peine dans un marché mince (congé américain) : les investisseurs mettent dans la balance une Fed qui devrait hausser ses taux en décembre et les attentes envers la Banque de réserve d'Australie, ce qui l'empêche de prendre une direction.",
-        "en": "The Aussie barely moves in thin holiday trade: investors weigh a Fed expected to hike in December against expectations for the Reserve Bank of Australia, leaving it without direction.",
+        "move": "−0,6 %",
+        "fr": "L'aussie recule vers 0,661 $ et file vers son pire mois depuis 2013 face à un panier de devises : l'industrie chinoise s'est contractée un 2e mois (PMI 49,4), ce qui pèse sur la demande pour les matières premières australiennes, et le dollar profite des paris sur la Fed.",
+        "en": "The Aussie falls toward $0.661 and heads for its worst month since 2013 on a trade-weighted basis: Chinese factory activity shrank for a second month (PMI 49.4), weighing on demand for Australian commodities, while the dollar gains on Fed bets.",
         "src": [
           [
-            "FXStreet : l'aussie coincé entre Fed et RBA",
-            "https://www.fxstreet.com/news/australian-dollar-treads-water-as-thanksgiving-keeps-markets-quiet-202611261641"
+            "Investing.com : l'aussie vers son pire mois depuis 2013",
+            "https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934"
+          ],
+          [
+            "Investing.com : l'industrie chinoise se contracte encore",
+            "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809"
+          ]
+        ]
+      },
+      "nzdusd": {
+        "move": "−0,4 %",
+        "fr": "Le kiwi recule sous 0,544 $ : l'industrie chinoise, principal client de la Nouvelle-Zélande, reste en contraction, et le dollar américain monte avec la hausse de taux presque assurée de la Fed.",
+        "en": "The kiwi falls below $0.544: Chinese manufacturing, New Zealand's main customer, stays in contraction, and the U.S. dollar rises on a near-certain Fed hike.",
+        "src": [
+          [
+            "Investing.com : l'industrie chinoise se contracte encore",
+            "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809"
+          ],
+          [
+            "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+            "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+          ]
+        ]
+      },
+      "usdjpy": {
+        "move": "+0,1 %",
+        "fr": "Le dollar-yen bouge peu, près de 159,7 : la Fed attendue en hausse appuie le dollar, mais Kazuo Ueda a laissé entendre une hausse de taux de la Banque du Japon en décembre, et le seuil de 160 (où le Japon est déjà intervenu) freine la paire.",
+        "en": "USD/JPY is little changed near 159.7: an expected Fed hike supports the dollar, but Kazuo Ueda hinted at a BoJ hike in December, and the 160 level (where Japan intervened before) caps the pair.",
+        "src": [
+          [
+            "Investing.com : Ueda évoque une hausse en décembre",
+            "https://www.investing.com/news/stock-market-news/bojs-ueda-signals-possible-rate-hike-at-december-meeting-93CH-5054899"
+          ],
+          [
+            "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+            "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+          ]
+        ]
+      },
+      "usdcad": {
+        "move": "+0,2 %",
+        "fr": "Le dollar américain gagne sur le huard avec les paris d'une hausse de la Fed le 9 décembre; la légère hausse du pétrole n'offre qu'un faible appui au dollar canadien.",
+        "en": "The U.S. dollar gains on the loonie on bets of a Fed hike on Dec. 9; oil's slight rise offers only weak support to the Canadian dollar.",
+        "src": [
+          [
+            "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+            "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+          ]
+        ]
+      },
+      "usdchf": {
+        "move": "+0,2 %",
+        "fr": "Le dollar monte face au franc, porté par la hausse de taux presque certaine de la Fed et le retour de l'appétit pour le risque en Bourse, qui réduit la demande pour les valeurs refuges.",
+        "en": "The dollar rises against the franc, lifted by a near-certain Fed hike and renewed risk appetite in stocks, which cuts demand for safe havens.",
+        "src": [
+          [
+            "Investing.com : le dollar monte, paris sur une hausse de la Fed",
+            "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+          ],
+          [
+            "Investing.com : les contrats à terme montent avec l'IA",
+            "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
+          ]
+        ]
+      },
+      "eurjpy": {
+        "move": "−0,2 %",
+        "fr": "L'euro recule un peu face au yen : Kazuo Ueda a signalé qu'une hausse de taux de la Banque du Japon est possible dès décembre, ce qui appuie le yen.",
+        "en": "The euro dips against the yen: Kazuo Ueda signaled a BoJ rate hike is possible as soon as December, which supports the yen.",
+        "src": [
+          [
+            "Investing.com : Ueda évoque une hausse en décembre",
+            "https://www.investing.com/news/stock-market-news/bojs-ueda-signals-possible-rate-hike-at-december-meeting-93CH-5054899"
           ]
         ]
       }
