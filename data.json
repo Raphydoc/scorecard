@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:43:33Z",
+  "updatedAt": "2026-11-30T08:47:38Z",
   "econ": {
     "values": {
       "adp": {
@@ -1717,6 +1717,23 @@
   "news": [
     {
       "date": "2026-11-30",
+      "time": "03:11",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "eurusd",
+        "usd",
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "Les Bourses européennes au sommet d'une semaine avant des données clés sur l'inflation",
+      "title_en": "European shares extend rally to hit one-week highs ahead of key inflation data",
+      "summary": "Le STOXX 600 gagne près de 1 % à un sommet d'une semaine; le DAX prend 0,7 %, le CAC 40 0,6 % et le FTSE 100 0,4 %, tandis que l'IBEX 35 bondit de 1,4 % après la victoire de la droite aux élections espagnoles. La techno mène avant la conférence des développeurs de Nvidia. Les marchés évaluent à 99 % la probabilité d'une hausse de 25 points de base de la Fed en décembre, avant l'emploi américain vendredi, l'inflation de la zone euro et des discours de Lagarde, Lane et Schnabel.",
+      "summary_en": "The STOXX 600 rose nearly 1% to a one-week high; the DAX gained 0.7%, the CAC 40 0.6% and the FTSE 100 0.4%, while Spain's IBEX 35 jumped 1.4% after a right-wing election win. Tech led ahead of Nvidia's developer conference. Money markets price a 99% chance of a 25-basis-point Fed hike in December, ahead of Friday's US payrolls, euro zone inflation data and remarks from ECB's Lagarde, Lane and Schnabel.",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-extend-rally-to-hit-oneweek-highs-ahead-of-key-inflation-data-5055101"
+    },
+    {
+      "date": "2026-11-30",
       "time": "02:15",
       "source": "CNBC",
       "impact": "med",
@@ -2303,21 +2320,6 @@
       "title": "Les contrats à terme laissent entrevoir des gains à Wall Street pour le Black Friday; les marchés mondiaux saluent la résilience américaine",
       "title_en": "Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience",
       "url": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories"
-    },
-    {
-      "assets": [
-        "gbpusd",
-        "usd"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "La livre sterling est stable face au dollar américain, qui se maintient dans une fourchette étroite pendant le congé de l'Action de grâce aux États-Unis. Avec Wall Street fermée, les volumes sont faibles sur le marché des changes, ce qui limite les mouvements du GBP/USD et du dollar.",
-      "summary_en": "The pound is steady against the U.S. dollar, which is holding in a tight range during the U.S. Thanksgiving holiday. With Wall Street closed, FX volumes are thin, limiting moves in GBP/USD and the dollar.",
-      "time": "05:35",
-      "title": "Livre sterling : la livre reste stable, le dollar se maintient dans sa fourchette pendant le congé américain",
-      "title_en": "Sterling today: Pound steady as dollar holds range on U.S. holiday",
-      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-holds-range-on-us-holiday-5052307"
     }
   ],
   "live": {
