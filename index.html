@@ -2102,8 +2102,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     groups.forEach(([cat,title])=>{
       if(!INDICATORS.some(i=>i.cat===cat && (!i.only||i.only===asset))) return;
       if(INDICATORS.every(i=>wOf(asset,i.id)===0)) return;
+      // données qui ne comptent pas pour cet actif (poids 0) : on ne les affiche pas
+      if(INDICATORS.filter(i=>i.cat===cat && (!i.only||i.only===asset)).every(i=>wOf(asset,i.id)===0) && (cat!=='infl' || wOf(asset,'yield10')===0)) return;
       h += head(`${title} <small class="cctag">${FLAG('US')} États-Unis</small>`, catChip(C.cats[cat],3), ['Réel','Prévision','Surprise','Date']);
-      INDICATORS.filter(i=>i.cat===cat && (!i.only||i.only===asset)).forEach(ind=>{
+      INDICATORS.filter(i=>i.cat===cat && (!i.only||i.only===asset) && wOf(asset,i.id)!==0).forEach(ind=>{
         const v = state.econ.values[ind.id] || {};
         const a = num(v.a), f = num(v.f), s = (a!==null && f!==null) ? Math.round((a-f)*10000)/10000 : null;
         const sig = r[ind.id], EM = econMeta(ind);
@@ -2116,7 +2118,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
           <td class="num ${sc}">${false?'':fmt(s,ind.unit,true)}</td>
           <td class="num">${false?`<input type="date" id="d-${ind.id}" value="${esc(v.d||'')}">`:fmtDate(v.d)}</td></tr>`;
       });
-      if(cat==='infl'){
+      if(cat==='infl' && wOf(asset,'yield10')!==0){
         const y10 = state.econ.yield10y;
         const ytT = state.live2 && state.live2.y10 && autoSrc().y10===state.live2.y10 ? state.live2.asOf : (state.mk && state.mk.y10 ? state.mk.asOf : state.econ.updatedAt);
         h += `<tr${wOf(asset,'yield10')===0?' class="muted"':''}><td class="name">Rendement 10 ans (5 séances)${wOf(asset,'yield10')>1?` <span class="wt">×${wOf(asset,'yield10')}</span>`:''}${wOf(asset,'yield10')===0?` <span class="info">info seulement</span>`:''}${updTag(ytT)}</td><td class="sig" data-dd="top|${asset}|yield10">${chip(r.yield10)}</td>
