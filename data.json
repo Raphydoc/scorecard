@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T20:42:00Z",
+ "updatedAt": "2026-11-30T20:47:26Z",
  "econ": {
   "values": {
    "adp": {
@@ -1805,6 +1805,39 @@
  "news": [
   {
    "date": "2026-11-30",
+   "time": "15:38",
+   "source": "CoinDesk",
+   "impact": "med",
+   "assets": [
+    "btcusd",
+    "nasdaq"
+   ],
+   "title": "Une percée cryptographique réalisée avec Claude d'Anthropic ne menace pas le bitcoin ni l'ether, selon des chercheurs",
+   "title_en": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "summary": "Un article de recherche produit avec Claude porte sur la cryptographie à base de réseaux euclidiens (lattices), une défense envisagée contre les ordinateurs quantiques; il suggère que les systèmes conçus pour 128 bits de sécurité pourraient ne pas suffire à long terme, alors que les réglages à 192 ou 256 bits gardent une marge. Les chercheurs interrogés affirment que la découverte ne menace ni le bitcoin, ni l'ether, ni RSA, qui reposent sur d'autres algorithmes. Le sujet est sensible pour la crypto, déjà en baisse marquée en novembre, et survient alors qu'Investing.com rapporte qu'Anthropic prépare une annonce sur la sécurité du chiffrement post-quantique.",
+   "summary_en": "A paper produced with Claude focuses on lattice-based cryptography, a proposed defense against quantum computers; it suggests systems designed for 128 bits of security may not offer enough long-term protection, while 192- or 256-bit settings keep a margin. Researchers told CoinDesk the finding does not threaten Bitcoin, Ethereum or RSA, which rely on other algorithms. The topic is sensitive for crypto, already sharply lower in November, and comes as Investing.com reports Anthropic is preparing an announcement on post-quantum encryption security.",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "15:03",
+   "source": "MarketWatch",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "spx500",
+    "nasdaq",
+    "xauusd",
+    "usdjpy"
+   ],
+   "title": "Les courtiers en obligations parient sur d'autres hausses de taux de la Fed au-delà de décembre",
+   "title_en": "Bond traders are betting on more Fed rate hikes beyond December",
+   "summary": "Selon MarketWatch, les marchés obligataires misent sur d'autres hausses de taux de la Réserve fédérale après la réunion de décembre. Des attentes de resserrement prolongé tendent à soutenir le dollar et les rendements, et à peser sur l'or et les actions sensibles aux taux. (Article non consulté en entier : résumé limité au titre.)",
+   "summary_en": "According to MarketWatch, bond markets are pricing further Federal Reserve rate hikes after the December meeting. Expectations of prolonged tightening tend to support the dollar and yields and weigh on gold and rate-sensitive stocks. (Full article not accessed: summary limited to the headline.)",
+   "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e"
+  },
+  {
+   "date": "2026-11-30",
    "time": "14:00",
    "source": "Investing.com",
    "impact": "med",
@@ -2381,35 +2414,6 @@
    "summary": "Microchip (MCHP) a annoncé dimanche son intention de séparer son activité de centres de données dans une nouvelle société cotée, PMC Solutions, dont elle garderait au moins 80 %; l'inscription en bourse est visée d'ici 12 à 18 mois. L'entreprise relève aussi sa prévision de ventes pour le trimestre de décembre (de -1 % à +1 % en séquentiel, dans la moitié supérieure de la fourchette). Une nouvelle à surveiller pour les semi-conducteurs et le Nasdaq à l'ouverture de lundi.",
    "summary_en": "Microchip (MCHP) said Sunday it plans to spin off its data center business into a new listed company, PMC Solutions, keeping at least an 80% stake, and aims to list it within 12 to 18 months. It also raised its December-quarter net sales guidance to down 1% to up 1% sequentially, the upper half of its earlier range. A story to watch for chipmakers and the Nasdaq at Monday's open.",
    "url": "https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "11:06",
-   "source": "Investing.com",
-   "impact": "med",
-   "assets": [
-    "usoil"
-   ],
-   "title": "L'OPEP+ s'apprête à maintenir inchangés ses objectifs de production pour le 1er trimestre 2027 (Reuters)",
-   "title_en": "OPEC+ set to keep Q1 2027 oil output targets unchanged - Reuters",
-   "summary": "Selon Reuters, repris par Investing.com, l'OPEP+ devrait garder ses objectifs de production pétrolière inchangés pour le premier trimestre 2027. Une offre stable du cartel est un repère clé pour le WTI à l'ouverture de la semaine, alors que les tensions au Moyen-Orient soutiennent déjà les prix.",
-   "summary_en": "According to Reuters, via Investing.com, OPEC+ is set to keep its oil output targets unchanged for the first quarter of 2027. Steady supply from the group is a key reference for WTI as the week opens, with Middle East tensions already supporting prices.",
-   "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "07:26",
-   "source": "MarketWatch",
-   "impact": "med",
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "title": "Les résultats de Salesforce donneront le pouls des titres de logiciels secoués par l'IA",
-   "title_en": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-   "summary": "MarketWatch souligne que les résultats de Salesforce, attendus cette semaine, serviront de test pour les titres de logiciels, ébranlés par les craintes liées à l'IA. Une surprise, dans un sens ou dans l'autre, pourrait faire bouger le secteur technologique et le Nasdaq.",
-   "summary_en": "MarketWatch notes that Salesforce's earnings this week will serve as a test for software stocks shaken by AI fears. A surprise either way could move the tech sector and the Nasdaq.",
-   "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871"
   }
  ],
  "live": {
