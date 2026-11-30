@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:43:03Z",
+  "updatedAt": "2026-11-30T01:47:38Z",
   "econ": {
     "values": {
       "adp": {
@@ -1717,6 +1717,50 @@
   "news": [
     {
       "date": "2026-11-29",
+      "time": "20:37",
+      "source": "CNBC",
+      "impact": "med",
+      "assets": [
+        "usdjpy"
+      ],
+      "title": "La Banque du Japon estime que l'inflation sous-jacente pourrait dépasser 3 % en 2027",
+      "title_en": "Bank of Japan flags core inflation could exceed 3% in 2027",
+      "summary": "Selon le titre de CNBC, la Banque du Japon signale que l'inflation sous-jacente au Japon pourrait dépasser 3 % en 2027. Un tel signal renforce les attentes de nouvelles hausses de taux de la BoJ, un facteur clé pour le yen et la paire USD/JPY. (Résumé basé sur le titre seulement; l'article n'a pas pu être lu.)",
+      "summary_en": "According to CNBC's headline, the Bank of Japan flags that Japan's core inflation could exceed 3% in 2027. Such a signal reinforces expectations of further BoJ rate hikes, a key driver for the yen and USD/JPY. (Summary based on the headline only; the article could not be read.)",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "20:17",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usoil"
+      ],
+      "title": "Le pétrole s'apprête à connaître sa première baisse mensuelle depuis juin, les exportations du Golfe reprenant et un surplus se profilant",
+      "title_en": "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
+      "summary": "Selon le titre d'Investing.com, le pétrole se dirige vers sa première baisse mensuelle depuis juin, alors que les exportations du golfe Persique se rétablissent et qu'un surplus d'offre se profile. Ça pèse sur le WTI malgré les tensions au Moyen-Orient. (Résumé basé sur le titre seulement; l'article n'a pas pu être lu.)",
+      "summary_en": "According to Investing.com's headline, oil is heading for its first monthly drop since June as Gulf exports recover and a supply surplus looms. This weighs on WTI despite Middle East tensions. (Summary based on the headline only; the article could not be read.)",
+      "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "19:42",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "spx500",
+        "nasdaq",
+        "us30"
+      ],
+      "title": "Les contrats à terme américains montent, les marchés misant sur un rebond plus marqué de la techno",
+      "title_en": "U.S. stock index futures rise as markets look to bigger rebound in tech",
+      "summary": "À 19 h 10 HE, les contrats à terme du S&P 500 gagnaient 0,4 % à 7 340,75 points, ceux du Nasdaq 100 0,74 % et ceux du Dow Jones 0,3 % à 26 981,50 points, des chasseurs d'aubaines revenant après la débâcle des titres liés à l'IA. En novembre, le S&P 500 recule encore de 3,7 %, le Nasdaq de 5,1 % et le Dow de 1,9 %, et le S&P et le Nasdaq se dirigent vers un troisième mois de pertes d'affilée. La Fed est largement attendue à hausser ses taux en décembre.",
+      "summary_en": "At 19:10 ET, S&P 500 futures rose 0.4% to 7,340.75 points, Nasdaq 100 futures 0.74% and Dow futures 0.3% to 26,981.50 points, as bargain hunters returned after the rout in AI-exposed stocks. For November, the S&P 500 is still down 3.7%, the Nasdaq 5.1% and the Dow 1.9%, with the S&P and Nasdaq headed for a third straight monthly loss. The Fed is widely expected to raise rates in December.",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-as-markets-look-to-bigger-rebound-in-tech-5054779"
+    },
+    {
+      "date": "2026-11-29",
       "time": "19:19",
       "source": "Investing.com",
       "impact": "med",
@@ -1742,22 +1786,6 @@
       "summary": "Microchip (MCHP) a annoncé dimanche son intention de séparer son activité de centres de données dans une nouvelle société cotée, PMC Solutions, dont elle garderait au moins 80 %; l'inscription en bourse est visée d'ici 12 à 18 mois. L'entreprise relève aussi sa prévision de ventes pour le trimestre de décembre (de -1 % à +1 % en séquentiel, dans la moitié supérieure de la fourchette). Une nouvelle à surveiller pour les semi-conducteurs et le Nasdaq à l'ouverture de lundi.",
       "summary_en": "Microchip (MCHP) said Sunday it plans to spin off its data center business into a new listed company, PMC Solutions, keeping at least an 80% stake, and aims to list it within 12 to 18 months. It also raised its December-quarter net sales guidance to down 1% to up 1% sequentially, the upper half of its earlier range. A story to watch for chipmakers and the Nasdaq at Monday's open.",
       "url": "https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "18:00",
-      "source": "CNBC",
-      "impact": "med",
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "us30"
-      ],
-      "title": "Les contrats à terme du Nasdaq montent légèrement alors que Wall Street tente de prolonger le rebond de la semaine dernière",
-      "title_en": "Nasdaq futures rise slightly as Wall Street tries to build on last week's bounce",
-      "summary": "À la réouverture des contrats à terme dimanche soir, ceux du Nasdaq progressent légèrement, selon CNBC. Wall Street cherche à poursuivre le rebond de la semaine dernière à l'aube du dernier mois de l'année.",
-      "summary_en": "As futures reopened Sunday evening, Nasdaq futures edged higher, according to CNBC. Wall Street is trying to extend last week's rebound heading into the final month of the year.",
-      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
     },
     {
       "date": "2026-11-29",
@@ -2288,35 +2316,6 @@
       "title": "Nvidia cesse d'expédier des serveurs d'IA vers quatre pays d'Asie du Sud-Est (FT)",
       "title_en": "Nvidia stops shipping AI servers to 4 Southeast Asian countries - FT",
       "url": "https://ca.investing.com/news/stock-market-news/nvidia-stops-shipping-ai-servers-to-4-southeast-asian-countries-ft-4982115"
-    },
-    {
-      "assets": [
-        "btcusd"
-      ],
-      "date": "2026-11-25",
-      "impact": "med",
-      "source": "CoinDesk",
-      "summary": "Le projet de loi sur une réserve stratégique de bitcoins, qui interdirait au gouvernement américain de vendre ses bitcoins pendant 20 ans, a franchi l'étape du comité et sera soumis à l'ensemble de la Chambre des représentants. Une telle mesure retirerait durablement une offre potentielle du marché, un thème suivi de près par le marché crypto.",
-      "summary_en": "The strategic bitcoin reserve bill, which would bar the U.S. government from selling its bitcoin for 20 years, has cleared committee and now goes to the full House of Representatives. Such a measure would durably remove potential supply from the market, a theme closely watched by the crypto market.",
-      "time": "23:46",
-      "title": "Le projet de loi visant à bloquer pendant 20 ans les bitcoins détenus par le gouvernement américain passe à la Chambre plénière",
-      "title_en": "Bill to lock up U.S. government bitcoin for 20 years advances to full House",
-      "url": "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-11-25",
-      "impact": "med",
-      "source": "Investing.com (Reuters)",
-      "summary": "Selon des registres consultés par Reuters, des entreprises liées à Alice Huang ont inscrit pour environ 270 millions de dollars de serveurs d'intelligence artificielle en Chine. Cette révélation s'ajoute à la controverse sur la gouvernance de Nvidia et le respect des restrictions d'exportation de puces, un risque qui pèse sur le titre et sur le Nasdaq.",
-      "summary_en": "According to records reviewed by Reuters, firms linked to Alice Huang listed about $270 million worth of AI servers in China. The report adds to the controversy over Nvidia's governance and compliance with chip export curbs, a risk weighing on the stock and the Nasdaq.",
-      "time": "22:24",
-      "title": "Exclusif : des entreprises liées à Alice Huang ont inscrit pour 270 M$ de serveurs d'IA en Chine, selon des registres",
-      "title_en": "Exclusive: Alice Huang-linked firms listed $270 million in AI servers in China, records show",
-      "url": "https://www.investing.com/news/stock-market-news/exclusivealice-huanglinked-firms-listed-270-million-in-ai-servers-in-china-records-show-5049792"
     }
   ],
   "live": {
