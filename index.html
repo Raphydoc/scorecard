@@ -998,6 +998,7 @@ ul.bnl p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;ov
 .mmbtn{border:1px solid var(--line);background:var(--panel-2);color:var(--muted);border-radius:5px;padding:4px 9px;font:600 11px var(--f-body);cursor:pointer;white-space:nowrap;margin-left:8px}
 .mmbtn:hover{border-color:var(--gold);color:var(--fg)} .mmbtn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--panel-2))}
 .panel > .mmbtn,.hist > .mmbtn{float:right;margin:8px 10px 0 0;position:relative;z-index:2}
+tr.cat th .cctag{font:600 11px var(--f-body);letter-spacing:0;text-transform:none;color:var(--muted);margin-left:8px;white-space:nowrap}
 /* test du score sur le passé */
 .panel.bt{margin-top:14px}
 .btwarn{margin:0 14px 12px;padding:9px 12px;border-left:3px solid var(--gold);background:var(--panel-2);font-size:12.5px;line-height:1.5;color:var(--muted)} .btwarn b{color:var(--fg)}
@@ -2066,7 +2067,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 
     h += head('Activité institutionnelle', catChip(C.cats.inst,2), ['Long %','Short %','Changement %','']);
     const cl = num(A.cotLong);
-    h += `<tr><td class="name">COT · positionnement net<small>non-commerciaux</small>${cotUpd(asset)}</td><td class="sig" data-dd="top|${asset}|cot">${cl===null?chip(null):chip(r.cotNet)}</td>
+    h += `<tr><td class="name">COT · positionnement net<small>non-commerciaux · ${FLAG('US')} CFTC (Chicago)</small>${cotUpd(asset)}</td><td class="sig" data-dd="top|${asset}|cot">${cl===null?chip(null):chip(r.cotNet)}</td>
       <td class="num">${false?numInput('in-cotLong',A.cotLong,'min="0" max="100"'):fmt(cl,'%')}</td>
       <td class="num">${cl===null?'—':fmt(100-cl,'%')}</td><td class="num"></td><td></td></tr>`;
     const cc = num(A.cotChange);
@@ -2076,7 +2077,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 
     h += head('Sentiment de la foule', catChip(C.cats.crowd,2), ['Retail long %','Retail short %','','']);
     const cr = num(A.crowdLong);
-    h += `<tr><td class="name">Positionnement retail<small>clients d\u2019IG · contrarien : foule très longue = baissier</small>${updTag(A.uCrowd || state.econ.updatedAt)}</td><td class="sig" data-dd="top|${asset}|crowd">${cr===null?chip(null):chip(r.crowd)}</td>
+    h += `<tr><td class="name">Positionnement retail<small>clients d\u2019IG · ${FLAG('GB')} Londres · contrarien : foule très longue = baissier</small>${updTag(A.uCrowd || state.econ.updatedAt)}</td><td class="sig" data-dd="top|${asset}|crowd">${cr===null?chip(null):chip(r.crowd)}</td>
       <td class="num">${false?numInput('in-crowdLong',A.crowdLong,'min="0" max="100"'):fmt(cr,'%')}</td>
       <td class="num">${cr===null?'—':fmt(100-cr,'%')}</td><td></td><td></td></tr>`;
 
@@ -2084,7 +2085,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     groups.forEach(([cat,title])=>{
       if(!INDICATORS.some(i=>i.cat===cat && (!i.only||i.only===asset))) return;
       if(INDICATORS.every(i=>wOf(asset,i.id)===0)) return;
-      h += head(title, catChip(C.cats[cat],3), ['Réel','Prévision','Surprise','Date']);
+      h += head(`${title} <small class="cctag">${FLAG('US')} États-Unis</small>`, catChip(C.cats[cat],3), ['Réel','Prévision','Surprise','Date']);
       INDICATORS.filter(i=>i.cat===cat && (!i.only||i.only===asset)).forEach(ind=>{
         const v = state.econ.values[ind.id] || {};
         const a = num(v.a), f = num(v.f), s = (a!==null && f!==null) ? Math.round((a-f)*10000)/10000 : null;
@@ -2113,7 +2114,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
           <td class="num">${C && C.rate ? esc(String(C.rate)) : '—'}</td><td class="num">${C && C.hike!=null ? fmt(C.hike,'%') : '—'}</td><td class="num">${C && C.cut!=null ? fmt(C.cut,'%') : '—'}</td><td class="num">${C && C.next ? fmtDate(C.next) : '—'}</td></tr>`; });
       const ccys = (CUR_OF[asset]||[]).filter(c=>c!=='USD');
       ccys.forEach(ccy=>{ const rows = FB.dataRows.filter(x=>x.ind.c===ccy); if(!rows.length) return; const tot = rows.reduce((a,x)=>a+(x.v||0),0);
-        h += head(L('Données','Data')+' · '+L(CCY_N[ccy][0],CCY_N[ccy][1]), catChip(Math.round(tot*10)/10, 4), ['Réel','Prévision','Surprise','Date']);
+        h += head(`${L('Données','Data')} <small class="cctag">${FLAG(CCY_CC[ccy])} ${L(CCY_N[ccy][0].replace(/^./,c=>c.toUpperCase()),CCY_N[ccy][1])}</small>`, catChip(Math.round(tot*10)/10, 4), ['Réel','Prévision','Surprise','Date']);
         rows.forEach(x=>{ const M = x.M;
           h += `<tr${M?'':' class="muted"'}><td class="name">${esc(x.ind.n)}${x.ind.w>1?` <span class="wt">×${x.ind.w}</span>`:''}${M && M.decay<1 ? ` <span class="info">${L(`poids ${Math.round(M.decay*100)} % (il y a ${M.age} j)`,`weight ${Math.round(M.decay*100)}% (${M.age} d ago)`)}</span>` : ''}${!M ? ` <span class="info">${L('pas encore de donnée','no data yet')}</span>` : ''}</td><td class="sig">${M ? chip(x.side*M.sig) : chip(null)}</td>
             <td class="num">${M ? fmt(M.a,'') : '—'}</td><td class="num">${M ? fmt(M.f,'') : '—'}</td><td class="num ${M?sgCls(x.side*M.sig):''}">${M ? fmt(M.d,'',true) : '—'}</td><td class="num">${M ? fmtDate(M.date) : '—'}</td></tr>`; }); });
@@ -2450,7 +2451,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       const u = it.unit!==undefined ? it.unit : (ind ? ind.unit : '');
       const past = it.date < today || it.a!=null;
       h += `<tr class="${past?'past':''}"><td class="num t">${esc(it.time||'')}</td>`
-        + `<td class="name">${it.cc && it.cc!=='US' ? `<span class="cflag" title="${esc(it.cc)}">${FLAG(it.cc)}</span> ` : ''}${esc(it.name||'')}${it.note?`<small>${esc(it.note)}</small>`:''}</td>`
+        + `<td class="name"><span class="cflag" title="${esc(it.cc||'US')}">${FLAG(it.cc||'US')}</span> ${esc(it.name||'')}${it.note?`<small>${esc(it.note)}</small>`:''}</td>`
         + `<td class="num">${it.prev!=null?fmt(it.prev,u):'—'}</td>`
         + `<td class="num">${it.f!=null?fmt(it.f,u):'—'}</td>`
         + `<td class="num">${it.a!=null?`<b>${fmt(it.a,u)}</b>`:(!past && it.time ? `<span class="cd" data-t="${etEpoch(it.date,it.time)}"></span>` : '—')}</td>`
@@ -4799,7 +4800,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       it.push({k:'live', t:n.t, src:n.src, title:isEN() ? n.title : (n.fr||n.title), url:n.url, hi:false, assets:[]}); });
     (state.calendar||[]).forEach(x=>{ if(!x.date || x.a==null || x.kind==='earn') return; const t = etEpoch(x.date, x.time||'12:00'); if(t < cut || t > Date.now()) return;
       const u = x.unit!==undefined ? x.unit : ((INDICATORS.find(i=>i.id===x.id)||{}).unit||'');
-      it.push({k:'data', t, src:L('Donnée publiée','Data release'), title:`${x.cc && x.cc!=='US' ? FLAG(x.cc)+' ' : ''}${esc(x.name||'')} : ${fmt(x.a,u)}${x.f!=null ? ` (${L('prévu','fcst')} ${fmt(x.f,u)})` : ''}`,
+      it.push({k:'data', t, src:L('Donnée publiée','Data release'), title:`${FLAG(x.cc||'US')+' '}${esc(x.name||'')} : ${fmt(x.a,u)}${x.f!=null ? ` (${L('prévu','fcst')} ${fmt(x.f,u)})` : ''}`,
         hi:impOf(x,'all')>=2, assets:Object.keys(x.assets||{}), surp:x.f!=null ? Math.sign(+x.a - +x.f) : 0}); });
     return it.sort((a,b)=>b.t-a.t);
   }
@@ -5201,7 +5202,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const dirTxt = d => d>0 ? `<span class="up">${L('plus haut que prévu → '+nm+' ↑','higher than expected → '+nm+' ↑')}</span>` : d<0 ? `<span class="dn">${L('plus haut que prévu → '+nm+' ↓','higher than expected → '+nm+' ↓')}</span>` : `<span class="fmut">${L('peut faire bouger '+nm,'can move '+nm)}</span>`;
     const upc = `<div class="panel fp"><div class="fph"><h3>${L('À venir (8 jours)','Coming up (8 days)')}</h3><small>${L('heure de l’Est','Eastern time')}</small></div>
       ${U.length ? `<ul class="fup">${U.map(({x,t,im})=>{ const d = new Date(t), day = d.toLocaleDateString(LOC(),{weekday:'short', day:'numeric', timeZone:'America/Toronto'}), hm = x.time ? d.toLocaleTimeString(LOC(),{hour:'2-digit', minute:'2-digit', timeZone:'America/Toronto'}) : '';
-        return `<li><span class="fut">${esc(day)}<br><b>${esc(hm)}</b></span><div><b>${x.cc && x.cc!=='US' ? FLAG(x.cc)+' ' : ''}${esc(x.name||'')}</b> <span class="fst">${'★'.repeat(Math.min(2, Math.max(1, im||1)))}</span>${x.f!=null ? `<small>${L('prévu','fcst')} ${esc(String(x.f))}${x.unit||''}</small>` : ''}<div class="fdir">${dirTxt(calDir(x,k))}</div></div></li>`; }).join('')}</ul>`
+        return `<li><span class="fut">${esc(day)}<br><b>${esc(hm)}</b></span><div><b>${FLAG(x.cc||'US')+' '}${esc(x.name||'')}</b> <span class="fst">${'★'.repeat(Math.min(2, Math.max(1, im||1)))}</span>${x.f!=null ? `<small>${L('prévu','fcst')} ${esc(String(x.f))}${x.unit||''}</small>` : ''}<div class="fdir">${dirTxt(calDir(x,k))}</div></div></li>`; }).join('')}</ul>`
         : `<p class="fmut">${L('Rien d’important pour cet actif dans les 8 prochains jours.','Nothing important for this asset in the next 8 days.')}</p>`}</div>`;
     const SEC = [['f-today',L('Aujourd’hui','Today')],['f-score',L('Le score','The score')],['f-tech',L('Technique et positionnement','Technicals and positioning')],['f-bank',L('Banques','Banks')],['f-hist',L('Saisonnalité et corrélations','Seasonality and correlations')]];
     const sec = i => `<h2 class="fsec2" id="${SEC[i][0]}"><span>${i+1}</span>${SEC[i][1]}</h2>`;
@@ -5437,7 +5438,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
         const ind = INDICATORS.find(i=>i.id===x.id), u = x.unit!==undefined ? x.unit : (ind ? ind.unit : ''), imp = impOf(x, 'all');
         const val = x.a!=null ? `<b>${fmt(x.a,u)}</b> <small>${L('prévu','f’cast')} ${x.f!=null?fmt(x.f,u):'—'}</small>` : `${x.f!=null?`${L('Prévu','F’cast')} ${fmt(x.f,u)}`:''}${x.prev!=null?` <small>${L('préc.','prev.')} ${fmt(x.prev,u)}</small>`:''}`;
         const cd = x.a==null && x.time && d===today ? ` <span class="cd" data-t="${etEpoch(x.date,x.time)}"></span>` : '';
-        h += `<div class="pev ${imp>=2?'hi':''}"><span class="pt">${esc(x.time||'')}</span><span class="pn">${x.cc && x.cc!=='US' ? FLAG(x.cc)+' ' : ''}${esc(x.name||'')}${cd}<small>${val}</small></span><span class="ps">${stars(imp)}</span></div>`;
+        h += `<div class="pev ${imp>=2?'hi':''}"><span class="pt">${esc(x.time||'')}</span><span class="pn">${FLAG(x.cc||'US')+' '}${esc(x.name||'')}${cd}<small>${val}</small></span><span class="ps">${stars(imp)}</span></div>`;
       });
       if(er.length) h += `<div class="pev er"><span class="pt">${L('Rés.','Earn.')}</span><span class="pn">${er.map(e=>esc((e.name||'').replace(/^Résultats\s*/,''))).join(' · ')}</span></div>`;
       return h;
