@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:42:55Z",
+  "updatedAt": "2026-11-30T04:47:30Z",
   "econ": {
     "values": {
       "adp": {
@@ -1717,6 +1717,38 @@
   "news": [
     {
       "date": "2026-11-29",
+      "time": "23:19",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usd",
+        "usdjpy",
+        "audusd",
+        "eurusd"
+      ],
+      "title": "Devises asiatiques calmes, le dollar s'apprécie légèrement alors que les paris sur une hausse de taux en décembre persistent",
+      "title_en": "Asia FX muted, dollar drifts higher as Dec rate hike bets persist",
+      "summary": "L'indice du dollar et ses contrats à terme gagnent plus de 0,1 % en Asie, près de leurs récents sommets de 22 mois; selon le CME FedWatch, les marchés accordent 95,8 % de chances à une hausse de 25 points de base par la Fed en décembre. L'USD/JPY tourne autour de 159,5, près du seuil de 160 qui avait provoqué une intervention plus tôt cette année, alors que Kazuo Ueda promet des décisions « appropriées » à la réunion de la BoJ de la mi-décembre. L'AUD/USD est stable à 0,6646 $; le rapport sur l'emploi américain de novembre, vendredi, est le prochain test pour le dollar.",
+      "summary_en": "The dollar index and its futures rose more than 0.1% in Asian trade, near recent 22-month highs; CME FedWatch shows a 95.8% chance of a 25 basis point Fed hike in December. USD/JPY hovered around 159.5, near the 160 level that triggered intervention earlier this year, as Kazuo Ueda said the BOJ would make 'appropriate' decisions at its mid-December meeting. AUD/USD was flat at $0.6646; Friday's November U.S. payrolls report is the next test for the dollar.",
+      "url": "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "23:15",
+      "source": "CoinDesk",
+      "impact": "med",
+      "assets": [
+        "btcusd",
+        "nasdaq"
+      ],
+      "title": "Le bitcoin repasse au-dessus de 60 000 $ alors que le rebond de l'IA soutient les Bourses d'Asie",
+      "title_en": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "summary": "Le bitcoin remonte au-dessus de 60 000 $ en début de semaine asiatique, après avoir oscillé près de 59 000 $ dimanche. La remontée accompagne le rebond des titres liés à l'intelligence artificielle sur les marchés asiatiques (détails de l'article non disponibles).",
+      "summary_en": "Bitcoin climbed back above $60,000 as the Asian week opened, after hovering near $59,000 on Sunday. The move tracks a rebound in AI-linked stocks across Asian markets (article details unavailable).",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+    },
+    {
+      "date": "2026-11-29",
       "time": "22:02",
       "source": "Investing.com",
       "impact": "med",
@@ -1853,20 +1885,6 @@
       "summary": "Microchip (MCHP) a annoncé dimanche son intention de séparer son activité de centres de données dans une nouvelle société cotée, PMC Solutions, dont elle garderait au moins 80 %; l'inscription en bourse est visée d'ici 12 à 18 mois. L'entreprise relève aussi sa prévision de ventes pour le trimestre de décembre (de -1 % à +1 % en séquentiel, dans la moitié supérieure de la fourchette). Une nouvelle à surveiller pour les semi-conducteurs et le Nasdaq à l'ouverture de lundi.",
       "summary_en": "Microchip (MCHP) said Sunday it plans to spin off its data center business into a new listed company, PMC Solutions, keeping at least an 80% stake, and aims to list it within 12 to 18 months. It also raised its December-quarter net sales guidance to down 1% to up 1% sequentially, the upper half of its earlier range. A story to watch for chipmakers and the Nasdaq at Monday's open.",
       "url": "https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "16:12",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "btcusd"
-      ],
-      "title": "Le bitcoin oscille près de 59 000 $ alors que les pertes des investisseurs alimentent le débat sur le creux",
-      "title_en": "Bitcoin price hovers near $59k as investor losses fuel bottom debate",
-      "summary": "Le bitcoin s'échangeait à 59 486,1 $ à 16 h 07 (HE), en hausse de 1,1 %. Selon CryptoQuant, environ 11,1 millions de BTC (près de 55 % de l'offre) sont détenus à perte; 21shares situe le coût moyen sur la chaîne près de 53 000 $, et une cassure sous ce niveau pourrait exposer le BTC à 48 500 $. Binance prévoit aussi de transférer 7 500 BTC de sa réserve d'urgence vers sa trésorerie, remplacés par 500 M$ en USDC.",
-      "summary_en": "Bitcoin traded at $59,486.1 as of 16:07 ET, up 1.1%. CryptoQuant data shows about 11.1 million BTC (roughly 55% of supply) held at a loss; 21shares puts the average on-chain cost basis near $53,000, with a break below potentially exposing BTC to $48,500. Binance also plans to move 7,500 BTC from its emergency reserve to its corporate treasury, replacing it with $500 million in USDC.",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491"
     },
     {
       "date": "2026-11-29",
@@ -2305,23 +2323,6 @@
       "title": "Bitcoin : 7 G$ d'options arrivent à échéance vendredi, et les gros paris sont nettement plus défensifs qu'en octobre",
       "title_en": "$7 billion of bitcoin options expire Friday, and the biggest bets look starkly different from October",
       "url": "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october"
-    },
-    {
-      "assets": [
-        "usd",
-        "spx500",
-        "usdjpy",
-        "audusd"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "CNBC",
-      "summary": "Selon CNBC, les menaces de Washington de relever ses tarifs douaniers poussent ses partenaires commerciaux à conclure des accords. Le sujet reste en toile de fond pour le dollar, les devises liées au commerce et les indices boursiers (article non consulté; résumé fondé sur le titre seulement).",
-      "summary_en": "According to CNBC, Washington's threats to raise tariffs are pushing trade partners to sign deals. The issue remains a backdrop for the dollar, trade-sensitive currencies and equity indexes (article not accessed; summary based on the headline only).",
-      "time": "02:58",
-      "title": "Les menaces de hausses de tarifs américains accentuent la pression sur les partenaires pour signer des accords commerciaux",
-      "title_en": "U.S. tariff-hike threats pile pressure on partners to sign trade deals",
-      "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html"
     }
   ],
   "live": {
