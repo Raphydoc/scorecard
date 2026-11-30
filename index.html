@@ -1702,7 +1702,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   <section data-pg="cal" hidden aria-label="Calendrier économique">
     <div class="panel">
       <div class="pghead">
-        <div><h2>Calendrier économique</h2><p>Publications des États-Unis, de la zone euro et du Japon · heure de l’Est (Québec)</p></div>
+        <div><h2>Calendrier économique</h2><p>Publications des États-Unis, de la zone euro et du Japon · heure de l’Est (Québec) · source : ForexFactory</p></div>
         <div class="calseg calreg" role="group" aria-label="Région">
           <button type="button" data-creg="all" aria-pressed="true">Toutes les régions</button>
           <button type="button" data-creg="US" aria-pressed="false">🇺🇸 US</button>
@@ -1737,7 +1737,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       </div>
       <div class="tablewrap" id="calBox"></div>
     </div>
-    <p class="pgfoot">Importance : ★★ = la donnée compte ×2 dans le scorecard pour l’actif choisi (très importante), ★ = ×1 (« Tous » montre le poids le plus élevé). Clique une donnée pour son détail. Les résultats d’entreprises sont dans la page Résultats. Le calendrier se met à jour tout seul avec le scorecard.</p>
+    <p class="pgfoot">Données, heures, prévisions et importance : ForexFactory (mis à jour toutes les 30 minutes). Importance : ★★ = impact élevé (dossier rouge), ★ = impact moyen (dossier orange); les données à faible impact ne sont pas affichées. Le réel s’ajoute dès que le site reçoit la donnée. Clique une donnée pour son détail. Les résultats d’entreprises sont dans la page Résultats. Le calendrier se met à jour tout seul avec le scorecard.</p>
   </section>
 
   <section data-pg="earn" hidden aria-label="Résultats d’entreprises">
@@ -2418,11 +2418,13 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
   const calKeep = x => !x || x.kind!=='intl' || intlImportant(x);
   function mergeIntlCal(){
-    const J = state.intl; if(!J || !Array.isArray(J.calendar)) return;
+    state.calendar = (state.calendar||[]).filter(x=>!x._ff).concat(state._ffHid||[]); state._ffHid = [];
+    const J = state.intl; if(!J || !Array.isArray(J.calendar)){ mergeFF(); return; }
     const base = (state.calendar||[]).filter(x=>!x._intl && calKeep(x)), norm = t => String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
     const seen = new Set(base.map(x=>x.date+'|'+norm(x.name)));
     const add = J.calendar.filter(x=>x && x.date && intlImportant(x) && !seen.has(x.date+'|'+norm(x.name)) && !base.some(y=>y.date===x.date && y.key && y.key===x.key)).map(x=>Object.assign({}, x, {_intl:true, kind:x.kind||'intl'}));
     state.calendar = base.concat(add);
+    mergeFF();
   }
   function loadIntl(){
     if(state._intlP) return state._intlP;
@@ -2431,8 +2433,80 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       .then(j=>{ state._intlP = null; if(j){ applyIntl(j); if(typeof renderAll==='function') renderAll(); } return j; });
     return state._intlP;
   }
+
+  // ---------- calendrier ForexFactory (ff.json, lu toutes les 30 minutes par un workflow GitHub) ----------
+  // remplace, pour les semaines couvertes par ForexFactory, les publications US, zone euro et Japon (heures, prévu, précédent, importance)
+  // le réel vient des tâches du site (données américaines et étrangères) quand la donnée correspond
+  const FF_T = {
+    USD:{'Non-Farm Employment Change':['NFP (emplois non agricoles)','nfp'], 'Unemployment Rate':['Taux de chômage','unemp'], 'Average Hourly Earnings m/m':['Salaire horaire moyen MoM'],
+      'ISM Manufacturing PMI':['ISM manufacturier','pmi_mfg'], 'ISM Services PMI':['ISM services','pmi_srv'], 'JOLTS Job Openings':['JOLTS (postes à pourvoir)','jolts'],
+      'ADP Non-Farm Employment Change':['ADP emploi privé','adp'], 'Unemployment Claims':['Demandes de chômage hebdo','claims'],
+      'CPI m/m':['CPI MoM'], 'CPI y/y':['CPI YoY','cpi'], 'Core CPI m/m':['CPI de base MoM'], 'Core CPI y/y':['CPI de base YoY'],
+      'PPI m/m':['PPI MoM'], 'PPI y/y':['PPI YoY','ppi'], 'Core PPI m/m':['PPI de base MoM'],
+      'Core PCE Price Index m/m':['PCE de base MoM'], 'Core PCE Price Index y/y':['PCE de base YoY'], 'PCE Price Index m/m':['PCE MoM'], 'PCE Price Index y/y':['PCE YoY','pce'],
+      'Advance GDP q/q':['PIB QoQ annualisé (préliminaire)','gdp'], 'Prelim GDP q/q':['PIB QoQ annualisé (2e estimation)','gdp'], 'Final GDP q/q':['PIB QoQ annualisé (final)','gdp'],
+      'Retail Sales m/m':['Ventes au détail MoM','retail'], 'Core Retail Sales m/m':['Ventes au détail de base MoM'], 'CB Consumer Confidence':['Confiance des consommateurs (Conference Board)','conf'],
+      'Prelim UoM Consumer Sentiment':['Sentiment des consommateurs, U. du Michigan (prélim.)'], 'Revised UoM Consumer Sentiment':['Sentiment des consommateurs, U. du Michigan (révisé)'],
+      'Prelim UoM Inflation Expectations':['Attentes d’inflation, U. du Michigan (prélim.)'], 'Revised UoM Inflation Expectations':['Attentes d’inflation, U. du Michigan (révisé)'],
+      'Federal Funds Rate':['Décision de taux de la Fed'], 'FOMC Statement':['Communiqué de la Fed'], 'FOMC Press Conference':['Conférence de presse de la Fed'], 'FOMC Meeting Minutes':['Procès-verbal de la Fed'],
+      'Flash Manufacturing PMI':['PMI manufacturier flash (S&P Global)'], 'Flash Services PMI':['PMI services flash (S&P Global)'], 'Durable Goods Orders m/m':['Commandes de biens durables MoM'], 'Core Durable Goods Orders m/m':['Commandes de biens durables de base MoM'],
+      'Empire State Manufacturing Index':['Indice manufacturier Empire State'], 'Philly Fed Manufacturing Index':['Indice manufacturier de la Fed de Philadelphie'], 'Employment Cost Index q/q':['Indice du coût de l’emploi QoQ'],
+      'Trade Balance':['Balance commerciale'], 'Industrial Production m/m':['Production industrielle MoM'], 'Pending Home Sales m/m':['Promesses de vente de maisons MoM'], 'Existing Home Sales':['Ventes de maisons existantes'], 'New Home Sales':['Ventes de maisons neuves'],
+      'Building Permits':['Permis de bâtir'], 'Housing Starts':['Mises en chantier'], 'Crude Oil Inventories':['Stocks de pétrole brut (EIA)'], 'Treasury Currency Report':['Rapport du Trésor sur les devises']},
+    EUR:{'CPI Flash Estimate y/y':['Inflation (CPI) YoY flash','','eu_cpi'], 'Core CPI Flash Estimate y/y':['Inflation de base YoY flash','','eu_core'], 'Prelim CPI m/m':['Inflation (CPI) MoM préliminaire'], 'Prelim CPI y/y':['Inflation (CPI) YoY préliminaire'],
+      'Flash GDP q/q':['PIB QoQ flash','','eu_gdp'], 'Prelim Flash GDP q/q':['PIB QoQ flash préliminaire','','eu_gdp'], 'Flash Manufacturing PMI':['PMI manufacturier flash'], 'Flash Services PMI':['PMI services flash'],
+      'Main Refinancing Rate':['Décision de taux de la BCE'], 'Monetary Policy Statement':['Communiqué de la BCE'], 'ECB Press Conference':['Conférence de presse de la BCE'], 'ifo Business Climate':['Climat des affaires IFO'],
+      'ZEW Economic Sentiment':['Sentiment économique ZEW'], 'Unemployment Rate':['Taux de chômage','','eu_unemp'], 'Retail Sales m/m':['Ventes au détail MoM'], 'Unemployment Change':['Variation du chômage']},
+    JPY:{'National Core CPI y/y':['Inflation nationale de base (CPI) YoY'], 'Tokyo Core CPI y/y':['Inflation de Tokyo de base (CPI) YoY'], 'Prelim GDP q/q':['PIB QoQ préliminaire','','jp_gdp'], 'Final GDP q/q':['PIB QoQ révisé','','jp_gdp'],
+      'BOJ Policy Rate':['Décision de taux de la Banque du Japon'], 'Monetary Policy Statement':['Communiqué de la Banque du Japon'], 'BOJ Press Conference':['Conférence de presse de la Banque du Japon'],
+      'Tankan Manufacturing Index':['Tankan grands manufacturiers'], 'Unemployment Rate':['Taux de chômage','','jp_unemp']}
+  };
+  const FF_PRE = {German:['DE','Allemagne'], French:['FR','France'], Italian:['IT','Italie'], Spanish:['ES','Espagne']};
+  const FF_CROSS = ['eurcad','eurgbp','eurjpy','eurchf'];
+  function ffNum(v){ const m = String(v||'').replace(/[<>,]/g,'').match(/^\s*(-?\d+(?:\.\d+)?)\s*(%|K|M|B|T)?/i); if(!m) return [null,'']; const u = (m[2]||'').toUpperCase(); return [+m[1], u==='K'?'k':u]; }
+  function ffConv(x){
+    const ccy = x.country; if(!['USD','EUR','JPY'].includes(ccy)) return null;
+    const lvl = x.impact==='High' ? 2 : x.impact==='Medium' ? 1 : 0; if(!lvl) return null;
+    let title = String(x.title||''), cc = ccy==='USD' ? 'US' : ccy==='EUR' ? 'EU' : 'JP', pre = ccy==='EUR' ? 'Zone euro' : ccy==='JPY' ? 'Japon' : '';
+    { const w = title.split(' ')[0]; if(ccy==='EUR' && FF_PRE[w]){ cc = FF_PRE[w][0]; pre = FF_PRE[w][1]; title = title.slice(w.length+1); } }
+    const isSpeech = /\bSpeaks\b/.test(title);
+    if(isSpeech && ccy!=='USD' && lvl<2) return null; // discours zone euro / Japon : seulement ceux que ForexFactory juge très importants
+    const t = Date.parse(x.date); if(isNaN(t)) return null;
+    let date, time; try{ const p = new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).formatToParts(new Date(t)); const g = k => (p.find(q=>q.type===k)||{}).value; date = `${g('year')}-${g('month')}-${g('day')}`; time = `${g('hour')}:${g('minute')}`; }catch(e){ return null; }
+    const T = (FF_T[ccy]||{})[title]; let fr = T ? T[0] : null;
+    if(!fr && isSpeech){ const who = title.replace(/\s*Speaks$/,'').replace(/^(Fed Chair|ECB President|BOJ Gov|BOJ Governor)\s+/,''); fr = 'Discours · '+who; }
+    const [f, uf] = ffNum(x.forecast), [prev, up] = ffNum(x.previous), [a, ua] = ffNum(x.actual);
+    const assets = {}; (ccy==='USD' ? CAL_ASSETS.filter(k=>!FF_CROSS.includes(k)) : ccy==='EUR' ? ['eurusd','eurjpy','eurgbp','eurcad','eurchf'] : ['usdjpy','eurjpy']).forEach(k=>assets[k]=lvl);
+    const isRate = /Funds Rate|Refinancing Rate|Policy Rate/.test(title);
+    const it = {_ff:true, date, time, cc, name:(pre ? pre+' · ' : '')+(fr || title), name_en:(pre ? ({DE:'Germany',FR:'France',IT:'Italy',ES:'Spain',EU:'Euro area',JP:'Japan'}[cc])+' · ' : '')+(x.title.replace(/^(German|French|Italian|Spanish) /,'')),
+      prev, f, a, unit: uf || up || ua || '', assets, src:'ForexFactory'};
+    if(T && T[1]) it.id = T[1]; if(T && T[2]) it.key = T[2];
+    if(isRate) it.kind = ccy==='USD' ? 'fed' : 'cb';
+    return it;
+  }
+  function mergeFF(){
+    const F = state.ff; if(!F || !Array.isArray(F.items)) return;
+    const cur = (state.calendar||[]).filter(x=>!x._ff).concat(state._ffHid||[]);
+    const conv = F.items.map(ffConv).filter(Boolean); if(!conv.length){ state.calendar = cur; state._ffHid = []; return; }
+    const weeks = new Set(F.items.map(x=>{ const t = Date.parse(x.date); return isNaN(t) ? null : mondayOf(new Date(t).toLocaleDateString('en-CA',{timeZone:'America/Toronto'})); }).filter(Boolean));
+    const IV = (state.intl && state.intl.values) || {};
+    conv.forEach(c=>{ if(c.a!=null) return;
+      const m = cur.find(o=>o.date===c.date && o.a!=null && ((c.id && o.id===c.id) || (c.key && o.key===c.key)));
+      if(m){ c.a = num(m.a); return; }
+      const v = c.id ? (state.econ.values||{})[c.id] : c.key ? IV[c.key] : null; if(v && v.d===c.date && num(v.a)!==null) c.a = num(v.a); });
+    const hide = o => o.kind!=='earn' && o.kind!=='hol' && o.date && weeks.has(mondayOf(o.date)) && (!o.cc || ['US','EU','DE','FR','IT','ES','JP'].includes(o.cc));
+    state._ffHid = cur.filter(hide); state.calendar = cur.filter(o=>!hide(o)).concat(conv);
+  }
+  function loadFF(){
+    if(state._ffP) return state._ffP;
+    const q = '?t='+Math.floor(Date.now()/3e5);
+    state._ffP = fetch('ff.json'+q).then(r=>r.ok?r.json():null).catch(()=>null)
+      .then(j=>j || fetch('https://raw.githubusercontent.com/Raphydoc/scorecard/main/ff.json'+q).then(r=>r.ok?r.json():null).catch(()=>null))
+      .then(j=>{ state._ffP = null; if(j && Array.isArray(j.items)){ state.ff = j; mergeFF(); if(typeof renderAll==='function') renderAll(); } return j; });
+    return state._ffP;
+  }
   function cbItems(){
-    return ((state.ts||{}).cbanks||[]).filter(c=>CB_CAL[c.cb] && ['EUR','JPY'].includes(c.ccy) && /^\d{4}-\d{2}-\d{2}$/.test(c.next||'')).map(c=>{ const [cc, fr, en, time, shift, assets] = CB_CAL[c.cb];
+    return ((state.ts||{}).cbanks||[]).filter(c=>CB_CAL[c.cb] && ['EUR','JPY'].includes(c.ccy) && /^\d{4}-\d{2}-\d{2}$/.test(c.next||'')).filter(c=>{ const cc = CB_CAL[c.cb][0], d = CB_CAL[c.cb][4] ? addDays(c.next, CB_CAL[c.cb][4]) : c.next; return !(state.calendar||[]).some(x=>x._ff && x.kind==='cb' && x.cc===cc && Math.abs(new Date(x.date)-new Date(d))<=864e5); }).map(c=>{ const [cc, fr, en, time, shift, assets] = CB_CAL[c.cb];
       const date = shift ? addDays(c.next, shift) : c.next;
       const pr = false && [c.cut, c.hold, c.hike].every(x=>x!=null) ? ` · ${L('marché','market')} : ${L('baisse','cut')} ${c.cut} %, ${L('statu quo','hold')} ${c.hold} %, ${L('hausse','hike')} ${c.hike} %` : '';
       return {date, time, kind:'cb', cc, assets, name:L(`Décision de taux · ${fr}`, `Rate decision · ${en}`), note:L(`Taux actuel ${c.rate} %`, `Current rate ${c.rate}%`)+pr+(shift ? L(' · heure de l’Est (le lendemain sur place)',' · Eastern time (next day locally)') : '')}; });
@@ -2475,7 +2549,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       const u = it.unit!==undefined ? it.unit : (ind ? ind.unit : '');
       const past = it.date < today || it.a!=null;
       h += `<tr class="${past?'past':''}"><td class="num t">${esc(it.time||'')}</td>`
-        + `<td class="name"><span class="cflag" title="${esc(it.cc||'US')}">${FLAG(it.cc||'US')}</span> ${esc(it.name||'')}${it.note?`<small>${esc(it.note)}</small>`:''}</td>`
+        + `<td class="name"><span class="cflag" title="${esc(it.cc||'US')}">${FLAG(it.cc||'US')}</span> ${esc((isEN() && it.name_en) ? it.name_en : (it.name||''))}${it.note?`<small>${esc(it.note)}</small>`:''}</td>`
         + `<td class="num">${it.prev!=null?fmt(it.prev,u):'—'}</td>`
         + `<td class="num">${it.f!=null?fmt(it.f,u):'—'}</td>`
         + `<td class="num">${it.a!=null?`<b>${fmt(it.a,u)}</b>`:(!past && it.time ? `<span class="cd" data-t="${etEpoch(it.date,it.time)}"></span>` : '—')}</td>`
@@ -5732,7 +5806,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       state.assets[k] = {...blankAsset(), ...((d.assets||{})[k]||{}), trend:(state.mk && state.mk.trend && state.mk.trend[k] && state.mk.trend[k].t) || ((t[k]||{}).trend) || 'neutral'};
     });
     state.history = Array.isArray(d.history) ? d.history.slice(-60) : [];
-    state.calendar = (Array.isArray(d.calendar) ? d.calendar : []).filter(calKeep);
+    state.calendar = (Array.isArray(d.calendar) ? d.calendar : []).filter(calKeep); state._ffHid = [];
+    if(!state.intl) mergeFF();
     if(state.intl) applyIntl(state.intl);
     state.fed = d.fed || null;
     state.intl = d.intl || state.intl || null;
@@ -5757,6 +5832,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
   refresh();
   setTimeout(loadIntl, 1500); setInterval(loadIntl, 15*60*1000);
+  setTimeout(loadFF, 1200); setInterval(loadFF, 10*60*1000);
   setInterval(refresh, 30*60*1000);
   setInterval(()=>{ if(state.page==='why' && !document.hidden && !state.edit) refresh(); }, 5*60*1000);
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') refresh(); });
@@ -5767,7 +5843,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 /* Traduction FR / EN : traduit le texte affiché (le calcul ne change pas) */
 (function(){
   const D = {
-    'Importance : ★★ = la donnée compte ×2 dans le scorecard pour l’actif choisi (très importante), ★ = ×1 (« Tous » montre le poids le plus élevé). Clique une donnée pour son détail. Les résultats d’entreprises sont dans la page Résultats. Le calendrier se met à jour tout seul avec le scorecard.':'Impact: ★★ = the release counts ×2 in the scorecard for the selected asset (very important), ★ = ×1 (“All” shows the highest weight). Click a release for details. Company earnings are on the Earnings page. The calendar updates itself with the scorecard.',
+    'Données, heures, prévisions et importance : ForexFactory (mis à jour toutes les 30 minutes). Importance : ★★ = impact élevé (dossier rouge), ★ = impact moyen (dossier orange); les données à faible impact ne sont pas affichées. Le réel s’ajoute dès que le site reçoit la donnée. Clique une donnée pour son détail. Les résultats d’entreprises sont dans la page Résultats. Le calendrier se met à jour tout seul avec le scorecard.':'Data, times, forecasts and impact: ForexFactory (updated every 30 minutes). Impact: ★★ = high (red folder), ★ = medium (orange folder); low-impact releases are not shown. The actual is added as soon as the site receives it. Click a release for details. Company earnings are on the Earnings page. The calendar updates itself with the scorecard.','__old':'Impact: ★★ = the release counts ×2 in the scorecard for the selected asset (very important), ★ = ×1 (“All” shows the highest weight). Click a release for details. Company earnings are on the Earnings page. The calendar updates itself with the scorecard.',
     'Tendance 4H / journalier':'4H / daily trend','Tendance de la journée':'Today’s trend','Tendance de la semaine':'This week’s trend','Ta lecture de la tendance sur le 4H et le journalier (±2)':'Your read of the 4H and daily trend (±2)',
     // en-tête et navigation
     'Scorecard macro':'Macro Scorecard',
