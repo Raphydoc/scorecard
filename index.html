@@ -999,6 +999,7 @@ ul.bnl p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;ov
 .mmbtn:hover{border-color:var(--gold);color:var(--fg)} .mmbtn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,var(--panel-2))}
 .panel > .mmbtn,.hist > .mmbtn{float:right;margin:8px 10px 0 0;position:relative;z-index:2}
 tr.cat th .cctag{font:600 11px var(--f-body);letter-spacing:0;text-transform:none;color:var(--muted);margin-left:8px;white-space:nowrap}
+.hflag{margin-right:8px}
 /* test du score sur le passé */
 .panel.bt{margin-top:14px}
 .btwarn{margin:0 14px 12px;padding:9px 12px;border-left:3px solid var(--gold);background:var(--panel-2);font-size:12.5px;line-height:1.5;color:var(--muted)} .btwarn b{color:var(--fg)}
@@ -1765,7 +1766,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   <section data-pg="bull" hidden aria-label="Bulletin du score"><div class="pghead pgx"><div><h2>Bulletin du score</h2><p>Est-ce que le biais du scorecard a raison? Chaque soir, le biais est enregistré, puis comparé au prix 1 jour et 5 jours plus tard.</p></div></div><div class="p2" id="p2bull"></div></section>
   <section data-pg="watch" hidden aria-label="Surveillance des marchés"><div class="p2" id="p2watch"></div></section>
   <section data-pg="liq" hidden aria-label="Sommets et creux récents"><div class="pghead pgx"><div><h2>Sommets et creux récents</h2><p>Les sommets et creux récents où des ordres stop s’accumulent souvent, et ceux qui ont déjà été balayés.</p></div></div><div class="p2" id="p2liq"></div></section>
-  <section data-pg="eco" hidden aria-label="Économie US"><div class="pghead pgx"><div><h2>Économie US</h2><p>Inflation, emploi et croissance aux États-Unis, et ce que chaque chiffre veut dire pour le dollar et la Fed.</p></div></div><div class="p2" id="p2eco"></div></section>
+  <section data-pg="eco" hidden aria-label="Économie US"><div class="pghead pgx"><div><h2><span class="hflag">🇺🇸</span>Économie US</h2><p>Inflation, emploi et croissance aux États-Unis, et ce que chaque chiffre veut dire pour le dollar et la Fed.</p></div></div><div class="p2" id="p2eco"></div></section>
   <section data-pg="cot" hidden aria-label="Positionnement"><div class="p2" id="p2cot"></div></section>
   <section data-pg="sent" hidden aria-label="Positionnement"><div class="pghead pgx"><div><h2>Positionnement</h2><p>Qui achète et qui vend : la foule (clients d’IG) contre les fonds (rapport COT).</p></div></div><div class="p2" id="p2sent"></div></section>
   <section data-pg="hours" hidden aria-label="Heures des marchés"><div class="pghead pgx"><div><h2>Heures des marchés</h2><p>Quand Sydney, Tokyo, Londres et New York sont ouvertes, dans ton heure.</p></div></div><div class="p2" id="p2hours"></div></section>
@@ -1775,7 +1776,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   <section data-pg="cbg" hidden aria-label="Or · banques centrales"><div class="pghead pgx"><div><h2>Or · banques centrales</h2><p>Les achats d’or des banques centrales, un des grands soutiens du prix de l’or.</p></div></div><div class="p2" id="p2cbg"></div></section>
   <section data-pg="news" hidden aria-label="Nouvelles"><div class="p2" id="p2news"></div></section>
 
-  <section data-pg="fed" hidden aria-label="Taux"><div class="pghead pgx"><div><h2>Taux</h2><p>Les taux américains et la courbe des taux : ce que le marché attend de la Fed.</p></div></div>
+  <section data-pg="fed" hidden aria-label="Taux"><div class="pghead pgx"><div><h2><span class="hflag">🇺🇸</span>Taux</h2><p>Les taux américains et la courbe des taux : ce que le marché attend de la Fed.</p></div></div>
     <div class="p2" id="p2rates"></div>
   </section>
 
@@ -2248,6 +2249,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     {k:'adp', h:'ADP', g:3}, {k:'jolts', h:'JOLTS', g:3}
   ];
   const TOP_NAMES = {xauusd:'XAUUSD', xagusd:'SILVER', nasdaq:'NASDAQ', spx500:'SPX500', us30:'DOW', rut:'RUSSELL', sox:'SOX', gdx:'GDX', eurcad:'EURCAD', eurgbp:'EURGBP', eurjpy:'EURJPY', eurchf:'EURCHF', usd:'US-DOLLAR', usoil:'USOIL', btcusd:'BITCOIN', eurusd:'EURUSD', usdjpy:'USDJPY', usdcad:'USDCAD', gbpusd:'GBPUSD', audusd:'AUDUSD', usdchf:'USDCHF', nzdusd:'NZDUSD'};
+  { const F = cc => String.fromCodePoint(...[...cc].map(c=>0x1F1A5+c.charCodeAt(0))), EUf = '\u{1F1EA}\u{1F1FA}';
+    const AF = {eurusd:EUf+F('US'), gbpusd:F('GB')+F('US'), audusd:F('AU')+F('US'), nzdusd:F('NZ')+F('US'), usdjpy:F('US')+F('JP'), usdcad:F('US')+F('CA'), usdchf:F('US')+F('CH'),
+      eurcad:EUf+F('CA'), eurgbp:EUf+F('GB'), eurjpy:EUf+F('JP'), eurchf:EUf+F('CH'), usd:F('US'), nasdaq:F('US'), spx500:F('US'), us30:F('US'), rut:F('US'), sox:F('US'), gdx:F('US')};
+    Object.entries(AF).forEach(([k,f])=>{ if(TOP_NAMES[k] && !/^\p{RI}/u.test(TOP_NAMES[k])) TOP_NAMES[k] = f+' '+TOP_NAMES[k]; }); }
   function topCell(asset, C, col){
     if(col.v) return col.v(C);
     const s = C.rows[col.k];
@@ -4868,7 +4873,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       <div class="bfil"><div class="chips">${[['all',[L('Tous','All'),L('Tous','All')]]].concat(BR_TOP).map(([k,l])=>{ const n = k==='all' ? R.length : R.filter(r=>r.topic===k).length; return n||k==='all' ? `<button type="button" class="chip" data-tp="${k}" aria-pressed="${state.brTopic===k}">${esc(isEN()?l[1]:l[0])} <span class="cnum">${n}</span></button>` : ''; }).join('')}</div>
         <select id="brBank" class="tssel" aria-label="${L('Banque','Bank')}"><option value="all">${L('Toutes les banques','All banks')}</option>${banks.map(b=>`<option ${b===state.brBank?'selected':''}>${esc(b)}</option>`).join('')}</select></div>
       ${list.length ? `<div class="bnotes">${list.slice(0,60).map(r=>{ const tp = BR_TOP.find(t=>t[0]===r.topic);
-        return `<article class="panel bnote"><div class="bnm"><b>${esc(r.bank||'')}</b>${tp?`<span class="btag">${esc(isEN()?tp[1][1]:tp[1][0])}</span>`:''}<em>${esc(fd(r.date))}</em></div>
+        return `<article class="panel bnote"><div class="bnm"><b>${bankF(r.bank)}${esc(r.bank||'')}</b>${tp?`<span class="btag">${esc(isEN()?tp[1][1]:tp[1][0])}</span>`:''}<em>${esc(fd(r.date))}</em></div>
           <h4>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</a>`:esc(isEN()&&r.title_en?r.title_en:r.title||'')}</h4>
           ${r.summary?`<p>${esc(isEN()&&r.summary_en?r.summary_en:r.summary)}</p>`:''}</article>`; }).join('')}</div>`
         : `<div class="panel tswait">${R.length ? L('Aucune note pour ce filtre.','No note for this filter.') : L('Les notes des banques arrivent avec la prochaine mise à jour (vers 17 h 07).','Bank notes arrive with the next update (around 5:07 p.m.).')}</div>`}
@@ -4897,6 +4902,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
   const BP_TOPCAT = {OR:'cmd', 'PÉTROLE':'cmd', FX:'fx', ACTIONS:'idx', TAUX:'rates', CRYPTO:'crypto'};
   // marchés liés aux 16 actifs du scorecard (affichés par défaut, dans cet ordre)
+  const BANK_CC = {"Axis Bank": "IN", "BMO": "CA", "Bank of America": "US", "Barclays": "GB", "CBA": "AU", "CIBC": "CA", "Citi": "US", "Commerzbank": "DE", "Crédit Agricole": "FR", "Danske Bank": "DK", "Deutsche Bank": "DE", "Goldman Sachs": "US", "HSBC": "GB", "ING": "NL", "JPMorgan": "US", "Julius Baer": "CH", "MUFG": "JP", "Morgan Stanley": "US", "Natixis": "FR", "Nomura": "JP", "Nordea": "FI", "RBC": "CA", "Scotiabank": "CA", "Société Générale": "FR", "Standard Chartered": "GB", "TD Cowen": "CA", "TD Securities": "CA", "UBS": "CH", "UBS Global Wealth Management": "CH", "Wells Fargo": "US", "Westpac": "AU", "BNP Paribas": "FR", "Citigroup": "US", "SMBC": "JP", "Mizuho": "JP", "Macquarie": "AU", "ANZ": "AU", "NAB": "AU", "Rabobank": "NL", "Santander": "ES", "BBVA": "ES", "UniCredit": "IT", "Intesa Sanpaolo": "IT", "Credit Suisse": "CH", "Jefferies": "US", "BofA": "US", "Bank of America Securities": "US", "Saxo Bank": "DK", "SEB": "SE", "Nordea Markets": "FI", "Danske": "DK", "Lloyds": "GB", "NatWest": "GB", "Investec": "GB", "National Bank": "CA", "Desjardins": "CA", "Raymond James": "US", "Piper Sandler": "US", "Bernstein": "US", "Evercore": "US", "KBW": "US", "Daiwa": "JP", "Mitsubishi UFJ": "JP", "Commonwealth Bank": "AU"};
+  const bankF = n => { const k = Object.keys(BANK_CC).find(b=>String(n||'').startsWith(b)); return k ? FLAG(BANK_CC[k])+' ' : ''; };
   const BK_MINE = ['XAU/USD','EUR/USD','S&P 500','Nasdaq 100','DXY','USD/JPY','GBP/USD','USD/CAD','AUD/USD','USD/CHF','NZD/USD','WTI','XAG/USD','BTC/USD','Dow Jones','Russell 2000','US 10 ans'];
   function renderBankPos(){
     const box = $('p2bankpos'); if(!box) return;
@@ -4920,8 +4927,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       const verdict = !k.calls.length ? (k.eco ? '' : L('Pas de cible chiffrée','No price target')) : k.calls.length < 2 ? L('Une seule banque','One bank only') : top[1]/t > 0.5 ? (top[0]==='long' ? L('Majorité : hausse','Most see it rising') : top[0]==='short' ? L('Majorité : baisse','Most see it falling') : L('Majorité : stable','Most see a range')) : L('Avis partagés','Split views');
       const vc = k.calls.length>=2 && top[1]/t>0.5 ? DIR[top[0]][2] : '';
       const callLi = c=>{ const d = DIR[c.dir] || ['·','—',''];
-          return `<li><span class="bdir ${d[2]}" title="${esc(d[1])}">${d[0]}</span><span class="bbk">${esc(c.bank||'')}</span><span class="btg">${esc((isEN()&&c.target_en?c.target_en:c.target)||d[1])}</span><span class="bdt">${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(fd(c.date))}${c.src?' · '+esc(c.src):''}</a>`:esc(fd(c.date))}</span></li>`; };
-      const noteLi = r=>`<li><div class="bnm"><b>${esc(r.bank||'')}</b><em>${esc(fd(r.date))}</em></div>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</a>`:`<span>${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</span>`}${r.summary?`<p>${esc(isEN()&&r.summary_en?r.summary_en:r.summary)}</p>`:''}</li>`;
+          return `<li><span class="bdir ${d[2]}" title="${esc(d[1])}">${d[0]}</span><span class="bbk">${bankF(c.bank)}${esc(c.bank||'')}</span><span class="btg">${esc((isEN()&&c.target_en?c.target_en:c.target)||d[1])}</span><span class="bdt">${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(fd(c.date))}${c.src?' · '+esc(c.src):''}</a>`:esc(fd(c.date))}</span></li>`; };
+      const noteLi = r=>`<li><div class="bnm"><b>${bankF(r.bank)}${esc(r.bank||'')}</b><em>${esc(fd(r.date))}</em></div>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</a>`:`<span>${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</span>`}${r.summary?`<p>${esc(isEN()&&r.summary_en?r.summary_en:r.summary)}</p>`:''}</li>`;
       return `<div class="panel bmk"><div class="bmh"><h4>${esc(k.m)}</h4>${verdict?`<span class="pbias ${vc==='up'?'bull':vc==='dn'?'bear':''}">${esc(verdict)}</span>`:''}</div>
         ${k.calls.length ? `<div class="bcount"><span class="up">↑ ${n.long} ${L('hausse','up')}</span><span class="dn">↓ ${n.short} ${L('baisse','down')}</span><span class="ra">↔ ${n.range} ${L('stable','range')}</span></div>
         <div class="bpbar"><i class="bl" style="width:${n.long/t*100}%"></i><i class="ra" style="width:${n.range/t*100}%"></i><i class="sh" style="width:${n.short/t*100}%"></i></div>
@@ -5242,8 +5249,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const fd = d => d ? new Date(d+'T12:00:00').toLocaleDateString(LOC(),{day:'numeric', month:'short'}) : '';
     const bankP = `<div class="panel fp"><div class="fph"><h3>${L('Ce que prévoient les banques','What the banks forecast')}</h3>${calls.length?`<small><span class="up">↑ ${nB.long}</span> · <span class="dn">↓ ${nB.short}</span> · ↔ ${nB.range}</small>`:''}</div>
       <div class="fbkg"><div>${calls.length ? `<ul class="fbk">${calls.slice(0,6).map(c=>{ const d = DIRB[c.dir]||['·',''];
-        return `<li><span class="${d[1]}">${d[0]}</span><b>${esc(c.bank||'')}</b><span>${esc((isEN()&&c.target_en?c.target_en:c.target)||'')}</span><small>${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(fd(c.date))}</a>`:esc(fd(c.date))}</small></li>`; }).join('')}</ul>` : `<p class="fmut">${L('Pas de prévision de banque pour cet actif.','No bank forecast for this asset.')}</p>`}</div>
-      <div>${notes.length ? `<div class="wyk fnk">${L('Notes de recherche','Research notes')}</div><ul class="wyl">${notes.map(r=>`<li><span>${esc(fd(r.date))}</span>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.bank||'')} : ${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</a>`:`<em>${esc(r.bank||'')} : ${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</em>`}</li>`).join('')}</ul>` : ''}</div></div></div>`;
+        return `<li><span class="${d[1]}">${d[0]}</span><b>${bankF(c.bank)}${esc(c.bank||'')}</b><span>${esc((isEN()&&c.target_en?c.target_en:c.target)||'')}</span><small>${c.url?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(fd(c.date))}</a>`:esc(fd(c.date))}</small></li>`; }).join('')}</ul>` : `<p class="fmut">${L('Pas de prévision de banque pour cet actif.','No bank forecast for this asset.')}</p>`}</div>
+      <div>${notes.length ? `<div class="wyk fnk">${L('Notes de recherche','Research notes')}</div><ul class="wyl">${notes.map(r=>`<li><span>${esc(fd(r.date))}</span>${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${bankF(r.bank)}${esc(r.bank||'')} : ${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</a>`:`<em>${bankF(r.bank)}${esc(r.bank||'')} : ${esc(isEN()&&r.title_en?r.title_en:r.title||'')}</em>`}</li>`).join('')}</ul>` : ''}</div></div></div>`;
 
     // --- saisonnalité
     const S = state.tech && state.tech.seas && state.tech.seas[k], SN = seasNow(k);
