@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29T21:43:31Z",
+ "asOf": "2026-11-30T11:05:00Z",
  "values": {
   "eu_cpi": {
    "a": 4.0,
@@ -156,11 +156,11 @@
    "p": "octobre"
   },
   "cn_pmi": {
-   "a": 49.3,
-   "f": 50.0,
-   "d": "2026-10-31",
-   "u": "2026-11-30T02:18:14Z",
-   "p": "octobre"
+   "a": 49.4,
+   "f": 49.4,
+   "d": "2026-11-30",
+   "u": "2026-11-30T11:05:00Z",
+   "p": "novembre"
   },
   "us_eia": {
    "a": 1.1,
@@ -168,24 +168,31 @@
    "d": "2026-11-25",
    "u": "2026-11-30T02:18:14Z",
    "p": "semaine au 20 novembre"
+  },
+  "au_cpi": {
+   "a": 4.9,
+   "f": 4.8,
+   "d": "2026-11-25",
+   "u": "2026-11-30T11:05:00Z",
+   "p": "octobre"
   }
  },
  "crowd": {
   "eurgbp": {
    "long": 74,
-   "u": "2026-11-29T21:43:31Z"
+   "u": "2026-11-30T11:05:00Z"
   },
   "eurjpy": {
-   "long": 45,
-   "u": "2026-11-29T21:43:31Z"
+   "long": 51,
+   "u": "2026-11-30T11:05:00Z"
   },
   "eurchf": {
-   "long": 71,
-   "u": "2026-11-29T21:43:31Z"
+   "long": 78,
+   "u": "2026-11-30T11:05:00Z"
   },
   "eurcad": {
-   "long": 50,
-   "u": "2026-11-29T21:43:31Z"
+   "long": 43,
+   "u": "2026-11-30T11:05:00Z"
   }
  },
  "calendar": [
@@ -197,7 +204,7 @@
    "name": "Allemagne · Inflation (CPI) YoY préliminaire (novembre)",
    "unit": "%",
    "prev": 2.8,
-   "f": null,
+   "f": 2.8,
    "a": null,
    "assets": {
     "eurusd": 2,
@@ -237,6 +244,20 @@
    "unit": "%",
    "prev": 0.0,
    "f": 0.0,
+   "a": null,
+   "assets": {
+    "usdjpy": 2,
+    "eurjpy": 2
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:50",
+   "kind": "intl",
+   "cc": "JP",
+   "name": "Japon · Tankan grands manufacturiers (T4)",
+   "prev": null,
+   "f": null,
    "a": null,
    "assets": {
     "usdjpy": 2,
