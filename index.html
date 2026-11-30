@@ -303,6 +303,7 @@ table.ern td.mv.up{color:var(--bull)} table.ern td.mv.dn{color:var(--bear)}
 .pghead{padding:12px 14px;background:var(--panel-2);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
 .pghead h2{margin:0;font-family:var(--f-display);font-weight:600;font-size:20px;letter-spacing:.03em}
 .pghead p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.calseg.calreg{margin-right:8px}
 .calseg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);background:var(--panel)}
 .calseg button{border:0;background:transparent;color:var(--muted);font:600 14px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase;padding:8px 11px;cursor:pointer}
 .calseg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
@@ -1696,7 +1697,13 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   <section data-pg="cal" hidden aria-label="Calendrier économique">
     <div class="panel">
       <div class="pghead">
-        <div><h2>Calendrier économique</h2><p>Publications américaines, Fed et banques centrales étrangères · heure de l’Est (Québec)</p></div>
+        <div><h2>Calendrier économique</h2><p>Publications des États-Unis, de la zone euro et du Japon · heure de l’Est (Québec)</p></div>
+        <div class="calseg calreg" role="group" aria-label="Région">
+          <button type="button" data-creg="all" aria-pressed="true">Toutes les régions</button>
+          <button type="button" data-creg="US" aria-pressed="false">🇺🇸 US</button>
+          <button type="button" data-creg="EU" aria-pressed="false">🇪🇺 Euro</button>
+          <button type="button" data-creg="JP" aria-pressed="false">🇯🇵 Japon</button>
+        </div>
         <div class="calseg" role="group" aria-label="Importance selon l’actif">
           <button type="button" data-ca="all" aria-pressed="true">Tous</button>
           <button type="button" data-ca="xauusd" aria-pressed="false">Or</button>
@@ -2312,7 +2319,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   (function(){ const r=$('fReset'); if(r) r.addEventListener('click', ()=>{ ['fSym','fCat','fBias','fTech','fSent','fMacro'].forEach(id=>{ const el=$(id); if(el) el.value=''; }); renderTop(); }); })();
 
   // ---------- pages : calendrier et Fed ----------
-  state.calendar = []; state.fed = null; state.calAsset = 'all'; state.page = 'score';
+  state.calendar = []; state.fed = null; state.calAsset = 'all'; state.calRegion = 'all';
+  document.addEventListener('click', e=>{ const b = e.target.closest('[data-creg]'); if(!b) return; state.calRegion = b.dataset.creg;
+    document.querySelectorAll('[data-creg]').forEach(x=>x.setAttribute('aria-pressed', x===b)); renderCalendar(); }); state.page = 'score';
   const CAL_ASSETS = Object.keys(ASSETS);
   function impOf(item, asset){
     if(item.kind==='fed') return 2;
@@ -2414,6 +2423,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     holItems().filter(h=>weeks.includes(mondayOf(h.date))).forEach(h=>{ all.push(h); items.push(h); });
     { const lim = addDays(curMon(today), 42); cbItems().forEach(c=>{ const w = mondayOf(c.date); if(c.date>=today && w<=lim && !weeks.includes(w)) weeks.push(w); }); weeks.sort(); }
     cbItems().filter(c=>weeks.includes(mondayOf(c.date)) && !all.some(x=>x.kind==='cb' && x.cc===c.cc && x.date===c.date)).forEach(c=>{ all.push(c); if(state.calAsset==='all' || impOf(c, state.calAsset)>0) items.push(c); });
+    // filtre par région : US (données américaines, Fed, jours fériés), Euro (zone euro, Allemagne, BCE), Japon (Japon, Banque du Japon)
+    { const R = state.calRegion || 'all';
+      if(R!=='all'){ const reg = it => { const c = it.cc || 'US'; return c==='DE' ? 'EU' : c; }; const keep = items.filter(it=>reg(it)===R); items.length = 0; keep.forEach(x=>items.push(x)); } }
     all.sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||''))); items.sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
     if(!state.calWeek || !weeks.includes(state.calWeek)){
       const cur = curMon(today);
@@ -5673,9 +5685,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     p2Page(pg); pageFx(pg); if(typeof renderMbar==='function') renderMbar(); if(typeof pullLive==='function') pullLive();
   }
   document.querySelectorAll('.pages button').forEach(b=>b.addEventListener('click', ()=>showPage(b.dataset.page)));
-  document.querySelectorAll('.calseg button').forEach(b=>b.addEventListener('click', ()=>{
+  document.querySelectorAll('.calseg button[data-ca]').forEach(b=>b.addEventListener('click', ()=>{
     state.calAsset = b.dataset.ca;
-    document.querySelectorAll('.calseg button').forEach(x=>x.setAttribute('aria-pressed', String(x===b)));
+    document.querySelectorAll('.calseg button[data-ca]').forEach(x=>x.setAttribute('aria-pressed', String(x===b)));
     renderCalendar();
   }));
   try{ const hh = (location.hash||'').toLowerCase(); if(hh==='#top') showPage('top'); else if(hh==='#calendrier') showPage('cal'); else if(hh==='#fed') showPage('fed'); else if(hh==='#resultats') showPage('earn'); else { const mp = {'#apercu':'home','#graphiques':'charts','#economie':'eco','#cot':'cot','#sentiment':'sent','#nouvelles':'news','#or-banques':'cbg','#heatmap-fondamentale':'fund','#heatmap-technique':'tech','#saisonnalite':'seas','#monde':'globe','#carte-du-monde':'globe','#world-map':'globe','#heures-marches':'hours','#market-hours':'hours','#charts':'charts','#session-recap':'recap','#bank-research':'research','#squawk':'squawk','#bank-positioning':'bankpos','#risk-sentiment':'risk','#markets-watch':'watch','#indicators':'tech','#liquidity':'liq'}; if(hh==='#scorecard') showPage('score'); else if(hh==='#correlations') showPage('corr'); else if(hh==='#pourquoi') showPage('why'); else if(hh==='#bulletin') showPage('bull'); else if(mp[hh]) showPage(mp[hh]); else showPage('plan'); } }catch(e){}
@@ -5769,7 +5781,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     'Tu entres les données US, le signal se calcule tout seul.':'US data, updated automatically every weekday.',
     'Scorecard':'Scorecard','Fiche actif':'Asset page','Top Setups':'Top Setups','Calendrier':'Calendar','Fed':'Fed','Taux':'Rates','Peur des marchés (VIX)':'Market fear (VIX)',
     'Vue d’ensemble':'Overview','Corrélations':'Correlations','Évolution du score':'Score history','Appétit pour le risque':'Risk appetite','Sommets et creux récents':'Recent highs and lows','En direct':'Live','Résumés':'Summaries','Sentiment (VIX et foule)':'Sentiment (VIX and crowd)','Sentiment de la foule':'Crowd sentiment','COT (fonds)':'COT (funds)','Mes marchés':'My markets','Notes de recherche':'Research notes','Prévisions par marché':'Forecasts by market','Calendrier et nouvelles':'Calendar and news','Macro et taux':'Macro and rates','Banques':'Banks','Sentiment et positionnement':'Sentiment and positioning','Graphiques et outils':'Charts and tools','Plan du jour':'Daily plan','Bulletin du score':'Score report card','Aujourd’hui':'Today','Carte du monde':'World map','Récap des sessions':'Session Recap','Heures des marchés':'Market Hours','Recherche bancaire':'Bank Research','Fil en direct':'Squawk','Positions des banques':'Bank Positioning','Sentiment de risque':'Risk Sentiment','Surveillance des marchés':'Markets Watch','Indicateurs':'Indicators','Liquidité':'Liquidity','Graphiques':'Charts','Économie US':'US Economy','Taux & Fed':'Rates & Fed','COT':'COT','Sentiment':'Sentiment','Nouvelles':'News','Global':'Global','Analyse':'Analysis','Macro':'Macro','Positionnement':'Positioning',
-    'Résultats':'Earnings','Or · banques centrales':'Gold · central banks','Heatmap fondamentale':'Fundamental heatmap','Heatmap technique':'Technical heatmap','Saisonnalité':'Seasonality','Résultats d’entreprises IA':'AI company earnings','Toutes':'All','Hors IA':'Non-AI','IA':'AI','Publications américaines, Fed et banques centrales étrangères · heure de l’Est (Québec)':'US releases, the Fed and foreign central banks · Eastern time (Québec)','mportance : ★★ = la donnée compte ×2 dans le scorecard pour l’actif choisi (très importante), ★ = ×1 (« Tous » montre le poids le plus élevé). « info » = ne compte pas dans le score. Les résultats d’entreprises sont dans la page Résultats. Le calendrier se met à jour tout seul avec le scorecard.':'Impact: ★★ = the release counts ×2 in the scorecard for the selected asset (very important), ★ = ×1 ("All" shows the highest weight). "info" = not part of the score. Company earnings are on the Earnings page. The calendar updates itself with the scorecard.','Par semaine · bénéfice par action (BPA) et revenus : prévision des analystes vs réel · heure de l’Est':'By week · earnings per share (EPS) and revenue: analyst forecast vs actual · Eastern Time','Aucun résultat cette semaine.':'No earnings this week.','Heure':'Time',
+    'Résultats':'Earnings','Or · banques centrales':'Gold · central banks','Heatmap fondamentale':'Fundamental heatmap','Heatmap technique':'Technical heatmap','Saisonnalité':'Seasonality','Résultats d’entreprises IA':'AI company earnings','Toutes':'All','Hors IA':'Non-AI','IA':'AI','Publications des États-Unis, de la zone euro et du Japon · heure de l’Est (Québec)':'US releases, the Fed and foreign central banks · Eastern time (Québec)','mportance : ★★ = la donnée compte ×2 dans le scorecard pour l’actif choisi (très importante), ★ = ×1 (« Tous » montre le poids le plus élevé). « info » = ne compte pas dans le score. Les résultats d’entreprises sont dans la page Résultats. Le calendrier se met à jour tout seul avec le scorecard.':'Impact: ★★ = the release counts ×2 in the scorecard for the selected asset (very important), ★ = ×1 ("All" shows the highest weight). "info" = not part of the score. Company earnings are on the Earnings page. The calendar updates itself with the scorecard.','Par semaine · bénéfice par action (BPA) et revenus : prévision des analystes vs réel · heure de l’Est':'By week · earnings per share (EPS) and revenue: analyst forecast vs actual · Eastern Time','Aucun résultat cette semaine.':'No earnings this week.','Heure':'Time',
     'À venir':'Upcoming','Prévisions':'Guidance','Mitigé':'Mixed','En ligne':'In line','Publiés':'Reported','Entreprise':'Company','BPA prévu':'EPS est.','BPA réel':'EPS actual','Revenus prévus':'Revenue est.','Revenus réels':'Revenue actual','Réaction':'Reaction','Verdict':'Verdict','Battu':'Beat','Raté':'Miss','Mitigé':'Mixed','Date':'Date',
     'Les résultats se remplissent à la prochaine mise à jour.':'Earnings fill in at the next update.','Aucun résultat pour ce filtre.':'No earnings for this filter.',
     'Le verdict se base sur la surprise des revenus : Battu = revenus au-dessus des prévisions des analystes; Raté = en dessous; En ligne = égaux. Surprise = écart des revenus réels avec la prévision des analystes (en %); le % sous le BPA réel = écart du BPA avec sa prévision. Les résultats ne comptent pas dans le score. Mise à jour automatique avec le scorecard.':'The verdict is based on the revenue surprise: Beat = revenue above analysts’ forecasts; Miss = below; In line = equal. Surprise = gap between actual and forecast revenue (in %); the % under actual EPS = EPS gap vs its forecast. Earnings are not part of the score. Updated automatically with the scorecard.',
@@ -5846,7 +5858,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     '« — » = ne s’applique pas à cet actif':'"—" = does not apply to this asset','Clique sur un actif pour voir le détail':'Click an asset to see the details',
     // Calendrier
     'Calendrier économique':'Economic calendar','Publications américaines à venir · heure de l’Est (Québec)':'Upcoming US releases · Eastern Time',
-    'Tous':'All','Or':'Gold','Dow':'Dow','S&P':'S&P','USD':'USD',
+    'Tous':'All','Toutes les régions':'All regions','🇯🇵 Japon':'🇯🇵 Japan','Or':'Gold','Dow':'Dow','S&P':'S&P','USD':'USD',
     'Heure':'Time','Donnée':'Release','Préc.':'Prev.','Prévu':'Forecast','Import.':'Impact',
     'Cette semaine':'This week','Semaine prochaine':'Next week','Semaine passée':'Last week',
     '· aujourd’hui':'· today',
