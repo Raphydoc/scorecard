@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:42:47Z",
+  "updatedAt": "2026-11-30T13:52:00Z",
   "econ": {
     "values": {
       "adp": {
@@ -86,8 +86,8 @@
       "cotLong": 82.71,
       "cotChange": -3.52,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 76,
-      "uCrowd": "2026-11-26T15:45:00Z"
+      "crowdLong": 85,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "nasdaq": {
       "season": "neutral",
@@ -106,8 +106,8 @@
       "cotLong": 41.86,
       "cotChange": 4.21,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 60,
-      "uCrowd": "2026-11-24T13:55:00Z"
+      "crowdLong": 58,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "us30": {
       "season": "neutral",
@@ -115,8 +115,8 @@
       "seasonPeriod": "août à octobre",
       "cotLong": 57.96,
       "cotChange": -8.69,
-      "crowdLong": 62,
-      "uCrowd": "2026-11-26T13:50:00Z",
+      "crowdLong": 55,
+      "uCrowd": "2026-11-30T13:52:00Z",
       "uCot": "2026-11-23T13:49:00Z"
     },
     "usd": {
@@ -126,8 +126,8 @@
       "cotLong": 61.15,
       "cotChange": -1.24,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 37,
-      "uCrowd": "2026-11-25T20:45:00Z"
+      "crowdLong": 31,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "xagusd": {
       "season": "bear",
@@ -136,8 +136,8 @@
       "cotLong": 67.03,
       "cotChange": -1.26,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 86,
-      "uCrowd": "2026-11-26T13:50:00Z"
+      "crowdLong": 90,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "btcusd": {
       "season": "bull",
@@ -146,8 +146,8 @@
       "cotLong": 52.66,
       "cotChange": -1.36,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 80,
-      "uCrowd": "2026-11-26T13:50:00Z"
+      "crowdLong": 85,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "usoil": {
       "season": "bull",
@@ -156,8 +156,8 @@
       "cotLong": 52.71,
       "cotChange": -2.04,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 59,
-      "uCrowd": "2026-11-26T19:45:00Z"
+      "crowdLong": 60,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "rut": {
       "season": "bear",
@@ -176,8 +176,8 @@
       "cotLong": 38.16,
       "cotChange": -0.31,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 63,
-      "uCrowd": "2026-11-25T20:45:00Z"
+      "crowdLong": 69,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "usdjpy": {
       "season": "bear",
@@ -186,8 +186,8 @@
       "cotLong": 35.5,
       "cotChange": 1.85,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 37,
-      "uCrowd": "2026-11-26T15:45:00Z"
+      "crowdLong": 33,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "usdcad": {
       "season": "neutral",
@@ -196,8 +196,8 @@
       "cotLong": 58.4,
       "cotChange": 1.83,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 40,
-      "uCrowd": "2026-11-26T19:45:00Z"
+      "crowdLong": 34,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "gbpusd": {
       "season": "neutral",
@@ -206,8 +206,8 @@
       "cotLong": 40.73,
       "cotChange": 3.65,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 64,
-      "uCrowd": "2026-11-26T13:50:00Z"
+      "crowdLong": 69,
+      "uCrowd": "2026-11-30T13:52:00Z"
     },
     "audusd": {
       "season": "neutral",
@@ -1153,6 +1153,73 @@
         "sent": -3,
         "macro": -9
       }
+    },
+    {
+      "date": "2026-11-30",
+      "xauusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "xagusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "nasdaq": {
+        "sent": -1,
+        "macro": 10
+      },
+      "spx500": {
+        "sent": 0,
+        "macro": 11
+      },
+      "us30": {
+        "sent": 0,
+        "macro": 12
+      },
+      "rut": {
+        "sent": -3,
+        "macro": 11
+      },
+      "usd": {
+        "sent": 1,
+        "macro": 9
+      },
+      "usoil": {
+        "sent": -1,
+        "macro": 13
+      },
+      "btcusd": {
+        "sent": -1,
+        "macro": 9
+      },
+      "eurusd": {
+        "sent": -3,
+        "macro": -9
+      },
+      "usdjpy": {
+        "sent": 1,
+        "macro": 9
+      },
+      "usdcad": {
+        "sent": 3,
+        "macro": 9
+      },
+      "gbpusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "audusd": {
+        "sent": -3,
+        "macro": -9
+      },
+      "usdchf": {
+        "sent": -1,
+        "macro": 9
+      },
+      "nzdusd": {
+        "sent": -3,
+        "macro": -9
+      }
     }
   ],
   "calendar": [
@@ -1200,28 +1267,6 @@
       "ai": true,
       "assets": {
         "nasdaq": 1,
-        "spx500": 1,
-        "us30": 1
-      },
-      "date": "2026-11-12",
-      "epsA": 1.4,
-      "epsF": 1.33,
-      "guide": null,
-      "guideTxt": "T2 : 18,0–18,2 G$ (consensus non trouvé)",
-      "guideTxt_en": "Q2: $18.0–18.2B (consensus not found)",
-      "id": null,
-      "kind": "earn",
-      "move": -2.7,
-      "name": "Résultats Cisco (CSCO)",
-      "note": "Après la clôture",
-      "revA": 18.5,
-      "revF": 18.1,
-      "time": "16:05"
-    },
-    {
-      "ai": true,
-      "assets": {
-        "nasdaq": 1,
         "spx500": 1
       },
       "date": "2026-11-12",
@@ -1260,22 +1305,26 @@
       "time": "16:05"
     },
     {
-      "ai": false,
+      "ai": true,
       "assets": {
+        "nasdaq": 1,
         "spx500": 1,
-        "us30": 2
+        "us30": 1
       },
-      "date": "2026-11-17",
-      "epsA": 3.86,
-      "epsF": 3.84,
+      "date": "2026-11-12",
+      "epsA": 1.4,
+      "epsF": 1.33,
+      "guide": null,
+      "guideTxt": "T2 : 18,0–18,2 G$ (consensus non trouvé)",
+      "guideTxt_en": "Q2: $18.0–18.2B (consensus not found)",
       "id": null,
       "kind": "earn",
-      "move": -2.4,
-      "name": "Résultats Home Depot (HD)",
-      "note": "Avant l’ouverture",
-      "revA": 43.4,
-      "revF": 42.8,
-      "time": "07:00"
+      "move": -2.7,
+      "name": "Résultats Cisco (CSCO)",
+      "note": "Après la clôture",
+      "revA": 18.5,
+      "revF": 18.1,
+      "time": "16:05"
     },
     {
       "ai": false,
@@ -1293,6 +1342,24 @@
       "note": "Avant l’ouverture",
       "revA": 25.9,
       "revF": 25.2,
+      "time": "07:00"
+    },
+    {
+      "ai": false,
+      "assets": {
+        "spx500": 1,
+        "us30": 2
+      },
+      "date": "2026-11-17",
+      "epsA": 3.86,
+      "epsF": 3.84,
+      "id": null,
+      "kind": "earn",
+      "move": -2.4,
+      "name": "Résultats Home Depot (HD)",
+      "note": "Avant l’ouverture",
+      "revA": 43.4,
+      "revF": 42.8,
       "time": "07:00"
     },
     {
@@ -1318,18 +1385,19 @@
     {
       "ai": false,
       "assets": {
-        "spx500": 1
+        "spx500": 1,
+        "us30": 1
       },
       "date": "2026-11-18",
-      "epsA": 2.65,
-      "epsF": 2.07,
+      "epsA": 3.1,
+      "epsF": 2.89,
       "id": null,
       "kind": "earn",
-      "move": 1,
-      "name": "Résultats Target (TGT)",
+      "move": -5,
+      "name": "Résultats Lowe's (LOW)",
       "note": "Avant l’ouverture",
-      "revA": 27.07,
-      "revF": 26.5,
+      "revA": 22.76,
+      "revF": 22.4,
       "time": "07:00"
     },
     {
@@ -1352,19 +1420,18 @@
     {
       "ai": false,
       "assets": {
-        "spx500": 1,
-        "us30": 1
+        "spx500": 1
       },
       "date": "2026-11-18",
-      "epsA": 3.1,
-      "epsF": 2.89,
+      "epsA": 2.65,
+      "epsF": 2.07,
       "id": null,
       "kind": "earn",
-      "move": -5,
-      "name": "Résultats Lowe's (LOW)",
+      "move": 1,
+      "name": "Résultats Target (TGT)",
       "note": "Avant l’ouverture",
-      "revA": 22.76,
-      "revF": 22.4,
+      "revA": 27.07,
+      "revF": 26.5,
       "time": "07:00"
     },
     {
@@ -1423,15 +1490,6 @@
       "time": "16:05"
     },
     {
-      "a": 103.3,
-      "date": "2026-11-24",
-      "f": 92.4,
-      "id": "conf",
-      "name": "Confiance des consommateurs (novembre)",
-      "prev": 91.9,
-      "time": "10:00"
-    },
-    {
       "ai": true,
       "assets": {
         "spx500": 1
@@ -1466,97 +1524,52 @@
       "time": "07:00"
     },
     {
-      "a": 4.3,
-      "date": "2026-11-25",
-      "f": 3.5,
-      "id": "gdp",
-      "name": "PIB QoQ annualisé (T3, 2e estimation)",
-      "prev": 3.4,
-      "time": "08:30"
-    },
-    {
-      "a": 0.3,
-      "date": "2026-11-25",
-      "f": 0.3,
+      "a": -0.3,
+      "assets": {
+        "usdcad": 1
+      },
+      "cc": "CA",
+      "date": "2026-11-30",
+      "f": -0.1,
       "id": null,
-      "name": "PCE de base MoM (octobre)",
-      "note": "Sans énergie ni nourriture · la mesure préférée de la Fed",
-      "prev": 0.3,
+      "kind": "intl",
+      "name": "Canada · PIB MoM (septembre)",
+      "note": "Avec le PIB du T3",
+      "prev": 0.0,
       "time": "08:30",
       "unit": "%"
     },
     {
-      "a": 189,
-      "date": "2026-11-25",
-      "f": 200,
-      "id": "claims",
-      "name": "Demandes de chômage hebdo",
-      "note": "Devancé au mercredi (Action de grâce) · précédent révisé de 203 k",
-      "prev": 202,
-      "time": "08:30"
-    },
-    {
-      "date": "2026-11-26",
-      "time": "18:30",
-      "id": null,
-      "kind": "intl",
-      "cc": "JP",
-      "name": "Japon · Inflation de Tokyo (CPI) YoY (novembre)",
-      "unit": "%",
-      "prev": 2.8,
-      "f": null,
-      "a": null,
-      "assets": {
-        "usdjpy": 2
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "time": "08:30",
-      "id": null,
-      "kind": "intl",
-      "cc": "CA",
-      "name": "Canada · PIB MoM (septembre)",
-      "note": "Avec le PIB du T3",
-      "unit": "%",
-      "prev": null,
-      "f": null,
-      "a": null,
-      "assets": {
-        "usdcad": 1
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "time": "05:00",
-      "id": null,
-      "kind": "intl",
-      "cc": "EU",
-      "name": "Zone euro · Inflation (CPI) YoY flash (novembre)",
-      "unit": "%",
-      "prev": 4.0,
-      "f": null,
       "a": null,
       "assets": {
         "eurusd": 2
-      }
+      },
+      "cc": "EU",
+      "date": "2026-12-01",
+      "f": 3.8,
+      "id": null,
+      "kind": "intl",
+      "name": "Zone euro · Inflation (CPI) YoY flash (novembre)",
+      "prev": 4,
+      "time": "05:00",
+      "unit": "%"
     },
     {
       "a": null,
       "date": "2026-12-01",
-      "f": null,
-      "id": "jolts",
-      "name": "JOLTS, postes à pourvoir (octobre)",
-      "prev": 7.52,
+      "f": 55.0,
+      "id": "pmi_mfg",
+      "name": "ISM manufacturier (novembre)",
+      "prev": 55.5,
       "time": "10:00"
     },
     {
       "a": null,
       "date": "2026-12-01",
-      "f": null,
-      "id": "pmi_mfg",
-      "name": "ISM manufacturier (novembre)",
-      "prev": 55.5,
+      "f": 7.5,
+      "id": "jolts",
+      "name": "JOLTS, postes à pourvoir (octobre)",
+      "prev": 7.52,
       "time": "10:00"
     },
     {
@@ -1578,28 +1591,28 @@
       "time": "16:05"
     },
     {
-      "date": "2026-12-02",
-      "time": "02:30",
-      "id": null,
-      "kind": "intl",
-      "cc": "CH",
-      "name": "Suisse · Inflation (CPI) YoY (novembre)",
-      "unit": "%",
-      "prev": 1.5,
-      "f": null,
       "a": null,
       "assets": {
         "usdchf": 2
-      }
+      },
+      "cc": "CH",
+      "date": "2026-12-02",
+      "f": null,
+      "id": null,
+      "kind": "intl",
+      "name": "Suisse · Inflation (CPI) YoY (novembre)",
+      "prev": 1.5,
+      "time": "02:30",
+      "unit": "%"
     },
     {
+      "a": null,
       "date": "2026-12-02",
-      "time": "08:15",
+      "f": 80,
       "id": "adp",
       "name": "ADP emploi privé (novembre)",
       "prev": 86,
-      "f": null,
-      "a": null
+      "time": "08:15"
     },
     {
       "ai": true,
@@ -1621,6 +1634,23 @@
       "time": "16:05"
     },
     {
+      "date": "2026-12-02",
+      "time": "16:05",
+      "id": null,
+      "kind": "earn",
+      "ai": true,
+      "name": "Résultats Snowflake (SNOW)",
+      "note": "Après la clôture",
+      "assets": {
+        "nasdaq": 1
+      },
+      "epsF": 0.6,
+      "revF": 1.65,
+      "epsA": null,
+      "revA": null,
+      "move": null
+    },
+    {
       "a": null,
       "date": "2026-12-03",
       "f": null,
@@ -1632,7 +1662,7 @@
     {
       "a": null,
       "date": "2026-12-03",
-      "f": null,
+      "f": 54.6,
       "id": "pmi_srv",
       "name": "ISM services (novembre)",
       "prev": 54.5,
@@ -1640,8 +1670,23 @@
     },
     {
       "a": null,
+      "assets": {
+        "usdcad": 1
+      },
+      "cc": "CA",
       "date": "2026-12-04",
       "f": null,
+      "id": null,
+      "kind": "intl",
+      "name": "Canada · Emploi (novembre)",
+      "note": "Variation des emplois, en milliers",
+      "prev": -5,
+      "time": "08:30"
+    },
+    {
+      "a": null,
+      "date": "2026-12-04",
+      "f": 90,
       "id": "nfp",
       "name": "Emplois non agricoles NFP (novembre)",
       "prev": 165,
@@ -1650,26 +1695,11 @@
     {
       "a": null,
       "date": "2026-12-04",
-      "f": null,
+      "f": 4.1,
       "id": "unemp",
       "name": "Taux de chômage (novembre)",
       "prev": 4.1,
       "time": "08:30"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "08:30",
-      "id": null,
-      "kind": "intl",
-      "cc": "CA",
-      "name": "Canada · Emploi (novembre)",
-      "note": "Variation des emplois, en milliers",
-      "prev": -5,
-      "f": null,
-      "a": null,
-      "assets": {
-        "usdcad": 1
-      }
     },
     {
       "date": "2026-12-09",
@@ -1678,6 +1708,64 @@
       "name": "Décision de taux de la Fed (FOMC)",
       "note": "Voir la page Fed pour les probabilités",
       "time": "14:00"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "16:05",
+      "id": null,
+      "kind": "earn",
+      "ai": true,
+      "name": "Résultats Broadcom (AVGO)",
+      "note": "Après la clôture",
+      "assets": {
+        "nasdaq": 2,
+        "spx500": 1
+      },
+      "epsF": 3.45,
+      "revF": 34.9,
+      "epsA": null,
+      "revA": null,
+      "move": null
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:30",
+      "id": null,
+      "name": "CPI MoM (novembre)",
+      "unit": "%",
+      "prev": 0.4,
+      "f": null,
+      "a": null
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:30",
+      "id": "cpi",
+      "name": "CPI YoY (novembre)",
+      "note": "Compte dans ton score",
+      "prev": null,
+      "f": null,
+      "a": null
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:30",
+      "id": null,
+      "name": "CPI de base MoM (novembre)",
+      "note": "Sans énergie ni nourriture",
+      "unit": "%",
+      "prev": null,
+      "f": null,
+      "a": null
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:30",
+      "id": "claims",
+      "name": "Demandes de chômage hebdo",
+      "prev": null,
+      "f": null,
+      "a": null
     }
   ],
   "fed": {
