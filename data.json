@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T17:15:27Z",
+ "updatedAt": "2026-11-30T17:47:38Z",
  "econ": {
   "values": {
    "adp": {
@@ -1805,6 +1805,35 @@
  "news": [
   {
    "date": "2026-11-30",
+   "time": "11:50",
+   "source": "CNBC",
+   "impact": "med",
+   "assets": [
+    "usoil"
+   ],
+   "title": "Le ministre saoudien de l'Énergie affirme que l'OPEP ne se disloque pas, après un rapport voulant que l'Irak envisage de partir",
+   "title_en": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "summary": "Le ministre saoudien de l'Énergie a assuré que l'OPEP ne se disloque pas, en réponse à un rapport selon lequel l'Irak envisagerait de quitter l'organisation. La cohésion du cartel est surveillée de près par le marché pétrolier, alors que le brut se dirige vers sa première baisse mensuelle depuis juin.",
+   "summary_en": "Saudi Arabia's energy minister said OPEC is not breaking up, responding to a report that Iraq is considering leaving the group. The cartel's cohesion is closely watched by oil markets as crude heads for its first monthly loss since June.",
+   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "11:49",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Les services infonuagiques d'Amazon et de Microsoft seront soumis aux règles « contrôleurs d'accès » de l'UE (sources)",
+   "title_en": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
+   "summary": "Selon deux sources (Reuters), Bruxelles s'apprête à désigner AWS et Microsoft Azure comme « contrôleurs d'accès » en vertu du Digital Markets Act, ce qui leur imposera de nouvelles obligations; une décision finale est attendue dans les prochaines semaines. AWS détenait 28 % du marché mondial de l'infonuagique au premier trimestre et Azure 21 % (Statista). Un risque réglementaire de plus pour deux poids lourds du Nasdaq et du S&P 500.",
+   "summary_en": "According to two sources (Reuters), Brussels is set to designate AWS and Microsoft Azure as gatekeepers under the Digital Markets Act, imposing new obligations; a final decision is expected in the coming weeks. AWS held 28% of the global cloud market in Q1 and Azure 21% (Statista). Another regulatory risk for two Nasdaq and S&P 500 heavyweights.",
+   "url": "https://www.investing.com/news/stock-market-news/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-5056432"
+  },
+  {
+   "date": "2026-11-30",
    "time": "11:18",
    "source": "Investing.com",
    "impact": "med",
@@ -2376,34 +2405,6 @@
    "summary": "L'Arabie saoudite a intercepté des missiles après que les Houthis eurent revendiqué des attaques visant l'aéroport de Riyad et des installations énergétiques, selon Investing.com. Cette escalade touchant le premier exportateur de brut pourrait ajouter une prime de risque au pétrole et soutenir l'or à la réouverture des marchés dimanche soir.",
    "summary_en": "Saudi Arabia intercepted missiles after the Houthis claimed attacks on Riyadh airport and energy facilities, Investing.com reports. This escalation involving the top crude exporter could add a risk premium to oil and support gold when markets reopen Sunday evening.",
    "url": "https://www.investing.com/news/commodities-news/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites-5054416"
-  },
-  {
-   "assets": [
-    "usdcad"
-   ],
-   "date": "2026-11-26",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le dollar canadien recule face au billet vert dans des échanges allégés par l'Action de grâce aux États-Unis, alors que le marché digère des données sur le marché du travail canadien. L'article n'a pas pu être lu; ce résumé s'en tient au titre. Un huard plus faible signifie une hausse de l'USD/CAD.",
-   "summary_en": "The Canadian dollar slips against the greenback in trade thinned by the U.S. Thanksgiving holiday, as markets digest Canadian labor market data. The article could not be read; this summary sticks to the headline. A weaker loonie means a higher USD/CAD.",
-   "time": "16:58",
-   "title": "Le huard s'affaiblit dans l'accalmie de l'Action de grâce américaine, malgré les données sur l'emploi au Canada",
-   "title_en": "Loonie weakens amid Thanksgiving holiday lull, Canadian labor market data",
-   "url": "https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729"
-  },
-  {
-   "assets": [
-    "usdcad"
-   ],
-   "date": "2026-11-26",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Les obligations du gouvernement canadien poursuivent leur hausse (les rendements reculent), portées par la nervosité entourant l'intelligence artificielle et par des commentaires du gouverneur de la Banque du Canada, Tiff Macklem. L'article n'a pas pu être lu; ce résumé s'en tient au titre. Des rendements canadiens plus bas tendent à peser sur le huard, donc à soutenir l'USD/CAD.",
-   "summary_en": "Canadian government bonds extend their rally (yields fall), driven by jitters around artificial intelligence and comments from Bank of Canada Governor Tiff Macklem. The article could not be read; this summary sticks to the headline. Lower Canadian yields tend to weigh on the loonie, supporting USD/CAD.",
-   "time": "16:41",
-   "title": "Les obligations canadiennes prolongent leur rallye sur fond de nervosité liée à l'IA et de commentaires de Macklem",
-   "title_en": "Canadian bonds extend rally amid AI jitters, Macklem comments",
-   "url": "https://www.investing.com/news/stock-market-news/canadian-bonds-extend-rally-amid-ai-jitters-macklem-comments-5052727"
   }
  ],
  "live": {
