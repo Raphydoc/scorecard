@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:16:10Z",
+ "updatedAt": "2026-11-30T15:45:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -75,7 +75,7 @@
     "f": 4.2
    }
   },
-  "yield10y": "falling",
+  "yield10y": "rising",
   "seasonMonth": "2026-11"
  },
  "assets": {
@@ -166,8 +166,8 @@
    "cotLong": 46.63,
    "cotChange": -2.07,
    "uCot": "2026-11-23T13:49:00Z",
-   "crowdLong": 66,
-   "uCrowd": "2026-11-26T19:45:00Z"
+   "crowdLong": 63,
+   "uCrowd": "2026-11-30T15:45:00Z"
   },
   "eurusd": {
    "season": "bear",
@@ -196,8 +196,8 @@
    "cotLong": 58.4,
    "cotChange": 1.83,
    "uCot": "2026-11-23T13:49:00Z",
-   "crowdLong": 34,
-   "uCrowd": "2026-11-30T13:52:00Z"
+   "crowdLong": 43,
+   "uCrowd": "2026-11-30T15:45:00Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -216,8 +216,8 @@
    "cotLong": 23.57,
    "cotChange": -4.67,
    "uCot": "2026-11-23T13:49:00Z",
-   "crowdLong": 69,
-   "uCrowd": "2026-11-26T13:50:00Z"
+   "crowdLong": 71,
+   "uCrowd": "2026-11-30T15:45:00Z"
   },
   "usdchf": {
    "season": "bull",
@@ -1158,67 +1158,67 @@
    "date": "2026-11-30",
    "xauusd": {
     "sent": -1,
-    "macro": -9
+    "macro": -13
    },
    "xagusd": {
     "sent": -1,
-    "macro": -9
+    "macro": -13
    },
    "nasdaq": {
     "sent": -1,
-    "macro": 10
+    "macro": 6
    },
    "spx500": {
     "sent": 0,
-    "macro": 11
+    "macro": 7
    },
    "us30": {
     "sent": 0,
-    "macro": 12
+    "macro": 10
    },
    "rut": {
     "sent": -3,
-    "macro": 11
+    "macro": 7
    },
    "usd": {
     "sent": 1,
-    "macro": 9
+    "macro": 13
    },
    "usoil": {
     "sent": -1,
-    "macro": 13
+    "macro": 11
    },
    "btcusd": {
     "sent": -1,
-    "macro": 9
+    "macro": 7
    },
    "eurusd": {
     "sent": -3,
-    "macro": -9
+    "macro": -13
    },
    "usdjpy": {
     "sent": 1,
-    "macro": 9
+    "macro": 13
    },
    "usdcad": {
-    "sent": 3,
-    "macro": 9
+    "sent": 2,
+    "macro": 13
    },
    "gbpusd": {
     "sent": -1,
-    "macro": -9
+    "macro": -13
    },
    "audusd": {
     "sent": -3,
-    "macro": -9
+    "macro": -13
    },
    "usdchf": {
     "sent": -1,
-    "macro": 9
+    "macro": 13
    },
    "nzdusd": {
     "sent": -3,
-    "macro": -9
+    "macro": -13
    }
   }
  ],
