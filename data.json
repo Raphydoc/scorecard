@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:19:17Z",
+  "updatedAt": "2026-11-30T13:42:47Z",
   "econ": {
     "values": {
       "adp": {
@@ -1717,6 +1717,51 @@
   "news": [
     {
       "date": "2026-11-30",
+      "time": "08:11",
+      "source": "CoinDesk",
+      "impact": "med",
+      "assets": [
+        "btcusd"
+      ],
+      "title": "Le fonds d'urgence de Binance n'a plus de bitcoins, neuf mois après en avoir acheté 15 000",
+      "title_en": "Binance's emergency fund is out of bitcoin, nine months after buying 15,000 BTC",
+      "summary": "Selon CoinDesk, le fonds d'urgence (SAFU) de Binance ne détient plus de bitcoins, neuf mois après l'achat de 15 000 BTC. Le fonds avait déjà dépensé environ la moitié de ses bitcoins début novembre, après le piratage record de la plateforme. Cette source de demande en moins s'ajoute à un mois de novembre difficile pour le bitcoin.",
+      "summary_en": "According to CoinDesk, Binance's SAFU emergency fund no longer holds any bitcoin, nine months after buying 15,000 BTC. The fund had already spent about half of its bitcoin in early November following the exchange's record hack. The loss of this source of demand adds to a tough November for bitcoin.",
+      "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:53",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "CoreWeave cherche un prêt de 4,3 G$ pour financer ses GPU destinés au contrat avec Meta",
+      "title_en": "CoreWeave seeks $4.3 billion loan to finance GPU infrastructure for Meta contract",
+      "summary": "CoreWeave cherche à obtenir un prêt de 4,3 milliards $ pour financer l'infrastructure de GPU liée à son contrat avec Meta. Ce nouvel emprunt illustre l'ampleur du financement par la dette du boom de l'IA, un thème qui pèse sur le sentiment envers le Nasdaq.",
+      "summary_en": "CoreWeave is seeking a $4.3 billion loan to finance GPU infrastructure tied to its contract with Meta. The new borrowing highlights how heavily the AI boom is being financed with debt, a theme that weighs on sentiment toward the Nasdaq.",
+      "url": "https://www.investing.com/news/stock-market-news/coreweave-seeks-43-billion-loan-to-finance-gpu-infrastructure-for-meta-contract-5055625"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "07:26",
+      "source": "MarketWatch",
+      "impact": "med",
+      "assets": [
+        "spx500",
+        "nasdaq",
+        "us30"
+      ],
+      "title": "Les Bourses viennent de vivre leur meilleure semaine de l'Action de grâce depuis 2008",
+      "title_en": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+      "summary": "MarketWatch note que les actions américaines ont connu leur meilleure semaine de l'Action de grâce depuis 2008. Cette année-là, le S&P 500 avait plongé le lundi suivant (Cyber Monday), un rappel historique alors que Wall Street ouvre la dernière séance de novembre.",
+      "summary_en": "MarketWatch notes U.S. stocks just had their best Thanksgiving week since 2008. That year, the S&P 500 plunged on the following Monday (Cyber Monday), a historical reminder as Wall Street opens the last session of November.",
+      "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories"
+    },
+    {
+      "date": "2026-11-30",
       "time": "07:00",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/targa-to-buy-kinetik-in-133-billion-deal-to-expand-permian-gas-footprint-5055440",
@@ -2278,50 +2323,6 @@
       "title": "Bitcoin : la part de l'offre dormante grimpe à 68,5 %, un comportement observé lors des creux de marchés baissiers passés",
       "title_en": "Bitcoin's dormant supply rises to 68.5%, a behavior seen during previous bear-market bottoming phases",
       "url": "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Selon la manchette, l'Union européenne pourrait se prononcer lors d'une réunion le 15 décembre sur l'autorisation du système d'aide à la conduite de Tesla. Une approbation ouvrirait le marché européen à cette technologie, un enjeu suivi de près pour l'action Tesla, poids lourd du Nasdaq. (Article non lisible; résumé basé sur le titre.)",
-      "summary_en": "According to the headline, the European Union may decide at a Dec. 15 meeting whether to authorise Tesla's assisted-driving system. Approval would open the European market to the technology, a closely watched issue for Tesla shares, a Nasdaq heavyweight. (Article not readable; summary based on the headline.)",
-      "time": "11:00",
-      "title": "L'UE pourrait voter le 15 décembre sur l'autorisation du système d'aide à la conduite de Tesla",
-      "title_en": "EU may vote on authorising Tesla assisted-driving system at Dec 15 meeting",
-      "url": "https://www.investing.com/news/stock-market-news/eu-may-vote-on-authorising-tesla-assisteddriving-system-at-dec-15-meeting-5052607"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "CNBC",
-      "summary": "Selon des sources citées par CNBC, les acheteurs de puces de Nvidia, dont les fournisseurs infonuagiques (« neoclouds »), doivent écarter les clients chinois qui louent de la puissance de calcul GPU pour pouvoir acheter ses puces. Cette restriction s'ajoute aux récentes mesures de Nvidia pour limiter l'accès de la Chine à ses puces d'IA et pèse sur le dossier Nvidia, déjà volatil, et sur le Nasdaq. (Article non lisible; résumé basé sur le titre.)",
-      "summary_en": "According to sources cited by CNBC, Nvidia chip buyers, including neocloud providers, are being told to rule out Chinese customers renting GPU compute in order to buy its chips. The restriction adds to Nvidia's recent steps to limit China's access to its AI chips, weighing on an already volatile Nvidia story and the Nasdaq. (Article not readable; summary based on the headline.)",
-      "time": "10:34",
-      "title": "Nvidia exigerait de ses acheteurs de puces qu'ils excluent les locataires chinois de GPU, selon des sources",
-      "title_en": "Nvidia chip buyers told to rule out Chinese renters to buy GPUs, sources say",
-      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
-    },
-    {
-      "assets": [
-        "spx500"
-      ],
-      "date": "2026-11-26",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Altria, membre du S&P 500, examine une possible offre d'achat sur Imperial Brands, après des informations voulant que Japan Tobacco s'intéresse aussi au groupe britannique. Le titre d'Imperial a bondi à son plus haut depuis 2017 à Londres. Une éventuelle course aux enchères rebrasserait le secteur du tabac, pendant que Wall Street est fermée pour l'Action de grâce.",
-      "summary_en": "Altria, an S&P 500 member, is weighing a possible offer for Imperial Brands, following reports that Japan Tobacco is also interested in the UK group. Imperial shares jumped to their highest since 2017 in London. A potential bidding contest would reshape the tobacco sector while Wall Street is closed for Thanksgiving.",
-      "time": "09:54",
-      "title": "Altria, fabricant de Marlboro, étudie un rachat de la britannique Imperial Brands",
-      "title_en": "Marlboro maker Altria explores takeover of UK's Imperial Brands",
-      "url": "https://www.investing.com/news/stock-market-news/marlboro-maker-altria-explores-takeover-of-uks-imperial-brands-5052558"
     }
   ],
   "live": {
