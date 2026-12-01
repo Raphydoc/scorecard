@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T15:42:00Z",
+ "updatedAt": "2026-12-01T15:47:51Z",
  "econ": {
   "values": {
    "adp": {
@@ -1981,53 +1981,116 @@
  "news": [
   {
    "date": "2026-12-01",
-   "time": "09:18",
+   "time": "10:17",
    "source": "Investing.com",
    "impact": "med",
    "assets": [
-    "nasdaq"
+    "usd",
+    "eurusd",
+    "usdjpy",
+    "xauusd"
    ],
-   "title": "Anthropic pourrait attirer 12,7 milliards $ d'achats passifs avec son entrée au Nasdaq-100",
-   "title_en": "Anthropic could attract $12.7 billion in passive buying with Nasdaq-100 entry",
-   "summary": "Selon Investing.com, l'entrée attendue d'Anthropic dans le Nasdaq-100 lors du remaniement annuel pourrait générer environ 12,7 milliards $ d'achats de la part des fonds indiciels passifs. Ces flux forcés pourraient soutenir le titre et peser sur la pondération des autres membres de l'indice.",
-   "summary_en": "According to Investing.com, Anthropic's expected entry into the Nasdaq-100 in the annual reshuffle could generate about $12.7 billion of buying from passive index funds. Such forced flows could support the stock and shift weightings of other index members.",
-   "url": "https://www.investing.com/news/stock-market-news/anthropic-could-attract-127-billion-in-passive-buying-with-nasdaq100-entry-5058888"
+   "title": "L'élan du dollar américain s'essouffle avant le rapport sur l'emploi et la décision de la Fed",
+   "title_en": "US dollar rally momentum fades ahead of payrolls and Fed decision",
+   "summary": "L'indice du dollar (DXY) se situe à 104,67 (+0,23 %), en hausse de 2,74 % sur un mois, tout près de son sommet de 52 semaines (104,72), mais la conviction s'effrite : les spéculateurs ont réduit leurs paris haussiers nets à environ 27 G$ contre 32,6 G$. L'EUR/USD est à 1,086, à son creux de 52 semaines, et l'USD/JPY à 160,04. Les swaps anticipent toujours deux hausses de taux d'un quart de point d'ici janvier; l'emploi de vendredi et la décision de la Fed du 9 décembre seront les vrais tests.",
+   "summary_en": "The US Dollar Index sits at 104.67 (+0.23%), up 2.74% over a month and near its 52-week high of 104.72, but conviction is thinning: speculators cut net bullish bets to about $27B from $32.6B. EUR/USD is at 1.086, its 52-week low, and USD/JPY at 160.04. Swaps still price two quarter-point hikes by January; Friday's payrolls and the Fed's Dec. 9 decision are the key tests.",
+   "url": "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081"
   },
   {
    "date": "2026-12-01",
-   "time": "09:12",
+   "time": "10:07",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "spx500",
+    "xauusd",
+    "eurusd"
+   ],
+   "title": "JOLTS : les offres d'emploi aux États-Unis grimpent à 7,739 millions en octobre",
+   "title_en": "US JOLTS job openings increased to 7.739 million in October",
+   "summary": "Les offres d'emploi (JOLTS) ont augmenté à 7,739 millions en octobre, une hausse que Investing.com qualifie d'inattendue, signe d'une demande de main-d'œuvre robuste. Une demande d'emploi solide renforce le scénario d'une Fed restrictive avant le rapport sur l'emploi de vendredi, ce qui soutient le dollar et pèse sur l'or.",
+   "summary_en": "JOLTS job openings rose to 7.739 million in October, an increase Investing.com described as unexpected, signaling robust labor demand. Solid labor demand reinforces the hawkish-Fed case ahead of Friday's payrolls report, supporting the dollar and weighing on gold.",
+   "url": "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "10:05",
    "source": "Investing.com",
    "impact": "med",
    "assets": [
-    "nasdaq",
-    "spx500"
+    "usd",
+    "spx500",
+    "us30",
+    "rut"
    ],
-   "title": "Devant le Congrès, Jensen Huang dit ne pas avoir cru qu'Alice Huang était une espionne chinoise et défend sa politique envers la Chine",
-   "title_en": "Nvidia's Huang says he did not believe Alice Huang was a Chinese spy; defends China policy, warns of ceding AI lead to Huawei",
-   "summary": "Le PDG de Nvidia, Jensen Huang, témoigne aujourd'hui devant des comités de la Chambre : il affirme ne pas avoir cru qu'Alice Huang était une espionne chinoise lors de leurs interactions. Il défend aussi la politique de Nvidia envers la Chine et prévient que les États-Unis risquent de céder le leadership de l'IA à Huawei. Le témoignage est suivi de près par les marchés, Nvidia pesant lourd dans le Nasdaq et le S&P 500.",
-   "summary_en": "Nvidia CEO Jensen Huang is testifying before House panels today, saying he did not believe Alice Huang was a Chinese spy during their interactions. He also defended Nvidia's China policy and warned the US risks ceding AI leadership to Huawei. Markets are watching closely given Nvidia's heavy weight in the Nasdaq and S&P 500.",
-   "url": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830"
+   "title": "ISM : l'activité manufacturière américaine ralentit en novembre, mais reste près d'un sommet de quatre ans",
+   "title_en": "U.S. manufacturing activity eases in November, but hovers near four-year high",
+   "summary": "L'indice ISM manufacturier a légèrement reculé en novembre tout en demeurant près de son plus haut niveau en quatre ans, selon Investing.com; Reuters souligne que la forte demande maintient l'activité. Un secteur manufacturier encore vigoureux appuie la thèse d'une Fed qui reste ferme sur les taux.",
+   "summary_en": "The ISM manufacturing index eased slightly in November while staying near a four-year high, per Investing.com; Reuters notes strong demand is keeping activity elevated. A still-firm factory sector supports the case for a Fed that stays hawkish on rates.",
+   "url": "https://www.investing.com/news/economic-indicators/us-manufacturing-activity-eases-marginally-in-november--ism-5059093"
   },
   {
    "date": "2026-12-01",
-   "time": "08:44",
+   "time": "09:54",
    "source": "Investing.com",
    "impact": "med",
    "assets": [
     "spx500",
+    "nasdaq",
     "us30"
    ],
-   "title": "Le boom de l'IA s'essouffle? Jefferies abaisse ses prévisions de résultats pour les grandes banques américaines",
-   "title_en": "AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts",
+   "title": "Le S&P 500 et le Nasdaq ouvrent en hausse, la reprise des titres liés à l'IA se poursuit",
+   "title_en": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
+   "summary": "Wall Street a ouvert en hausse mardi, le S&P 500 et le Nasdaq profitant de la poursuite du rebond des titres liés à l'intelligence artificielle (Reuters via Investing.com). Le mouvement prolonge la remontée de lundi, avant une semaine chargée en données (ISM, JOLTS, emploi de vendredi).",
+   "summary_en": "Wall Street opened higher Tuesday, with the S&P 500 and Nasdaq lifted by a continued rebound in AI-related stocks (Reuters via Investing.com). The move extends Monday's recovery ahead of a data-heavy week (ISM, JOLTS, Friday's payrolls).",
+   "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
+  },
+  {
+   "assets": [
+    "nasdaq"
+   ],
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
+   "summary": "Selon Investing.com, l'entrée attendue d'Anthropic dans le Nasdaq-100 lors du remaniement annuel pourrait générer environ 12,7 milliards $ d'achats de la part des fonds indiciels passifs. Ces flux forcés pourraient soutenir le titre et peser sur la pondération des autres membres de l'indice.",
+   "summary_en": "According to Investing.com, Anthropic's expected entry into the Nasdaq-100 in the annual reshuffle could generate about $12.7 billion of buying from passive index funds. Such forced flows could support the stock and shift weightings of other index members.",
+   "time": "09:18",
+   "title": "Anthropic pourrait attirer 12,7 milliards $ d'achats passifs avec son entrée au Nasdaq-100",
+   "title_en": "Anthropic could attract $12.7 billion in passive buying with Nasdaq-100 entry",
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-could-attract-127-billion-in-passive-buying-with-nasdaq100-entry-5058888"
+  },
+  {
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
+   "summary": "Le PDG de Nvidia, Jensen Huang, témoigne aujourd'hui devant des comités de la Chambre : il affirme ne pas avoir cru qu'Alice Huang était une espionne chinoise lors de leurs interactions. Il défend aussi la politique de Nvidia envers la Chine et prévient que les États-Unis risquent de céder le leadership de l'IA à Huawei. Le témoignage est suivi de près par les marchés, Nvidia pesant lourd dans le Nasdaq et le S&P 500.",
+   "summary_en": "Nvidia CEO Jensen Huang is testifying before House panels today, saying he did not believe Alice Huang was a Chinese spy during their interactions. He also defended Nvidia's China policy and warned the US risks ceding AI leadership to Huawei. Markets are watching closely given Nvidia's heavy weight in the Nasdaq and S&P 500.",
+   "time": "09:12",
+   "title": "Devant le Congrès, Jensen Huang dit ne pas avoir cru qu'Alice Huang était une espionne chinoise et défend sa politique envers la Chine",
+   "title_en": "Nvidia's Huang says he did not believe Alice Huang was a Chinese spy; defends China policy, warns of ceding AI lead to Huawei",
+   "url": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830"
+  },
+  {
+   "assets": [
+    "spx500",
+    "us30"
+   ],
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Jefferies réduit ses prévisions de bénéfices pour les grandes banques américaines, en lien avec un possible essoufflement de l'essor de l'IA, selon Investing.com. Les grandes banques pèsent dans le Dow Jones et le S&P 500.",
    "summary_en": "Jefferies cut its earnings forecasts for big U.S. banks, linked to a possible slowdown in the AI boom, according to Investing.com. Big banks carry significant weight in the Dow and S&P 500.",
+   "time": "08:44",
+   "title": "Le boom de l'IA s'essouffle? Jefferies abaisse ses prévisions de résultats pour les grandes banques américaines",
+   "title_en": "AI boom losing steam? Jefferies cuts U.S. big bank earnings forecasts",
    "url": "https://www.investing.com/news/stock-market-news/ai-boom-losing-steam-jefferies-cuts-us-big-bank-earnings-forecasts-5058713"
   },
   {
-   "date": "2026-12-01",
-   "time": "08:15",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usd",
     "usdjpy",
@@ -2036,17 +2099,17 @@
     "nasdaq",
     "spx500"
    ],
-   "title": "Le taux américain à 10 ans flirte avec 5 % alors qu'une Fed belliciste et un déluge de données pèsent sur les bons du Trésor",
-   "title_en": "U.S. 10-year yield flirts with 5% as hawkish Fed, data deluge weigh on Treasuries",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Selon la manchette d'Investing.com, le rendement du bon du Trésor américain à 10 ans s'approche de 5 %, sous la pression d'une Fed perçue comme belliciste et d'une semaine chargée en données économiques. Des taux longs aussi élevés tendent à soutenir le dollar et à peser sur l'or et les actions de croissance (article non consulté; résumé fondé sur le titre).",
    "summary_en": "Per Investing.com's headline, the U.S. 10-year Treasury yield is nearing 5%, pressured by a perceived hawkish Fed and a busy week of economic data. Yields this high tend to support the dollar and weigh on gold and growth stocks (article not accessed; summary based on the headline).",
+   "time": "08:15",
+   "title": "Le taux américain à 10 ans flirte avec 5 % alors qu'une Fed belliciste et un déluge de données pèsent sur les bons du Trésor",
+   "title_en": "U.S. 10-year yield flirts with 5% as hawkish Fed, data deluge weigh on Treasuries",
    "url": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
   },
   {
-   "date": "2026-12-01",
-   "time": "07:32",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usdcad",
     "usoil",
@@ -2055,234 +2118,238 @@
     "spx500",
     "us30"
    ],
-   "title": "Les contrats à terme du TSX progressent, portés par l'or et le pétrole",
-   "title_en": "TSX futures gain as oil, gold prices advance",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le contrat à terme S&P/TSX 60 gagnait 4 points (0,2 %) à 6 h 49 HE, après une 4e séance de hausse lundi (+0,3 %) pour le TSX, qui a perdu 1,9 % en novembre. L'or au comptant prenait 1,0 % à 3 663,08 $ l'once et le Brent et le WTI montaient sur des attaques autour du détroit d'Ormuz. À 7 h 17 HE, les contrats à terme du Nasdaq 100 gagnaient 1,0 %, du S&P 500 0,7 % et du Dow 0,3 %, avec Nvidia en hausse de 3,9 %.",
    "summary_en": "S&P/TSX 60 futures were up 4 points (0.2%) at 06:49 ET after the TSX's fourth straight gain Monday (+0.3%); it fell 1.9% in November. Spot gold rose 1.0% to $3,663.08/oz, and Brent and WTI climbed on attacks around the Strait of Hormuz. By 07:17 ET Nasdaq 100 futures were up 1.0%, S&P 500 futures 0.7% and Dow futures 0.3%, with Nvidia up 3.9% premarket.",
+   "time": "07:32",
+   "title": "Les contrats à terme du TSX progressent, portés par l'or et le pétrole",
+   "title_en": "TSX futures gain as oil, gold prices advance",
    "url": "https://www.investing.com/news/stock-market-news/tsx-futures-gain-as-oil-gold-prices-advance-5058337"
   },
   {
-   "date": "2026-12-01",
-   "time": "07:23",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Amazon recule : une émission de dette convertible de 13 milliards $ soulève des questions sur le financement de l'IA",
-   "title_en": "Amazon falls as $13 billion convertible debt offering raises AI financing question",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'action d'Amazon recule après l'annonce d'une émission de dette convertible de 13 milliards $, selon Investing.com. L'opération ravive les questions sur la façon dont les géants de la tech financent leurs dépenses en IA, un thème qui pèse sur le Nasdaq (article non consulté; résumé fondé sur le titre).",
    "summary_en": "Amazon shares fell after it announced a $13 billion convertible debt offering, per Investing.com. The deal revives questions about how big tech is funding AI spending, a theme weighing on the Nasdaq (article not accessed; summary based on the headline).",
+   "time": "07:23",
+   "title": "Amazon recule : une émission de dette convertible de 13 milliards $ soulève des questions sur le financement de l'IA",
+   "title_en": "Amazon falls as $13 billion convertible debt offering raises AI financing question",
    "url": "https://www.investing.com/news/stock-market-news/amazon-falls-as-13-billion-convertible-debt-offering-raises-ai-financing-question-5058303"
   },
   {
-   "date": "2026-12-01",
-   "time": "07:22",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "Le rebond du bitcoin est fragile : les achats des entreprises ralentissent et les FNB saignent",
-   "title_en": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Les FNB de bitcoin au comptant ont terminé novembre avec des sorties nettes record de 6,2 G$, et les avoirs en BTC des sociétés cotées (plus de 1,24 million de BTC) ont baissé de 1,9 % le mois dernier. Strategy, plus gros détenteur avec plus de 852 000 BTC, se négocie sous la valeur de ses bitcoins et a financé 68 % de son achat de 71,5 M$ la semaine dernière en liquidités. Ce recul de la demande institutionnelle fragilise le rebond du bitcoin.",
    "summary_en": "Spot bitcoin ETFs ended November with record net outflows of $6.2 billion, and public-company BTC holdings (over 1.24 million BTC) fell 1.9% last month. Strategy, the largest holder with over 852,000 BTC, trades below the value of its bitcoin and funded 68% of last week's $71.5 million purchase with cash. Weaker institutional demand leaves bitcoin's rebound fragile.",
+   "time": "07:22",
+   "title": "Le rebond du bitcoin est fragile : les achats des entreprises ralentissent et les FNB saignent",
+   "title_en": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
    "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
   },
   {
-   "date": "2026-12-01",
-   "time": "07:07",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Avant l'ouverture : Nvidia, AMD et Broadcom montent; Rubrik plonge de 20 %",
-   "title_en": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Avant la cloche, les géants des puces Nvidia, AMD et Broadcom progressent, tandis que Rubrik chute de 20 %. La vigueur des semi-conducteurs prolonge la reprise du thème de l'IA et soutient les contrats à terme du Nasdaq et du S&P 500.",
    "summary_en": "In premarket trading, chipmakers Nvidia, AMD and Broadcom are rising while Rubrik plunges 20%. Strength in semiconductors extends the AI-trade recovery and supports Nasdaq and S&P 500 futures.",
+   "time": "07:07",
+   "title": "Avant l'ouverture : Nvidia, AMD et Broadcom montent; Rubrik plonge de 20 %",
+   "title_en": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%",
    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214"
   },
   {
-   "date": "2026-12-01",
-   "time": "06:43",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "Le bitcoin repasse au-dessus de 61 000 $ après son pire mois depuis 2022; 9e jour de sorties des FNB",
-   "title_en": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Le bitcoin rebondit au-dessus de 61 000 $ après avoir connu en novembre son pire mois depuis 2022. Le rebond reste fragile : les FNB au comptant enregistrent un neuvième jour de sorties de fonds et les achats des entreprises s'essoufflent.",
    "summary_en": "Bitcoin rebounds above $61,000 after posting its worst month since 2022 in November. The bounce remains fragile: spot ETFs log a ninth straight day of outflows and corporate accumulation has stalled.",
+   "time": "06:43",
+   "title": "Le bitcoin repasse au-dessus de 61 000 $ après son pire mois depuis 2022; 9e jour de sorties des FNB",
+   "title_en": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
    "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
   },
   {
-   "date": "2026-12-01",
-   "time": "06:41",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq"
    ],
-   "title": "Cerebras bondit de 22 % grâce à un accord pluriannuel d'inférence IA avec Nvidia",
-   "title_en": "Cerebras soars 22% on multiyear AI inference deal with Nvidia",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'action de Cerebras Systems s'envole de 22 % après l'annonce d'un accord pluriannuel avec Nvidia portant sur l'inférence en intelligence artificielle. La nouvelle alimente l'élan des titres liés à l'IA, poids lourds du Nasdaq.",
    "summary_en": "Cerebras Systems shares soar 22% after announcing a multiyear AI inference deal with Nvidia. The news adds to momentum in AI-linked stocks, heavyweights of the Nasdaq.",
+   "time": "06:41",
+   "title": "Cerebras bondit de 22 % grâce à un accord pluriannuel d'inférence IA avec Nvidia",
+   "title_en": "Cerebras soars 22% on multiyear AI inference deal with Nvidia",
    "url": "https://www.investing.com/news/stock-market-news/cerebras-soars-22-on-multiyear-ai-inference-deal-with-nvidia-5058106"
   },
   {
-   "date": "2026-12-01",
-   "time": "05:54",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "xauusd"
    ],
-   "title": "UBS réduit ses prévisions pour l'or, évoquant « une année décevante »",
-   "title_en": "UBS cuts gold price forecasts to reflect \"a disappointing year\"",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "UBS abaisse ses prévisions de prix pour l'or, qualifiant l'année de « décevante » pour le métal jaune. Le détail des nouvelles cibles n'a pas pu être consulté; la révision d'une grande banque pèse sur le sentiment entourant l'or avant les données d'emploi américaines de la semaine.",
    "summary_en": "UBS lowered its gold price forecasts, calling it \"a disappointing year\" for the metal. The new targets could not be accessed; a downgrade from a major bank weighs on gold sentiment ahead of this week's U.S. jobs data.",
+   "time": "05:54",
+   "title": "UBS réduit ses prévisions pour l'or, évoquant « une année décevante »",
+   "title_en": "UBS cuts gold price forecasts to reflect \"a disappointing year\"",
    "url": "https://www.investing.com/news/commodities-news/ubs-cuts-gold-price-forecasts-to-reflect-a-disappointing-year-5057933"
   },
   {
-   "date": "2026-12-01",
-   "time": "05:46",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "La Banque de Russie bloque les achats de cryptos des investisseurs de pays « inamicaux » pendant six mois",
-   "title_en": "Bank of Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Du 1er décembre au 31 mai, les non-résidents de pays « inamicaux » (États-Unis, Royaume-Uni, UE, Ukraine) ne peuvent plus acheter de cryptomonnaies par des intermédiaires russes, la banque centrale craignant un contournement du contrôle des capitaux. La mesure entre en vigueur le jour même où la Bourse de Moscou lance la négociation du bitcoin, de l'ether et de l'USDT. Le bitcoin s'échangeait autour de 60 497 $.",
    "summary_en": "From Dec. 1 to May 31, non-residents from 'unfriendly' countries (U.S., U.K., EU, Ukraine) are barred from buying crypto through Russian intermediaries, as the central bank fears digital assets could bypass capital controls. The ban starts the same day the Moscow Exchange begins trading bitcoin, ether and USDT. Bitcoin was trading near $60,497.",
+   "time": "05:46",
+   "title": "La Banque de Russie bloque les achats de cryptos des investisseurs de pays « inamicaux » pendant six mois",
+   "title_en": "Bank of Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
    "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months"
   },
   {
-   "date": "2026-12-01",
-   "time": "05:38",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "spx500",
     "nasdaq",
     "us30"
    ],
-   "title": "Les ventes des CTA sur les actions mondiales approchent de l'épuisement, selon Goldman",
-   "title_en": "CTA selling in global stocks near exhaustion, Goldman says",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Selon Goldman Sachs, les ventes d'actions mondiales par les fonds suiveurs de tendance (CTA) approchent de leur fin. Le détail des chiffres n'a pas pu être consulté; un essoufflement de ces ventes mécaniques réduirait une source de pression sur les indices américains après un mois de novembre difficile.",
    "summary_en": "Goldman Sachs says selling of global equities by trend-following funds (CTAs) is nearing exhaustion. Figures could not be accessed; an end to this mechanical selling would remove a source of pressure on U.S. indexes after a tough November.",
+   "time": "05:38",
+   "title": "Les ventes des CTA sur les actions mondiales approchent de l'épuisement, selon Goldman",
+   "title_en": "CTA selling in global stocks near exhaustion, Goldman says",
    "url": "https://www.investing.com/news/stock-market-news/cta-selling-in-global-stocks-near-exhaustion-goldman-says-93CH-5057887"
   },
   {
-   "date": "2026-12-01",
-   "time": "05:36",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Trump envisage sérieusement une participation américaine dans Nvidia, selon Semafor",
-   "title_en": "Trump serious about U.S. taking potential stake in Nvidia - Semafor",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Selon Semafor, plusieurs hauts responsables de la Maison-Blanche affirment que les propos de Trump sur une éventuelle participation de l'État dans Nvidia doivent être pris au sérieux; Washington avait déjà pris 10 % d'Intel l'an dernier. Le titre Nvidia gagnait plus de 2,5 % avant l'ouverture, après +1,4 % lundi, alors que Jensen Huang doit rencontrer des élus au Congrès cette semaine.",
    "summary_en": "According to Semafor, several senior White House officials say Trump's remarks about a potential government stake in Nvidia should be taken seriously; the U.S. took a 10% stake in Intel last year. Nvidia shares were up more than 2.5% premarket after a 1.4% gain Monday, as Jensen Huang is due to meet lawmakers this week.",
+   "time": "05:36",
+   "title": "Trump envisage sérieusement une participation américaine dans Nvidia, selon Semafor",
+   "title_en": "Trump serious about U.S. taking potential stake in Nvidia - Semafor",
    "url": "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
   },
   {
-   "date": "2026-12-01",
-   "time": "05:24",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500",
     "us30",
     "rut"
    ],
-   "title": "Les contrats à terme de Wall Street progressent alors que les titres de l'IA prolongent leur reprise",
-   "title_en": "Wall St futures gain as AI stocks extend recovery",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les contrats à terme des indices américains avancent mardi avant l'ouverture, les titres liés à l'intelligence artificielle poursuivant leur rebond après les lourdes pertes de novembre. Une reprise de la techno soutient surtout le Nasdaq et le S&P 500. (Article non consultable; résumé fondé sur le titre.)",
    "summary_en": "U.S. index futures rose on Tuesday ahead of the open as AI-linked stocks extended their rebound after heavy November losses. A tech recovery mainly supports the Nasdaq and S&P 500. (Article could not be accessed; summary based on the headline.)",
+   "time": "05:24",
+   "title": "Les contrats à terme de Wall Street progressent alors que les titres de l'IA prolongent leur reprise",
+   "title_en": "Wall St futures gain as AI stocks extend recovery",
    "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-gain-as-ai-stocks-extend-recovery-5057856"
   },
   {
-   "date": "2026-12-01",
-   "time": "05:08",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "eurusd",
     "usd"
    ],
-   "title": "L'inflation de la zone euro recule de son sommet de trois ans, mais une hausse de taux de la BCE se profile toujours",
-   "title_en": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "L'estimation préliminaire de novembre montre un recul de l'inflation de la zone euro par rapport à son plus haut en trois ans. Une hausse des taux de la BCE reste néanmoins attendue, ce qui compte pour l'EUR/USD. (Article non consultable; résumé fondé sur le titre.)",
    "summary_en": "The flash November estimate shows euro zone inflation easing from a three-year high. An ECB rate hike nonetheless still looms, which matters for EUR/USD. (Article could not be accessed; summary based on the headline.)",
+   "time": "05:08",
+   "title": "L'inflation de la zone euro recule de son sommet de trois ans, mais une hausse de taux de la BCE se profile toujours",
+   "title_en": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
   },
   {
-   "date": "2026-12-01",
-   "time": "04:36",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "gbpusd"
    ],
-   "title": "Les fabricants britanniques affichent leur plus forte croissance depuis mai selon l'indice PMI",
-   "title_en": "UK manufacturers report strongest growth since May in PMI survey",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'enquête PMI manufacturière du Royaume-Uni pour novembre montre la croissance la plus forte du secteur depuis mai. Des données plus solides au Royaume-Uni peuvent soutenir la livre face au dollar. (Article non consultable; résumé fondé sur le titre.)",
    "summary_en": "The UK manufacturing PMI survey for November shows the sector's strongest growth since May. Firmer UK data can support sterling against the dollar. (Article could not be accessed; summary based on the headline.)",
+   "time": "04:36",
+   "title": "Les fabricants britanniques affichent leur plus forte croissance depuis mai selon l'indice PMI",
+   "title_en": "UK manufacturers report strongest growth since May in PMI survey",
    "url": "https://www.investing.com/news/forex-news/uk-manufacturers-report-strongest-growth-since-may-in-pmi-survey-5057810"
   },
   {
-   "date": "2026-12-01",
-   "time": "03:56",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "usd",
     "usdjpy",
     "xauusd",
     "spx500"
    ],
-   "title": "Les rendements du Trésor augmentent légèrement alors que les investisseurs attendent les données sur l'emploi",
-   "title_en": "Treasury yields inch higher as investors await jobs data",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "Les rendements des obligations du Trésor américain montent légèrement mardi matin, les investisseurs se tournant vers les données sur l'emploi attendues cette semaine. Des rendements plus élevés soutiennent le dollar et pèsent sur l'or et les actions sensibles aux taux.",
    "summary_en": "U.S. Treasury yields edged higher on Tuesday morning as investors looked ahead to this week's labor market data. Higher yields tend to support the dollar and weigh on gold and rate-sensitive stocks.",
+   "time": "03:56",
+   "title": "Les rendements du Trésor augmentent légèrement alors que les investisseurs attendent les données sur l'emploi",
+   "title_en": "Treasury yields inch higher as investors await jobs data",
    "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
   },
   {
-   "date": "2026-12-01",
-   "time": "03:08",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "eurusd",
     "usd"
    ],
-   "title": "Les actions européennes amorcent décembre à des sommets de plus d'une semaine avant l'IPC de la zone euro",
-   "title_en": "European shares kick off December at over one-week highs ahead of euro zone CPI",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le STOXX 600 gagne 0,6 % en début de séance, le DAX 0,7 % et le CAC 40 et le FTSE 100 0,6 % chacun, la techno menant un rebond de soulagement. L'IPC préliminaire de novembre de la zone euro, attendu plus tard mardi, devrait ralentir à 3,8 % sur un an (contre 4 % en octobre), le noyau restant à 2,6 %. Les marchés anticipent une autre hausse de taux de la BCE le 17 décembre, ce qui compte pour l'EUR/USD, tandis qu'une hausse de la Fed le 9 décembre est vue comme quasi acquise.",
    "summary_en": "The STOXX 600 rose 0.6% in early dealing, Germany's DAX 0.7% and the CAC 40 and FTSE 100 0.6% each, with battered tech stocks leading a relief rebound. Preliminary November euro zone CPI, due later Tuesday, is expected to cool to 3.8% year-on-year from 4% in October, with core steady at 2.6%. Money markets price another ECB hike on December 17, which matters for EUR/USD, while a Fed hike on December 9 is seen as virtually a lock.",
+   "time": "03:08",
+   "title": "Les actions européennes amorcent décembre à des sommets de plus d'une semaine avant l'IPC de la zone euro",
+   "title_en": "European shares kick off December at over one-week highs ahead of euro zone CPI",
    "url": "https://www.investing.com/news/stock-market-news/european-shares-kick-off-dec-at-over-oneweek-highs--ahead-of-cpi-5057639"
   },
   {
-   "date": "2026-12-01",
-   "time": "03:00",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad"
    ],
-   "title": "Le pétrole gagne plus d'un dollar alors que les perturbations au Moyen-Orient contrent les craintes de surabondance",
-   "title_en": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
+   "date": "2026-12-01",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le WTI gagnait 1,73 $ (2,1 %) à 84,13 $ et le Brent 1,77 $ (2 %) à 92,21 $ mardi matin, après des pertes mensuelles en novembre. Deux pétroliers ont explosé sur des mines en quittant le détroit d'Ormuz et les Houthis intensifient leurs attaques contre les infrastructures saoudiennes. La production américaine près de records et une baisse attendue des prix saoudiens vers l'Asie limitent la hausse.",
    "summary_en": "WTI rose $1.73 (2.1%) to $84.13 and Brent $1.77 (2%) to $92.21 on Tuesday morning after monthly losses in November. Two tankers exploded after hitting mines while leaving the Strait of Hormuz, and the Houthis stepped up attacks on Saudi energy infrastructure. Near-record U.S. output and an expected Saudi price cut to Asia cap the gains.",
+   "time": "03:00",
+   "title": "Le pétrole gagne plus d'un dollar alors que les perturbations au Moyen-Orient contrent les craintes de surabondance",
+   "title_en": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
    "url": "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
   },
   {
@@ -2535,78 +2602,6 @@
    "title": "Bloom Energy s'envole de 18 % alors que SpaceX se profile comme un client majeur potentiel",
    "title_en": "Bloom Energy soars 18% as SpaceX emerges as potential major customer",
    "url": "https://www.investing.com/news/stock-market-news/bloom-energy-soars-18-as-spacex-emerges-as-potential-major-customer-5056732"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "us30",
-    "rut"
-   ],
-   "date": "2026-11-30",
-   "impact": "med",
-   "source": "CNBC",
-   "summary": "Le Nasdaq a terminé la dernière séance de novembre en hausse de plus de 1 %, porté par le rebond des titres liés à l'IA. Malgré ce gain, l'indice boucle un deuxième mois consécutif dans le rouge, signe que la volatilité autour de l'IA pèse encore sur la tech avant les données ISM et JOLTS de mardi.",
-   "summary_en": "The Nasdaq closed November's final session up more than 1%, lifted by a rebound in AI-related stocks. Despite the gain, the index posted a second straight monthly loss, a sign AI-driven volatility still weighs on tech ahead of Tuesday's ISM and JOLTS data.",
-   "time": "16:00",
-   "title": "Le Nasdaq grimpe de plus de 1 % lundi, mais affiche un deuxième recul mensuel de suite",
-   "title_en": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses",
-   "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
-  },
-  {
-   "assets": [
-    "btcusd",
-    "nasdaq"
-   ],
-   "date": "2026-11-30",
-   "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Un article de recherche produit avec Claude porte sur la cryptographie à base de réseaux euclidiens (lattices), une défense envisagée contre les ordinateurs quantiques; il suggère que les systèmes conçus pour 128 bits de sécurité pourraient ne pas suffire à long terme, alors que les réglages à 192 ou 256 bits gardent une marge. Les chercheurs interrogés affirment que la découverte ne menace ni le bitcoin, ni l'ether, ni RSA, qui reposent sur d'autres algorithmes. Le sujet est sensible pour la crypto, déjà en baisse marquée en novembre, et survient alors qu'Investing.com rapporte qu'Anthropic prépare une annonce sur la sécurité du chiffrement post-quantique.",
-   "summary_en": "A paper produced with Claude focuses on lattice-based cryptography, a proposed defense against quantum computers; it suggests systems designed for 128 bits of security may not offer enough long-term protection, while 192- or 256-bit settings keep a margin. Researchers told CoinDesk the finding does not threaten Bitcoin, Ethereum or RSA, which rely on other algorithms. The topic is sensitive for crypto, already sharply lower in November, and comes as Investing.com reports Anthropic is preparing an announcement on post-quantum encryption security.",
-   "time": "15:38",
-   "title": "Une percée cryptographique réalisée avec Claude d'Anthropic ne menace pas le bitcoin ni l'ether, selon des chercheurs",
-   "title_en": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
-  },
-  {
-   "assets": [
-    "usd",
-    "spx500",
-    "nasdaq",
-    "xauusd",
-    "usdjpy"
-   ],
-   "date": "2026-11-30",
-   "impact": "med",
-   "source": "MarketWatch",
-   "summary": "Selon MarketWatch, les marchés obligataires misent sur d'autres hausses de taux de la Réserve fédérale après la réunion de décembre. Des attentes de resserrement prolongé tendent à soutenir le dollar et les rendements, et à peser sur l'or et les actions sensibles aux taux. (Article non consulté en entier : résumé limité au titre.)",
-   "summary_en": "According to MarketWatch, bond markets are pricing further Federal Reserve rate hikes after the December meeting. Expectations of prolonged tightening tend to support the dollar and yields and weigh on gold and rate-sensitive stocks. (Full article not accessed: summary limited to the headline.)",
-   "time": "15:03",
-   "title": "Les courtiers en obligations parient sur d'autres hausses de taux de la Fed au-delà de décembre",
-   "title_en": "Bond traders are betting on more Fed rate hikes beyond December",
-   "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e"
-  },
-  {
-   "assets": [
-    "spx500",
-    "nasdaq",
-    "us30",
-    "rut",
-    "usd",
-    "xauusd",
-    "usoil",
-    "eurusd",
-    "usdjpy"
-   ],
-   "date": "2026-11-30",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Mardi 1er décembre, l'ISM manufacturier (10 h, prévision 55,2 contre 55,5) et les offres d'emploi JOLTS (10 h, prévision 7,490 M contre 7,523 M) seront publiés, précédés du PMI manufacturier S&P Global à 9 h 45 (prévision 54,5). La composante des prix de l'ISM est attendue à 71,1 contre 75,2, et Michelle Bowman, de la Fed, prendra la parole à 10 h. Ces chiffres sur l'industrie, l'inflation et l'emploi peuvent faire bouger les taux, le dollar, l'or et les indices américains.",
-   "summary_en": "On Tuesday, Dec. 1, the ISM manufacturing PMI (10:00 a.m., forecast 55.2 vs. 55.5) and JOLTS job openings (10:00 a.m., forecast 7.490M vs. 7.523M) are due, preceded by the S&P Global manufacturing PMI at 9:45 a.m. (forecast 54.5). The ISM prices component is expected at 71.1 vs. 75.2, and Fed Governor Michelle Bowman speaks at 10:00 a.m. These readings on manufacturing, inflation and jobs can move yields, the dollar, gold and U.S. indexes.",
-   "time": "14:00",
-   "title": "Calendrier de mardi : PMI manufacturier, ISM et offres d'emploi JOLTS au menu",
-   "title_en": "Manufacturing PMI, ISM data, and JOLTs job openings due Tuesday",
-   "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-ism-data-and-jolts-job-openings-due-tuesday-93CH-5056586"
   }
  ],
  "live": {
