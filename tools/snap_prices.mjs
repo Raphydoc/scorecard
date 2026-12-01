@@ -27,6 +27,7 @@ const A = {
   eurjpy: {y: 'EURJPY=X', s: 'eurjpy', n: 'EUR/JPY'},
   eurchf: {y: 'EURCHF=X', s: 'eurchf', n: 'EUR/CHF'},
   euraud: {y: 'EURAUD=X', s: 'euraud', n: 'EUR/AUD'},
+  gbpaud: {y: 'GBPAUD=X', s: 'gbpaud', n: 'GBP/AUD'},
 };
 const UA = {'User-Agent': 'Mozilla/5.0 (scorecard-macro; GitHub Actions)', 'Accept': '*/*'};
 const sleep = ms => new Promise(r => setTimeout(r, ms));

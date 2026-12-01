@@ -183,7 +183,7 @@ const sma = (a, n, i) => i + 1 < n ? null : a.slice(i - n + 1, i + 1).reduce((s,
     if (Object.keys(Mo).length) M.strength[p + '_mo'] = round(align(Mo));
   }
   // « Mon choix » : les 16 actifs du scorecard en hebdomadaire et en mensuel (1H, 4H et journalier viennent de ohlc.json)
-  { const MY = {xauusd: 'GC=F', xagusd: 'SI=F', nasdaq: '^NDX', spx500: '^GSPC', us30: '^DJI', rut: '^RUT', usd: 'DX-Y.NYB', usoil: 'CL=F', btcusd: 'BTC-USD', eurusd: 'EURUSD=X', usdjpy: 'JPY=X', usdcad: 'CAD=X', gbpusd: 'GBPUSD=X', audusd: 'AUDUSD=X', usdchf: 'CHF=X', nzdusd: 'NZDUSD=X', gdx: 'GDX', sox: '^SOX', eurcad: 'EURCAD=X', eurgbp: 'EURGBP=X', eurjpy: 'EURJPY=X', eurchf: 'EURCHF=X', euraud: 'EURAUD=X'};
+  { const MY = {xauusd: 'GC=F', xagusd: 'SI=F', nasdaq: '^NDX', spx500: '^GSPC', us30: '^DJI', rut: '^RUT', usd: 'DX-Y.NYB', usoil: 'CL=F', btcusd: 'BTC-USD', eurusd: 'EURUSD=X', usdjpy: 'JPY=X', usdcad: 'CAD=X', gbpusd: 'GBPUSD=X', audusd: 'AUDUSD=X', usdchf: 'CHF=X', nzdusd: 'NZDUSD=X', gdx: 'GDX', sox: '^SOX', eurcad: 'EURCAD=X', eurgbp: 'EURGBP=X', eurjpy: 'EURJPY=X', eurchf: 'EURCHF=X', euraud: 'EURAUD=X', gbpaud: 'GBPAUD=X'};
     const rl = await pool(Object.entries(MY), async ([k, s]) => [k, ...(await LONG(s))]); const W = {}, Mo = {};
     rl.forEach(([k, w, mo]) => { if (w) W[k] = w.rows; if (mo) Mo[k] = mo.rows; });
     const rnd = o => { const r = {t: o.t}; for (const k in o) if (k !== 't') r[k] = o[k].map(x => x == null ? null : +x.toPrecision(6)); return r; };
@@ -226,7 +226,7 @@ const sma = (a, n, i) => i + 1 < n ? null : a.slice(i - n + 1, i + 1).reduce((s,
   }
 
   // ---------- Chandeliers des 12 actifs (Indicators, Liquidity) ----------
-  const A = {xauusd: 'GC=F', xagusd: 'SI=F', nasdaq: '^NDX', spx500: '^GSPC', us30: '^DJI', rut: '^RUT', usd: 'DX-Y.NYB', usoil: 'CL=F', btcusd: 'BTC-USD', eurusd: 'EURUSD=X', usdjpy: 'JPY=X', usdcad: 'CAD=X', gbpusd: 'GBPUSD=X', audusd: 'AUDUSD=X', usdchf: 'CHF=X', nzdusd: 'NZDUSD=X', sox: '^SOX', gdx: 'GDX', eurcad: 'EURCAD=X', eurgbp: 'EURGBP=X', eurjpy: 'EURJPY=X', eurchf: 'EURCHF=X', euraud: 'EURAUD=X'};
+  const A = {xauusd: 'GC=F', xagusd: 'SI=F', nasdaq: '^NDX', spx500: '^GSPC', us30: '^DJI', rut: '^RUT', usd: 'DX-Y.NYB', usoil: 'CL=F', btcusd: 'BTC-USD', eurusd: 'EURUSD=X', usdjpy: 'JPY=X', usdcad: 'CAD=X', gbpusd: 'GBPUSD=X', audusd: 'AUDUSD=X', usdchf: 'CHF=X', nzdusd: 'NZDUSD=X', sox: '^SOX', gdx: 'GDX', eurcad: 'EURCAD=X', eurgbp: 'EURGBP=X', eurjpy: 'EURJPY=X', eurchf: 'EURCHF=X', euraud: 'EURAUD=X', gbpaud: 'GBPAUD=X'};
   const O = {asOf: M.asOf, d1: {}, h1: {}};
   const ores = await pool(Object.entries(A), async ([k, s]) => [k, await chart(s, '2y', '1d'), await chart(s, '1mo', '60m')]);
   ores.forEach(([k, d, h]) => {
