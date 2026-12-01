@@ -2290,6 +2290,9 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
   function prevTotal(asset, C){
     const today = torontoToday();
+    // d'abord le score officiel du soir enregistré par le Bulletin (couvre tous les actifs), sinon l'ancien historique
+    { const B = ((state.bulletin && state.bulletin.days) || []).filter(d=>d && d.date && d.date<today && d.a && d.a[asset] && typeof d.a[asset].s==='number').sort((x,y)=>x.date.localeCompare(y.date));
+      if(B.length) return B[B.length-1].a[asset].s; }
     const h = (state.history||[]).filter(e=>e && e.date && e.date<today && e[asset]).sort((a,b)=>a.date.localeCompare(b.date));
     if(!h.length) return null;
     const e = h[h.length-1][asset];
@@ -2298,6 +2301,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   }
   function renderTop(){
     const box = $('topBox'); if(!box) return;
+    if(!state.bulletin && !state._tBul){ state._tBul = 1; getJSON('bulletin.json','bulletin').then(b=>{ if(b) renderTop(); }); }
     const list = Object.keys(TOP_NAMES).map(a=>({a, C:compute(a)})).filter(x=>topPass(x.a, x.C)).sort((x,y)=>y.C.total-x.C.total);
     const nT = TOP_COLS.filter(c=>c.g===2).length, nM = TOP_COLS.filter(c=>c.g===3).length;
     let h = `<table class="topset"><thead><tr class="grp"><th class="g1 symh" colspan="1"></th><th class="g1" colspan="3"></th><th class="g2" colspan="${nT}">Tendance et sentiment</th><th class="g3" colspan="${nM}">Données économiques (macro)</th></tr>`;
