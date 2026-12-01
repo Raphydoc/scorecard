@@ -1,19 +1,19 @@
 {
- "asOf": "2026-12-01T00:49:16Z",
+ "asOf": "2026-12-01T10:50:07Z",
  "values": {
   "eu_cpi": {
-   "a": 4.0,
-   "f": 4.0,
-   "d": "2026-11-04",
-   "u": "2026-11-29T21:43:31Z",
-   "p": "octobre"
+   "a": 3.7,
+   "f": 3.9,
+   "d": "2026-12-01",
+   "u": "2026-12-01T10:50:07Z",
+   "p": "novembre"
   },
   "eu_core": {
-   "a": 2.5,
-   "f": 2.5,
-   "d": "2026-11-04",
-   "u": "2026-11-29T21:43:31Z",
-   "p": "octobre"
+   "a": 2.4,
+   "f": 2.6,
+   "d": "2026-12-01",
+   "u": "2026-12-01T10:50:07Z",
+   "p": "novembre"
   },
   "eu_pmi": {
    "a": 51.7,
@@ -179,20 +179,28 @@
  },
  "crowd": {
   "eurgbp": {
-   "long": 74,
-   "u": "2026-12-01T00:49:16Z"
+   "long": 73,
+   "u": "2026-12-01T10:50:07Z"
   },
   "eurjpy": {
-   "long": 51,
-   "u": "2026-12-01T00:49:16Z"
+   "long": 46,
+   "u": "2026-12-01T10:50:07Z"
   },
   "eurchf": {
-   "long": 78,
-   "u": "2026-12-01T00:49:16Z"
+   "long": 75,
+   "u": "2026-12-01T10:50:07Z"
   },
   "eurcad": {
    "long": 51,
-   "u": "2026-12-01T00:49:16Z"
+   "u": "2026-12-01T10:50:07Z"
+  },
+  "euraud": {
+   "long": 40,
+   "u": "2026-12-01T10:50:07Z"
+  },
+  "gbpaud": {
+   "long": 43,
+   "u": "2026-12-01T10:50:07Z"
   }
  },
  "calendar": [
@@ -211,7 +219,8 @@
     "eurjpy": 1,
     "eurgbp": 1,
     "eurcad": 1,
-    "eurchf": 1
+    "eurchf": 1,
+    "euraud": 1
    }
   },
   {
@@ -223,14 +232,55 @@
    "name": "Zone euro · Inflation de base YoY flash (novembre)",
    "unit": "%",
    "prev": 2.6,
-   "f": 2.7,
-   "a": null,
+   "f": 2.6,
+   "a": 2.4,
    "assets": {
     "eurusd": 2,
     "eurjpy": 2,
     "eurgbp": 2,
     "eurcad": 2,
-    "eurchf": 2
+    "eurchf": 2,
+    "euraud": 2
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "time": "05:00",
+   "kind": "intl",
+   "cc": "EU",
+   "key": "eu_cpi",
+   "name": "Zone euro · Inflation (CPI) YoY flash (novembre)",
+   "unit": "%",
+   "prev": 4.0,
+   "f": 3.9,
+   "a": 3.7,
+   "assets": {
+    "eurusd": 2,
+    "eurjpy": 2,
+    "eurgbp": 2,
+    "eurcad": 2,
+    "eurchf": 2,
+    "euraud": 2
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "time": "05:00",
+   "kind": "intl",
+   "cc": "EU",
+   "key": "eu_gdp",
+   "name": "Zone euro · PIB QoQ (T3, estimation)",
+   "unit": "%",
+   "prev": 0.4,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 1,
+    "eurjpy": 1,
+    "eurgbp": 1,
+    "eurcad": 1,
+    "eurchf": 1,
+    "euraud": 1
    }
   },
   {
