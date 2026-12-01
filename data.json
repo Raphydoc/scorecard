@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:42:30Z",
+  "updatedAt": "2026-12-01T07:09:20Z",
   "econ": {
     "values": {
       "adp": {
@@ -36202,20 +36202,20 @@
     }
   },
   "ts": {
-    "asOf": "2026-11-30T22:21:00Z",
+    "asOf": "2026-12-01T07:09:20Z",
     "bankcalls": [
       {
         "bank": "Commerzbank",
         "cat": "fx",
-        "market": "EUR/CHF",
-        "market_en": "EUR/CHF",
+        "date": "2026-11-30",
         "dir": "short",
-        "target": "Nouveaux gains du franc; creux record de mars en vue (vers 0,915 actuellement)",
-        "target_en": "Further franc gains; March record low in focus (around 0.915 now)",
         "horizon": "moyen terme",
         "horizon_en": "medium term",
-        "date": "2026-11-30",
+        "market": "EUR/CHF",
+        "market_en": "EUR/CHF",
         "src": "FXStreet (via TMGM)",
+        "target": "Nouveaux gains du franc; creux record de mars en vue (vers 0,915 actuellement)",
+        "target_en": "Further franc gains; March record low in focus (around 0.915 now)",
         "url": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-further-gains-against-euro-seen-possible-commerzbank-202611301132"
       },
       {
@@ -37347,34 +37347,66 @@
     ],
     "recaps": [
       {
-        "date": "2026-11-30",
-        "session": "ny",
-        "title": "New York : la tech rebondit en fin de mois, mais le S&P 500 et le Nasdaq signent leur pire novembre depuis 2008",
-        "title_en": "New York: tech rebounds into month-end, but the S&P 500 and Nasdaq log their worst November since 2008",
-        "body": "Wall Street a terminé novembre en hausse, le Nasdaq bondissant de 1,45 % grâce au retour de l’engouement pour l’IA (Alphabet +7,35 %, Palo Alto +10,14 %), mais le S&P 500 et le Nasdaq ont tout de même connu leur pire mois de novembre depuis 2008 (Motley Fool). Une hausse de taux de la Fed le 9 décembre reste presque entièrement anticipée (98,9 % selon CME FedWatch) et le rendement à 10 ans est monté à 4,94 % avant l’ISM de mardi et le rapport sur l’emploi de vendredi. Le pétrole a effacé ses gains du matin, le WTI réglant à 82,40 $ en route vers sa première baisse mensuelle depuis juin, et le bitcoin a cédé 1,47 % pendant la séance, vers 58 200 $.",
-        "body_en": "Wall Street ended November higher, with the Nasdaq jumping 1.45% as the AI trade returned (Alphabet +7.35%, Palo Alto +10.14%), but the S&P 500 and Nasdaq still posted their worst November since 2008 (Motley Fool). A Fed rate hike on December 9 remains almost fully priced (98.9% per CME FedWatch) and the 10-year yield rose to 4.94% ahead of Tuesday’s ISM and Friday’s jobs report. Oil erased its morning gains, with WTI settling at $82.40 on track for its first monthly drop since June, and bitcoin lost 1.47% over the session to around $58,200.",
+        "date": "2026-12-01",
+        "session": "tok",
+        "title": "Tokyo : la Kospi s’envole, le pétrole rebondit sur les tensions dans le Golfe",
+        "title_en": "Tokyo: Kospi soars, oil rebounds on Gulf tensions",
+        "body": "L’Asie a ouvert décembre en ordre dispersé : la Kospi a bondi de 2,9 % à 5 374,16 portée par SK Hynix (+6,7 %) et des exportations coréennes record en novembre (121,64 G$), le Nikkei a gagné 0,6 % à 60 454,41, mais le Hang Seng a cédé 0,8 % (AP). Le pétrole a rebondi d’environ 1,7 % après des frappes de mines contre des pétroliers près d’Ormuz et des attaques houthies contre des installations saoudiennes (Reuters). Le dollar est resté ferme près de son sommet de 20 mois, une hausse de taux de la Fed le 9 décembre étant tenue pour acquise, et le rendement à 2 ans est monté à 4,76 % (AP). L’or (+0,47 %), l’argent (+1,30 %) et le bitcoin (+1,10 %) ont progressé pendant la séance.",
+        "body_en": "Asia started December mixed: the Kospi jumped 2.9% to 5,374.16, led by SK Hynix (+6.7%) and record South Korean November exports ($121.64 billion), the Nikkei gained 0.6% to 60,454.41, but the Hang Seng lost 0.8% (AP). Oil rebounded about 1.7% after mine strikes on tankers near Hormuz and Houthi attacks on Saudi energy facilities (Reuters). The dollar stayed firm near its 20-month high, with a December 9 Fed hike seen as a given, and the 2-year yield rose to 4.76% (AP). Gold (+0.47%), silver (+1.30%) and bitcoin (+1.10%) rose over the session.",
         "sections": {
           "indices": {
-            "fr": "À la clôture, le S&P 500 a gagné 0,65 % (7 344,73), le Nasdaq 1,45 % (24 479,21) et le Dow 0,10 % (50 823,73); Summit Therapeutics a bondi de 92 % sur des résultats d’essai, Anthropic gagnait environ 14 % en fin de séance, tandis que les logiciels (Salesforce, ServiceNow, Adobe) reculaient et que Morgan Stanley remplaçait Nvidia par Broadcom comme premier choix dans les puces (Motley Fool, Yahoo Finance). Mesuré sur la séance, le Nasdaq 100 a pris 0,50 %, le S&P 500 0,14 %, le Russell 2000 0,03 % et le Dow a cédé 0,42 %.",
-            "en": "At the close, the S&P 500 gained 0.65% (7,344.73), the Nasdaq 1.45% (24,479.21) and the Dow 0.10% (50,823.73); Summit Therapeutics soared 92% on trial results and Anthropic was up about 14% late in the day, while software stocks (Salesforce, ServiceNow, Adobe) fell and Morgan Stanley swapped Nvidia for Broadcom as its top chip pick (Motley Fool, Yahoo Finance). Measured over the session, the Nasdaq 100 rose 0.50%, the S&P 500 0.14%, the Russell 2000 0.03% and the Dow slipped 0.42%."
+            "fr": "Kospi +2,9 % (SK Hynix +6,7 %, Samsung +3,2 %), Taiex +2,3 %, S&P/ASX 200 +0,8 % à 8 995,70 et Nikkei +0,6 % (SoftBank +6,8 %), alors que le Hang Seng (−0,8 %) et le Shanghai Composite (−0,3 %) ont reculé (AP).",
+            "en": "Kospi +2.9% (SK Hynix +6.7%, Samsung +3.2%), Taiex +2.3%, S&P/ASX 200 +0.8% to 8,995.70 and Nikkei +0.6% (SoftBank +6.8%), while the Hang Seng (−0.8%) and Shanghai Composite (−0.3%) fell (AP)."
           },
           "metals": {
-            "fr": "L’or a gagné 0,18 % pendant la séance, vers 3 660 $, mais termine la journée en léger recul (−0,48 % à 3 651 $ selon Motley Fool), pénalisé par les paris sur une hausse de la Fed; l’argent a cédé 0,37 % vers 43,33 $.",
-            "en": "Gold rose 0.18% over the session to around $3,660 but ended the day slightly lower (−0.48% at $3,651 per Motley Fool), weighed by Fed hike bets; silver lost 0.37% to about $43.33."
+            "fr": "L’or a gagné 0,47 % pendant la séance, vers 3 662 $ après un creux de 3 613 $, et l’argent 1,30 %, vers 43,71 $.",
+            "en": "Gold gained 0.47% over the session to around $3,662 after a low of $3,613, and silver rose 1.30% to around $43.71."
           },
           "forex": {
-            "fr": "Le dollar est resté ferme (indice +0,06 % pendant la séance) avec une hausse de la Fed le 9 décembre presque entièrement intégrée : l’EUR/USD a cédé 0,09 % vers 1,0887, l’USD/JPY est resté près de 159,6 (+0,03 %) et l’USD/CAD a pris 0,19 % vers 1,4291, malgré la hausse à environ 83 % des chances d’un relèvement de taux de la Banque du Canada après un PIB du T3 meilleur que prévu (Reuters).",
-            "en": "The dollar stayed firm (index +0.06% over the session) with a December 9 Fed hike almost fully priced: EUR/USD slipped 0.09% to about 1.0887, USD/JPY held near 159.6 (+0.03%) and USD/CAD gained 0.19% to about 1.4291, even as odds of a Bank of Canada hike rose to about 83% after stronger-than-expected Q3 GDP (Reuters)."
+            "fr": "Le dollar est resté près de son sommet de 20 mois (indice inchangé à 104,39) : USD/JPY +0,19 % vers 159,9, tout près du seuil de 160, EUR/USD +0,09 % vers 1,0896 et USD/CAD −0,13 % vers 1,4262.",
+            "en": "The dollar held near its 20-month high (index flat at 104.39): USD/JPY +0.19% to about 159.9, just shy of 160, EUR/USD +0.09% to about 1.0896 and USD/CAD −0.13% to about 1.4262."
           },
           "crypto": {
-            "fr": "Le bitcoin a reculé de 1,47 % pendant la séance, vers 58 200 $, et termine novembre sur son pire mois depuis juin 2022.",
-            "en": "Bitcoin fell 1.47% over the session to around $58,200, ending November with its worst month since June 2022."
+            "fr": "Le bitcoin a repris 1,10 % pendant la séance, vers 60 200 $, après un sommet de 60 648 $.",
+            "en": "Bitcoin regained 1.10% over the session to around $60,200, after a high of $60,648."
           },
           "energy": {
-            "fr": "Le WTI a réglé en baisse de 0,68 $ à 82,40 $ et le Brent de février de 0,40 $ à 90,44 $, après des sommets de 84,85 $ et 92,42 $ en matinée (Newsquawk); recul de 1,73 % pendant la séance pour le WTI, et environ 20 % de baisse en novembre, une première baisse mensuelle depuis juin, l’OPEP+ n’ayant pas fixé sa politique de 2027 (Reuters).",
-            "en": "WTI settled $0.68 lower at $82.40 and February Brent $0.40 lower at $90.44, after morning highs of $84.85 and $92.42 (Newsquawk); WTI fell 1.73% over the session and about 20% in November, its first monthly decline since June, as OPEC+ failed to set its 2027 policy (Reuters)."
+            "fr": "Le Brent a gagné 1,52 $ (1,7 %) à 91,96 $ et le WTI 1,40 $ à 83,80 $ vers 5 h 25 GMT, sur des frappes de mines près d’Ormuz et des attaques houthies; l’Irak a nié vouloir quitter l’OPEP (Reuters). Le WTI termine la séance en hausse de 2,34 %.",
+            "en": "Brent gained $1.52 (1.7%) to $91.96 and WTI $1.40 to $83.80 by 0525 GMT on mine strikes near Hormuz and Houthi attacks; Iraq denied plans to leave OPEC (Reuters). WTI ended the session up 2.34%."
           }
         },
+        "sources": [
+          "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
+          "https://www.globalbankingandfinance.com/oil-gains-over-1-mideast-disruptions-counter-supply-glut/"
+        ]
+      },
+      {
+        "body": "Wall Street a terminé novembre en hausse, le Nasdaq bondissant de 1,45 % grâce au retour de l’engouement pour l’IA (Alphabet +7,35 %, Palo Alto +10,14 %), mais le S&P 500 et le Nasdaq ont tout de même connu leur pire mois de novembre depuis 2008 (Motley Fool). Une hausse de taux de la Fed le 9 décembre reste presque entièrement anticipée (98,9 % selon CME FedWatch) et le rendement à 10 ans est monté à 4,94 % avant l’ISM de mardi et le rapport sur l’emploi de vendredi. Le pétrole a effacé ses gains du matin, le WTI réglant à 82,40 $ en route vers sa première baisse mensuelle depuis juin, et le bitcoin a cédé 1,47 % pendant la séance, vers 58 200 $.",
+        "body_en": "Wall Street ended November higher, with the Nasdaq jumping 1.45% as the AI trade returned (Alphabet +7.35%, Palo Alto +10.14%), but the S&P 500 and Nasdaq still posted their worst November since 2008 (Motley Fool). A Fed rate hike on December 9 remains almost fully priced (98.9% per CME FedWatch) and the 10-year yield rose to 4.94% ahead of Tuesday’s ISM and Friday’s jobs report. Oil erased its morning gains, with WTI settling at $82.40 on track for its first monthly drop since June, and bitcoin lost 1.47% over the session to around $58,200.",
+        "date": "2026-11-30",
+        "sections": {
+          "crypto": {
+            "en": "Bitcoin fell 1.47% over the session to around $58,200, ending November with its worst month since June 2022.",
+            "fr": "Le bitcoin a reculé de 1,47 % pendant la séance, vers 58 200 $, et termine novembre sur son pire mois depuis juin 2022."
+          },
+          "energy": {
+            "en": "WTI settled $0.68 lower at $82.40 and February Brent $0.40 lower at $90.44, after morning highs of $84.85 and $92.42 (Newsquawk); WTI fell 1.73% over the session and about 20% in November, its first monthly decline since June, as OPEC+ failed to set its 2027 policy (Reuters).",
+            "fr": "Le WTI a réglé en baisse de 0,68 $ à 82,40 $ et le Brent de février de 0,40 $ à 90,44 $, après des sommets de 84,85 $ et 92,42 $ en matinée (Newsquawk); recul de 1,73 % pendant la séance pour le WTI, et environ 20 % de baisse en novembre, une première baisse mensuelle depuis juin, l’OPEP+ n’ayant pas fixé sa politique de 2027 (Reuters)."
+          },
+          "forex": {
+            "en": "The dollar stayed firm (index +0.06% over the session) with a December 9 Fed hike almost fully priced: EUR/USD slipped 0.09% to about 1.0887, USD/JPY held near 159.6 (+0.03%) and USD/CAD gained 0.19% to about 1.4291, even as odds of a Bank of Canada hike rose to about 83% after stronger-than-expected Q3 GDP (Reuters).",
+            "fr": "Le dollar est resté ferme (indice +0,06 % pendant la séance) avec une hausse de la Fed le 9 décembre presque entièrement intégrée : l’EUR/USD a cédé 0,09 % vers 1,0887, l’USD/JPY est resté près de 159,6 (+0,03 %) et l’USD/CAD a pris 0,19 % vers 1,4291, malgré la hausse à environ 83 % des chances d’un relèvement de taux de la Banque du Canada après un PIB du T3 meilleur que prévu (Reuters)."
+          },
+          "indices": {
+            "en": "At the close, the S&P 500 gained 0.65% (7,344.73), the Nasdaq 1.45% (24,479.21) and the Dow 0.10% (50,823.73); Summit Therapeutics soared 92% on trial results and Anthropic was up about 14% late in the day, while software stocks (Salesforce, ServiceNow, Adobe) fell and Morgan Stanley swapped Nvidia for Broadcom as its top chip pick (Motley Fool, Yahoo Finance). Measured over the session, the Nasdaq 100 rose 0.50%, the S&P 500 0.14%, the Russell 2000 0.03% and the Dow slipped 0.42%.",
+            "fr": "À la clôture, le S&P 500 a gagné 0,65 % (7 344,73), le Nasdaq 1,45 % (24 479,21) et le Dow 0,10 % (50 823,73); Summit Therapeutics a bondi de 92 % sur des résultats d’essai, Anthropic gagnait environ 14 % en fin de séance, tandis que les logiciels (Salesforce, ServiceNow, Adobe) reculaient et que Morgan Stanley remplaçait Nvidia par Broadcom comme premier choix dans les puces (Motley Fool, Yahoo Finance). Mesuré sur la séance, le Nasdaq 100 a pris 0,50 %, le S&P 500 0,14 %, le Russell 2000 0,03 % et le Dow a cédé 0,42 %."
+          },
+          "metals": {
+            "en": "Gold rose 0.18% over the session to around $3,660 but ended the day slightly lower (−0.48% at $3,651 per Motley Fool), weighed by Fed hike bets; silver lost 0.37% to about $43.33.",
+            "fr": "L’or a gagné 0,18 % pendant la séance, vers 3 660 $, mais termine la journée en léger recul (−0,48 % à 3 651 $ selon Motley Fool), pénalisé par les paris sur une hausse de la Fed; l’argent a cédé 0,37 % vers 43,33 $."
+          }
+        },
+        "session": "ny",
         "sources": [
           "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
           "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
@@ -37382,7 +37414,9 @@
           "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
           "https://www.hashtaginvesting.com/blog/markets-price-in-83-chance-of-bank-of-canada-interest-rate-hike-after-canadian-economy-beats-growth-expectations-despite-trump-tariffs",
           "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
-        ]
+        ],
+        "title": "New York : la tech rebondit en fin de mois, mais le S&P 500 et le Nasdaq signent leur pire novembre depuis 2008",
+        "title_en": "New York: tech rebounds into month-end, but the S&P 500 and Nasdaq log their worst November since 2008"
       },
       {
         "body": "Les Bourses européennes ont progressé pour une troisième séance, portées par le rebond des semi-conducteurs (ASML, Infineon, Aixtron, Soitec) et par la victoire du Parti populaire aux élections espagnoles, même si les gains se sont amenuisés en cours de journée (Reuters). Le dollar s’est raffermi (indice +0,27 % pendant la séance), les marchés misant presque entièrement sur une hausse de taux de la Fed le 9 décembre avant le rapport sur l’emploi de vendredi. L’or a cédé 0,38 % et l’argent 2,08 %, tandis que le bitcoin est resté sous 60 000 $ en route vers son pire mois depuis juin 2022 (CoinDesk). Wall Street a ouvert en hausse, le S&P 500 gagnant 0,4 % vers 10 h 20.",
@@ -38768,56 +38802,56 @@
       {
         "bank": "Commerzbank",
         "date": "2026-11-30",
-        "topic": "FX",
-        "topic_en": "FX",
-        "title": "Commerzbank voit le franc suisse poursuivre ses gains face à l’euro",
-        "title_en": "Commerzbank sees further Swiss franc gains against the euro",
         "summary": "Michael Pfister juge que les finances publiques saines soutiennent le franc à moyen terme et que la fin attendue du resserrement de la BCE d’ici mars 2027 pourrait peser sur l’euro, ramenant en vue le creux record de mars de l’EUR/CHF (vers 0,915 actuellement); Commerzbank reste convaincue que la BNS gardera ses taux inchangés, contrairement à ce que prévoit le marché.",
         "summary_en": "Michael Pfister says sound public finances support the franc over the medium term and the expected end of ECB tightening by March 2027 could weigh on the euro, bringing EUR/CHF’s March record low back into focus (around 0.915 now); Commerzbank remains confident the SNB will keep rates unchanged, contrary to market pricing.",
+        "title": "Commerzbank voit le franc suisse poursuivre ses gains face à l’euro",
+        "title_en": "Commerzbank sees further Swiss franc gains against the euro",
+        "topic": "FX",
+        "topic_en": "FX",
         "url": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-further-gains-against-euro-seen-possible-commerzbank-202611301132"
       },
       {
         "bank": "Morgan Stanley",
         "date": "2026-11-30",
-        "topic": "ACTIONS",
-        "topic_en": "EQUITIES",
-        "title": "Morgan Stanley recommande d’acheter les actions américaines dès maintenant",
-        "title_en": "Morgan Stanley recommends buying US equities now",
         "summary": "Les stratèges de Morgan Stanley recommandent d’acheter les actions américaines dès maintenant, estimant que la Fed ne relèvera probablement pas ses taux autant que le marché l’anticipe (manchette Newsquawk).",
         "summary_en": "Morgan Stanley strategists recommend buying US equities now, arguing the Fed is unlikely to raise rates as much as markets currently expect (Newsquawk headline).",
+        "title": "Morgan Stanley recommande d’acheter les actions américaines dès maintenant",
+        "title_en": "Morgan Stanley recommends buying US equities now",
+        "topic": "ACTIONS",
+        "topic_en": "EQUITIES",
         "url": "https://www.newsquawk.com/headlines/morgan-stanley-strategists-recommend-buying-us-equities-now-arguing-that-the-fed-is-unlikely-to-raise-interest-rates-as-much-as-markets-currently-expect"
       },
       {
         "bank": "Morgan Stanley",
         "date": "2026-11-30",
-        "topic": "ACTIONS",
-        "topic_en": "EQUITIES",
-        "title": "Morgan Stanley remplace Nvidia par Broadcom comme premier choix dans les puces",
-        "title_en": "Morgan Stanley swaps Nvidia for Broadcom as top chip pick",
         "summary": "Morgan Stanley a remplacé Nvidia par Broadcom comme premier choix dans les semi-conducteurs; les puces, menées par les fabricants de mémoire et Broadcom, ont rebondi lundi après leur pire semaine depuis 2001 (Yahoo Finance).",
         "summary_en": "Morgan Stanley replaced Nvidia with Broadcom as its top semiconductor pick; chip stocks, led by memory makers and Broadcom, rebounded on Monday after their worst week since 2001 (Yahoo Finance).",
+        "title": "Morgan Stanley remplace Nvidia par Broadcom comme premier choix dans les puces",
+        "title_en": "Morgan Stanley swaps Nvidia for Broadcom as top chip pick",
+        "topic": "ACTIONS",
+        "topic_en": "EQUITIES",
         "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
       },
       {
         "bank": "Barclays",
         "date": "2026-11-27",
-        "topic": "MACRO",
-        "topic_en": "MACRO",
-        "title": "Barclays prévoit +100 000 emplois en novembre aux États-Unis",
-        "title_en": "Barclays expects +100K US payrolls in November",
         "summary": "Barclays prévoit une hausse de 100 000 emplois non agricoles (et privés) en novembre, l’emploi public restant à peu près stable, et s’attend à ce que le taux de chômage baisse d’ici la fin de l’année (Newsquawk, Week in Focus).",
         "summary_en": "Barclays forecasts November nonfarm and private payrolls both up 100K, with government employment broadly flat, and expects the unemployment rate to trend lower through year-end (Newsquawk Week in Focus).",
+        "title": "Barclays prévoit +100 000 emplois en novembre aux États-Unis",
+        "title_en": "Barclays expects +100K US payrolls in November",
+        "topic": "MACRO",
+        "topic_en": "MACRO",
         "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
       },
       {
         "bank": "Commerzbank",
         "date": "2026-11-27",
-        "topic": "FX",
-        "topic_en": "FX",
-        "title": "Commerzbank : l’inflation de Tokyo renforce le cas d’une hausse de la BoJ en décembre",
-        "title_en": "Commerzbank: Tokyo inflation strengthens the case for a December BoJ hike",
         "summary": "Volkmar Baur note que l’IPC de Tokyo a ralenti à 2,8 % (3,1 % attendu), mais que l’inflation sous-jacente (2,5 %) reste au-dessus de la cible de 2 %; Commerzbank prévoit une hausse de la BoJ le 18 décembre, que le marché évalue à environ 80 %.",
         "summary_en": "Volkmar Baur notes Tokyo CPI slowed to 2.8% (3.1% expected) but core inflation (2.5%) stays above the 2% target; Commerzbank expects a BoJ hike on December 18, which markets price at about 80%.",
+        "title": "Commerzbank : l’inflation de Tokyo renforce le cas d’une hausse de la BoJ en décembre",
+        "title_en": "Commerzbank: Tokyo inflation strengthens the case for a December BoJ hike",
+        "topic": "FX",
+        "topic_en": "FX",
         "url": "https://www.fxstreet.com/news/japanese-yen-inflation-strengthens-case-for-december-hike-commerzbank-202611270653"
       },
       {
