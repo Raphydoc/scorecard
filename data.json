@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:42:23Z",
+  "updatedAt": "2026-12-01T06:42:30Z",
   "econ": {
     "values": {
       "adp": {
@@ -1805,6 +1805,35 @@
   "news": [
     {
       "date": "2026-12-01",
+      "time": "01:35",
+      "source": "CoinDesk",
+      "impact": "med",
+      "assets": [
+        "btcusd"
+      ],
+      "title": "Le bitcoin repasse au-dessus de 60 000 $ et le Zcash bondit de 10 % : la menace d'Anthropic sur le chiffrement s'avère théorique",
+      "title_en": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+      "summary": "Le bitcoin a rebondi d'environ 4 % depuis un creux nocturne près de 57 800 $ pour revenir juste au-dessus de 60 300 $ mardi matin en Asie. Anthropic a dit lundi soir que son modèle Claude avait trouvé une façon plus rapide d'attaquer le chiffrement « post-quantique » à base de réseaux, mais des chercheurs affirment que Bitcoin et Ethereum ne sont pas menacés. Le ZEC a gagné 10 % à environ 840 $, l'ether se tient juste sous 1 700 $.",
+      "summary_en": "Bitcoin rebounded about 4% from an overnight low near $57,800 to just above $60,300 on Tuesday morning in Asia. Anthropic said late Monday its Claude model found a faster way to attack lattice-based 'post-quantum' encryption, but researchers say Bitcoin and Ethereum are not threatened. ZEC jumped 10% to about $840 while ether held just under $1,700.",
+      "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "01:23",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "SocGen resserre ses prêts aux centres de données alors que l'essor de l'IA montre des fissures",
+      "title_en": "SocGen tightens data centre lending as AI boom shows cracks - report",
+      "summary": "Selon un rapport relayé par Investing.com, la Société Générale resserre ses prêts au secteur des centres de données, signe que l'essor de l'IA commence à montrer des fissures. Ça ajoute aux doutes sur le financement de l'IA qui pèsent sur les titres technos du Nasdaq et du S&P 500.",
+      "summary_en": "According to a report carried by Investing.com, Societe Generale is tightening its lending to data centres, a sign the AI boom is showing cracks. It adds to doubts about AI financing weighing on tech stocks in the Nasdaq and S&P 500.",
+      "url": "https://www.investing.com/news/stock-market-news/socgen-tightens-data-centre-lending-as-ai-boom-shows-cracks--report-93CH-5057505"
+    },
+    {
+      "date": "2026-12-01",
       "time": "00:19",
       "source": "Investing.com",
       "impact": "med",
@@ -2393,37 +2422,6 @@
       "title": "Les Bunds allemands visent un deuxième rallye mensuel, les paris d'une BCE plus ferme pèsent sur les échéances courtes",
       "title_en": "German bunds eye second monthly rally as hawkish ECB bets pressure front end",
       "url": "https://www.investing.com/news/forex-news/german-bunds-eye-second-monthly-rally-as-hawkish-ecb-bets-pressure-front-end-5055141"
-    },
-    {
-      "assets": [
-        "eurusd",
-        "usd",
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-11-30",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Le STOXX 600 gagne près de 1 % à un sommet d'une semaine; le DAX prend 0,7 %, le CAC 40 0,6 % et le FTSE 100 0,4 %, tandis que l'IBEX 35 bondit de 1,4 % après la victoire de la droite aux élections espagnoles. La techno mène avant la conférence des développeurs de Nvidia. Les marchés évaluent à 99 % la probabilité d'une hausse de 25 points de base de la Fed en décembre, avant l'emploi américain vendredi, l'inflation de la zone euro et des discours de Lagarde, Lane et Schnabel.",
-      "summary_en": "The STOXX 600 rose nearly 1% to a one-week high; the DAX gained 0.7%, the CAC 40 0.6% and the FTSE 100 0.4%, while Spain's IBEX 35 jumped 1.4% after a right-wing election win. Tech led ahead of Nvidia's developer conference. Money markets price a 99% chance of a 25-basis-point Fed hike in December, ahead of Friday's US payrolls, euro zone inflation data and remarks from ECB's Lagarde, Lane and Schnabel.",
-      "time": "03:11",
-      "title": "Les Bourses européennes au sommet d'une semaine avant des données clés sur l'inflation",
-      "title_en": "European shares extend rally to hit one-week highs ahead of key inflation data",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-extend-rally-to-hit-oneweek-highs-ahead-of-key-inflation-data-5055101"
-    },
-    {
-      "assets": [
-        "btcusd"
-      ],
-      "date": "2026-11-30",
-      "impact": "med",
-      "source": "CNBC",
-      "summary": "Selon CNBC, un fonds de prêt crypto de 105 millions $ lié à World Liberty Financial ne laisse presque plus rien aux prêteurs, en pleine crise de retraits. Cette nouvelle s'ajoute aux turbulences récentes du jeton WLFI et pèse sur le sentiment dans la crypto, alors que le bitcoin tente de se stabiliser.",
-      "summary_en": "According to CNBC, a $105 million crypto lending pool tied to World Liberty Financial now leaves lenders with almost nothing amid a withdrawal crunch. The news adds to recent turmoil around the WLFI token and weighs on crypto sentiment as bitcoin tries to stabilize.",
-      "time": "02:15",
-      "title": "World Liberty, soutenue par la famille Trump, avait un fonds crypto de 105 M$ qui ne laisse presque rien aux prêteurs",
-      "title_en": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-      "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
     }
   ],
   "live": {
