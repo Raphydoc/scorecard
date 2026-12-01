@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:42:00Z",
+  "updatedAt": "2026-12-01T03:47:24Z",
   "econ": {
     "values": {
       "adp": {
@@ -1805,20 +1805,35 @@
   "news": [
     {
       "date": "2026-11-30",
-      "time": "21:00",
+      "time": "22:20",
       "source": "Investing.com",
       "impact": "med",
       "assets": [
+        "nasdaq",
         "usdjpy",
         "audusd",
-        "usd",
-        "nasdaq"
+        "usd"
       ],
-      "title": "Les Bourses asiatiques marquent une pause, le dollar soutenu; l'IA et les risques liés à la Fed au premier plan",
-      "title_en": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
-      "summary": "À l'ouverture asiatique de mardi, les marchés boursiers de la région font une pause tandis que le dollar US reste soutenu (dépêche Reuters reprise par Investing.com). Les investisseurs surveillent le secteur de l'IA et les risques entourant la Fed, ce qui pèse sur les paires comme USD/JPY et AUD/USD.",
-      "summary_en": "At Tuesday's Asian open, regional stock markets paused while the US dollar stayed supported (Reuters report carried by Investing.com). Investors are watching the AI sector and Fed-related risks, a backdrop for pairs such as USD/JPY and AUD/USD.",
-      "url": "https://www.investing.com/news/economy-news/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus-5057278"
+      "title": "Les Bourses asiatiques montent grâce à la demande de puces en Corée et à Taïwan; la Chine à la traîne",
+      "title_en": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+      "summary": "Les marchés asiatiques progressent mardi, portés par la demande pour les semi-conducteurs qui soutient la Corée du Sud et Taïwan, alors que les actions chinoises tirent de l'arrière (selon le titre d'Investing.com; article non lisible). Le ton positif des puces en Asie peut soutenir le Nasdaq et le sentiment de risque, à surveiller pour l'AUD/USD et l'USD/JPY.",
+      "summary_en": "Asian markets rose on Tuesday as chip demand lifted South Korea and Taiwan, while Chinese shares lagged (per the Investing.com headline; article could not be read). Positive chip sentiment in Asia may support the Nasdaq and risk appetite, relevant for AUD/USD and USD/JPY.",
+      "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-chip-demand-lifts-korea-taiwan-china-shares-lag-5057349"
+    },
+    {
+      "date": "2026-11-30",
+      "time": "22:14",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "Les titres chinois de la robotique reculent après l'imposition de contrôles à l'exportation par Pékin",
+      "title_en": "Chinese robotics stocks slide as Beijing imposes export controls",
+      "summary": "Le ministère chinois du Commerce et les douanes imposeront dès le 29 décembre des licences d'exportation pour certains robots à pattes, robots à roues-pattes, articulations robotiques et logiciels associés, invoquant leurs usages militaires et à double usage. Unitree Robotics a reculé de 4,6 %, UBTech de 3 % et OneRobotics de 10 %, tandis que des fournisseurs comme Sanhua et Ningbo Tuopu ont perdu de 1 % à 3,3 %. La mesure survient quelques jours après de nouveaux tarifs proposés par l'administration Trump et le resserrement américain sur les puces d'IA, ravivant les tensions commerciales sino-américaines.",
+      "summary_en": "China's Commerce Ministry and customs will require export licenses from December 29 for certain legged and wheel-legged robots, robot joints and related software, citing military and dual-use applications. Unitree Robotics fell 4.6%, UBTech 3% and OneRobotics 10%, while suppliers such as Sanhua and Ningbo Tuopu lost 1% to 3.3%. The move comes days after new tariffs proposed by the Trump administration and tighter US rules on AI chips, reviving US-China trade tensions.",
+      "url": "https://www.investing.com/news/stock-market-news/chinese-robotics-stocks-slide-as-beijing-imposes-export-controls-5057336"
     },
     {
       "date": "2026-11-30",
@@ -2410,20 +2425,6 @@
       "summary": "Le dollar australien s'apprête à connaître sa pire performance mensuelle depuis 2013 sur une base pondérée des échanges commerciaux. C'est un repère important pour l'AUD/USD en cette fin de mois (détails de l'article non disponibles, résumé fondé sur le titre).",
       "summary_en": "The Australian dollar is on track for its worst monthly performance since 2013 on a trade-weighted basis. It is a key reference point for AUD/USD at month-end (article details unavailable; summary based on the headline).",
       "url": "https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "23:48",
-      "source": "Investing.com",
-      "impact": "high",
-      "assets": [
-        "usdjpy"
-      ],
-      "title": "Ueda (BoJ) évoque une possible hausse de taux à la réunion de décembre",
-      "title_en": "BOJ's Ueda signals possible rate hike at December meeting",
-      "summary": "Le gouverneur de la Banque du Japon, Kazuo Ueda, a laissé entendre qu'une hausse du taux directeur pourrait être décidée dès la réunion de décembre. Un tel signal tend à soutenir le yen face au dollar (USD/JPY) et à faire monter les rendements obligataires japonais. (Résumé fondé sur la manchette; article non accessible.)",
-      "summary_en": "Bank of Japan Governor Kazuo Ueda signaled that a policy rate hike could come as soon as the December meeting. Such a signal tends to support the yen against the dollar (USD/JPY) and lift Japanese bond yields. (Summary based on the headline; article not accessible.)",
-      "url": "https://www.investing.com/news/stock-market-news/bojs-ueda-signals-possible-rate-hike-at-december-meeting-93CH-5054899"
     }
   ],
   "live": {
