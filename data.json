@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:17:34Z",
+  "updatedAt": "2026-12-01T13:41:00Z",
   "econ": {
     "values": {
       "adp": {
@@ -86,8 +86,8 @@
       "cotLong": 82.71,
       "cotChange": -3.52,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 85,
-      "uCrowd": "2026-11-30T13:52:00Z"
+      "crowdLong": 80,
+      "uCrowd": "2026-12-01T13:41:00Z"
     },
     "nasdaq": {
       "season": "neutral",
@@ -96,8 +96,8 @@
       "cotLong": 51.52,
       "cotChange": -9.77,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 68,
-      "uCrowd": "2026-11-25T20:45:00Z"
+      "crowdLong": 66,
+      "uCrowd": "2026-12-01T13:41:00Z"
     },
     "spx500": {
       "season": "bull",
@@ -136,8 +136,8 @@
       "cotLong": 67.03,
       "cotChange": -1.26,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 90,
-      "uCrowd": "2026-11-30T13:52:00Z"
+      "crowdLong": 88,
+      "uCrowd": "2026-12-01T13:41:00Z"
     },
     "btcusd": {
       "season": "bull",
@@ -146,8 +146,8 @@
       "cotLong": 52.66,
       "cotChange": -1.36,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 84,
-      "uCrowd": "2026-11-30T20:42:00Z"
+      "crowdLong": 85,
+      "uCrowd": "2026-12-01T13:41:00Z"
     },
     "usoil": {
       "season": "bull",
@@ -196,8 +196,8 @@
       "cotLong": 58.4,
       "cotChange": 1.83,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 40,
-      "uCrowd": "2026-11-30T19:43:00Z"
+      "crowdLong": 38,
+      "uCrowd": "2026-12-01T13:41:00Z"
     },
     "gbpusd": {
       "season": "neutral",
@@ -206,8 +206,8 @@
       "cotLong": 40.73,
       "cotChange": 3.65,
       "uCot": "2026-11-23T13:49:00Z",
-      "crowdLong": 69,
-      "uCrowd": "2026-11-30T13:52:00Z"
+      "crowdLong": 67,
+      "uCrowd": "2026-12-01T13:41:00Z"
     },
     "audusd": {
       "season": "neutral",
@@ -1535,12 +1535,12 @@
       "kind": "intl",
       "name": "Canada · PIB MoM (septembre)",
       "note": "Avec le PIB du T3",
-      "prev": 0.0,
+      "prev": 0,
       "time": "08:30",
       "unit": "%"
     },
     {
-      "a": null,
+      "a": 3.7,
       "assets": {
         "eurusd": 2
       },
@@ -1557,7 +1557,7 @@
     {
       "a": null,
       "date": "2026-12-01",
-      "f": 55.0,
+      "f": 55,
       "id": "pmi_mfg",
       "name": "ISM manufacturier (novembre)",
       "prev": 55.5,
@@ -1634,21 +1634,21 @@
       "time": "16:05"
     },
     {
-      "date": "2026-12-02",
-      "time": "16:05",
-      "id": null,
-      "kind": "earn",
       "ai": true,
-      "name": "Résultats Snowflake (SNOW)",
-      "note": "Après la clôture",
       "assets": {
         "nasdaq": 1
       },
-      "epsF": 0.6,
-      "revF": 1.65,
+      "date": "2026-12-02",
       "epsA": null,
+      "epsF": 0.6,
+      "id": null,
+      "kind": "earn",
+      "move": null,
+      "name": "Résultats Snowflake (SNOW)",
+      "note": "Après la clôture",
       "revA": null,
-      "move": null
+      "revF": 1.65,
+      "time": "16:05"
     },
     {
       "a": null,
@@ -1710,62 +1710,169 @@
       "time": "14:00"
     },
     {
+      "ai": true,
+      "assets": {
+        "nasdaq": 2,
+        "spx500": 1
+      },
+      "date": "2026-12-09",
+      "epsA": null,
+      "epsF": 3.45,
+      "id": null,
+      "kind": "earn",
+      "move": null,
+      "name": "Résultats Broadcom (AVGO)",
+      "note": "Après la clôture",
+      "revA": null,
+      "revF": 34.9,
+      "time": "16:05"
+    },
+    {
       "date": "2026-12-09",
       "time": "16:05",
       "id": null,
       "kind": "earn",
       "ai": true,
-      "name": "Résultats Broadcom (AVGO)",
-      "note": "Après la clôture",
+      "name": "Résultats Adobe (ADBE)",
+      "note": "Après la clôture · Date à confirmer",
       "assets": {
-        "nasdaq": 2,
+        "nasdaq": 1,
         "spx500": 1
       },
-      "epsF": 3.45,
-      "revF": 34.9,
+      "epsF": 6.33,
+      "revF": 6.83,
       "epsA": null,
       "revA": null,
       "move": null
     },
     {
+      "a": null,
       "date": "2026-12-10",
-      "time": "08:30",
+      "f": null,
       "id": null,
       "name": "CPI MoM (novembre)",
-      "unit": "%",
       "prev": 0.4,
-      "f": null,
-      "a": null
+      "time": "08:30",
+      "unit": "%"
     },
     {
+      "a": null,
       "date": "2026-12-10",
-      "time": "08:30",
+      "f": null,
       "id": "cpi",
       "name": "CPI YoY (novembre)",
       "note": "Compte dans ton score",
       "prev": null,
-      "f": null,
-      "a": null
+      "time": "08:30"
     },
     {
+      "a": null,
       "date": "2026-12-10",
-      "time": "08:30",
+      "f": null,
       "id": null,
       "name": "CPI de base MoM (novembre)",
       "note": "Sans énergie ni nourriture",
-      "unit": "%",
       "prev": null,
-      "f": null,
-      "a": null
+      "time": "08:30",
+      "unit": "%"
     },
     {
+      "a": null,
       "date": "2026-12-10",
-      "time": "08:30",
+      "f": null,
       "id": "claims",
       "name": "Demandes de chômage hebdo",
       "prev": null,
-      "f": null,
-      "a": null
+      "time": "08:30"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "16:05",
+      "id": null,
+      "kind": "earn",
+      "ai": false,
+      "name": "Résultats Costco (COST)",
+      "note": "Après la clôture · Date à confirmer",
+      "assets": {
+        "nasdaq": 1,
+        "spx500": 1
+      },
+      "epsF": 4.9,
+      "revF": 74.5,
+      "epsA": null,
+      "revA": null,
+      "move": null
+    },
+    {
+      "date": "2026-12-14",
+      "time": "16:05",
+      "id": null,
+      "kind": "earn",
+      "ai": true,
+      "name": "Résultats Oracle (ORCL)",
+      "note": "Après la clôture · Date à confirmer",
+      "assets": {
+        "nasdaq": 1,
+        "spx500": 1
+      },
+      "epsF": 1.89,
+      "revF": 21.3,
+      "epsA": null,
+      "revA": null,
+      "move": null
+    },
+    {
+      "date": "2026-12-17",
+      "time": "07:00",
+      "id": null,
+      "kind": "earn",
+      "ai": false,
+      "name": "Résultats Accenture (ACN)",
+      "note": "Avant l’ouverture · Date à confirmer",
+      "assets": {
+        "spx500": 1
+      },
+      "epsF": 3.95,
+      "revF": 19.4,
+      "epsA": null,
+      "revA": null,
+      "move": null
+    },
+    {
+      "date": "2026-12-17",
+      "time": "16:05",
+      "id": null,
+      "kind": "earn",
+      "ai": true,
+      "name": "Résultats Micron (MU)",
+      "note": "Après la clôture · Date à confirmer",
+      "assets": {
+        "nasdaq": 1,
+        "spx500": 1
+      },
+      "epsF": 38.25,
+      "revF": 61.8,
+      "epsA": null,
+      "revA": null,
+      "move": null
+    },
+    {
+      "date": "2026-12-17",
+      "time": "16:05",
+      "id": null,
+      "kind": "earn",
+      "ai": false,
+      "name": "Résultats Nike (NKE)",
+      "note": "Après la clôture · Date à confirmer",
+      "assets": {
+        "spx500": 1,
+        "us30": 1
+      },
+      "epsF": 0.38,
+      "revF": 11.1,
+      "epsA": null,
+      "revA": null,
+      "move": null
     }
   ],
   "fed": {
