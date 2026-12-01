@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T21:47:05Z",
+ "updatedAt": "2026-12-01T22:12:11Z",
  "econ": {
   "values": {
    "adp": {
@@ -36389,8 +36389,106 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-01T17:16:53Z",
+  "asOf": "2026-12-01T22:12:00Z",
   "bankcalls": [
+   {
+    "bank": "UBS",
+    "cat": "cmd",
+    "market": "XAU/USD",
+    "market_en": "XAU/USD",
+    "dir": "long",
+    "target": "5 000 $ d’ici fin 2027 (4 250 $ fin 2026, moyenne 2027 : 4 600 $)",
+    "target_en": "$5,000 by end-2027 ($4,250 end-2026, 2027 average: $4,600)",
+    "horizon": "fin 2027",
+    "horizon_en": "end-2027",
+    "date": "2026-12-01",
+    "src": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz"
+   },
+   {
+    "bank": "Commerzbank",
+    "cat": "fx",
+    "market": "EUR/USD",
+    "market_en": "EUR/USD",
+    "dir": "short",
+    "target": "Prévision abaissée; pas de rebond de l’euro dans le scénario de base",
+    "target_en": "Forecast lowered; no euro rebound in the base case",
+    "horizon": "prochains mois",
+    "horizon_en": "coming months",
+    "date": "2026-12-01",
+    "src": "FXStreet (via TMGM)",
+    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-rebound-against-us-dollar-is-not-the-base-case-commerzbank-202612011316"
+   },
+   {
+    "bank": "Société Générale",
+    "cat": "idx",
+    "market": "S&P 500",
+    "market_en": "S&P 500",
+    "dir": "long",
+    "target": "8 500 d’ici fin 2027",
+    "target_en": "8,500 by end-2027",
+    "horizon": "fin 2027",
+    "horizon_en": "end-2027",
+    "date": "2026-12-01",
+    "src": "Reuters",
+    "url": "https://kfgo.com/2026/12/01/factbox-major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+   },
+   {
+    "bank": "Jefferies",
+    "cat": "idx",
+    "market": "S&P 500",
+    "market_en": "S&P 500",
+    "dir": "long",
+    "target": "9 000 d’ici fin 2027",
+    "target_en": "9,000 by end-2027",
+    "horizon": "fin 2027",
+    "horizon_en": "end-2027",
+    "date": "2026-12-01",
+    "src": "Reuters",
+    "url": "https://kfgo.com/2026/12/01/factbox-major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+   },
+   {
+    "bank": "Wells Fargo",
+    "cat": "idx",
+    "market": "S&P 500",
+    "market_en": "S&P 500",
+    "dir": "long",
+    "target": "8 200 d’ici fin 2027",
+    "target_en": "8,200 by end-2027",
+    "horizon": "fin 2027",
+    "horizon_en": "end-2027",
+    "date": "2026-12-01",
+    "src": "Reuters",
+    "url": "https://kfgo.com/2026/12/01/factbox-major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+   },
+   {
+    "bank": "ING",
+    "cat": "fx",
+    "market": "DXY",
+    "market_en": "DXY",
+    "dir": "range",
+    "target": "104,00 – 104,60 cette semaine",
+    "target_en": "104.00–104.60 this week",
+    "horizon": "semaine du 30 novembre",
+    "horizon_en": "week of November 30",
+    "date": "2026-11-30",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
+   },
+   {
+    "bank": "Scotiabank",
+    "cat": "fx",
+    "market": "DXY",
+    "market_en": "DXY",
+    "dir": "short",
+    "target": "Juste valeur vers 101 (dollar surévalué)",
+    "target_en": "Fair value near 101 (dollar overvalued)",
+    "horizon": "non précisé",
+    "horizon_en": "not specified",
+    "date": "2026-11-30",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
+   },
    {
     "bank": "Commerzbank",
     "cat": "fx",
@@ -36544,20 +36642,6 @@
     "target": "3 340 $ d’ici janvier (scénario de stress)",
     "target_en": "$3,340 by January (stress scenario)",
     "url": "https://www.kitco.com/news/article/2026-11-23/golds-recovery-may-be-short-lived-natixis-warns-drop-3340"
-   },
-   {
-    "bank": "UBS",
-    "cat": "cmd",
-    "date": "2026-11-21",
-    "dir": "long",
-    "horizon": "fin 2027",
-    "horizon_en": "end-2027",
-    "market": "XAU/USD",
-    "market_en": "XAU/USD",
-    "src": "Investing.com",
-    "target": "5 000 $ d’ici fin 2027 (4 200 $ en mars, 4 600 $ en juin)",
-    "target_en": "$5,000 by end-2027 ($4,200 in March, $4,600 in June)",
-    "url": "https://www.investing.com/news/commodities-news/ubs-flags-further-gold-weakness-before-fed-ratecut-expectations-return-5043537"
    },
    {
     "bank": "Société Générale",
@@ -37302,20 +37386,6 @@
     "url": "https://live.euronext.com/en/financial-news/hsbc-lifts-stoxx-600-year-end-target-stronger-earnings-outlook"
    },
    {
-    "bank": "Wells Fargo",
-    "cat": "idx",
-    "date": "2026-09-15",
-    "dir": "long",
-    "horizon": "fin 2026",
-    "horizon_en": "end-2026",
-    "market": "S&P 500",
-    "market_en": "S&P 500",
-    "src": "Reuters",
-    "target": "7 700 d’ici fin 2026 (abaissé de 7 950)",
-    "target_en": "7,700 by end-2026 (lowered from 7,950)",
-    "url": "https://www.kitco.com/news/off-the-wire/2026-09-15/wells-fargo-trims-sp-500-indexs-year-end-target-7700"
-   },
-   {
     "bank": "Commerzbank",
     "cat": "cmd",
     "date": "2026-09-11",
@@ -37448,8 +37518,8 @@
     "cc": "US",
     "ccy": "USD",
     "cut": 0,
-    "hike": 98.9,
-    "hold": 1.1,
+    "hike": 95.9,
+    "hold": 4.1,
     "next": "2026-12-09",
     "rate": "3,75 – 4,00",
     "src": "CME FedWatch"
@@ -37459,11 +37529,11 @@
     "cc": "EU",
     "ccy": "EUR",
     "cut": 0,
-    "hike": 90,
-    "hold": 10,
+    "hike": 96,
+    "hold": 4,
     "next": "2026-12-17",
     "rate": "2,50",
-    "src": "Reuters (via Investing.com)"
+    "src": "Marchés monétaires (Stock Analysis, 1er déc.)"
    },
    {
     "cb": "BoE",
@@ -37503,11 +37573,11 @@
     "cc": "CA",
     "ccy": "CAD",
     "cut": 0,
-    "hike": 83,
-    "hold": 17,
+    "hike": 84,
+    "hold": 16,
     "next": "2026-12-09",
     "rate": "2,50",
-    "src": "Reuters (après le PIB du T3)"
+    "src": "LSEG (La Presse canadienne)"
    },
    {
     "cb": "RBA",
@@ -37535,33 +37605,69 @@
   "recaps": [
    {
     "date": "2026-12-01",
-    "session": "lon",
-    "title": "Londres : le pétrole bondit sur Ormuz, l’or et le franc reculent face à un dollar raffermi",
-    "title_en": "London: oil jumps on Hormuz, gold and the franc slide as the dollar firms",
-    "body": "Le pétrole a dominé la séance européenne : le WTI a gagné 3,56 % après que les Gardiens de la révolution iraniens ont affirmé que trois pétroliers avaient heurté des mines en quittant le détroit d’Ormuz, sur fond d’attaques houthies contre des installations saoudiennes (Reuters). En Europe, l’inflation de la zone euro a ralenti plus que prévu à 3,7 % en novembre (3,9 % attendu), sans changer l’attente d’une hausse de taux de la BCE le 17 décembre (Reuters). À 10 h, des offres d’emploi JOLTS de 7,74 millions (7,46 M attendues) et un ISM manufacturier de 55,4 ont conforté la hausse de taux attendue de la Fed le 9 décembre : l’indice du dollar a gagné 0,43 %, l’or a cédé 1,11 % et l’argent 1,79 %. Le STOXX 600 a progressé d’environ 0,5 %, porté par l’énergie, les mines et les banques.",
-    "body_en": "Oil dominated the European session: WTI gained 3.56% after Iran’s Revolutionary Guards said three tankers hit mines leaving the Strait of Hormuz, amid Houthi attacks on Saudi energy facilities (Reuters). In Europe, euro zone inflation slowed more than expected to 3.7% in November (3.9% expected), without shifting expectations of an ECB rate hike on December 17 (Reuters). At 10 a.m., JOLTS job openings of 7.74 million (7.46M expected) and a manufacturing ISM of 55.4 reinforced the expected Fed hike on December 9: the dollar index gained 0.43%, gold lost 1.11% and silver 1.79%. The STOXX 600 rose about 0.5%, led by energy, miners and banks.",
+    "session": "ny",
+    "title": "New York : les puces relancent Wall Street, le 10 ans grimpe à 5,06 % et l’USD/JPY franchit 160",
+    "title_en": "New York: chipmakers lift Wall Street, the 10-year climbs to 5.06% and USD/JPY breaks 160",
+    "body": "Les valeurs liées à l’IA ont mené une 3e hausse d’affilée à Wall Street : le S&P 500 a gagné 0,8 % à 7 404,20, le Nasdaq 1,3 % à 24 800,05 et le Dow 0,2 % à 50 935,33, avec Nvidia (+2,8 %), Broadcom (+5,4 %) et AMD (+8,4 %) en tête (AP). Un ISM manufacturier de 55,4 (55 attendu) et des offres d’emploi JOLTS à 7,7 millions ont conforté l’attente d’une hausse de taux de la Fed le 9 décembre : le rendement à 10 ans est monté à 5,06 % contre 4,93 % la veille (AP, Kitco). Le dollar en a profité (indice +0,29 %, USD/JPY +0,54 % au-dessus de 160), alors que l’or (−0,77 %) et l’argent (−0,89 %) ont reculé pendant la séance. Le Brent a clôturé en hausse de 4,8 % à 94,79 $ après que l’Iran a affirmé que trois pétroliers avaient heurté des mines près d’Ormuz (AP, Reuters).",
+    "body_en": "AI-linked stocks led a third straight gain on Wall Street: the S&P 500 rose 0.8% to 7,404.20, the Nasdaq 1.3% to 24,800.05 and the Dow 0.2% to 50,935.33, led by Nvidia (+2.8%), Broadcom (+5.4%) and AMD (+8.4%) (AP). A manufacturing ISM of 55.4 (55 expected) and JOLTS job openings of 7.7 million reinforced expectations of a Fed rate hike on December 9: the 10-year yield rose to 5.06% from 4.93% the day before (AP, Kitco). The dollar benefited (index +0.29%, USD/JPY +0.54% above 160), while gold (−0.77%) and silver (−0.89%) fell over the session. Brent settled up 4.8% at $94.79 after Iran said three tankers hit mines near Hormuz (AP, Reuters).",
     "sections": {
      "indices": {
-      "fr": "Le STOXX 600 gagnait 0,48 % à 647,42 vers 9 h 44 GMT, en route vers une 4e hausse d’affilée, avec les mines (+1,6 %) et l’énergie (+1,4 %) en tête; Vestas a bondi de 7,2 % après une hausse de recommandation de BofA, Lufthansa a perdu 3 % après une baisse de JPMorgan, et la tech a reculé (Reuters). À New York, Nvidia (+3,5 %) a mené une ouverture en hausse (Newsquawk).",
-      "en": "The STOXX 600 was up 0.48% at 647.42 around 0944 GMT, on track for a 4th straight gain, led by miners (+1.6%) and energy (+1.4%); Vestas jumped 7.2% after a BofA upgrade, Lufthansa fell 3% after a JPMorgan downgrade, and tech slipped (Reuters). In New York, Nvidia (+3.5%) led a higher open (Newsquawk)."
+      "fr": "Pendant la séance, le Nasdaq 100 a gagné 1,22 %, le S&P 500 0,58 %, le Russell 2000 0,58 % et le Dow 0,39 %; près de la moitié des titres du S&P 500 ont pourtant reculé, et Lennar (−2,5 %) et Builders FirstSource (−2,9 %) ont pâti de la hausse des taux (AP). Après la clôture, Marvell a dépassé les attentes et relevé ses prévisions, mais le titre reculait d’environ 2 % (Investing.com).",
+      "en": "Over the session, the Nasdaq 100 gained 1.22%, the S&P 500 0.58%, the Russell 2000 0.58% and the Dow 0.39%; yet nearly half of S&P 500 stocks fell, and Lennar (−2.5%) and Builders FirstSource (−2.9%) suffered from higher rates (AP). After the close, Marvell beat estimates and guided above consensus, but shares slipped about 2% (Investing.com)."
      },
      "metals": {
-      "fr": "L’or a cédé 1,11 % pendant la séance, vers 3 636 $, après un sommet de 3 704 $ : les offres d’emploi plus fortes que prévu appuient une hausse de taux de la Fed et testent le support de 3 600 $ (Kitco). L’argent a perdu 1,79 %, vers 43,29 $.",
-      "en": "Gold lost 1.11% over the session to around $3,636 after a high of $3,704: stronger-than-expected job openings support a Fed hike and test the $3,600 support (Kitco). Silver fell 1.79% to around $43.29."
+      "fr": "L’or est passé dans le rouge après l’ISM de 10 h (Kitco) et a cédé 0,77 % pendant la séance, vers 3 641 $; l’argent a perdu 0,89 %, vers 43,53 $. UBS a abaissé sa cible de fin 2026 à 4 250 $ (Kitco).",
+      "en": "Gold turned negative after the 10 a.m. ISM (Kitco) and lost 0.77% over the session to around $3,641; silver fell 0.89% to around $43.53. UBS cut its end-2026 target to $4,250 (Kitco)."
      },
      "forex": {
-      "fr": "L’indice du dollar a gagné 0,43 % vers 104,66 après les données américaines; USD/JPY +0,23 % a franchi 160 (160,12), EUR/USD −0,40 % vers 1,0871 après l’inflation plus faible en zone euro, USD/CHF +0,90 % vers 0,8465 et USD/CAD +0,06 % vers 1,4259.",
-      "en": "The dollar index gained 0.43% to around 104.66 after the U.S. data; USD/JPY +0.23% crossed 160 (160.12), EUR/USD −0.40% to about 1.0871 after softer euro zone inflation, USD/CHF +0.90% to about 0.8465 and USD/CAD +0.06% to about 1.4259."
+      "fr": "L’indice du dollar a gagné 0,29 % vers 104,69, près de son sommet de 21 mois : USD/JPY +0,54 % vers 160,78, EUR/USD −0,29 % vers 1,0867 et USD/CAD +0,08 % vers 1,4274.",
+      "en": "The dollar index gained 0.29% to around 104.69, near its 21-month high: USD/JPY +0.54% to about 160.78, EUR/USD −0.29% to about 1.0867 and USD/CAD +0.08% to about 1.4274."
      },
      "crypto": {
-      "fr": "Le bitcoin a ajouté 0,42 % pendant la séance, vers 60 880 $, après un sommet de 61 425 $.",
-      "en": "Bitcoin added 0.42% over the session to around $60,880, after a high of $61,425."
+      "fr": "Le bitcoin est resté stable pendant la séance (−0,03 %, vers 60 565 $) après son rebond nocturne au-dessus de 61 000 $; les FNB bitcoin américains ont subi lundi un 9e jour de sorties d’affilée (423,5 M$) (CoinDesk).",
+      "en": "Bitcoin was flat over the session (−0.03%, around $60,565) after its overnight rebound above $61,000; US spot bitcoin ETFs posted a 9th straight day of outflows on Monday ($423.5M) (CoinDesk)."
      },
      "energy": {
-      "fr": "Le Brent gagnait 2,49 $ (2,8 %) à 92,93 $ vers 13 h 17 GMT (Reuters), puis 4,68 % à 94,67 $ vers 16 h GMT (The National); l’Irak a nié vouloir quitter l’OPEP. Le WTI termine la séance en hausse de 3,56 % vers 86,48 $.",
-      "en": "Brent was up $2.49 (2.8%) at $92.93 by 1317 GMT (Reuters), then 4.68% at $94.67 around 1600 GMT (The National); Iraq denied plans to leave OPEC. WTI ended the session up 3.56% at around $86.48."
+      "fr": "Le Brent a clôturé en hausse de 4,8 % à 94,79 $ (AP); les Gardiens de la révolution ont dit que deux pétroliers avaient explosé sur des mines et qu’un troisième avait pris feu en quittant Ormuz, et la coalition saoudienne a abattu des missiles et des drones houthis (Reuters). Le WTI a gagné 1,47 % pendant la séance new-yorkaise, vers 86,25 $.",
+      "en": "Brent settled up 4.8% at $94.79 (AP); the Revolutionary Guards said two tankers exploded on mines and a third caught fire leaving Hormuz, and the Saudi-led coalition shot down Houthi missiles and drones (Reuters). WTI gained 1.47% during the New York session to around $86.25."
      }
     },
+    "sources": [
+     "https://bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street",
+     "https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices",
+     "https://stockanalysis.com/news/oil-jumps-hormuz-tankers-hit-mines/",
+     "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+     "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616",
+     "https://stocktitan.net/articles/stock-market-today-live-december-1-2026"
+    ]
+   },
+   {
+    "body": "Le pétrole a dominé la séance européenne : le WTI a gagné 3,56 % après que les Gardiens de la révolution iraniens ont affirmé que trois pétroliers avaient heurté des mines en quittant le détroit d’Ormuz, sur fond d’attaques houthies contre des installations saoudiennes (Reuters). En Europe, l’inflation de la zone euro a ralenti plus que prévu à 3,7 % en novembre (3,9 % attendu), sans changer l’attente d’une hausse de taux de la BCE le 17 décembre (Reuters). À 10 h, des offres d’emploi JOLTS de 7,74 millions (7,46 M attendues) et un ISM manufacturier de 55,4 ont conforté la hausse de taux attendue de la Fed le 9 décembre : l’indice du dollar a gagné 0,43 %, l’or a cédé 1,11 % et l’argent 1,79 %. Le STOXX 600 a progressé d’environ 0,5 %, porté par l’énergie, les mines et les banques.",
+    "body_en": "Oil dominated the European session: WTI gained 3.56% after Iran’s Revolutionary Guards said three tankers hit mines leaving the Strait of Hormuz, amid Houthi attacks on Saudi energy facilities (Reuters). In Europe, euro zone inflation slowed more than expected to 3.7% in November (3.9% expected), without shifting expectations of an ECB rate hike on December 17 (Reuters). At 10 a.m., JOLTS job openings of 7.74 million (7.46M expected) and a manufacturing ISM of 55.4 reinforced the expected Fed hike on December 9: the dollar index gained 0.43%, gold lost 1.11% and silver 1.79%. The STOXX 600 rose about 0.5%, led by energy, miners and banks.",
+    "date": "2026-12-01",
+    "sections": {
+     "crypto": {
+      "en": "Bitcoin added 0.42% over the session to around $60,880, after a high of $61,425.",
+      "fr": "Le bitcoin a ajouté 0,42 % pendant la séance, vers 60 880 $, après un sommet de 61 425 $."
+     },
+     "energy": {
+      "en": "Brent was up $2.49 (2.8%) at $92.93 by 1317 GMT (Reuters), then 4.68% at $94.67 around 1600 GMT (The National); Iraq denied plans to leave OPEC. WTI ended the session up 3.56% at around $86.48.",
+      "fr": "Le Brent gagnait 2,49 $ (2,8 %) à 92,93 $ vers 13 h 17 GMT (Reuters), puis 4,68 % à 94,67 $ vers 16 h GMT (The National); l’Irak a nié vouloir quitter l’OPEP. Le WTI termine la séance en hausse de 3,56 % vers 86,48 $."
+     },
+     "forex": {
+      "en": "The dollar index gained 0.43% to around 104.66 after the U.S. data; USD/JPY +0.23% crossed 160 (160.12), EUR/USD −0.40% to about 1.0871 after softer euro zone inflation, USD/CHF +0.90% to about 0.8465 and USD/CAD +0.06% to about 1.4259.",
+      "fr": "L’indice du dollar a gagné 0,43 % vers 104,66 après les données américaines; USD/JPY +0,23 % a franchi 160 (160,12), EUR/USD −0,40 % vers 1,0871 après l’inflation plus faible en zone euro, USD/CHF +0,90 % vers 0,8465 et USD/CAD +0,06 % vers 1,4259."
+     },
+     "indices": {
+      "en": "The STOXX 600 was up 0.48% at 647.42 around 0944 GMT, on track for a 4th straight gain, led by miners (+1.6%) and energy (+1.4%); Vestas jumped 7.2% after a BofA upgrade, Lufthansa fell 3% after a JPMorgan downgrade, and tech slipped (Reuters). In New York, Nvidia (+3.5%) led a higher open (Newsquawk).",
+      "fr": "Le STOXX 600 gagnait 0,48 % à 647,42 vers 9 h 44 GMT, en route vers une 4e hausse d’affilée, avec les mines (+1,6 %) et l’énergie (+1,4 %) en tête; Vestas a bondi de 7,2 % après une hausse de recommandation de BofA, Lufthansa a perdu 3 % après une baisse de JPMorgan, et la tech a reculé (Reuters). À New York, Nvidia (+3,5 %) a mené une ouverture en hausse (Newsquawk)."
+     },
+     "metals": {
+      "en": "Gold lost 1.11% over the session to around $3,636 after a high of $3,704: stronger-than-expected job openings support a Fed hike and test the $3,600 support (Kitco). Silver fell 1.79% to around $43.29.",
+      "fr": "L’or a cédé 1,11 % pendant la séance, vers 3 636 $, après un sommet de 3 704 $ : les offres d’emploi plus fortes que prévu appuient une hausse de taux de la Fed et testent le support de 3 600 $ (Kitco). L’argent a perdu 1,79 %, vers 43,29 $."
+     }
+    },
+    "session": "lon",
     "sources": [
      "https://www.brecorder.com/news/40451496/oil-rises-nearly-3-as-mideast-disruptions-counter-supply-glut-concern",
      "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/",
@@ -37569,7 +37675,9 @@
      "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
      "https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes",
      "https://stocknow.ai/en/breaking-news/gqsf5l0gnzkjtcmkcnjph6p5/newsquawk-european-market-wrap-1st-december-2026"
-    ]
+    ],
+    "title": "Londres : le pétrole bondit sur Ormuz, l’or et le franc reculent face à un dollar raffermi",
+    "title_en": "London: oil jumps on Hormuz, gold and the franc slide as the dollar firms"
    },
    {
     "body": "L’Asie a ouvert décembre en ordre dispersé : la Kospi a bondi de 2,9 % à 5 374,16 portée par SK Hynix (+6,7 %) et des exportations coréennes record en novembre (121,64 G$), le Nikkei a gagné 0,6 % à 60 454,41, mais le Hang Seng a cédé 0,8 % (AP). Le pétrole a rebondi d’environ 1,7 % après des frappes de mines contre des pétroliers près d’Ormuz et des attaques houthies contre des installations saoudiennes (Reuters). Le dollar est resté ferme près de son sommet de 20 mois, une hausse de taux de la Fed le 9 décembre étant tenue pour acquise, et le rendement à 2 ans est monté à 4,76 % (AP). L’or (+0,47 %), l’argent (+1,30 %) et le bitcoin (+1,10 %) ont progressé pendant la séance.",
@@ -38951,46 +39059,64 @@
     ],
     "title": "CoreWeave rallume l’IA : le Nasdaq gagne 1,6 %, l’or glisse sous 4 000 $",
     "title_en": "CoreWeave revives the AI trade: Nasdaq up 1.6%, gold slips below $4,000"
-   },
-   {
-    "body": "Le STOXX 600 a signé un record de clôture, porté par Siemens Energy (+8,3 % après des perspectives relevées) et par les résultats de CoreWeave, qui ont ravivé l’optimisme pour l’IA et fait grimper les contrats à terme du Nasdaq d’environ 2 % avant l’ouverture à New York. Le dollar a profité des paris d’une hausse de taux de la Fed : l’indice a gagné 0,54 %, l’EUR/USD a perdu 0,54 % et l’USD/JPY a monté de 0,62 % près de 159,86. L’or a reculé de 1,45 % et l’argent de 1,87 %. Le pétrole a bondi de 1,84 % avec la poursuite des attaques de navires dans le détroit d’Ormuz.",
-    "body_en": "The STOXX 600 posted a record close, driven by Siemens Energy (+8.3% after raising its outlook) and CoreWeave's results, which revived AI optimism and lifted Nasdaq futures about 2% before the New York open. The dollar benefited from bets on a Fed rate hike: the index gained 0.54%, EUR/USD lost 0.54% and USD/JPY rose 0.62% to near 159.86. Gold fell 1.45% and silver 1.87%. Oil jumped 1.84% as ship attacks continued in the Strait of Hormuz.",
-    "date": "2026-11-11",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin gained 0.29% to $74,213, despite a fourth day of outflows from U.S. spot ETFs on Tuesday.",
-      "fr": "Le bitcoin a gagné 0,29 % à 74 213 $, malgré une quatrième journée de sorties des FNB américains au comptant mardi."
-     },
-     "energy": {
-      "en": "WTI jumped 1.84% to $87.83: ship attacks in Hormuz and Tehran's refusal to negotiate with Washington dampen truce hopes.",
-      "fr": "Le WTI a bondi de 1,84 % à 87,83 $ : les attaques de navires à Ormuz et le refus de Téhéran de négocier avec Washington freinent l’espoir d’une trêve."
-     },
-     "forex": {
-      "en": "The dollar index rose 0.54%; EUR/USD fell 0.54% to 1.1096, USD/JPY rose 0.62% to 159.86 and USD/CAD 0.21% to 1.4244.",
-      "fr": "L’indice du dollar a gagné 0,54 %; l’EUR/USD a chuté de 0,54 % à 1,1096, l’USD/JPY a monté de 0,62 % à 159,86 et l’USD/CAD de 0,21 % à 1,4244."
-     },
-     "indices": {
-      "en": "The STOXX 600 closed at a record, with European tech up about 2%; in New York, Nasdaq 100 futures were up about 2% before the open.",
-      "fr": "Le STOXX 600 a clôturé à un record, la tech européenne gagnant environ 2 %; à New York, les contrats à terme du Nasdaq 100 grimpaient d’environ 2 % avant l’ouverture."
-     },
-     "metals": {
-      "en": "Gold lost 1.45% during the session ($4,066.90 to $4,008.10) and silver 1.87% ($53.06 to $52.07), pressured by the dollar.",
-      "fr": "L’or a perdu 1,45 % pendant la séance (4 066,90 $ à 4 008,10 $) et l’argent 1,87 % (53,06 $ à 52,07 $), sous la pression du dollar."
-     }
-    },
-    "session": "lon",
-    "sources": [
-     "https://finance.yahoo.com/markets/stocks/articles/european-stocks-near-record-high-102945417.html",
-     "https://www.marketscreener.com/news/europe-s-stoxx-600-near-record-high-as-siemens-energy-coreweave-outlooks-lift-sentiment-ce785edbda88f720",
-     "https://au.investing.com/news/commodities-news/oil-rises-from-twomonth-low-as-hormuz-shipping-attacks-offset-iran-truce-hopes-4760347",
-     "https://www.coindesk.com/tech/2026/11/11/live-news-coreweave-jumps-14-as-earnings-fuel-rebound-across-battered-ai-stocks",
-     "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
-    ],
-    "title": "L’Europe touche un record grâce à l’IA; le dollar s’envole et l’or recule de 1,5 %",
-    "title_en": "Europe hits a record on AI; the dollar climbs and gold drops 1.5%"
    }
   ],
   "research": [
+   {
+    "bank": "UBS",
+    "date": "2026-12-01",
+    "topic": "OR",
+    "topic_en": "GOLD",
+    "title": "UBS abaisse sa cible de fin 2026 pour l’or à 4 250 $, mais garde 5 000 $ pour fin 2027",
+    "title_en": "UBS cuts its end-2026 gold target to $4,250 but keeps $5,000 for end-2027",
+    "summary": "Joni Teves ramène la cible de fin 2026 à 4 250 $ (contre 4 500 $) et la moyenne 2027 à 4 600 $ (contre 4 800 $), citant une année « décevante », les hausses de taux et un dollar fort; la cible de 5 000 $ à la fin de 2027 est maintenue et celles de 2028 et 2029 sont relevées.",
+    "summary_en": "Joni Teves lowers the end-2026 target to $4,250 (from $4,500) and the 2027 average to $4,600 (from $4,800), citing a “disappointing” year, rate hikes and a strong dollar; the $5,000 end-2027 target is kept and the 2028 and 2029 targets are raised.",
+    "url": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz"
+   },
+   {
+    "bank": "Commerzbank",
+    "date": "2026-12-01",
+    "topic": "FX",
+    "topic_en": "FX",
+    "title": "Commerzbank abaisse sa prévision pour l’EUR/USD : un rebond de l’euro n’est pas le scénario de base",
+    "title_en": "Commerzbank lowers its EUR/USD forecast: a euro rebound is not the base case",
+    "summary": "Michael Pfister abaisse sa prévision de l’EUR/USD dans les perspectives annuelles, citant une Fed restrictive, les inquiétudes sur la dette en zone euro et une croissance plus faible; l’euro a perdu environ 7 cents depuis la mi-septembre et le dollar reste le facteur décisif.",
+    "summary_en": "Michael Pfister lowers his EUR/USD forecast in the annual outlook, citing a hawkish Fed, euro-area debt worries and weaker growth; the euro has lost about 7 cents since mid-September and the dollar remains the decisive factor.",
+    "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-rebound-against-us-dollar-is-not-the-base-case-commerzbank-202612011316"
+   },
+   {
+    "bank": "MUFG",
+    "date": "2026-11-30",
+    "topic": "FX",
+    "topic_en": "FX",
+    "title": "MUFG : des hausses de la Fed coup sur coup soutiennent le dollar jusqu’à la fin de l’année",
+    "title_en": "MUFG: back-to-back Fed hikes support the dollar into year-end",
+    "summary": "Lee Hardman note que le marché anticipe 25 pb de hausse en décembre, environ 42 pb d’ici janvier et 58 pb d’ici mars; des données d’emploi solides pourraient prolonger les gains du dollar.",
+    "summary_en": "Lee Hardman notes markets price 25bp of hikes in December, about 42bp by January and 58bp by March; strong jobs data could extend the dollar’s gains.",
+    "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
+   },
+   {
+    "bank": "ING",
+    "date": "2026-11-30",
+    "topic": "FX",
+    "topic_en": "FX",
+    "title": "ING voit le DXY se consolider entre 104,00 et 104,60 cette semaine",
+    "title_en": "ING sees DXY consolidating between 104.00 and 104.60 this week",
+    "summary": "Chris Turner s’attend à une consolidation de l’indice du dollar cette semaine, mais juge possible une correction notable la semaine prochaine si la Fed ou l’IPC américain freinent les attentes de nouvelles hausses.",
+    "summary_en": "Chris Turner expects the dollar index to consolidate this week, but sees a meaningful correction possible next week if the Fed or US CPI undercut expectations of further hikes.",
+    "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
+   },
+   {
+    "bank": "Scotiabank",
+    "date": "2026-11-30",
+    "topic": "FX",
+    "topic_en": "FX",
+    "title": "Scotiabank juge le dollar surévalué, avec une juste valeur du DXY vers 101",
+    "title_en": "Scotiabank sees the dollar as overvalued, with DXY fair value near 101",
+    "summary": "Malgré des anticipations agressives de hausses de la Fed, Scotiabank estime que le dollar reste fondamentalement surévalué, sa juste valeur se situant plus près de 101 que du niveau actuel au-dessus de 104.",
+    "summary_en": "Despite aggressive Fed hike pricing, Scotiabank argues the dollar remains fundamentally overvalued, with fair value closer to 101 than the current level above 104.",
+    "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
+   },
    {
     "bank": "Commerzbank",
     "date": "2026-11-30",
