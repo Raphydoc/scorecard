@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T21:14:30Z",
+ "updatedAt": "2026-12-01T21:36:44Z",
  "econ": {
   "values": {
    "adp": {
@@ -1648,14 +1648,14 @@
     "spx500": 1
    },
    "date": "2026-12-01",
-   "epsA": null,
+   "epsA": 1.11,
    "epsF": 1.1,
    "id": null,
    "kind": "earn",
-   "move": null,
+   "move": -3.7,
    "name": "Résultats Marvell (MRVL)",
    "note": "Après la clôture · Date à confirmer",
-   "revA": null,
+   "revA": 3.155,
    "revF": 3.15,
    "time": "16:05"
   },
@@ -1797,22 +1797,22 @@
    "time": "16:05"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:05",
-   "id": null,
-   "kind": "earn",
    "ai": true,
-   "name": "Résultats Adobe (ADBE)",
-   "note": "Après la clôture · Date à confirmer",
    "assets": {
     "nasdaq": 1,
     "spx500": 1
    },
-   "epsF": 6.33,
-   "revF": 6.83,
+   "date": "2026-12-09",
    "epsA": null,
+   "epsF": 6.33,
+   "id": null,
+   "kind": "earn",
+   "move": null,
+   "name": "Résultats Adobe (ADBE)",
+   "note": "Après la clôture · Date à confirmer",
    "revA": null,
-   "move": null
+   "revF": 6.83,
+   "time": "16:05"
   },
   {
    "a": null,
@@ -1855,93 +1855,93 @@
    "time": "08:30"
   },
   {
+   "ai": false,
+   "assets": {
+    "nasdaq": 1,
+    "spx500": 1
+   },
    "date": "2026-12-10",
-   "time": "16:05",
+   "epsA": null,
+   "epsF": 4.9,
    "id": null,
    "kind": "earn",
-   "ai": false,
+   "move": null,
    "name": "Résultats Costco (COST)",
    "note": "Après la clôture · Date à confirmer",
+   "revA": null,
+   "revF": 74.5,
+   "time": "16:05"
+  },
+  {
+   "ai": true,
    "assets": {
     "nasdaq": 1,
     "spx500": 1
    },
-   "epsF": 4.9,
-   "revF": 74.5,
-   "epsA": null,
-   "revA": null,
-   "move": null
-  },
-  {
    "date": "2026-12-14",
-   "time": "16:05",
+   "epsA": null,
+   "epsF": 1.89,
    "id": null,
    "kind": "earn",
-   "ai": true,
+   "move": null,
    "name": "Résultats Oracle (ORCL)",
    "note": "Après la clôture · Date à confirmer",
-   "assets": {
-    "nasdaq": 1,
-    "spx500": 1
-   },
-   "epsF": 1.89,
-   "revF": 21.3,
-   "epsA": null,
    "revA": null,
-   "move": null
+   "revF": 21.3,
+   "time": "16:05"
   },
   {
+   "ai": false,
+   "assets": {
+    "spx500": 1
+   },
    "date": "2026-12-17",
-   "time": "07:00",
+   "epsA": null,
+   "epsF": 3.95,
    "id": null,
    "kind": "earn",
-   "ai": false,
+   "move": null,
    "name": "Résultats Accenture (ACN)",
    "note": "Avant l’ouverture · Date à confirmer",
-   "assets": {
-    "spx500": 1
-   },
-   "epsF": 3.95,
-   "revF": 19.4,
-   "epsA": null,
    "revA": null,
-   "move": null
+   "revF": 19.4,
+   "time": "07:00"
   },
   {
-   "date": "2026-12-17",
-   "time": "16:05",
-   "id": null,
-   "kind": "earn",
    "ai": true,
-   "name": "Résultats Micron (MU)",
-   "note": "Après la clôture · Date à confirmer",
    "assets": {
     "nasdaq": 1,
     "spx500": 1
    },
-   "epsF": 38.25,
-   "revF": 61.8,
-   "epsA": null,
-   "revA": null,
-   "move": null
-  },
-  {
    "date": "2026-12-17",
-   "time": "16:05",
+   "epsA": null,
+   "epsF": 38.25,
    "id": null,
    "kind": "earn",
-   "ai": false,
-   "name": "Résultats Nike (NKE)",
+   "move": null,
+   "name": "Résultats Micron (MU)",
    "note": "Après la clôture · Date à confirmer",
+   "revA": null,
+   "revF": 61.8,
+   "time": "16:05"
+  },
+  {
+   "ai": false,
    "assets": {
     "spx500": 1,
     "us30": 1
    },
-   "epsF": 0.38,
-   "revF": 11.1,
+   "date": "2026-12-17",
    "epsA": null,
+   "epsF": 0.38,
+   "id": null,
+   "kind": "earn",
+   "move": null,
+   "name": "Résultats Nike (NKE)",
+   "note": "Après la clôture · Date à confirmer",
    "revA": null,
-   "move": null
+   "revF": 11.1,
+   "time": "16:05"
   }
  ],
  "fed": {
