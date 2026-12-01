@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:42:38Z",
+  "updatedAt": "2026-12-01T19:15:06Z",
   "econ": {
     "values": {
       "adp": {
@@ -39478,18 +39478,18 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-01T18:15:37Z",
+    "asOf": "2026-12-01T19:15:06Z",
     "summary": {
-      "fr": "Les titres de l'IA rebondissent : Nvidia, AMD et Broadcom mènent Wall Street avec la possible part de l'État américain dans Nvidia, et la peur recule (VIX −10 %). Le pétrole bondit de 4 % avec les mines près d'Ormuz et les menaces iraniennes, tandis que de bonnes données (JOLTS, ISM) gardent une hausse de taux de la Fed le 9 décembre sur la table : taux à 10 ans à 5 %, or en baisse de 1 %, franc suisse au plus bas en 18 mois.",
-      "en": "AI stocks rebound: Nvidia, AMD and Broadcom lead Wall Street on a possible U.S. government stake in Nvidia, and fear recedes (VIX −10%). Oil jumps 4% on mines near Hormuz and Iranian threats, while solid data (JOLTS, ISM) keep a Dec. 9 Fed hike on the table: 10-year yield at 5%, gold down 1%, Swiss franc at an 18-month low.",
+      "fr": "Les puces mènent le rebond : AMD, Broadcom et Nvidia font grimper le Nasdaq avec la possible part de l'État américain dans Nvidia, et la peur recule (VIX −12 %). Le pétrole bondit de près de 5 % avec les mines près d'Ormuz et Trump qui écarte un accord avec l'Iran, tandis que de bonnes données (JOLTS, ISM) gardent une hausse de taux de la Fed le 9 décembre sur la table : taux à 10 ans au-dessus de 5 %, or en baisse, yen et franc suisse faibles.",
+      "en": "Chips lead the rebound: AMD, Broadcom and Nvidia lift the Nasdaq on a possible U.S. government stake in Nvidia, and fear recedes (VIX −12%). Oil jumps nearly 5% on mines near Hormuz and Trump ruling out a deal with Iran, while solid data (JOLTS, ISM) keep a Dec. 9 Fed hike on the table: 10-year yield above 5%, gold lower, yen and Swiss franc weak.",
       "src": [
         [
           "Reuters (Kitco) : les Bourses mondiales commencent décembre en hausse",
           "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases"
         ],
         [
-          "Investing.com : le pétrole gagne avec les attaques au Moyen-Orient",
-          "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
+          "Investing.com : Trump ne cherche pas d'accord avec l'Iran",
+          "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376"
         ],
         [
           "Kitco : l'or sous pression après les offres d'emploi",
@@ -39499,21 +39499,21 @@
     },
     "items": {
       "nasdaq": {
-        "move": "+1,4 %",
-        "fr": "Le Nasdaq grimpe, porté par Nvidia (+3 %) : Trump envisagerait sérieusement une participation de l'État américain dans l'entreprise, et la peur baisse (VIX −10 %) après le pire novembre depuis 2008. Microsoft et Apple reculent quand même.",
-        "en": "The Nasdaq climbs, led by Nvidia (+3%): Trump is reportedly serious about a U.S. government stake in the company, and fear eases (VIX −10%) after the worst November since 2008. Microsoft and Apple still slip.",
+        "move": "+1,5 %",
+        "fr": "Le Nasdaq grimpe, porté par les puces : Trump envisagerait sérieusement une part de l'État américain dans Nvidia, et la cheffe des finances de Nvidia assure que « tout est intact » malgré l'affaire d'espionnage. La peur recule (VIX −12 %), mais Microsoft (−2 %) et Apple freinent la hausse.",
+        "en": "The Nasdaq climbs on chips: Trump is reportedly serious about a U.S. government stake in Nvidia, and Nvidia's CFO says 'everything is intact' despite the spying affair. Fear recedes (VIX −12%), but Microsoft (−2%) and Apple limit the gain.",
         "src": [
-          [
-            "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
-            "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
-          ],
           [
             "Investing.com : Trump sérieux sur une part dans Nvidia",
             "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
           ],
           [
-            "Reuters (Kitco) : les Bourses mondiales commencent décembre en hausse",
-            "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases"
+            "Investing.com : la cheffe des finances de Nvidia dit que « tout est intact »",
+            "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377"
+          ],
+          [
+            "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
+            "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
           ]
         ]
       },
@@ -39552,7 +39552,7 @@
         ]
       },
       "rut": {
-        "move": "+0,9 %",
+        "move": "+0,7 %",
         "fr": "Les petites capitalisations suivent la remontée de Wall Street, mais le taux à 10 ans à 5 % les freine, car elles dépendent plus de l'emprunt.",
         "en": "Small caps follow Wall Street's rebound, but the 10-year yield at 5% holds them back since they rely more on borrowing.",
         "src": [
@@ -39567,28 +39567,28 @@
         ]
       },
       "sox": {
-        "move": "+4,1 %",
-        "fr": "Les semi-conducteurs mènent : AMD (+7 %), Broadcom et Nvidia montent avec la possible part de Washington dans Nvidia et le gros contrat Cerebras–Nvidia. Micron ajoute que la pénurie de mémoire liée à l'IA va durer jusqu'en 2028, signe que la demande reste forte.",
-        "en": "Chips lead: AMD (+7%), Broadcom and Nvidia rise on a possible Washington stake in Nvidia and the big Cerebras–Nvidia deal. Micron adds that the AI-driven memory shortage will last into 2028, a sign demand stays strong.",
+        "move": "+4,8 %",
+        "fr": "Les semi-conducteurs s'envolent : AMD (+8 %) et Broadcom (+6 %) mènent, avec la possible part de Washington dans Nvidia, le contrat Cerebras–Nvidia et Micron qui voit la pénurie de mémoire liée à l'IA durer jusqu'en 2028. Nvidia rassure aussi en disant que « tout est intact ».",
+        "en": "Chips soar: AMD (+8%) and Broadcom (+6%) lead on a possible Washington stake in Nvidia, the Cerebras–Nvidia deal and Micron seeing the AI memory shortage last into 2028. Nvidia also reassures that 'everything is intact'.",
         "src": [
           [
             "Investing.com : Trump sérieux sur une part dans Nvidia",
             "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
           ],
           [
-            "Investing.com : Nvidia, AMD et Broadcom montent avant l'ouverture",
-            "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214"
-          ],
-          [
             "Investing.com : Micron voit la pénurie de mémoire durer jusqu'en 2028",
             "https://www.investing.com/news/stock-market-news/micron-sees-memory-shortages-deepening-through-2028-as-ai-demand-reshapes-industry-5059182"
+          ],
+          [
+            "Investing.com : la cheffe des finances de Nvidia dit que « tout est intact »",
+            "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377"
           ]
         ]
       },
       "xauusd": {
-        "move": "−1,2 %",
-        "fr": "L'or recule vers 3 620 $ : les offres d'emploi américaines (JOLTS) dépassent les prévisions, ce qui renforce les paris d'une hausse de taux de la Fed le 9 décembre et soutient le dollar et les taux.",
-        "en": "Gold falls toward $3,620: U.S. job openings (JOLTS) beat forecasts, strengthening bets on a Fed rate hike on Dec. 9 and lifting the dollar and yields.",
+        "move": "−0,8 %",
+        "fr": "L'or recule vers 3 635 $ : les offres d'emploi américaines (JOLTS) dépassent les prévisions, ce qui renforce les paris d'une hausse de taux de la Fed le 9 décembre et pousse le taux à 10 ans au-dessus de 5 %. Les tensions avec l'Iran limitent la baisse.",
+        "en": "Gold slips toward $3,635: U.S. job openings (JOLTS) beat forecasts, strengthening bets on a Fed hike on Dec. 9 and pushing the 10-year yield above 5%. Tensions with Iran limit the drop.",
         "src": [
           [
             "Kitco : l'or sous pression après les offres d'emploi",
@@ -39601,9 +39601,9 @@
         ]
       },
       "xagusd": {
-        "move": "−0,4 %",
-        "fr": "L'argent efface son gain du matin : il montait avec les métaux industriels, mais les offres d'emploi (JOLTS) plus fortes que prévu ravivent les paris de hausse de taux de la Fed et pèsent sur les métaux précieux.",
-        "en": "Silver gives back its morning gain: it was rising with industrial metals, but stronger-than-expected JOLTS job openings revive Fed hike bets and weigh on precious metals.",
+        "move": "+0,2 %",
+        "fr": "L'argent reste presque stable : les métaux industriels comme le cuivre l'aident, mais les offres d'emploi (JOLTS) plus fortes que prévu ravivent les paris de hausse de taux de la Fed et pèsent sur les métaux précieux.",
+        "en": "Silver is nearly flat: industrial metals like copper help, but stronger-than-expected JOLTS job openings revive Fed hike bets and weigh on precious metals.",
         "src": [
           [
             "FXStreet : l'argent grimpait malgré la hausse des taux",
@@ -39616,9 +39616,9 @@
         ]
       },
       "usoil": {
-        "move": "+4,4 %",
-        "fr": "Le pétrole bondit (+4 %) : selon les Gardiens de la révolution iraniens, des pétroliers ont heurté des mines à la sortie d'Ormuz, et un responsable de leur marine promet bientôt des actions contre le blocus naval américain. Le risque sur l'offre l'emporte sur la crainte d'un surplus.",
-        "en": "Oil jumps (+4%): Iran's Revolutionary Guards say tankers hit mines leaving Hormuz, and a Guards navy official vows action soon against the U.S. naval blockade. Supply risk outweighs glut worries.",
+        "move": "+4,8 %",
+        "fr": "Le pétrole bondit (près de +5 %) : des pétroliers auraient heurté des mines à la sortie d'Ormuz, l'Iran promet une riposte au blocus naval américain, et Trump dit ne chercher « d'aucune façon » un accord avec Téhéran. Le risque sur l'offre l'emporte sur la crainte d'un surplus.",
+        "en": "Oil jumps (nearly +5%): tankers reportedly hit mines leaving Hormuz, Iran vows to counter the U.S. naval blockade, and Trump says he is not seeking a deal with Tehran 'in any way'. Supply risk outweighs glut worries.",
         "src": [
           [
             "Investing.com : le pétrole gagne avec les perturbations au Moyen-Orient",
@@ -39627,13 +39627,17 @@
           [
             "Investing.com : l'Iran prépare une riposte au blocus américain",
             "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
+          ],
+          [
+            "Investing.com : Trump ne cherche pas d'accord avec l'Iran",
+            "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376"
           ]
         ]
       },
       "btcusd": {
-        "move": "+1,4 %",
-        "fr": "Le bitcoin rebondit vers 60 400 $ après son pire mois depuis 2022, car des paris à la baisse se dénouent. Le rebond reste fragile : les FNB au comptant perdent des fonds pour un 9e jour et les achats des entreprises ralentissent.",
-        "en": "Bitcoin rebounds toward $60,400 after its worst month since 2022 as bearish bets unwind. The bounce is fragile: spot ETFs log a ninth day of outflows and corporate buying slows.",
+        "move": "+2,0 %",
+        "fr": "Le bitcoin rebondit vers 60 700 $ après son pire mois depuis 2022, car des paris à la baisse se dénouent et l'appétit pour le risque revient à Wall Street. Le rebond reste fragile : les FNB au comptant perdent des fonds pour un 9e jour.",
+        "en": "Bitcoin rebounds toward $60,700 after its worst month since 2022 as bearish bets unwind and risk appetite returns on Wall Street. The bounce is fragile: spot ETFs log a ninth day of outflows.",
         "src": [
           [
             "CoinDesk : le bitcoin rebondit après son pire mois depuis 2022",
@@ -39695,7 +39699,7 @@
         ]
       },
       "audusd": {
-        "move": "+0,3 %",
+        "move": "+0,2 %",
         "fr": "L'aussie monte vers 0,663 $ : la gouverneure de la RBA, Michele Bullock, juge l'inflation encore trop haute et la politique restrictive, ce qui garde vivants les paris sur une hausse de taux. Le PIB australien sort mercredi.",
         "en": "The Aussie rises toward $0.663: RBA Governor Michele Bullock says inflation is still too high and policy restrictive, keeping hike bets alive. Australian GDP is due Wednesday.",
         "src": [
@@ -39710,7 +39714,7 @@
         ]
       },
       "eurcad": {
-        "move": "−0,2 %",
+        "move": "−0,1 %",
         "fr": "L'euro recule face au huard : l'inflation de la zone euro a ralenti plus que prévu, tandis que le bond du pétrole soutient la devise canadienne.",
         "en": "The euro slips against the loonie: euro zone inflation slowed more than expected, while the oil jump supports the Canadian currency.",
         "src": [
@@ -39725,7 +39729,7 @@
         ]
       },
       "euraud": {
-        "move": "−0,4 %",
+        "move": "−0,3 %",
         "fr": "L'euro recule face à l'aussie : Michele Bullock (RBA) juge l'inflation trop haute, ce qui soutient l'aussie, alors que l'inflation de la zone euro a ralenti plus que prévu.",
         "en": "The euro falls against the Aussie: RBA's Michele Bullock sees inflation as too high, supporting the Aussie, while euro zone inflation slowed more than expected.",
         "src": [
@@ -39751,9 +39755,9 @@
         ]
       },
       "usdjpy": {
-        "move": "+0,6 %",
-        "fr": "L'USD/JPY dépasse 160 : les offres d'emploi solides et les paris de hausse de la Fed creusent l'écart de taux avec le Japon. Le risque que Tokyo intervienne près de ce niveau freine la montée.",
-        "en": "USD/JPY tops 160: solid job openings and Fed hike bets widen the rate gap with Japan. The risk of Tokyo intervening near this level caps the rise.",
+        "move": "+0,8 %",
+        "fr": "L'USD/JPY grimpe vers 160,8 : les offres d'emploi solides et les paris de hausse de la Fed creusent l'écart de taux avec le Japon. Le risque que Tokyo intervienne près de ces niveaux freine la montée.",
+        "en": "USD/JPY climbs toward 160.8: solid job openings and Fed hike bets widen the rate gap with Japan. The risk of Tokyo intervening near these levels caps the rise.",
         "src": [
           [
             "FXStreet : le yen faiblit avec les paris de hausse de la Fed",
@@ -39766,9 +39770,9 @@
         ]
       },
       "usdcad": {
-        "move": "0,0 %",
-        "fr": "Le huard tient bon près de 1,426 : le bond de 5 % du pétrole avec les attaques autour d'Ormuz l'aide, ce qui compense un dollar américain soutenu par les taux.",
-        "en": "The loonie holds near 1.426: oil's 5% jump on attacks around Hormuz helps it, offsetting a U.S. dollar supported by yields.",
+        "move": "+0,1 %",
+        "fr": "Le huard tient bon près de 1,428 : le bond de près de 5 % du pétrole avec les tensions autour d'Ormuz l'aide, ce qui compense un dollar américain soutenu par les taux.",
+        "en": "The loonie holds near 1.428: oil's nearly 5% jump on Hormuz tensions helps, offsetting a U.S. dollar supported by yields.",
         "src": [
           [
             "Investing.com : les contrats du TSX montent avec le pétrole",
@@ -39781,7 +39785,7 @@
         ]
       },
       "usdchf": {
-        "move": "+0,7 %",
+        "move": "+0,8 %",
         "fr": "Le franc suisse tombe à son plus bas en 18 mois face au dollar : la Fed s'apprête à monter ses taux alors que la BNS garde les siens très bas, et le retour de l'appétit pour le risque réduit l'attrait de valeur refuge.",
         "en": "The Swiss franc hits an 18-month low against the dollar: the Fed is poised to hike while the SNB keeps rates very low, and returning risk appetite cuts its safe-haven appeal.",
         "src": [
@@ -39807,7 +39811,7 @@
         ]
       },
       "eurjpy": {
-        "move": "+0,5 %",
+        "move": "+0,6 %",
         "fr": "L'euro monte face au yen, qui faiblit partout : les paris d'une hausse de taux de la Fed élargissent l'écart de taux avec le Japon et poussent les investisseurs hors du yen.",
         "en": "The euro rises against the yen, which is weak across the board: Fed rate-hike bets widen the rate gap with Japan and push investors out of the yen.",
         "src": [
