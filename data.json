@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:14:55Z",
+ "updatedAt": "2026-12-01T22:47:46Z",
  "econ": {
   "values": {
    "adp": {
@@ -1981,6 +1981,40 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "16:30",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500",
+    "us30",
+    "usoil",
+    "xauusd",
+    "usdjpy",
+    "usd"
+   ],
+   "title": "Wall Street termine en hausse : le Nasdaq gagne 1,31 %, le S&P 500 0,82 %, le pétrole bondit de 4,6 %",
+   "title_en": "U.S. stocks close higher: Nasdaq up 1.31%, S&P 500 up 0.82%, oil jumps 4.6%",
+   "summary": "Le Dow Jones a fini en hausse de 0,22 % à 50 937,35, le S&P 500 de 0,82 % à 7 404,74 et le Nasdaq de 1,31 %, tandis que le VIX reculait de 12,34 % à 19,25. Le WTI de janvier a grimpé de 4,59 % à 86,18 $, l'or de février a cédé 0,96 % et l'USD/JPY a avancé de 0,77 % à 160,86. Nvidia (+2,78 %) et Cisco (+3,62 %) ont mené le Dow, alors que Microsoft (-2,41 %) a reculé.",
+   "summary_en": "The Dow closed up 0.22% at 50,937.35, the S&P 500 rose 0.82% to 7,404.74 and the Nasdaq gained 1.31%, while the VIX fell 12.34% to 19.25. January WTI jumped 4.59% to $86.18, February gold slipped 0.96% and USD/JPY rose 0.77% to 160.86. Nvidia (+2.78%) and Cisco (+3.62%) led the Dow, while Microsoft (-2.41%) fell.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-022-5059714"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "16:28",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq"
+   ],
+   "title": "Après la clôture : GitLab bondit de 22 %, Okta recule de 8 %, Credo et Marvell cèdent malgré de bons résultats",
+   "title_en": "After-hours movers: GitLab jumps 22%, Okta falls 8%, Credo and Marvell slip despite beats",
+   "summary": "GitLab gagne 22 % hors séance après un T3 supérieur aux attentes (BPA de 0,24 $ contre 0,20 $) et des prévisions annuelles relevées, et NetApp prend 3 %. Okta perd 8 % (prudence sur les dépenses TI des entreprises), Credo 6 %, MongoDB et Marvell 4 % chacun, des prises de profits malgré des résultats et prévisions supérieurs au consensus. Ces réactions donnent le ton aux valeurs technologiques du Nasdaq pour mercredi.",
+   "summary_en": "GitLab jumped 22% after hours on a Q3 beat (EPS $0.24 vs. $0.20) and raised full-year guidance, and NetApp rose 3%. Okta fell 8% on cautious enterprise IT spending, Credo 6%, and MongoDB and Marvell 4% each, as investors took profits despite results and guidance above consensus. The moves set the tone for Nasdaq tech names on Wednesday.",
+   "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
+  },
+  {
+   "date": "2026-12-01",
    "time": "16:14",
    "source": "Investing.com",
    "impact": "med",
@@ -2568,35 +2602,6 @@
    "title": "L'Europe devance les États-Unis, les marchés exposés à l'IA écopant le plus",
    "title_en": "Europe outpaces the U.S. as AI-exposed markets bear the brunt",
    "url": "https://www.investing.com/news/stock-market-news/europe-outpaces-the-us-as-aiexposed-markets-bear-the-brunt-5057594"
-  },
-  {
-   "assets": [
-    "usoil"
-   ],
-   "date": "2026-12-01",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le transporteur transatlantique à bas prix Norse Atlantic a déposé son bilan et cessé ses vols, plombé par la hausse des coûts du carburant liée à la guerre en Iran. Il s'ajoute à d'autres compagnies aériennes en faillite cette année, signe du poids des prix élevés du pétrole sur l'économie réelle.",
-   "summary_en": "Low-cost transatlantic carrier Norse Atlantic has filed for bankruptcy and halted flights, hit by higher fuel costs tied to the Iran war. It joins other airlines that have failed this year, a sign of how high oil prices are weighing on the real economy.",
-   "time": "02:18",
-   "title": "Norse Atlantic se place sous la protection de la faillite et suspend ses vols, la guerre en Iran faisant grimper le carburant",
-   "title_en": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
-   "url": "https://www.investing.com/news/stock-market-news/norse-atlantic-files-for-bankruptcy-halts-flights-as-iran-war-drives-up-fuel-costs-5057577"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-01",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Selon un rapport relayé par Investing.com, la Société Générale resserre ses prêts au secteur des centres de données, signe que l'essor de l'IA commence à montrer des fissures. Ça ajoute aux doutes sur le financement de l'IA qui pèsent sur les titres technos du Nasdaq et du S&P 500.",
-   "summary_en": "According to a report carried by Investing.com, Societe Generale is tightening its lending to data centres, a sign the AI boom is showing cracks. It adds to doubts about AI financing weighing on tech stocks in the Nasdaq and S&P 500.",
-   "time": "01:23",
-   "title": "SocGen resserre ses prêts aux centres de données alors que l'essor de l'IA montre des fissures",
-   "title_en": "SocGen tightens data centre lending as AI boom shows cracks - report",
-   "url": "https://www.investing.com/news/stock-market-news/socgen-tightens-data-centre-lending-as-ai-boom-shows-cracks--report-93CH-5057505"
   }
  ],
  "live": {
