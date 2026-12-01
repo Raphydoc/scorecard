@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:42:40Z",
+  "updatedAt": "2026-12-01T09:42:14Z",
   "econ": {
     "values": {
       "adp": {
@@ -1805,6 +1805,23 @@
   "news": [
     {
       "date": "2026-12-01",
+      "time": "03:56",
+      "source": "CNBC",
+      "impact": "med",
+      "assets": [
+        "usd",
+        "usdjpy",
+        "xauusd",
+        "spx500"
+      ],
+      "title": "Les rendements du Trésor augmentent légèrement alors que les investisseurs attendent les données sur l'emploi",
+      "title_en": "Treasury yields inch higher as investors await jobs data",
+      "summary": "Les rendements des obligations du Trésor américain montent légèrement mardi matin, les investisseurs se tournant vers les données sur l'emploi attendues cette semaine. Des rendements plus élevés soutiennent le dollar et pèsent sur l'or et les actions sensibles aux taux.",
+      "summary_en": "U.S. Treasury yields edged higher on Tuesday morning as investors looked ahead to this week's labor market data. Higher yields tend to support the dollar and weigh on gold and rate-sensitive stocks.",
+      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+    },
+    {
+      "date": "2026-12-01",
       "time": "03:08",
       "source": "Investing.com",
       "impact": "med",
@@ -1817,6 +1834,21 @@
       "summary": "Le STOXX 600 gagne 0,6 % en début de séance, le DAX 0,7 % et le CAC 40 et le FTSE 100 0,6 % chacun, la techno menant un rebond de soulagement. L'IPC préliminaire de novembre de la zone euro, attendu plus tard mardi, devrait ralentir à 3,8 % sur un an (contre 4 % en octobre), le noyau restant à 2,6 %. Les marchés anticipent une autre hausse de taux de la BCE le 17 décembre, ce qui compte pour l'EUR/USD, tandis qu'une hausse de la Fed le 9 décembre est vue comme quasi acquise.",
       "summary_en": "The STOXX 600 rose 0.6% in early dealing, Germany's DAX 0.7% and the CAC 40 and FTSE 100 0.6% each, with battered tech stocks leading a relief rebound. Preliminary November euro zone CPI, due later Tuesday, is expected to cool to 3.8% year-on-year from 4% in October, with core steady at 2.6%. Money markets price another ECB hike on December 17, which matters for EUR/USD, while a Fed hike on December 9 is seen as virtually a lock.",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-kick-off-dec-at-over-oneweek-highs--ahead-of-cpi-5057639"
+    },
+    {
+      "date": "2026-12-01",
+      "time": "03:00",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usoil",
+        "usdcad"
+      ],
+      "title": "Le pétrole gagne plus d'un dollar alors que les perturbations au Moyen-Orient contrent les craintes de surabondance",
+      "title_en": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
+      "summary": "Le WTI gagnait 1,73 $ (2,1 %) à 84,13 $ et le Brent 1,77 $ (2 %) à 92,21 $ mardi matin, après des pertes mensuelles en novembre. Deux pétroliers ont explosé sur des mines en quittant le détroit d'Ormuz et les Houthis intensifient leurs attaques contre les infrastructures saoudiennes. La production américaine près de records et une baisse attendue des prix saoudiens vers l'Asie limitent la hausse.",
+      "summary_en": "WTI rose $1.73 (2.1%) to $84.13 and Brent $1.77 (2%) to $92.21 on Tuesday morning after monthly losses in November. Two tankers exploded after hitting mines while leaving the Strait of Hormuz, and the Houthis stepped up attacks on Saudi energy infrastructure. Near-record U.S. output and an expected Saudi price cut to Asia cap the gains.",
+      "url": "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
     },
     {
       "assets": [
@@ -1953,21 +1985,6 @@
       "title": "Les titres chinois de la robotique reculent après l'imposition de contrôles à l'exportation par Pékin",
       "title_en": "Chinese robotics stocks slide as Beijing imposes export controls",
       "url": "https://www.investing.com/news/stock-market-news/chinese-robotics-stocks-slide-as-beijing-imposes-export-controls-5057336"
-    },
-    {
-      "assets": [
-        "usoil",
-        "usdcad"
-      ],
-      "date": "2026-11-30",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Les cours du pétrole progressent légèrement en soirée (dépêche Reuters reprise par Investing.com) : les perturbations d'approvisionnement au Moyen-Orient font contrepoids aux inquiétudes sur un surplus de l'offre, après la chute d'environ 20 % du brut en novembre. Le WTI et le huard, sensible au pétrole, restent à surveiller.",
-      "summary_en": "Oil prices edged higher in the evening (Reuters report carried by Investing.com) as Middle East supply disruptions offset concerns about a supply glut, following crude's roughly 20% slide in November. WTI and the oil-sensitive Canadian dollar remain in focus.",
-      "time": "20:48",
-      "title": "Le pétrole grimpe légèrement, les perturbations au Moyen-Orient contrebalançant les craintes de surplus",
-      "title_en": "Oil edges higher as Mideast disruptions counter supply glut concern",
-      "url": "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
     },
     {
       "assets": [
@@ -2406,21 +2423,6 @@
       "title": "Morgan Stanley estime que c'est le « moment d'y aller » pour les actions américaines",
       "title_en": "Morgan Stanley sees 'go time' for U.S. stocks, adds these stocks to buy list",
       "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-sees-go-time-for-us-stocks-adds-these-stocks-to-buy-list-5055432"
-    },
-    {
-      "assets": [
-        "btcusd",
-        "nasdaq"
-      ],
-      "date": "2026-11-30",
-      "impact": "med",
-      "source": "CoinDesk",
-      "summary": "Le bitcoin, autour de 60 000 $, a perdu environ 23 % en novembre, sa pire baisse mensuelle depuis juin 2022, et aligne une huitième perte hebdomadaire d'affilée, alors que les contrats du Nasdaq 100 gagnaient 1 %. Les FNB bitcoin au comptant américains ont subi 389 M$ de sorties vendredi et un record de 5,78 G$ sur le mois. Sur Deribit, l'option de vente à 58 000 $ échéant le 4 décembre domine, et un rapport sur l'emploi plus fort que les 85 000 postes attendus vendredi pourrait ouvrir la voie à une hausse de taux de la Fed le 9 décembre.",
-      "summary_en": "Bitcoin, around $60,000, has fallen about 23% in November, its steepest monthly drop since June 2022, and is on an eighth straight weekly loss, even as Nasdaq-100 futures rose 1%. U.S. spot bitcoin ETFs saw $389 million of outflows on Friday and a record $5.78 billion for the month. On Deribit, the Dec. 4 $58,000 put has the largest open interest, and a jobs report stronger than the 85,000 expected Friday could clear the way for a Fed rate hike on Dec. 9.",
-      "time": "06:30",
-      "title": "Le bitcoin se dirige vers une chute en novembre malgré le rebond des Bourses; les options de vente dominent",
-      "title_en": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
     }
   ],
   "live": {
