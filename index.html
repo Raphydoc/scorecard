@@ -2200,7 +2200,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const w = $('whyBox'); if(w) w.innerHTML = whyHtml(state.asset);
     if(state.page==='score' && typeof renderFiche==='function') renderFiche();
   }
-  function renderAll(){ if(typeof renderTape==='function') renderTape(); renderSummary(); renderTable(); renderHistory(); renderCalendar(); renderFed(); renderTop(); if(typeof renderEarn==='function') renderEarn(); if(typeof renderP2==='function') renderP2(); }
+  function renderAll(){ try{ fillSynthCot(); }catch(e){} if(typeof renderTape==='function') renderTape(); renderSummary(); renderTable(); renderHistory(); renderCalendar(); renderFed(); renderTop(); if(typeof renderEarn==='function') renderEarn(); if(typeof renderP2==='function') renderP2(); }
 
   // ---------- editing ----------
   let dirty = {econ:false, xauusd:false, nasdaq:false, spx500:false, us30:false, usd:false, xagusd:false, btcusd:false, usoil:false, rut:false, sox:false, gdx:false, eurcad:false, eurgbp:false, eurjpy:false, eurchf:false, euraud:false, gbpaud:false, eurusd:false, usdjpy:false, usdcad:false, gbpusd:false, audusd:false, usdchf:false, nzdusd:false}, saveTimer = null, chain = Promise.resolve();
@@ -3069,7 +3069,20 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 
   // ---------- COT ----------
   state.cotA = state.cotA || 'xauusd'; state.cotN = state.cotN || 52;
-  function cotRows(a){ const c = ((state.live||{}).cot||{})[a]; return Array.isArray(c) ? c : null; }
+  // paires croisées (sans dollar) : pas de contrat COT direct → calculé avec les contrats des deux devises (CFTC, gros spéculateurs)
+  // % acheteurs de la paire = 50 + (% acheteurs de la devise de base − % acheteurs de la devise de cotation) / 2
+  const COT_LEG = {EUR:['eurusd',1], GBP:['gbpusd',1], AUD:['audusd',1], NZD:['nzdusd',1], JPY:['usdjpy',-1], CAD:['usdcad',-1], CHF:['usdchf',-1]};
+  function cotSynth(a){
+    const P = CUR_OF[a]; if(!P || P.includes('USD')) return null; const L0 = COT_LEG[P[0]], L1 = COT_LEG[P[1]]; if(!L0 || !L1) return null;
+    const raw = k => ((state.live||{}).cot||{})[k], A0 = raw(L0[0]), A1 = raw(L1[0]); if(!Array.isArray(A0) || !Array.isArray(A1)) return null;
+    const pc = (r, sd) => { const p = r[1]/(r[1]+r[2])*100; return sd>0 ? p : 100-p; }, m1 = new Map(A1.map(r=>[r[0], r]));
+    const out = A0.filter(r=>m1.has(r[0])).map(r=>{ const b = pc(r, L0[1]), q = pc(m1.get(r[0]), L1[1]), p = 50 + (b-q)/2; return [r[0], p, 100-p, 0, 0, 0, 0, 0, {synth:true, b, q, cb:P[0], cq:P[1]}]; });
+    return out.length ? out : null;
+  }
+  function cotRows(a){ const c = ((state.live||{}).cot||{})[a]; return Array.isArray(c) ? c : cotSynth(a); }
+  // remplit cotLong / cotChange des paires croisées à partir du calcul ci-dessus (score, Positionnement, Fiche)
+  function fillSynthCot(){ Object.keys(CUR_OF).forEach(a=>{ const A = state.assets && state.assets[a]; if(!A || (A.cotLong!=null && !A._cotSynth)) return; const R = cotSynth(a); if(!R || R.length<2) return;
+    const l = R[R.length-1], p = R[R.length-2]; A.cotLong = Math.round(l[1]*100)/100; A.cotChange = Math.round((l[1]-p[1])*100)/100; A._cotSynth = true; A.uCot = l[0]+'T20:30:00Z'; }); }
   function cotIndex(rows, n){ const t = rows.slice(-n).map(r=>r[1]-r[2]); const mn = Math.min(...t), mx = Math.max(...t), v = t[t.length-1]; return mx===mn ? 50 : (v-mn)/(mx-mn)*100; }
   function renderCOT(){
     const box = $('p2cot'); if(!box) return;
@@ -3174,10 +3187,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     if(!rows || rows.length<3){ box.innerHTML = `<div class="panel"><div class="ph"><div><h3>${esc(TOP_NAMES[a])} · ${L('les fonds (COT)','funds (COT)')}</h3><p>${L('Historique en attente de la prochaine copie des données CFTC.','History waiting for the next CFTC data copy.')}</p></div></div></div>`; return; }
     const rr = rows.slice(-52), last = rows[rows.length-1], prev = rows[rows.length-2], idx = cotIndex(rows, Math.min(52, rows.length));
     const idxW = idx>=80 ? L('près du plus haut de l’année','near the 1-year high') : idx<=20 ? L('près du plus bas de l’année','near the 1-year low') : L('dans la moyenne de l’année','mid-range for the year');
-    box.innerHTML = `<div class="panel"><div class="ph"><div><h3>${esc(TOP_NAMES[a])} · ${L('ce que font les fonds','what the funds are doing')}</h3><p>${L('Gros spéculateurs, rapport COT de la CFTC (positions du mardi, publié le vendredi)','Large speculators, CFTC COT report (Tuesday positions, released Friday)')} · ${esc(perLbl(last[0]))}</p></div></div>
+    box.innerHTML = `<div class="panel"><div class="ph"><div><h3>${esc(TOP_NAMES[a])} · ${L('ce que font les fonds','what the funds are doing')}</h3><p>${L('Gros spéculateurs, rapport COT de la CFTC (positions du mardi, publié le vendredi)','Large speculators, CFTC COT report (Tuesday positions, released Friday)')} · ${esc(perLbl(last[0]))}${last[8] && last[8].synth ? ' · '+L(`pas de contrat COT pour cette paire : calculé avec les contrats ${last[8].cb} et ${last[8].cq} (50 % + l’écart entre les deux ÷ 2)`, `no COT contract for this pair: computed from the ${last[8].cb} and ${last[8].cq} contracts (50% + half the gap)`) : ''}</p></div></div>
       <div class="pb"><div class="psum pdet">
         <div><span>${L('Fonds acheteurs','Funds long')}</span><b class="${pct(last)>50?'up':'dn'}">${nf(pct(last),1)} %</b><small>${sg2(pct(last)-pct(prev),1)} ${L('pt cette semaine','pt this week')}</small></div>
-        <div><span>${L('Position nette','Net position')}</span><b>${sg2(last[1]-last[2],0)}</b><small>${L('contrats','contracts')} · ${sg2((last[1]-last[2])-(prev[1]-prev[2]),0)} ${L('cette semaine','this week')}</small></div>
+        ${last[8] && last[8].synth ? `<div><span>${L('Les deux devises','Both currencies')}</span><b>${esc(last[8].cb)} ${nf(last[8].b,0)} % · ${esc(last[8].cq)} ${nf(last[8].q,0)} %</b><small>${L('fonds acheteurs de chaque devise','funds long each currency')}</small></div>` : `<div><span>${L('Position nette','Net position')}</span><b>${sg2(last[1]-last[2],0)}</b><small>${L('contrats','contracts')} · ${sg2((last[1]-last[2])-(prev[1]-prev[2]),0)} ${L('cette semaine','this week')}</small></div>`}
         <div><span>${L('Sur 1 an','Over 1 year')}</span><b class="${idx>=80?'up':idx<=20?'dn':''}">${nf(idx,0)} / 100</b><small>${esc(idxW)}</small></div>
         <div><span>${L('Foule (IG) acheteuse','Crowd (IG) long')}</span><b class="${A.crowdLong>=60?'dn':A.crowdLong<=40?'up':''}">${A.crowdLong!=null?nf(A.crowdLong,0)+' %':'—'}</b><small>${L('à lire à l’inverse','read in reverse')}</small></div>
       </div>
@@ -3202,7 +3215,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       <div class="panel"><div class="tablewrap"><table class="ptab postab"><thead><tr><th>${L('Actif','Asset')}</th><th>${L('Foule acheteuse','Crowd long')}</th><th>${L('Fonds acheteurs','Funds long')}</th><th>${L('Signal','Signal')}</th></tr></thead><tbody>
         ${rows.map(r=>`<tr class="${r.a===state.cotA?'sel':''}" data-pa="${r.a}"><td class="pa"><button type="button">${esc(TOP_NAMES[r.a])}</button></td>
           <td class="pcr ${r.cr>=60?'dn':r.cr<=40?'up':''}">${bar(r.cr)}</td>
-          <td class="pcf ${r.cot>50?'up':r.cot<50?'dn':''}">${bar(r.cot)}${r.ch!=null?`<small class="${r.ch>0?'up':r.ch<0?'dn':''}">${sg2(r.ch,1)} ${L('pt sem.','pt wk')}</small>`:''}</td>
+          <td class="pcf ${r.cot>50?'up':r.cot<50?'dn':''}">${r.cot==null && (r.a==='sox'||r.a==='gdx') ? `<span class="mut" title="${L('Aucun contrat à terme dans le rapport COT de la CFTC','No futures contract in the CFTC COT report')}">${L('pas de contrat COT','no COT contract')}</span>` : bar(r.cot)}${r.cot!=null && (state.assets[r.a]||{})._cotSynth ? `<small class="mut">${L('calculé','computed')} ${esc((CUR_OF[r.a]||[]).join('+'))}</small>` : ''}${r.ch!=null?`<small class="${r.ch>0?'up':r.ch<0?'dn':''}">${sg2(r.ch,1)} ${L('pt sem.','pt wk')}</small>`:''}</td>
           <td><span class="pbias ${r.R.v>0?'bull':r.R.v<0?'bear':''}">${esc(r.R.w)}</span><small class="psig">${esc(r.R.t)}</small></td></tr>`).join('')}
       </tbody></table></div></div>
       <p class="mhint2">${L('Touche un actif pour voir ce que font les fonds depuis 1 an.','Tap an asset to see what the funds have done over the past year.')}</p>
