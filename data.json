@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:41:57Z",
+  "updatedAt": "2026-12-01T08:42:40Z",
   "econ": {
     "values": {
       "adp": {
@@ -1805,106 +1805,121 @@
   "news": [
     {
       "date": "2026-12-01",
-      "time": "02:30",
+      "time": "03:08",
       "source": "Investing.com",
       "impact": "med",
+      "assets": [
+        "eurusd",
+        "usd"
+      ],
+      "title": "Les actions européennes amorcent décembre à des sommets de plus d'une semaine avant l'IPC de la zone euro",
+      "title_en": "European shares kick off December at over one-week highs ahead of euro zone CPI",
+      "summary": "Le STOXX 600 gagne 0,6 % en début de séance, le DAX 0,7 % et le CAC 40 et le FTSE 100 0,6 % chacun, la techno menant un rebond de soulagement. L'IPC préliminaire de novembre de la zone euro, attendu plus tard mardi, devrait ralentir à 3,8 % sur un an (contre 4 % en octobre), le noyau restant à 2,6 %. Les marchés anticipent une autre hausse de taux de la BCE le 17 décembre, ce qui compte pour l'EUR/USD, tandis qu'une hausse de la Fed le 9 décembre est vue comme quasi acquise.",
+      "summary_en": "The STOXX 600 rose 0.6% in early dealing, Germany's DAX 0.7% and the CAC 40 and FTSE 100 0.6% each, with battered tech stocks leading a relief rebound. Preliminary November euro zone CPI, due later Tuesday, is expected to cool to 3.8% year-on-year from 4% in October, with core steady at 2.6%. Money markets price another ECB hike on December 17, which matters for EUR/USD, while a Fed hike on December 9 is seen as virtually a lock.",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-kick-off-dec-at-over-oneweek-highs--ahead-of-cpi-5057639"
+    },
+    {
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "L'Europe devance les États-Unis, les marchés exposés à l'IA écopant le plus",
-      "title_en": "Europe outpaces the U.S. as AI-exposed markets bear the brunt",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon Investing.com, les Bourses européennes font mieux que Wall Street, alors que les marchés les plus exposés à l'intelligence artificielle subissent l'essentiel des pertes. Ce virage pèse sur le Nasdaq et le S&P 500, très concentrés dans les titres liés à l'IA, dans un contexte de doutes croissants sur le financement du secteur.",
       "summary_en": "According to Investing.com, European stock markets are outperforming Wall Street as the markets most exposed to artificial intelligence take the brunt of losses. The shift weighs on the Nasdaq and S&P 500, which are heavily concentrated in AI-linked stocks, amid growing doubts over the sector's funding.",
+      "time": "02:30",
+      "title": "L'Europe devance les États-Unis, les marchés exposés à l'IA écopant le plus",
+      "title_en": "Europe outpaces the U.S. as AI-exposed markets bear the brunt",
       "url": "https://www.investing.com/news/stock-market-news/europe-outpaces-the-us-as-aiexposed-markets-bear-the-brunt-5057594"
     },
     {
-      "date": "2026-12-01",
-      "time": "02:18",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Norse Atlantic se place sous la protection de la faillite et suspend ses vols, la guerre en Iran faisant grimper le carburant",
-      "title_en": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le transporteur transatlantique à bas prix Norse Atlantic a déposé son bilan et cessé ses vols, plombé par la hausse des coûts du carburant liée à la guerre en Iran. Il s'ajoute à d'autres compagnies aériennes en faillite cette année, signe du poids des prix élevés du pétrole sur l'économie réelle.",
       "summary_en": "Low-cost transatlantic carrier Norse Atlantic has filed for bankruptcy and halted flights, hit by higher fuel costs tied to the Iran war. It joins other airlines that have failed this year, a sign of how high oil prices are weighing on the real economy.",
+      "time": "02:18",
+      "title": "Norse Atlantic se place sous la protection de la faillite et suspend ses vols, la guerre en Iran faisant grimper le carburant",
+      "title_en": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
       "url": "https://www.investing.com/news/stock-market-news/norse-atlantic-files-for-bankruptcy-halts-flights-as-iran-war-drives-up-fuel-costs-5057577"
     },
     {
-      "date": "2026-12-01",
-      "time": "01:35",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Le bitcoin repasse au-dessus de 60 000 $ et le Zcash bondit de 10 % : la menace d'Anthropic sur le chiffrement s'avère théorique",
-      "title_en": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin a rebondi d'environ 4 % depuis un creux nocturne près de 57 800 $ pour revenir juste au-dessus de 60 300 $ mardi matin en Asie. Anthropic a dit lundi soir que son modèle Claude avait trouvé une façon plus rapide d'attaquer le chiffrement « post-quantique » à base de réseaux, mais des chercheurs affirment que Bitcoin et Ethereum ne sont pas menacés. Le ZEC a gagné 10 % à environ 840 $, l'ether se tient juste sous 1 700 $.",
       "summary_en": "Bitcoin rebounded about 4% from an overnight low near $57,800 to just above $60,300 on Tuesday morning in Asia. Anthropic said late Monday its Claude model found a faster way to attack lattice-based 'post-quantum' encryption, but researchers say Bitcoin and Ethereum are not threatened. ZEC jumped 10% to about $840 while ether held just under $1,700.",
+      "time": "01:35",
+      "title": "Le bitcoin repasse au-dessus de 60 000 $ et le Zcash bondit de 10 % : la menace d'Anthropic sur le chiffrement s'avère théorique",
+      "title_en": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
       "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
     },
     {
-      "date": "2026-12-01",
-      "time": "01:23",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "SocGen resserre ses prêts aux centres de données alors que l'essor de l'IA montre des fissures",
-      "title_en": "SocGen tightens data centre lending as AI boom shows cracks - report",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon un rapport relayé par Investing.com, la Société Générale resserre ses prêts au secteur des centres de données, signe que l'essor de l'IA commence à montrer des fissures. Ça ajoute aux doutes sur le financement de l'IA qui pèsent sur les titres technos du Nasdaq et du S&P 500.",
       "summary_en": "According to a report carried by Investing.com, Societe Generale is tightening its lending to data centres, a sign the AI boom is showing cracks. It adds to doubts about AI financing weighing on tech stocks in the Nasdaq and S&P 500.",
+      "time": "01:23",
+      "title": "SocGen resserre ses prêts aux centres de données alors que l'essor de l'IA montre des fissures",
+      "title_en": "SocGen tightens data centre lending as AI boom shows cracks - report",
       "url": "https://www.investing.com/news/stock-market-news/socgen-tightens-data-centre-lending-as-ai-boom-shows-cracks--report-93CH-5057505"
     },
     {
-      "date": "2026-12-01",
-      "time": "00:19",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "OpenAI peine à boucler une levée de fonds de 20 G$ alors que les doutes des investisseurs grandissent, selon le FT",
-      "title_en": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon le Financial Times, repris par Reuters sur Investing.com, OpenAI a du mal à conclure une levée de fonds de 20 milliards $ en raison des doutes croissants des investisseurs. La nouvelle alimente les inquiétudes sur le financement de l'IA, un thème qui pèse sur les titres technologiques du Nasdaq et du S&P 500.",
       "summary_en": "According to the Financial Times, as carried by Reuters on Investing.com, OpenAI is struggling to close a $20 billion fundraise as investor doubts grow. The report feeds concerns about AI funding, a theme weighing on Nasdaq and S&P 500 tech stocks.",
+      "time": "00:19",
+      "title": "OpenAI peine à boucler une levée de fonds de 20 G$ alors que les doutes des investisseurs grandissent, selon le FT",
+      "title_en": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
       "url": "https://www.investing.com/news/stock-market-news/openai-struggles-to-close-20-billion-fundraise-as-investor-doubts-grow-ft-reports-5057454"
     },
     {
-      "date": "2026-11-30",
-      "time": "23:45",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "usdjpy",
         "audusd",
         "nzdusd"
       ],
-      "title": "L'Asie reste calme, le dollar stable près d'un sommet de 20 mois après ses fortes hausses de novembre",
-      "title_en": "Asia muted, dollar steady near 20-mth peak after strong Nov gains",
+      "date": "2026-11-30",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les devises asiatiques évoluent peu en ce début de décembre, tandis que le dollar américain se maintient près de son plus haut en 20 mois après de solides gains en novembre. Le billet vert reste soutenu à l'approche des données sur l'emploi américain de la semaine.",
       "summary_en": "Asian currencies were muted at the start of December, while the US dollar held near a 20-month high after strong gains in November. The greenback remains supported ahead of this week's US labour data.",
+      "time": "23:45",
+      "title": "L'Asie reste calme, le dollar stable près d'un sommet de 20 mois après ses fortes hausses de novembre",
+      "title_en": "Asia muted, dollar steady near 20-mth peak after strong Nov gains",
       "url": "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432"
     },
     {
-      "date": "2026-11-30",
-      "time": "23:24",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Trump Media emprunte 450 M$ en donnant ses bitcoins en garantie pour rembourser la dette qui a servi à acheter du BTC",
-      "title_en": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+      "date": "2026-11-30",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Selon CoinDesk, Trump Media contracte un emprunt de 450 millions $ garanti par ses avoirs en bitcoin afin de rembourser la dette qui avait servi à acheter ces BTC. Ce refinancement d'une trésorerie bitcoin d'entreprise est suivi de près par le marché crypto, ces sociétés détenant d'importants stocks de BTC.",
       "summary_en": "According to CoinDesk, Trump Media is taking out a $450 million loan backed by its bitcoin holdings to repay the debt originally used to buy that BTC. The refinancing of a corporate bitcoin treasury is closely watched by the crypto market, as such companies hold large BTC stockpiles.",
+      "time": "23:24",
+      "title": "Trump Media emprunte 450 M$ en donnant ses bitcoins en garantie pour rembourser la dette qui a servi à acheter du BTC",
+      "title_en": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
       "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
     },
     {
@@ -2406,21 +2421,6 @@
       "title": "Le bitcoin se dirige vers une chute en novembre malgré le rebond des Bourses; les options de vente dominent",
       "title_en": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
       "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
-    },
-    {
-      "assets": [
-        "gbpusd",
-        "usd"
-      ],
-      "date": "2026-11-30",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Selon le titre d'Investing.com (article non lisible ce passage), la livre sterling recule face au dollar, soutenu par des attentes d'un marché de l'emploi américain solide. Investing.com note aussi que le dollar vise un troisième gain mensuel d'affilée, sur fond de risque d'une Fed plus ferme.",
-      "summary_en": "Per Investing.com's headline (article not readable this run), sterling is slipping against the dollar, which is supported by expectations of a strong U.S. labor market. Investing.com also notes the dollar is eyeing a third straight monthly gain amid hawkish Fed risks.",
-      "time": "05:48",
-      "title": "La livre glisse, des perspectives d'emploi solides aux États-Unis soutenant le dollar",
-      "title_en": "Sterling today: Pound slips as strong U.S. jobs outlook buoys dollar",
-      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-strong-us-jobs-outlook-buoys-dollar-5055301"
     }
   ],
   "live": {
