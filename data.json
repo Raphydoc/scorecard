@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T15:47:51Z",
+ "updatedAt": "2026-12-01T16:16:25Z",
  "econ": {
   "values": {
    "adp": {
@@ -39470,45 +39470,49 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-01T15:15:49Z",
+  "asOf": "2026-12-01T16:16:25Z",
   "summary": {
-   "fr": "Le pétrole bondit de 5 % après que trois pétroliers ont heurté des mines près d'Ormuz et que les Houthis ont frappé des sites saoudiens. Wall Street ouvre en légère hausse grâce aux puces (possible part de l'État américain dans Nvidia), mais le taux à 10 ans à 5 % soutient le dollar et pèse sur l'or. L'aussie mène les devises après Michele Bullock (RBA).",
-   "en": "Oil jumps 5% after three tankers hit mines near Hormuz and the Houthis struck Saudi sites. Wall Street opens slightly higher on chipmakers (a possible U.S. government stake in Nvidia), but a 10-year yield at 5% supports the dollar and weighs on gold. The Aussie leads currencies after RBA's Michele Bullock.",
+   "fr": "Les titres de l'IA rebondissent : Nvidia mène Wall Street avec une possible part de l'État américain, et la peur recule (VIX −10 %). Le pétrole bondit de 5 % avec les attaques de pétroliers près d'Ormuz, tandis que des offres d'emploi plus fortes que prévu confirment une hausse de taux de la Fed le 9 décembre : taux à 10 ans à 5 %, or en baisse, franc suisse au plus bas en 18 mois.",
+   "en": "AI stocks rebound: Nvidia leads Wall Street on a possible U.S. government stake, and fear recedes (VIX −10%). Oil jumps 5% on tanker attacks near Hormuz, while stronger-than-expected job openings cement a Fed hike on Dec. 9: 10-year yield at 5%, gold lower, Swiss franc at an 18-month low.",
    "src": [
     [
-     "Investing.com : le pétrole gagne plus de 3 % avec les attaques au Moyen-Orient",
+     "Reuters (Kitco) : les Bourses mondiales commencent décembre en hausse",
+     "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases"
+    ],
+    [
+     "Investing.com : le pétrole gagne avec les attaques au Moyen-Orient",
      "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
     ],
     [
-     "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
-     "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
-    ],
-    [
-     "Investing.com : le taux à 10 ans frôle 5 %",
-     "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
+     "Kitco : l'or sous pression après les offres d'emploi",
+     "https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes"
     ]
    ]
   },
   "items": {
    "nasdaq": {
-    "move": "+0,6 %",
-    "fr": "Le Nasdaq ouvre en hausse, mené par Nvidia (+2,6 %), AMD et Broadcom : Trump songerait sérieusement à une participation de l'État américain dans Nvidia, pendant que Jensen Huang témoigne au Congrès. Amazon et Microsoft freinent l'indice.",
-    "en": "The Nasdaq opens higher, led by Nvidia (+2.6%), AMD and Broadcom: Trump is reportedly serious about a U.S. government stake in Nvidia while Jensen Huang testifies in Congress. Amazon and Microsoft hold the index back.",
+    "move": "+1,4 %",
+    "fr": "Le Nasdaq grimpe, porté par Nvidia (+3,8 %) : Trump envisagerait sérieusement une participation de l'État américain dans l'entreprise, et la peur baisse (VIX −10 %) après le pire novembre depuis 2008. Microsoft et Apple reculent quand même.",
+    "en": "The Nasdaq climbs, led by Nvidia (+3.8%): Trump is reportedly serious about a U.S. government stake in the company, and fear eases (VIX −10%) after the worst November since 2008. Microsoft and Apple still slip.",
     "src": [
      [
       "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
       "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
      ],
      [
-      "Investing.com : Trump sérieux au sujet d'une part dans Nvidia",
+      "Investing.com : Trump sérieux sur une part dans Nvidia",
       "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
+     ],
+     [
+      "Reuters (Kitco) : les Bourses mondiales commencent décembre en hausse",
+      "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases"
      ]
     ]
    },
    "spx500": {
-    "move": "+0,2 %",
-    "fr": "Le S&P 500 monte un peu : les puces et l'IA poursuivent leur reprise, mais Amazon recule après une émission d'obligations convertibles de 13 G$ qui relance les doutes sur le financement de l'IA, et le taux à 10 ans à 5 % limite l'élan.",
-    "en": "The S&P 500 edges up: chips and AI extend their recovery, but Amazon slips after a $13B convertible note sale that revives doubts on AI funding, and a 10-year yield at 5% caps the move.",
+    "move": "+0,8 %",
+    "fr": "Le S&P 500 monte avec la reprise des titres de l'IA et des puces, Nvidia en tête. Amazon recule après une émission d'obligations convertibles de 13 G$, et le taux à 10 ans à 5 % limite la hausse.",
+    "en": "The S&P 500 rises as AI and chip stocks recover, led by Nvidia. Amazon slips after a $13B convertible note sale, and a 10-year yield at 5% caps the gain.",
     "src": [
      [
       "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
@@ -39516,33 +39520,33 @@
      ],
      [
       "Investing.com : Amazon recule après une émission convertible de 13 G$",
-      "https://www.investing.com/news/stock-market-news/amazon-stock-slips-after-13-billion-convertible-notes-offering-93CH-5058898"
+      "https://www.investing.com/news/stock-market-news/amazon-falls-as-13-billion-convertible-debt-offering-raises-ai-financing-question-5058303"
      ],
      [
-      "Investing.com : le taux à 10 ans frôle 5 %",
-      "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
+      "Reuters (Kitco) : les Bourses mondiales commencent décembre en hausse",
+      "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases"
      ]
     ]
    },
    "us30": {
-    "move": "−0,1 %",
-    "fr": "Le Dow recule légèrement : Microsoft, Apple, Walmart et UnitedHealth pèsent, et Jefferies a abaissé ses prévisions de profits pour les grandes banques. Les gains des puces profitent surtout au Nasdaq.",
-    "en": "The Dow dips slightly: Microsoft, Apple, Walmart and UnitedHealth weigh, and Jefferies cut its earnings forecasts for big banks. Chip gains mostly help the Nasdaq.",
+    "move": "+0,3 %",
+    "fr": "Le Dow monte moins que le Nasdaq : Nvidia aide, mais Microsoft et Apple reculent, et Jefferies a réduit ses prévisions de profits pour les grandes banques.",
+    "en": "The Dow lags the Nasdaq: Nvidia helps, but Microsoft and Apple fall, and Jefferies cut its earnings forecasts for big banks.",
     "src": [
-     [
-      "Investing.com : Jefferies abaisse ses prévisions pour les grandes banques",
-      "https://www.investing.com/news/stock-market-news/ai-boom-losing-steam-jefferies-cuts-us-big-bank-earnings-forecasts-5058713"
-     ],
      [
       "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
       "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
+     ],
+     [
+      "Investing.com : Jefferies réduit ses prévisions pour les grandes banques",
+      "https://www.investing.com/news/stock-market-news/ai-boom-losing-steam-jefferies-cuts-us-big-bank-earnings-forecasts-5058713"
      ]
     ]
    },
    "rut": {
-    "move": "+0,2 %",
-    "fr": "Les petites capitalisations suivent la hausse prudente de Wall Street à l'ouverture, mais le taux à 10 ans à 5 % les freine, car elles dépendent plus du crédit.",
-    "en": "Small caps follow Wall Street's cautious rise at the open, but the 10-year yield at 5% holds them back since they rely more on borrowing.",
+    "move": "+0,5 %",
+    "fr": "Les petites capitalisations suivent la remontée de Wall Street, mais le taux à 10 ans à 5 % les freine, car elles dépendent plus de l'emprunt.",
+    "en": "Small caps follow Wall Street's rebound, but the 10-year yield at 5% holds them back since they rely more on borrowing.",
     "src": [
      [
       "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
@@ -39555,71 +39559,52 @@
     ]
    },
    "sox": {
-    "move": "+2,0 %",
-    "fr": "Les semi-conducteurs mènent encore : Nvidia, AMD (+3,7 %) et Broadcom (+3 %) montent avec la possible participation de Washington dans Nvidia et la grosse entente entre Cerebras et Nvidia.",
-    "en": "Chipmakers lead again: Nvidia, AMD (+3.7%) and Broadcom (+3%) rise on Washington's possible Nvidia stake and the big Cerebras–Nvidia deal.",
+    "move": "+3,6 %",
+    "fr": "Les semi-conducteurs mènent : Nvidia, AMD et Broadcom montent avec la possible part de Washington dans Nvidia et le gros contrat Cerebras–Nvidia.",
+    "en": "Chipmakers lead: Nvidia, AMD and Broadcom rise on Washington's possible Nvidia stake and the big Cerebras–Nvidia deal.",
     "src": [
      [
-      "Investing.com : Trump sérieux au sujet d'une part dans Nvidia",
+      "Investing.com : Trump sérieux sur une part dans Nvidia",
       "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
      ],
      [
-      "Investing.com : Cerebras bondit grâce à une entente avec Nvidia",
+      "Investing.com : Cerebras bondit avec un contrat Nvidia",
       "https://investing.com/news/stock-market-news/cerebras-soars-22-on-multiyear-ai-inference-deal-with-nvidia-5058106"
      ],
      [
-      "Investing.com : Nvidia, AMD et Broadcom montent avant l'ouverture",
+      "Investing.com : Nvidia, AMD, Broadcom montent avant l'ouverture",
       "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214"
      ]
     ]
    },
-   "gdx": {
-    "move": "−0,2 %",
-    "fr": "Les mines d'or glissent avec le lingot : le taux à 10 ans à 5 % et les paris sur une hausse de taux de la Fed le 9 décembre rendent l'or moins attrayant.",
-    "en": "Gold miners slip with bullion: a 10-year yield at 5% and bets on a Fed hike on Dec. 9 make gold less attractive.",
-    "src": [
-     [
-      "Investing.com : le taux à 10 ans frôle 5 %",
-      "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
-     ],
-     [
-      "Investing.com : l'or se stabilise avant les données américaines",
-      "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852"
-     ]
-    ]
-   },
    "xauusd": {
-    "move": "−0,1 %",
-    "fr": "L'or reste stable près de 3 660 $ : le taux américain à 10 ans à 5 % et une Fed qui pourrait monter ses taux le pèsent, alors que UBS a réduit ses prévisions. Les marchés attendent la vague de données américaines de la semaine.",
-    "en": "Gold holds near $3,660: a 10-year U.S. yield at 5% and a Fed that may hike weigh on it, while UBS cut its forecasts. Markets await this week's U.S. data deluge.",
+    "move": "−1,1 %",
+    "fr": "L'or recule vers 3 625 $ : les offres d'emploi américaines (JOLTS) dépassent les attentes, ce qui renforce les paris d'une hausse de taux de la Fed le 9 décembre et fait monter le dollar et les taux.",
+    "en": "Gold falls toward $3,625: U.S. job openings (JOLTS) beat forecasts, strengthening bets on a Fed hike on Dec. 9 and lifting the dollar and yields.",
     "src": [
      [
-      "Investing.com : l'or se stabilise avant les données américaines",
-      "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852"
+      "Kitco : l'or sous pression après les offres d'emploi",
+      "https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes"
      ],
      [
-      "Investing.com : le taux à 10 ans frôle 5 %",
-      "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
-     ],
-     [
-      "Investing.com : UBS abaisse ses prévisions pour l'or",
-      "https://www.investing.com/news/commodities-news/ubs-cuts-gold-price-forecasts-to-reflect-a-disappointing-year-5057933"
+      "FXStreet : JOLTS d'octobre",
+      "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
      ]
     ]
    },
    "xagusd": {
-    "move": "+0,6 %",
-    "fr": "L'argent monte plus que l'or avec les métaux industriels (cuivre +1,2 %, platine), la demande industrielle prenant le dessus sur la hausse des taux américains.",
-    "en": "Silver outpaces gold alongside industrial metals (copper +1.2%, platinum), industrial demand outweighing rising U.S. yields.",
+    "move": "0,0 %",
+    "fr": "L'argent tient mieux que l'or grâce aux métaux industriels (cuivre en hausse) : la demande industrielle compense la hausse des taux américains.",
+    "en": "Silver holds up better than gold thanks to industrial metals (copper up): industrial demand offsets rising U.S. yields.",
     "src": [
      [
-      "FXStreet : l'argent grimpe près de 43,90 $",
+      "FXStreet : l'argent grimpe malgré la hausse des taux",
       "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-jumps-to-near-4390-despite-further-recovery-in-us-treasury-yields-202612010730"
      ]
     ]
    },
    "usoil": {
-    "move": "+5,1 %",
+    "move": "+5,0 %",
     "fr": "Le pétrole bondit (WTI vers 86,50 $) : selon les Gardiens de la révolution iraniens, trois pétroliers ont heurté des mines à la sortie d'Ormuz, et les Houthis ont frappé des sites énergétiques saoudiens. Ces attaques l'emportent sur les craintes d'un surplus mondial.",
     "en": "Oil jumps (WTI near $86.50): Iran's Revolutionary Guards say three tankers hit mines leaving Hormuz, and the Houthis struck Saudi energy sites. The attacks outweigh fears of a global supply glut.",
     "src": [
@@ -39638,7 +39623,7 @@
     ]
    },
    "btcusd": {
-    "move": "+1,9 %",
+    "move": "+2,2 %",
     "fr": "Le bitcoin rebondit vers 60 700 $ après son pire mois depuis 2022, les paris à la baisse se dénouent. Le rebond reste fragile : les FNB au comptant subissent un neuvième jour de sorties et les achats des entreprises ralentissent.",
     "en": "Bitcoin rebounds toward $60,700 after its worst month since 2022 as bearish bets unwind. The bounce is fragile: spot ETFs log a ninth day of outflows and corporate buying slows.",
     "src": [
@@ -39654,16 +39639,16 @@
    },
    "usd": {
     "move": "+0,1 %",
-    "fr": "Le dollar se raffermit un peu : le taux à 10 ans atteint 5 % avec une Fed jugée agressive et une hausse de taux attendue le 9 décembre. Il garde ses gains après son meilleur mois depuis juillet 2025.",
-    "en": "The dollar firms slightly: the 10-year yield hits 5% on a hawkish-looking Fed and an expected Dec. 9 hike. It holds gains after its best month since July 2025.",
+    "fr": "Le dollar se raffermit : des offres d'emploi plus fortes que prévu (JOLTS) appuient une hausse de taux de la Fed le 9 décembre et le taux à 10 ans à 5 %. L'élan ralentit toutefois avant l'emploi de vendredi.",
+    "en": "The dollar firms: stronger-than-expected job openings (JOLTS) back a Fed hike on Dec. 9 and a 10-year yield at 5%. Momentum is fading ahead of Friday's payrolls, though.",
     "src": [
      [
-      "Investing.com : le taux à 10 ans frôle 5 %",
-      "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
+      "FXStreet : JOLTS d'octobre",
+      "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
      ],
      [
-      "Investing.com : le dollar signe son meilleur mois depuis juillet 2025",
-      "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889"
+      "Investing.com : l'élan du dollar s'essouffle",
+      "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081"
      ]
     ]
    },
@@ -39712,38 +39697,8 @@
      ]
     ]
    },
-   "usdjpy": {
-    "move": "+0,3 %",
-    "fr": "Le dollar-yen dépasse 160 : le taux américain à 10 ans à 5 % et les paris sur une hausse de la Fed creusent l'écart de taux avec le Japon. Le risque d'une intervention de Tokyo près de ce niveau limite la hausse.",
-    "en": "USD/JPY tops 160: a 10-year U.S. yield at 5% and Fed hike bets widen the rate gap with Japan. The risk of Tokyo intervening near this level caps the rise.",
-    "src": [
-     [
-      "FXStreet : le yen faiblit avec les paris sur une hausse de la Fed",
-      "https://www.fxstreet.com/news/japanese-yen-weakens-as-fed-rate-hike-bets-support-us-dollar-202612010626"
-     ],
-     [
-      "Investing.com : le taux à 10 ans frôle 5 %",
-      "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566"
-     ]
-    ]
-   },
-   "usdcad": {
-    "move": "0,0 %",
-    "fr": "Le huard est stable vers 1,427 : le bond de 5 % du pétrole avec les attaques autour d'Ormuz l'aide, mais un dollar américain soutenu par le taux à 10 ans à 5 % annule l'effet.",
-    "en": "The loonie is flat near 1.427: oil's 5% jump on attacks around Hormuz helps it, but a U.S. dollar supported by the 10-year yield at 5% cancels the effect.",
-    "src": [
-     [
-      "Investing.com : les contrats du TSX montent avec le pétrole",
-      "https://www.investing.com/news/stock-market-news/tsx-futures-gain-as-oil-gold-prices-advance-5058337"
-     ],
-     [
-      "Investing.com : le pétrole gagne plus de 3 % avec les attaques au Moyen-Orient",
-      "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
-     ]
-    ]
-   },
    "eurcad": {
-    "move": "−0,2 %",
+    "move": "−0,3 %",
     "fr": "L'euro recule face au huard : l'inflation de la zone euro a ralenti plus que prévu, tandis que le bond du pétrole soutient la devise canadienne.",
     "en": "The euro slips against the loonie: euro zone inflation slowed more than expected, while the oil jump supports the Canadian currency.",
     "src": [
@@ -39780,6 +39735,62 @@
      [
       "Finscans : l'AUD/USD monte après Bullock (RBA)",
       "https://finscans.com/news/2026/12/01/audusd-rallies-062-to-06652-as-rba-governor-bullock-signals"
+     ]
+    ]
+   },
+   "usdjpy": {
+    "move": "+0,4 %",
+    "fr": "L'USD/JPY dépasse 160 : les offres d'emploi solides et les paris de hausse de la Fed creusent l'écart de taux avec le Japon. Le risque que Tokyo intervienne près de ce niveau freine la montée.",
+    "en": "USD/JPY tops 160: solid job openings and Fed hike bets widen the rate gap with Japan. The risk of Tokyo intervening near this level caps the rise.",
+    "src": [
+     [
+      "FXStreet : le yen faiblit avec les paris de hausse de la Fed",
+      "https://www.fxstreet.com/news/japanese-yen-weakens-as-fed-rate-hike-bets-support-us-dollar-202612010626"
+     ],
+     [
+      "FXStreet : JOLTS d'octobre",
+      "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
+     ]
+    ]
+   },
+   "usdcad": {
+    "move": "−0,1 %",
+    "fr": "Le huard tient bon près de 1,426 : le bond de 5 % du pétrole avec les attaques autour d'Ormuz l'aide, ce qui compense un dollar américain soutenu par les taux.",
+    "en": "The loonie holds near 1.426: oil's 5% jump on attacks around Hormuz helps it, offsetting a U.S. dollar supported by yields.",
+    "src": [
+     [
+      "Investing.com : les contrats du TSX montent avec le pétrole",
+      "https://www.investing.com/news/stock-market-news/tsx-futures-gain-as-oil-gold-prices-advance-5058337"
+     ],
+     [
+      "Investing.com : le pétrole gagne plus de 3 % avec les attaques au Moyen-Orient",
+      "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
+     ]
+    ]
+   },
+   "usdchf": {
+    "move": "+0,7 %",
+    "fr": "Le franc suisse tombe à son plus bas en 18 mois face au dollar : la Fed s'apprête à monter ses taux alors que la BNS garde les siens très bas, et le retour de l'appétit pour le risque réduit l'attrait de valeur refuge.",
+    "en": "The Swiss franc hits an 18-month low against the dollar: the Fed is poised to hike while the SNB keeps rates very low, and returning risk appetite cuts its safe-haven appeal.",
+    "src": [
+     [
+      "Trading Economics : le franc suisse à un creux de 18 mois",
+      "https://tradingeconomics.com/switzerland/currency"
+     ],
+     [
+      "Reuters (Kitco) : les Bourses mondiales commencent décembre en hausse",
+      "https://www.kitco.com/news/off-the-wire/2026-12-01/world-stocks-kick-december-gains-dollar-eases"
+     ]
+    ]
+   },
+   "eurchf": {
+    "move": "+0,6 %",
+    "fr": "L'euro monte face au franc suisse, qui faiblit partout : taux suisses très bas et appétit pour le risque qui revient sur les marchés.",
+    "en": "The euro rises against the Swiss franc, which is weak across the board: very low Swiss rates and returning risk appetite.",
+    "src": [
+     [
+      "Trading Economics : le franc suisse à un creux de 18 mois",
+      "https://tradingeconomics.com/switzerland/currency"
      ]
     ]
    }
