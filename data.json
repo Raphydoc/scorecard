@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:48:05Z",
+  "updatedAt": "2026-12-02T13:21:13Z",
   "econ": {
     "values": {
       "adp": {
@@ -39641,76 +39641,72 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-02T12:21:20Z",
+    "asOf": "2026-12-02T13:21:13Z",
     "summary": {
-      "fr": "Wall Street s'apprête à ouvrir en baisse (Nasdaq ~−1 % en contrats à terme) : des élus disent que Jensen Huang a admis que des puces Nvidia ont été détournées vers la Chine, et le marché salue la mémoire de Warren Buffett, mort à 96 ans. Le pétrole monte encore avec les pétroliers minés près d'Ormuz, le yen dépasse 161 par dollar, et l'or rebondit avant les chiffres de l'emploi qui guideront la Fed le 9 décembre.",
-      "en": "Wall Street is set to open lower (Nasdaq futures ~−1%): lawmakers say Jensen Huang admitted Nvidia chips were diverted to China, and markets mourn Warren Buffett, who died at 96. Oil climbs again on tankers hitting mines near Hormuz, the yen passes 161 per dollar, and gold rebounds ahead of jobs data that will guide the Fed on Dec. 9.",
+      "fr": "Nvidia redevient le sujet du jour : après 12 heures d'interrogatoire de Jensen Huang par des élus sur des puces détournées vers la Chine, l'action recule avant l'ouverture et les contrats du Nasdaq perdent environ 1 %. Le pétrole touche un sommet de deux semaines avec les attaques de pétroliers près d'Ormuz, le yen teste 161,50, et le dollar reste près d'un sommet de 21 mois avant l'ADP, qui guidera la Fed le 9 décembre.",
+      "en": "Nvidia is again the story: after a 12-hour congressional interview of Jensen Huang over chips diverted to China, the stock falls premarket and Nasdaq futures drop about 1%. Oil hits a two-week high on tanker attacks near Hormuz, the yen tests 161.50, and the dollar holds near a 21-month high ahead of ADP, which will guide the Fed on Dec. 9.",
       "src": [
         [
-          "Investing.com : les contrats du Nasdaq reculent avec Nvidia",
-          "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
+          "Investing.com : Nvidia chute avant l'ouverture, GitLab bondit",
+          "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-slides-gitlab-jumps-mongodb-sinks-5061287"
         ],
         [
-          "Investing.com : décès de Warren Buffett, 96 ans",
-          "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007"
+          "FXStreet : le WTI à un sommet de deux semaines",
+          "https://www.fxstreet.com/news/wti-climbs-to-two-week-high-as-middle-east-oil-supply-risks-resurface-202612021230"
         ],
         [
-          "Investing.com : le pétrole monte avec les attaques de pétroliers",
-          "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172"
+          "FXStreet : le dollar stable près d'un sommet de 21 mois avant l'ADP",
+          "https://www.fxstreet.com/news/forex-today-us-dollar-steadies-near-21-month-high-us-adp-jobs-report-looms-202612020657"
         ]
       ]
     },
     "items": {
       "nasdaq": {
         "move": "+1,7 %",
-        "fr": "Le Nasdaq grimpe, porté par les puces : Trump envisagerait sérieusement une part de l'État américain dans Nvidia, et la cheffe des finances de Nvidia assure que « tout est intact » malgré l'affaire d'espionnage. La peur recule (VIX −12 %), mais Microsoft (−2 %) et Apple freinent la hausse. Ce matin (avant l'ouverture), les contrats du Nasdaq reculent d'environ 1 % : des élus affirment que Jensen Huang a admis que des puces Nvidia ont été détournées vers la Chine.",
-        "en": "The Nasdaq climbs on chips: Trump is reportedly serious about a U.S. government stake in Nvidia, and Nvidia's CFO says 'everything is intact' despite the spying affair. Fear recedes (VIX −12%), but Microsoft (−2%) and Apple limit the gain. This morning (pre-open), Nasdaq futures fall about 1%: lawmakers say Jensen Huang admitted some Nvidia chips were diverted to China.",
+        "fr": "Hier, le Nasdaq a grimpé avec les puces, aidé par l'idée d'une part de l'État américain dans Nvidia. Ce matin, ça se renverse (contrats ~−1 %) : Nvidia perd environ 2,6 % avant l'ouverture après 12 heures d'interrogatoire de Jensen Huang par des élus, qui l'accusent d'« aveuglement volontaire » sur des puces détournées vers la Chine; MongoDB (−11 %) et Credo (−11 %) chutent aussi malgré de bons résultats.",
+        "en": "Yesterday the Nasdaq rose on chips, helped by talk of a U.S. government stake in Nvidia. This morning it reverses (futures ~−1%): Nvidia drops about 2.6% premarket after a 12-hour congressional interview of Jensen Huang, with lawmakers accusing him of 'willful blindness' over chips diverted to China; MongoDB (−11%) and Credo (−11%) also slide despite earnings beats.",
         "src": [
           [
-            "Investing.com : Trump sérieux sur une part dans Nvidia",
-            "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
-          ],
-          [
-            "Investing.com : les contrats du Nasdaq reculent avec Nvidia",
-            "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
+            "Investing.com : Nvidia chute avant l'ouverture, GitLab bondit",
+            "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-slides-gitlab-jumps-mongodb-sinks-5061287"
           ],
           [
             "CNBC : Huang aurait admis un détournement de puces vers la Chine",
             "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+          ],
+          [
+            "Investing.com : Trump sérieux sur une part dans Nvidia",
+            "https://www.investing.com/news/stock-market-news/trump-serious-about-us-taking-potential-stake-in-nvidia--semafor-5057886"
           ]
         ]
       },
       "spx500": {
         "move": "+0,8 %",
-        "fr": "Le S&P 500 monte avec la reprise des titres de l'IA et des puces, Nvidia en tête. Amazon recule après une émission d'obligations convertibles de 13 G$, et le taux à 10 ans à 5 % limite la hausse. Ce matin, les contrats du S&P 500 glissent (~−0,3 %) avec Nvidia en baisse avant l'ouverture, au lendemain du décès de Warren Buffett.",
-        "en": "The S&P 500 rises as AI and chip stocks recover, led by Nvidia. Amazon slips after a $13B convertible note sale, and a 10-year yield at 5% caps the gain. This morning, S&P 500 futures slip (~−0.3%) as Nvidia falls premarket, the day after Warren Buffett's death.",
+        "fr": "Hier, le S&P 500 a monté avec la reprise des titres de l'IA. Ce matin, ses contrats glissent (~−0,3 %) parce que Nvidia recule avant l'ouverture après le témoignage de Huang devant le Congrès; GitLab (+28 %) et Box montent après des résultats meilleurs que prévu, mais ça ne compense pas le poids de Nvidia.",
+        "en": "Yesterday the S&P 500 rose as AI stocks recovered. This morning its futures slip (~−0.3%) as Nvidia falls premarket after Huang's congressional testimony; GitLab (+28%) and Box rise on earnings beats, but that doesn't offset Nvidia's weight.",
         "src": [
+          [
+            "Investing.com : Nvidia chute avant l'ouverture, GitLab bondit",
+            "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-slides-gitlab-jumps-mongodb-sinks-5061287"
+          ],
           [
             "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
             "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
-          ],
-          [
-            "Investing.com : les contrats du Nasdaq reculent avec Nvidia",
-            "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
-          ],
-          [
-            "Investing.com : décès de Warren Buffett, 96 ans",
-            "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007"
           ]
         ]
       },
       "us30": {
         "move": "+0,2 %",
-        "fr": "Le Dow monte moins que le Nasdaq : Nvidia aide, mais Microsoft et Apple reculent, et Jefferies a réduit ses prévisions de profits pour les grandes banques. Ce matin, les contrats du Dow résistent mieux (~+0,2 %), car il dépend moins des géants de la techno.",
-        "en": "The Dow lags the Nasdaq: Nvidia helps, but Microsoft and Apple fall, and Jefferies cut its earnings forecasts for big banks. This morning, Dow futures hold up better (~+0.2%) since the index relies less on tech giants.",
+        "fr": "Le Dow a monté moins que le Nasdaq hier, freiné par Microsoft et Apple. Ce matin, ses contrats tiennent mieux (~+0,2 %) : l'indice dépend moins des puces, alors que Nvidia recule avant l'ouverture.",
+        "en": "The Dow lagged the Nasdaq yesterday, held back by Microsoft and Apple. This morning its futures hold up better (~+0.2%): the index relies less on chips while Nvidia falls premarket.",
         "src": [
+          [
+            "Investing.com : Nvidia chute avant l'ouverture, GitLab bondit",
+            "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-slides-gitlab-jumps-mongodb-sinks-5061287"
+          ],
           [
             "Investing.com : le S&P 500 et le Nasdaq ouvrent en hausse avec l'IA",
             "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover-5059011"
-          ],
-          [
-            "Investing.com : les contrats du Nasdaq reculent avec Nvidia",
-            "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
           ]
         ]
       },
@@ -39731,16 +39727,16 @@
       },
       "sox": {
         "move": "+4,7 %",
-        "fr": "Les semi-conducteurs s'envolent (près de +5 %) : AMD (+8 %) et Broadcom (+6 %) mènent, avec la possible part de Washington dans Nvidia, le contrat Cerebras–Nvidia et Micron qui voit la pénurie de mémoire liée à l'IA durer jusqu'en 2028. Nvidia rassure aussi en disant que « tout est intact ». Ce matin, Nvidia recule avant l'ouverture après les accusations d'« aveuglement volontaire » d'élus et des assignations du ministère de la Justice, et Marvell chute d'environ 7 % : les puces risquent de redonner une partie du gain.",
-        "en": "Chips soar: AMD (+8%) and Broadcom (+6%) lead on a possible Washington stake in Nvidia, the Cerebras–Nvidia deal and Micron seeing the AI memory shortage last into 2028. Nvidia also reassures that 'everything is intact'. This morning, Nvidia slips premarket after lawmakers' 'willful blindness' accusations and Justice Department subpoenas, and Marvell drops about 7%: chips may give back part of the gain.",
+        "fr": "Hier, les semi-conducteurs ont bondi (près de +5 %), menés par AMD et Broadcom, avec la possible part de Washington dans Nvidia. Ce matin, le vent tourne : Nvidia perd environ 2,6 % avant l'ouverture après les accusations d'élus sur des puces détournées vers la Chine, et Credo chute de 11 % sur des marges prévues plus faibles.",
+        "en": "Yesterday chip stocks jumped (nearly +5%), led by AMD and Broadcom, on a possible U.S. stake in Nvidia. This morning the wind shifts: Nvidia drops about 2.6% premarket after lawmakers' accusations over chips diverted to China, and Credo falls 11% on weaker margin guidance.",
         "src": [
           [
-            "Investing.com : Nvidia recule avant l'ouverture",
-            "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+            "Investing.com : Nvidia chute avant l'ouverture, GitLab bondit",
+            "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-slides-gitlab-jumps-mongodb-sinks-5061287"
           ],
           [
-            "Investing.com : Marvell glisse de 7 %",
-            "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
+            "CNBC : Huang aurait admis un détournement de puces vers la Chine",
+            "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
           ],
           [
             "Investing.com : Trump sérieux sur une part dans Nvidia",
@@ -39749,22 +39745,22 @@
         ]
       },
       "xauusd": {
-        "move": "+0,9 %",
-        "fr": "L'or rebondit vers 3 660 $ après sa baisse d'hier : les investisseurs se repositionnent avant les chiffres sur l'emploi américain (ADP aujourd'hui, rapport officiel vendredi), qui vont décider si la Fed monte ses taux le 9 décembre.",
-        "en": "Gold rebounds toward $3,660 after yesterday's drop: traders reposition ahead of U.S. jobs data (ADP today, official report Friday), which will decide whether the Fed hikes on Dec. 9.",
+        "move": "+0,8 %",
+        "fr": "L'or rebondit vers 3 660 $ après sa baisse d'hier causée par de bons chiffres d'emploi (JOLTS). Les investisseurs se repositionnent avant l'ADP d'aujourd'hui et le rapport officiel de vendredi, qui vont décider si la Fed monte ses taux le 9 décembre.",
+        "en": "Gold rebounds toward $3,660 after yesterday's drop on strong job openings data. Investors reposition ahead of today's ADP and Friday's official report, which will decide whether the Fed hikes on Dec. 9.",
         "src": [
           [
             "Investing.com : l'or avance avant le rapport sur l'emploi",
             "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228"
           ],
           [
-            "Investing.com : la livre stable, le marché attend l'ADP",
-            "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821"
+            "FXStreet : le dollar stable près d'un sommet de 21 mois avant l'ADP",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-steadies-near-21-month-high-us-adp-jobs-report-looms-202612020657"
           ]
         ]
       },
       "xagusd": {
-        "move": "+1,8 %",
+        "move": "+1,2 %",
         "fr": "L'argent grimpe plus fort que l'or : il suit le rebond des métaux précieux avant les données sur l'emploi, et les minières montent pour une 4e séance à Londres.",
         "en": "Silver outpaces gold: it follows the precious-metals rebound ahead of jobs data, and miners rise for a fourth session in London.",
         "src": [
@@ -39779,17 +39775,17 @@
         ]
       },
       "usoil": {
-        "move": "+1,5 %",
-        "fr": "Le pétrole monte encore après son bond d'hier : trois pétroliers auraient heurté des mines en sortant d'Ormuz, et ces attaques menacent les exportations du golfe Persique. Le plan d'ExxonMobil de produire 10 % de plus en 2027 limite un peu la hausse.",
-        "en": "Oil extends yesterday's jump: three tankers reportedly hit mines leaving Hormuz, and the attacks threaten Gulf crude exports. ExxonMobil's plan to lift output 10% in 2027 caps the gain somewhat.",
+        "move": "+1,2 %",
+        "fr": "Le pétrole grimpe encore (WTI à un sommet de deux semaines) : les attaques contre des pétroliers près du détroit d'Ormuz menacent les exportations du golfe Persique. Les prévisions d'un surplus d'offre en 2027 et le plan d'ExxonMobil de produire plus limitent la hausse.",
+        "en": "Oil climbs again (WTI at a two-week high): attacks on tankers near the Strait of Hormuz threaten Persian Gulf exports. Forecasts of a 2027 supply surplus and ExxonMobil's plan to pump more cap the gain.",
         "src": [
           [
-            "Investing.com : le pétrole monte avec les attaques de pétroliers",
-            "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172"
+            "CNBC : le pétrole monte d'environ 1 % avec les attaques à Ormuz",
+            "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
           ],
           [
-            "Investing.com : attaques dans le détroit d'Ormuz",
-            "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+            "FXStreet : le WTI à un sommet de deux semaines",
+            "https://www.fxstreet.com/news/wti-climbs-to-two-week-high-as-middle-east-oil-supply-risks-resurface-202612021230"
           ],
           [
             "Investing.com : ExxonMobil vise +10 % de production",
@@ -39798,7 +39794,7 @@
         ]
       },
       "btcusd": {
-        "move": "+0,5 %",
+        "move": "+0,3 %",
         "fr": "Le bitcoin tourne autour de 60 000 $ sans élan : les FNB de bitcoin au comptant en sont à 10 jours de suite de sorties d'argent, et la nervosité autour de Nvidia freine les actifs risqués.",
         "en": "Bitcoin hovers around $60,000 without momentum: spot bitcoin ETFs have seen 10 straight days of outflows, and Nvidia jitters weigh on risk assets.",
         "src": [
@@ -39813,13 +39809,13 @@
         ]
       },
       "usd": {
-        "move": "−0,0 %",
-        "fr": "Le dollar reste stable près de son sommet de 21 mois : les marchés parient sur une hausse de taux de la Fed en décembre et attendent les chiffres de l'emploi avant de bouger.",
-        "en": "The dollar holds steady near a 21-month high: markets bet on a December Fed hike and wait for jobs data before moving.",
+        "move": "+0,0 %",
+        "fr": "Le dollar reste stable près de son sommet de 21 mois : les marchés tiennent presque pour acquise une hausse de taux de la Fed en décembre et attendent l'ADP avant de bouger.",
+        "en": "The dollar holds near a 21-month high: markets see a December Fed hike as nearly certain and wait for ADP before moving.",
         "src": [
           [
-            "Investing.com : le dollar près d'un sommet de 21 mois, le yen franchit 160",
-            "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
+            "FXStreet : le dollar stable près d'un sommet de 21 mois avant l'ADP",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-steadies-near-21-month-high-us-adp-jobs-report-looms-202612020657"
           ],
           [
             "CNBC : le taux à 10 ans reste au-dessus de 5 %",
@@ -39828,28 +39824,28 @@
         ]
       },
       "usdjpy": {
-        "move": "+0,4 %",
-        "fr": "Le yen s'affaiblit au-delà de 161 par dollar, au-dessus de la « ligne rouge » de 160 où Tokyo est déjà intervenu : l'écart de taux avec les États-Unis (10 ans au-dessus de 5 %) pèse plus que les menaces d'intervention.",
-        "en": "The yen weakens past 161 per dollar, beyond the 160 'red line' where Tokyo has intervened before: the rate gap with the U.S. (10-year above 5%) outweighs intervention threats.",
+        "move": "+0,1 %",
+        "fr": "Le yen reste faible, testant 161,50 par dollar : les avertissements de Tokyo sont jugés trop timides pour faire peur, et l'écart de taux avec les États-Unis continue de jouer contre le yen.",
+        "en": "The yen stays weak, testing 161.50 per dollar: Tokyo's warnings are seen as too mild to scare traders, and the rate gap with the U.S. keeps working against the yen.",
         "src": [
+          [
+            "FXStreet : le yen teste 161,50 malgré des avertissements timides",
+            "https://www.fxstreet.com/analysis/milquetoast-verbal-intervention-emboldens-the-market-which-tested-jpy-16150-202612021206"
+          ],
           [
             "Investing.com : le dollar près d'un sommet de 21 mois, le yen franchit 160",
             "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
-          ],
-          [
-            "Investing.com : le yen reste au-delà de 160",
-            "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-062-5060463"
           ]
         ]
       },
       "eurjpy": {
-        "move": "+0,5 %",
-        "fr": "L'euro monte face au yen, qui reste faible au-delà de 160 par dollar malgré les avertissements de Tokyo; la BCE devrait aussi monter ses taux le 17 décembre.",
-        "en": "The euro rises against the yen, which stays weak beyond 160 per dollar despite Tokyo's warnings; the ECB is also expected to hike on Dec. 17.",
+        "move": "+0,2 %",
+        "fr": "L'euro gagne un peu face au yen, qui reste le plus faible du groupe : les avertissements verbaux de Tokyo ne convainquent pas, et la BCE devrait aussi monter ses taux le 17 décembre.",
+        "en": "The euro edges up against the yen, the weakest major: Tokyo's verbal warnings aren't convincing, and the ECB is also expected to hike on Dec. 17.",
         "src": [
           [
-            "Investing.com : le dollar près d'un sommet de 21 mois, le yen franchit 160",
-            "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
+            "FXStreet : le yen teste 161,50 malgré des avertissements timides",
+            "https://www.fxstreet.com/analysis/milquetoast-verbal-intervention-emboldens-the-market-which-tested-jpy-16150-202612021206"
           ],
           [
             "Investing.com : les taux allemands marquent une pause",
@@ -39858,25 +39854,29 @@
         ]
       },
       "eurusd": {
-        "move": "+0,1 %",
-        "fr": "L'euro bouge peu : une hausse de taux de la BCE le 17 décembre est entièrement prévue, ce qui le soutient, mais le dollar reste ferme avec les paris de hausse de la Fed.",
-        "en": "The euro barely moves: an ECB hike on Dec. 17 is fully priced, which supports it, but the dollar stays firm on Fed hike bets.",
+        "move": "+0,0 %",
+        "fr": "L'euro reste collé à son creux de 20 mois : les paris sur une hausse de la Fed soutiennent le dollar, et l'inflation plus faible que prévu en zone euro n'aide pas la monnaie unique.",
+        "en": "The euro stays stuck near a 20-month low: Fed hike bets support the dollar, and softer-than-expected eurozone inflation doesn't help the single currency.",
         "src": [
           [
-            "Investing.com : les taux allemands marquent une pause",
-            "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"
+            "FXStreet : l'euro à un creux de 20 mois avec les paris sur la Fed",
+            "https://www.fxstreet.com/news/euro-languishes-at-20-month-lows-as-fed-hiking-bets-keep-driving-markets-202612020915"
           ],
           [
-            "Investing.com : le dollar près d'un sommet de 21 mois, le yen franchit 160",
-            "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
+            "FXStreet : le dollar stable près d'un sommet de 21 mois avant l'ADP",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-steadies-near-21-month-high-us-adp-jobs-report-looms-202612020657"
           ]
         ]
       },
       "gbpusd": {
         "move": "+0,1 %",
-        "fr": "La livre reste stable autour de 1,30 $ : les taux américains à court terme fermes (après de bons chiffres ISM et JOLTS) gardent le dollar solide avant l'ADP.",
-        "en": "Sterling holds near $1.30: firm short-term U.S. yields (after strong ISM and JOLTS data) keep the dollar solid ahead of ADP.",
+        "fr": "La livre reste stable autour de 1,30 $ : les taux américains fermes gardent le dollar solide, et les cambistes attendent l'ADP puis la décision de la Banque d'Angleterre.",
+        "en": "The pound holds near $1.30: firm U.S. rates keep the dollar strong, and traders await ADP and then the Bank of England decision.",
         "src": [
+          [
+            "FXStreet : la livre stable près de 1,30 $ avant l'ADP",
+            "https://www.fxstreet.com/news/british-pound-holds-steady-near-13000-as-traders-brace-for-us-adp-employment-release-202612020615"
+          ],
           [
             "Investing.com : la livre stable, dollar soutenu",
             "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821"
@@ -39884,13 +39884,77 @@
         ]
       },
       "usdcad": {
-        "move": "−0,2 %",
-        "fr": "Le huard gagne un peu : le pétrole monte encore avec les attaques de pétroliers près d'Ormuz, ce qui soutient la devise d'un grand exportateur de brut comme le Canada.",
-        "en": "The loonie edges up: oil keeps rising on tanker attacks near Hormuz, supporting the currency of a big crude exporter like Canada.",
+        "move": "−0,1 %",
+        "fr": "Le huard remonte de ses creux grâce au pétrole plus cher (attaques de pétroliers près d'Ormuz), ce qui aide la devise d'un grand exportateur de brut comme le Canada.",
+        "en": "The loonie climbs off its lows on pricier oil (tanker attacks near Hormuz), which helps the currency of a big crude exporter like Canada.",
         "src": [
           [
-            "Investing.com : le pétrole monte avec les attaques de pétroliers",
-            "https://www.investing.com/news/commodities-news/oil-steadies-after-5-rally-as-tanker-attacks-threaten-gulf-crude-exports-5060172"
+            "FXStreet : le huard remonte grâce au pétrole",
+            "https://fxstreet.com/news/canadian-dollar-picks-up-from-lows-fuelled-by-higher-oil-prices-202612021212"
+          ],
+          [
+            "CNBC : le pétrole monte d'environ 1 % avec les attaques à Ormuz",
+            "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+          ]
+        ]
+      },
+      "eurcad": {
+        "move": "−0,0 %",
+        "fr": "L'euro glisse à peine face au huard : le pétrole plus cher soutient le dollar canadien, alors que l'euro reste près de ses creux de 20 mois.",
+        "en": "The euro slips slightly against the loonie: pricier oil supports the Canadian dollar while the euro stays near 20-month lows.",
+        "src": [
+          [
+            "FXStreet : le huard remonte grâce au pétrole",
+            "https://fxstreet.com/news/canadian-dollar-picks-up-from-lows-fuelled-by-higher-oil-prices-202612021212"
+          ],
+          [
+            "FXStreet : l'euro à un creux de 20 mois avec les paris sur la Fed",
+            "https://www.fxstreet.com/news/euro-languishes-at-20-month-lows-as-fed-hiking-bets-keep-driving-markets-202612020915"
+          ]
+        ]
+      },
+      "usdchf": {
+        "move": "+0,2 %",
+        "fr": "Le franc suisse faiblit : les prix en Suisse ont reculé de 0,3 % en novembre (inflation annuelle de 1,4 %), ce qui réduit les chances d'une hausse de taux de la BNS en décembre.",
+        "en": "The Swiss franc weakens: Swiss prices fell 0.3% in November (1.4% annual inflation), cutting the odds of an SNB rate hike in December.",
+        "src": [
+          [
+            "Investing.com : l'IPC suisse recule de 0,3 % en novembre",
+            "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060522"
+          ],
+          [
+            "FXStreet : peu de chances d'une hausse de la BNS en décembre",
+            "https://www.fxstreet.com/news/swiss-franc-limited-december-hike-prospects-weigh-on-chf-bbh-202612021228"
+          ]
+        ]
+      },
+      "eurchf": {
+        "move": "+0,3 %",
+        "fr": "L'euro monte face au franc : l'inflation suisse plus faible (−0,3 % en novembre) rend une hausse de taux de la BNS en décembre peu probable, alors que la BCE devrait monter les siens.",
+        "en": "The euro rises against the franc: softer Swiss inflation (−0.3% in November) makes a December SNB hike unlikely, while the ECB is expected to raise rates.",
+        "src": [
+          [
+            "Investing.com : l'IPC suisse recule de 0,3 % en novembre",
+            "https://www.investing.com/news/economic-indicators/swiss-cpi-drops-03-in-november-annual-inflation-at-14-93CH-5060522"
+          ],
+          [
+            "FXStreet : peu de chances d'une hausse de la BNS en décembre",
+            "https://www.fxstreet.com/news/swiss-franc-limited-december-hike-prospects-weigh-on-chf-bbh-202612021228"
+          ]
+        ]
+      },
+      "audusd": {
+        "move": "+0,1 %",
+        "fr": "L'aussie a d'abord reculé quand la croissance australienne du 3e trimestre (0,3 %) a déçu, ce qui appuie une pause de la RBA, puis il a effacé cette baisse avec le recul du dollar américain. L'écart entre une RBA en pause et une Fed qui monte ses taux limite la hausse.",
+        "en": "The Aussie first dipped when Australia's Q3 growth (0.3%) missed, backing an RBA pause, then erased the drop as the U.S. dollar eased. The gap between a pausing RBA and a hiking Fed caps the upside.",
+        "src": [
+          [
+            "FXStreet : le PIB australien (0,3 %) déçoit",
+            "https://www.fxstreet.com/news/03-australia-q3-gdp-misses-estimates-202612020031"
+          ],
+          [
+            "FXStreet : l'aussie efface sa baisse liée au PIB",
+            "https://www.fxstreet.com/news/australian-dollar-reverses-softer-gdp-led-dip-rba-fed-divergence-caps-upside-202612020503"
           ]
         ]
       }
