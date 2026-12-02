@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-02T13:21:13Z",
+  "updatedAt": "2026-12-02T13:55:00Z",
   "econ": {
     "values": {
       "adp": {
-        "a": 86,
-        "d": "2026-11-04",
-        "f": 67
+        "a": 76,
+        "f": 80,
+        "d": "2026-12-02",
+        "u": "2026-12-02T13:55:00Z"
       },
       "claims": {
         "a": 189,
@@ -15,8 +16,8 @@
       },
       "conf": {
         "a": 103.3,
-        "f": 92.4,
         "d": "2026-11-24",
+        "f": 92.4,
         "u": "2026-11-24T15:50:00Z"
       },
       "cpi": {
@@ -34,8 +35,8 @@
       },
       "jolts": {
         "a": 7.74,
-        "f": 7.45,
         "d": "2026-12-01",
+        "f": 7.45,
         "u": "2026-12-01T15:42:00Z"
       },
       "nfp": {
@@ -51,8 +52,8 @@
       },
       "pmi_mfg": {
         "a": 55.4,
-        "f": 55,
         "d": "2026-12-01",
+        "f": 55,
         "u": "2026-12-01T15:42:00Z"
       },
       "pmi_srv": {
@@ -88,8 +89,8 @@
       "cotLong": 81.72,
       "cotChange": -0.99,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 80,
-      "uCrowd": "2026-12-01T13:41:00Z"
+      "crowdLong": 79,
+      "uCrowd": "2026-12-02T13:55:00Z"
     },
     "nasdaq": {
       "season": "neutral",
@@ -108,8 +109,8 @@
       "cotLong": 45.88,
       "cotChange": 4.02,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 58,
-      "uCrowd": "2026-11-30T13:52:00Z"
+      "crowdLong": 57,
+      "uCrowd": "2026-12-02T13:55:00Z"
     },
     "us30": {
       "season": "neutral",
@@ -158,8 +159,8 @@
       "cotLong": 52.11,
       "cotChange": -0.6,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 58,
-      "uCrowd": "2026-12-01T15:42:00Z"
+      "crowdLong": 57,
+      "uCrowd": "2026-12-02T13:55:00Z"
     },
     "rut": {
       "season": "bear",
@@ -218,8 +219,8 @@
       "cotLong": 22.65,
       "cotChange": -0.92,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 72,
-      "uCrowd": "2026-12-01T20:45:00Z"
+      "crowdLong": 70,
+      "uCrowd": "2026-12-02T13:55:00Z"
     },
     "usdchf": {
       "season": "bull",
@@ -1289,6 +1290,73 @@
         "sent": -1,
         "macro": -13
       }
+    },
+    {
+      "date": "2026-12-02",
+      "xauusd": {
+        "sent": -1,
+        "macro": -11
+      },
+      "xagusd": {
+        "sent": -1,
+        "macro": -11
+      },
+      "nasdaq": {
+        "sent": 1,
+        "macro": 4
+      },
+      "spx500": {
+        "sent": 0,
+        "macro": 5
+      },
+      "us30": {
+        "sent": 2,
+        "macro": 8
+      },
+      "rut": {
+        "sent": 1,
+        "macro": 5
+      },
+      "usd": {
+        "sent": 3,
+        "macro": 11
+      },
+      "usoil": {
+        "sent": 0,
+        "macro": 9
+      },
+      "btcusd": {
+        "sent": 1,
+        "macro": 5
+      },
+      "eurusd": {
+        "sent": -1,
+        "macro": -11
+      },
+      "usdjpy": {
+        "sent": -1,
+        "macro": 11
+      },
+      "usdcad": {
+        "sent": 1,
+        "macro": 11
+      },
+      "gbpusd": {
+        "sent": -3,
+        "macro": -11
+      },
+      "audusd": {
+        "sent": -3,
+        "macro": -11
+      },
+      "usdchf": {
+        "sent": -1,
+        "macro": 11
+      },
+      "nzdusd": {
+        "sent": -1,
+        "macro": -11
+      }
     }
   ],
   "calendar": [
@@ -1660,7 +1728,7 @@
       "time": "16:05"
     },
     {
-      "a": null,
+      "a": 1.4,
       "assets": {
         "usdchf": 2
       },
@@ -1675,12 +1743,12 @@
       "unit": "%"
     },
     {
-      "a": null,
+      "a": 76,
       "date": "2026-12-02",
       "f": 80,
       "id": "adp",
       "name": "ADP emploi privé (novembre)",
-      "prev": 86,
+      "prev": 67,
       "time": "08:15"
     },
     {
@@ -1722,7 +1790,7 @@
     {
       "a": null,
       "date": "2026-12-03",
-      "f": null,
+      "f": 192,
       "id": "claims",
       "name": "Demandes de chômage hebdo",
       "prev": 189,
@@ -1744,18 +1812,18 @@
       },
       "cc": "CA",
       "date": "2026-12-04",
-      "f": null,
+      "f": 19.2,
       "id": null,
       "kind": "intl",
       "name": "Canada · Emploi (novembre)",
       "note": "Variation des emplois, en milliers",
-      "prev": -5,
+      "prev": -4.7,
       "time": "08:30"
     },
     {
       "a": null,
       "date": "2026-12-04",
-      "f": 90,
+      "f": 92,
       "id": "nfp",
       "name": "Emplois non agricoles NFP (novembre)",
       "prev": 165,
@@ -1964,14 +2032,14 @@
     "next": "2026-12-09",
     "prevDate": "2026-11-30",
     "prevProbs": {
+      "cut": 0,
       "hike": 98.9,
-      "hold": 1.1,
-      "cut": 0
+      "hold": 1.1
     },
     "probs": {
+      "cut": 0,
       "hike": 95.9,
-      "hold": 4.1,
-      "cut": 0
+      "hold": 4.1
     },
     "rate": "3,75 % – 4,00 %",
     "source": "CME FedWatch",
