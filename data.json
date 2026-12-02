@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:47:47Z",
+  "updatedAt": "2026-12-02T06:48:52Z",
   "econ": {
     "values": {
       "adp": {
@@ -1981,6 +1981,35 @@
   "news": [
     {
       "date": "2026-12-02",
+      "time": "01:38",
+      "source": "CNBC",
+      "impact": "med",
+      "assets": [
+        "usoil"
+      ],
+      "title": "Les démocrates du Sénat veulent limiter le financement de la guerre en Iran; du pétrole passe malgré le blocus américain",
+      "title_en": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+      "summary": "Selon CNBC, des sénateurs démocrates tentent de restreindre les fonds destinés à la guerre contre l'Iran, tandis que des cargaisons de pétrole parviennent à contourner le blocus américain. L'article n'a pas pu être lu en entier; le résumé se limite au titre. À surveiller pour le WTI, déjà sensible aux tensions autour d'Ormuz.",
+      "summary_en": "According to CNBC, Senate Democrats are moving to curb funding for the Iran war while oil shipments slip past the U.S. blockade. The full article could not be read; this summary is limited to the headline. Relevant for WTI, already sensitive to Hormuz tensions.",
+      "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "01:12",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "Analyse : la vente massive de dette liée à l'IA révèle un fossé croissant dans le financement de sa croissance",
+      "title_en": "Analysis-AI debt selloff exposes growing divide in financing its growth",
+      "summary": "Une analyse de Reuters reprise par Investing.com souligne que le recul de la dette liée à l'intelligence artificielle met en lumière un écart grandissant entre les entreprises selon leur façon de financer leur expansion. L'article n'a pas pu être lu en entier; le résumé se limite au titre. Le thème pèse sur le sentiment envers les valeurs technologiques du Nasdaq.",
+      "summary_en": "A Reuters analysis carried by Investing.com says the selloff in AI-related debt exposes a growing divide in how companies finance their expansion. The full article could not be read; this summary is limited to the headline. The theme weighs on sentiment toward Nasdaq tech stocks.",
+      "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
+    },
+    {
+      "date": "2026-12-02",
       "time": "00:16",
       "source": "CoinDesk",
       "impact": "med",
@@ -2580,35 +2609,6 @@
       "title": "Le rebond du bitcoin est fragile : les achats des entreprises ralentissent et les FNB saignent",
       "title_en": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
       "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-12-01",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Avant la cloche, les géants des puces Nvidia, AMD et Broadcom progressent, tandis que Rubrik chute de 20 %. La vigueur des semi-conducteurs prolonge la reprise du thème de l'IA et soutient les contrats à terme du Nasdaq et du S&P 500.",
-      "summary_en": "In premarket trading, chipmakers Nvidia, AMD and Broadcom are rising while Rubrik plunges 20%. Strength in semiconductors extends the AI-trade recovery and supports Nasdaq and S&P 500 futures.",
-      "time": "07:07",
-      "title": "Avant l'ouverture : Nvidia, AMD et Broadcom montent; Rubrik plonge de 20 %",
-      "title_en": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%",
-      "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-amd-broadcom-rise-rubrik-plunges-20-5058214"
-    },
-    {
-      "assets": [
-        "btcusd"
-      ],
-      "date": "2026-12-01",
-      "impact": "med",
-      "source": "CoinDesk",
-      "summary": "Le bitcoin rebondit au-dessus de 61 000 $ après avoir connu en novembre son pire mois depuis 2022. Le rebond reste fragile : les FNB au comptant enregistrent un neuvième jour de sorties de fonds et les achats des entreprises s'essoufflent.",
-      "summary_en": "Bitcoin rebounds above $61,000 after posting its worst month since 2022 in November. The bounce remains fragile: spot ETFs log a ninth straight day of outflows and corporate accumulation has stalled.",
-      "time": "06:43",
-      "title": "Le bitcoin repasse au-dessus de 61 000 $ après son pire mois depuis 2022; 9e jour de sorties des FNB",
-      "title_en": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
-      "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
     }
   ],
   "live": {
