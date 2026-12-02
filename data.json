@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:21:20Z",
+  "updatedAt": "2026-12-02T12:48:05Z",
   "econ": {
     "values": {
       "adp": {
@@ -1981,209 +1981,220 @@
   "news": [
     {
       "date": "2026-12-02",
-      "time": "06:13",
-      "source": "Investing.com",
+      "time": "07:33",
+      "source": "CoinDesk",
       "impact": "med",
+      "assets": [
+        "btcusd",
+        "usd"
+      ],
+      "title": "Le bitcoin plafonne sous 60 000 $ : le taux à 10 ans dépasse 5 % et les FNB au comptant subissent un 10e jour de sorties",
+      "title_en": "Bitcoin hobbled near $60,000 as U.S. 10-year yield tops 5% and spot ETF outflow streak hits 10 days",
+      "summary": "Le bitcoin se négociait vers 59 800 $ (environ -2 % sur 24 h) après avoir touché 61 400 $, freiné par un taux américain à 10 ans revenu au-dessus de 5 % (4,8 % une semaine plus tôt) et un indice dollar près de 104,81, son plus haut depuis mars 2025. Les FNB bitcoin au comptant ont enregistré 314 M$ de sorties nettes le 1er décembre, une 10e séance de suite totalisant environ 4,2 G$, après un record de 6,2 G$ de sorties en novembre. L'indice Fear & Greed crypto est à 11 (« peur extrême ») et le marché anticipe une hausse d'un quart de point de la Fed ce mois-ci.",
+      "summary_en": "Bitcoin traded near $59,800 (about -2% over 24 hours) after touching $61,400, held back by a U.S. 10-year yield back above 5% (4.8% a week earlier) and a dollar index near 104.81, its highest since March 2025. Spot bitcoin ETFs saw $314 million of net outflows on Dec. 1, a 10th straight session totaling about $4.2 billion, after a record $6.2 billion of outflows in November. The crypto Fear & Greed index stands at 11 ('extreme fear') and markets expect a quarter-point Fed hike this month.",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize"
+    },
+    {
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia tente de rassurer les investisseurs : son chef des finances affirme que « tout est intact », alors que des élus interrogent Huang sur de présumés liens d'espionnage",
-      "title_en": "Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties; CFO says 'everything is intact'",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon la manchette (Reuters via Investing.com), la direction financière de Nvidia assure que « tout est intact » pendant que Jensen Huang nie avoir partagé des secrets devant des élus qui l'interrogent sur de présumés liens d'espionnage. L'article n'a pu être lu en entier; le dossier continue de peser sur le sentiment envers les titres de l'IA, donc sur le Nasdaq et le S&P 500.",
       "summary_en": "According to the headline (Reuters via Investing.com), Nvidia's finance chief says 'everything is intact' as Jensen Huang denies sharing secrets while lawmakers question him over alleged spy ties. The full article could not be read; the saga keeps weighing on sentiment toward AI stocks, and thus on the Nasdaq and S&P 500.",
+      "time": "06:13",
+      "title": "Nvidia tente de rassurer les investisseurs : son chef des finances affirme que « tout est intact », alors que des élus interrogent Huang sur de présumés liens d'espionnage",
+      "title_en": "Nvidia seeks to reassure investors as lawmakers challenge Huang over alleged spy ties; CFO says 'everything is intact'",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377"
     },
     {
-      "date": "2026-12-02",
-      "time": "06:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "us30",
         "eurusd"
       ],
-      "title": "Kepler abaisse sa recommandation sur les actions américaines en raison de l'incertitude dans la techno et rehausse l'Europe",
-      "title_en": "Kepler downgrades U.S. equities on tech uncertainty, upgrades Europe",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon la manchette d'Investing.com, Kepler réduit son avis sur les actions américaines, citant l'incertitude entourant le secteur technologique, et relève celui sur les actions européennes. L'article n'a pu être lu en entier. Cette rotation recommandée s'ajoute aux inquiétudes sur l'IA qui pèsent sur les contrats du Nasdaq ce matin.",
       "summary_en": "According to the Investing.com headline, Kepler downgrades U.S. equities, citing uncertainty around the tech sector, and upgrades European equities. The full article could not be read. The recommended rotation adds to the AI worries weighing on Nasdaq futures this morning.",
+      "time": "06:00",
+      "title": "Kepler abaisse sa recommandation sur les actions américaines en raison de l'incertitude dans la techno et rehausse l'Europe",
+      "title_en": "Kepler downgrades U.S. equities on tech uncertainty, upgrades Europe",
       "url": "https://www.investing.com/news/stock-market-news/kepler-downgrades-us-equities-on-tech-uncertainty-upgrades-europe-5060953"
     },
     {
-      "date": "2026-12-02",
-      "time": "04:54",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "gbpusd",
         "usd"
       ],
-      "title": "Livre sterling stable à 1,3020 $ : la hausse des taux américains à court terme soutient le dollar",
-      "title_en": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "La livre se négociait à 1,3020 $ (+0,03 %) vers 4 h 52 HE, le dollar restant soutenu par la fermeté des rendements américains à court terme après un ISM manufacturier et des offres d'emploi JOLTS supérieurs aux attentes. Le marché attend l'ADP (80 000 prévus contre 86 000) aujourd'hui et le rapport sur l'emploi de vendredi (consensus de 88 000).",
       "summary_en": "Sterling traded at $1.3020 (+0.03%) around 04:52 ET, with the dollar supported by firm short-dated U.S. yields after ISM manufacturing and JOLTS job openings beat expectations. Markets await ADP payrolls (80,000 expected vs. 86,000) today and Friday's nonfarm payrolls (88,000 consensus).",
+      "time": "04:54",
+      "title": "Livre sterling stable à 1,3020 $ : la hausse des taux américains à court terme soutient le dollar",
+      "title_en": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
       "url": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821"
     },
     {
-      "date": "2026-12-02",
-      "time": "04:51",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "nasdaq",
         "spx500",
         "us30",
         "usoil"
       ],
-      "title": "Les contrats à terme américains reculent : le témoignage de Jensen Huang met en lumière les risques pour Nvidia",
-      "title_en": "U.S. stock futures turn lower as Huang testimony highlights Nvidia risks",
+      "date": "2026-12-02",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "Vers 4 h 51 HE, les contrats du Nasdaq 100 cédaient 292 points (-1,1 %) et ceux du S&P 500 23 points (-0,3 %), tandis que ceux du Dow gagnaient 97 points (+0,2 %); Nvidia perdait 2,4 % avant l'ouverture. Selon le représentant Gregory Meeks, Jensen Huang a admis, lors de près de 12 heures de témoignage à huis clos, savoir que des puces Nvidia avaient été détournées vers la Chine. Le taux à 10 ans reste au-dessus de 5 %, le pétrole monte pour une deuxième séance après des attaques contre des pétroliers dans le golfe Persique, et une deuxième hausse de taux de la Fed est largement attendue la semaine prochaine.",
       "summary_en": "Around 04:51 ET, Nasdaq 100 futures fell 292 points (-1.1%) and S&P 500 futures 23 points (-0.3%), while Dow futures rose 97 points (+0.2%); Nvidia fell 2.4% premarket. Rep. Gregory Meeks said Jensen Huang admitted during nearly 12 hours of closed-door testimony that he knew some Nvidia chips were diverted to China. The 10-year yield holds above 5%, oil rises for a second day after tanker attacks in the Persian Gulf, and a second Fed rate hike this year is widely expected next week.",
+      "time": "04:51",
+      "title": "Les contrats à terme américains reculent : le témoignage de Jensen Huang met en lumière les risques pour Nvidia",
+      "title_en": "U.S. stock futures turn lower as Huang testimony highlights Nvidia risks",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
     },
     {
-      "date": "2026-12-02",
-      "time": "04:10",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd",
         "usd"
       ],
-      "title": "Les rendements des Bunds allemands marquent une pause après leur plus forte hausse en plus de deux mois",
-      "title_en": "German bund yields pause after sharpest jump in over two months",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le rendement du Bund allemand à 10 ans est stable à 3,338 % et celui à 2 ans à 3,160 %, après leur forte hausse de mardi malgré une inflation de la zone euro un peu plus faible que prévu (3,7 % en novembre contre 4,0 % en octobre; inflation de base à 2,4 %). Les marchés monétaires anticipent pleinement une hausse de 25 points de base de la BCE le 17 décembre, qui porterait le taux de dépôt à 2,75 %, ce qui soutient l'euro face au dollar.",
       "summary_en": "Germany's 10-year Bund yield held steady at 3.338% and the 2-year at 3.160% after Tuesday's sharp rise, despite slightly cooler-than-expected euro-zone inflation (3.7% in November vs 4.0% in October; core at 2.4%). Money markets fully price a 25-basis-point ECB hike on December 17, taking the deposit rate to 2.75%, a supportive factor for the euro against the dollar.",
+      "time": "04:10",
+      "title": "Les rendements des Bunds allemands marquent une pause après leur plus forte hausse en plus de deux mois",
+      "title_en": "German bund yields pause after sharpest jump in over two months",
       "url": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456"
     },
     {
-      "date": "2026-12-02",
-      "time": "03:14",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "ExxonMobil prévoit une hausse de 10 % de sa production en 2027, à son plus haut niveau en au moins 50 ans",
-      "title_en": "ExxonMobil plans 10% production jump in 2027, to highest in at least 50 years",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "ExxonMobil vise une augmentation de 10 % de sa production en 2027, ce qui la porterait à son niveau le plus élevé depuis au moins 50 ans. Une offre plus abondante d'un des plus grands producteurs mondiaux est un facteur à surveiller pour le pétrole WTI, déjà ballotté par les tensions à Ormuz.",
       "summary_en": "ExxonMobil aims to lift its production by 10% in 2027, taking it to its highest level in at least 50 years. More supply from one of the world's largest producers is a factor to watch for WTI crude, already whipsawed by tensions around Hormuz.",
+      "time": "03:14",
+      "title": "ExxonMobil prévoit une hausse de 10 % de sa production en 2027, à son plus haut niveau en au moins 50 ans",
+      "title_en": "ExxonMobil plans 10% production jump in 2027, to highest in at least 50 years",
       "url": "https://www.investing.com/news/stock-market-news/exxonmobil-plans-10-production-jump-in-2027-to-highest-in-at-least-50-years-5060591"
     },
     {
-      "date": "2026-12-02",
-      "time": "03:05",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd",
         "nasdaq"
       ],
-      "title": "Les Bourses européennes font une pause près de leurs sommets de deux semaines; l'examen de Nvidia et les discours de la BCE freinent l'élan",
-      "title_en": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les actions européennes marquent une pause près de leurs plus hauts de deux semaines, l'enquête visant Nvidia et les discours attendus de responsables de la BCE tempérant l'appétit pour le risque. Le climat autour de Nvidia continue de peser sur le secteur techno mondial, et les propos de la BCE sont suivis de près pour l'euro.",
       "summary_en": "European shares paused near two-week highs as scrutiny of Nvidia and speeches by ECB officials tempered risk appetite. The Nvidia overhang keeps weighing on global tech, while ECB remarks are closely watched for the euro.",
+      "time": "03:05",
+      "title": "Les Bourses européennes font une pause près de leurs sommets de deux semaines; l'examen de Nvidia et les discours de la BCE freinent l'élan",
+      "title_en": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-pause-near-2week-highs-as-nvidia-scrutiny-ecb-speeches-temper-5060460"
     },
     {
-      "date": "2026-12-02",
-      "time": "02:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdjpy",
         "usoil",
         "xauusd",
         "usd"
       ],
-      "title": "Tokyo clôture en hausse : le Nikkei 225 gagne 0,62 %, le yen reste au-delà de 160 par dollar",
-      "title_en": "Japan stocks higher at close; Nikkei 225 up 0.62%, yen stays beyond 160 per dollar",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Nikkei 225 a terminé mercredi en hausse de 0,62 %, porté par l'immobilier et les banques, tandis que Nissan a chuté de 7,97 % à un creux historique et que l'indice de volatilité du Nikkei a bondi de 15,09 % à 33,10. Le USD/JPY se maintenait à 160,84, le WTI gagnait 1,02 % à 87,29 $ et l'or (février) 0,11 % à 3 631,87 $. La faiblesse persistante du yen au-delà de 160 garde les marchés à l'affût d'une intervention de Tokyo.",
       "summary_en": "The Nikkei 225 closed Wednesday up 0.62%, led by real estate and banks, while Nissan fell 7.97% to an all-time low and the Nikkei Volatility index jumped 15.09% to 33.10. USD/JPY held at 160.84, WTI rose 1.02% to $87.29 and February gold 0.11% to $3,631.87. Persistent yen weakness beyond 160 keeps markets watching for possible Japanese intervention.",
+      "time": "02:00",
+      "title": "Tokyo clôture en hausse : le Nikkei 225 gagne 0,62 %, le yen reste au-delà de 160 par dollar",
+      "title_en": "Japan stocks higher at close; Nikkei 225 up 0.62%, yen stays beyond 160 per dollar",
       "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-062-5060463"
     },
     {
-      "date": "2026-12-02",
-      "time": "01:38",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Les démocrates du Sénat veulent limiter le financement de la guerre en Iran; du pétrole passe malgré le blocus américain",
-      "title_en": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Selon CNBC, des sénateurs démocrates tentent de restreindre les fonds destinés à la guerre contre l'Iran, tandis que des cargaisons de pétrole parviennent à contourner le blocus américain. L'article n'a pas pu être lu en entier; le résumé se limite au titre. À surveiller pour le WTI, déjà sensible aux tensions autour d'Ormuz.",
       "summary_en": "According to CNBC, Senate Democrats are moving to curb funding for the Iran war while oil shipments slip past the U.S. blockade. The full article could not be read; this summary is limited to the headline. Relevant for WTI, already sensitive to Hormuz tensions.",
+      "time": "01:38",
+      "title": "Les démocrates du Sénat veulent limiter le financement de la guerre en Iran; du pétrole passe malgré le blocus américain",
+      "title_en": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
       "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
     },
     {
-      "date": "2026-12-02",
-      "time": "01:12",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Analyse : la vente massive de dette liée à l'IA révèle un fossé croissant dans le financement de sa croissance",
-      "title_en": "Analysis-AI debt selloff exposes growing divide in financing its growth",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Une analyse de Reuters reprise par Investing.com souligne que le recul de la dette liée à l'intelligence artificielle met en lumière un écart grandissant entre les entreprises selon leur façon de financer leur expansion. L'article n'a pas pu être lu en entier; le résumé se limite au titre. Le thème pèse sur le sentiment envers les valeurs technologiques du Nasdaq.",
       "summary_en": "A Reuters analysis carried by Investing.com says the selloff in AI-related debt exposes a growing divide in how companies finance their expansion. The full article could not be read; this summary is limited to the headline. The theme weighs on sentiment toward Nasdaq tech stocks.",
+      "time": "01:12",
+      "title": "Analyse : la vente massive de dette liée à l'IA révèle un fossé croissant dans le financement de sa croissance",
+      "title_en": "Analysis-AI debt selloff exposes growing divide in financing its growth",
       "url": "https://www.investing.com/news/stock-market-news/analysisai-debtselloff-exposes-growing-divide-in-financing-its-growth-5060354"
     },
     {
-      "date": "2026-12-02",
-      "time": "00:16",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Les fonds spéculatifs ont presque effacé leurs ventes à découvert sur le bitcoin, sans que ce soit haussier",
-      "title_en": "Hedge funds have dumped their bitcoin shorts and it isn't necessarily bullish",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Les fonds à effet de levier n'étaient plus vendeurs nets que d'environ 5 000 BTC sur les contrats à terme du CME (semaine au 24 novembre), contre un record de 118 000 BTC, une baisse de 96 %. Selon CoinDesk, ça reflète surtout le dénouement du « basis trade » (couvertures des FNB au comptant), pas un pari haussier. Les FNB bitcoin américains ont subi 6,2 G$ de sorties nettes en novembre, un record mensuel selon SoSoValue.",
       "summary_en": "Leveraged funds were net short only about 5,000 BTC in CME bitcoin futures (week ended Nov. 24), versus a record 118,000 BTC, a 96% drop. CoinDesk says this mainly reflects the unwinding of the basis trade (hedges against spot ETF holdings), not a bullish bet. U.S. spot bitcoin ETFs saw $6.2 billion in net outflows in November, a monthly record per SoSoValue.",
+      "time": "00:16",
+      "title": "Les fonds spéculatifs ont presque effacé leurs ventes à découvert sur le bitcoin, sans que ce soit haussier",
+      "title_en": "Hedge funds have dumped their bitcoin shorts and it isn't necessarily bullish",
       "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
     },
     {
-      "date": "2026-12-01",
-      "time": "23:51",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdjpy",
         "usd",
         "audusd"
       ],
-      "title": "Le yen dépasse 160 par dollar; le billet vert stable, les paris sur une hausse de la Fed persistent",
-      "title_en": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le USD/JPY se maintient nettement au-dessus de 160 et l'indice du dollar reste près de son sommet de 21 mois, alors que les marchés misent sur une hausse d'au moins 25 points de base de la Fed en décembre (paris accrus sur 50 pb selon le CME FedWatch). Tokyo est intervenu par le passé lors du franchissement de 160, la dernière fois début septembre, et des élus japonais évoquent de nouvelles mesures; la Banque du Japon devrait hausser ses taux ce mois-ci. L'AUD/USD gagne 0,1 %.",
       "summary_en": "USD/JPY holds well above 160 and the dollar index stays near 21-month highs as markets bet on at least a 25 bp Fed hike in December (with increased bets on 50 bp per CME FedWatch). Tokyo has intervened when the pair broke 160, most recently in early September, and Japanese lawmakers warn of further measures; the BOJ is expected to hike later this month. AUD/USD rose 0.1%.",
+      "time": "23:51",
+      "title": "Le yen dépasse 160 par dollar; le billet vert stable, les paris sur une hausse de la Fed persistent",
+      "title_en": "Asia FX weakens with yen above 160; dollar steady as rate hike bets persist",
       "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338"
     },
     {
-      "date": "2026-12-01",
-      "time": "23:49",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd",
         "nasdaq",
         "spx500"
       ],
-      "title": "Le bitcoin oscille autour de 60 000 $ alors que l'examen de Nvidia freine le rebond de l'IA",
-      "title_en": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin se tient juste au-dessus de 60 000 $ en Asie après avoir fluctué entre 59 500 $ et 61 400 $ en 24 heures; l'ether recule de 1 % sous 1 680 $. Les contrats à terme du Nasdaq 100 cèdent près de 1 % et ceux du S&P 500 0,4 % après les critiques d'élus américains contre Jensen Huang. Les FNB bitcoin au comptant ont subi 5,78 G$ de retraits nets en novembre jusqu'à vendredi; le rapport sur l'emploi tombe vendredi, avant la décision de la Fed du 9 décembre.",
       "summary_en": "Bitcoin hovered just above $60,000 in Asia after trading between $59,500 and $61,400 over 24 hours; ether fell 1% to just under $1,680. Nasdaq 100 futures slid nearly 1% and S&P 500 contracts 0.4% after U.S. lawmakers criticized Jensen Huang. Spot bitcoin ETFs saw $5.78 billion in net withdrawals in November through Friday; payrolls are due Friday ahead of the Fed's Dec. 9 decision.",
+      "time": "23:49",
+      "title": "Le bitcoin oscille autour de 60 000 $ alors que l'examen de Nvidia freine le rebond de l'IA",
+      "title_en": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
       "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
     },
     {
-      "date": "2026-12-01",
-      "time": "23:24",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
@@ -2191,124 +2202,124 @@
         "usoil",
         "xauusd"
       ],
-      "title": "Les Bourses asiatiques perdent de l'élan : l'examen de Nvidia ravive les craintes sur l'IA; contrats du Nasdaq en baisse",
-      "title_en": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'indice MSCI Asie-Pacifique n'est plus qu'en hausse d'environ 0,1 % après un gain initial de 1,2 %; le Hang Seng recule de 1,16 % et le Taiwan Weighted de 0,85 %, tandis que le KOSPI gagne 1,41 % et le Nikkei 0,95 %. Les contrats à terme du Nasdaq 100 cèdent 0,78 % et ceux du S&P 500 0,31 % alors que les enquêtes sur Nvidia s'intensifient. Le rendement à 10 ans américain est à 5,07 % et le marché anticipe une hausse de 25 points de base de la Fed le 9 décembre.",
       "summary_en": "The MSCI Asia-Pacific index was up only about 0.1% after an early 1.2% gain; the Hang Seng fell 1.16% and Taiwan 0.85%, while the KOSPI rose 1.41% and the Nikkei 0.95%. Nasdaq 100 futures fell 0.78% and S&P 500 futures 0.31% as scrutiny of Nvidia intensifies. The U.S. 10-year yield stood at 5.07% and markets price a 25-basis-point Fed hike on December 9.",
+      "time": "23:24",
+      "title": "Les Bourses asiatiques perdent de l'élan : l'examen de Nvidia ravive les craintes sur l'IA; contrats du Nasdaq en baisse",
+      "title_en": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters",
       "url": "https://www.investing.com/news/stock-market-news/asian-stocks-lose-momentum-as-nvidia-scrutiny-revives-ai-trade-jitters-5060310"
     },
     {
-      "date": "2026-12-01",
-      "time": "23:20",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Exclusif : Tencent, Alibaba et ByteDance réorientent leurs budgets Nvidia vers des puces chinoises après les restrictions américaines",
-      "title_en": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon quatre sources citées par Reuters, Tencent, Alibaba et ByteDance déplacent une partie de leurs budgets 2027 pour les puces Nvidia vers des fournisseurs chinois, après que Washington a restreint l'accès à distance aux puces Nvidia dans des centres de données à l'étranger. Tencent envisage de réorienter jusqu'à la moitié de son budget, qui prévoyait au moins 30 G de yuans (4,2 G$) en puces Nvidia l'an prochain. Un risque de plus pour les ventes de Nvidia en Chine et pour les indices technologiques américains.",
       "summary_en": "According to four sources cited by Reuters, Tencent, Alibaba and ByteDance are redirecting part of their 2027 Nvidia chip budgets to domestic suppliers after Washington curbed remote access to Nvidia chips in overseas data centers. Tencent is considering shifting up to half of its budget, which had planned at least 30 billion yuan ($4.2 billion) on Nvidia chips next year. Another risk to Nvidia's China sales and to U.S. tech indexes.",
+      "time": "23:20",
+      "title": "Exclusif : Tencent, Alibaba et ByteDance réorientent leurs budgets Nvidia vers des puces chinoises après les restrictions américaines",
+      "title_en": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
       "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
     },
     {
-      "date": "2026-12-01",
-      "time": "21:50",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd",
         "xagusd",
         "usd"
       ],
-      "title": "L'or prolonge ses pertes : de solides données d'emploi américaines renforcent les paris sur une hausse de la Fed",
-      "title_en": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'or au comptant recule de 0,6 % à 3 583,60 $ l'once en Asie et l'argent cède 1,2 % à 42,66 $, après des offres d'emploi d'octobre au plus haut en plus de deux ans et des mises à pied en baisse. Les marchés anticipent une hausse de taux de la Fed en décembre et trois hausses dans le cycle actuel; le rendement à 5 ans a grimpé de 12 points de base. L'or perd environ 17 % depuis le début de l'année, et les données d'emploi de mercredi et jeudi guideront les attentes au-delà de décembre.",
       "summary_en": "Spot gold fell 0.6% to $3,583.60/oz in Asia and silver slid 1.2% to $42.66 after October job openings hit their highest in more than two years and layoffs fell. Traders expect a Fed hike in December and price three hikes in the current cycle; the 5-year yield rose 12 basis points. Gold is down about 17% year to date, and jobs data due Wednesday and Thursday will guide expectations beyond December.",
+      "time": "21:50",
+      "title": "L'or prolonge ses pertes : de solides données d'emploi américaines renforcent les paris sur une hausse de la Fed",
+      "title_en": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
       "url": "https://fr.investing.com/news/commodities-news/lor-recule-alors-que-les-donnees-solides-de-lemploi-americain-renforcent-les-attentes-de-hausse-des-taux-3718854"
     },
     {
-      "date": "2026-12-01",
-      "time": "21:41",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Le département de la Justice envoie des assignations à Nvidia dans des enquêtes sur la contrebande de puces (Bloomberg)",
-      "title_en": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon Bloomberg, repris par Reuters, les procureurs américains ont assigné Nvidia comme témoin, et non comme cible, dans des enquêtes pénales sur la contrebande de puces avancées vers la Chine, visant notamment des produits de Super Micro et la société singapourienne Megaspeed. Megaspeed a enregistré 13,3 milliards $ de contrats sur du matériel IA de Nvidia soumis aux contrôles d'exportation. Le dossier s'ajoute à la pression politique sur Nvidia, poids lourd du Nasdaq et du S&P 500.",
       "summary_en": "According to Bloomberg, as relayed by Reuters, U.S. prosecutors subpoenaed Nvidia as a witness, not a target, in criminal probes into smuggling of advanced chips to China, including alleged diversion of Super Micro products and Singapore-based Megaspeed. Megaspeed booked $13.3 billion in contracts for export-controlled Nvidia AI hardware. The matter adds to political pressure on Nvidia, a heavyweight in the Nasdaq and S&P 500.",
+      "time": "21:41",
+      "title": "Le département de la Justice envoie des assignations à Nvidia dans des enquêtes sur la contrebande de puces (Bloomberg)",
+      "title_en": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, Bloomberg News reports",
       "url": "https://www.investing.com/news/stock-market-news/us-doj-sends-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes-bloomberg-news-reports-5060216"
     },
     {
-      "date": "2026-12-01",
-      "time": "21:23",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "usdcad"
       ],
-      "title": "Le pétrole prolonge ses gains en Asie après les attaques contre des pétroliers à Ormuz",
-      "title_en": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Brent gagne 21 cents (+0,22 %) à 95,00 $ et le WTI 15 cents (+0,17 %) à 86,54 $ en début de séance asiatique, après un bond de plus de 4 $ la veille. Les Gardiens de la révolution iraniens affirment que trois pétroliers ont heurté des mines en quittant le détroit d'Ormuz, l'un d'eux ayant pris feu. Les stocks de brut américains ont reculé la semaine terminée le 27 novembre, tandis que ceux de carburants ont augmenté.",
       "summary_en": "Brent rose 21 cents (0.22%) to $95.00 and WTI 15 cents (0.17%) to $86.54 in early Asian trade, after jumping more than $4 in the previous session. Iran's Revolutionary Guards navy said three tankers struck mines while leaving the Strait of Hormuz, one catching fire. U.S. crude stocks fell in the week ended Nov. 27 while fuel inventories rose.",
+      "time": "21:23",
+      "title": "Le pétrole prolonge ses gains en Asie après les attaques contre des pétroliers à Ormuz",
+      "title_en": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
       "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
     },
     {
-      "date": "2026-12-01",
-      "time": "19:07",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "spx500",
         "us30"
       ],
-      "title": "ExxonMobil prévoit une production plus élevée en 2027 : cible de 5 M bep/j et 20 G$ de rachats d'actions",
-      "title_en": "ExxonMobil forecasts higher output in 2027, targeting 5M boe/day and $20B in buybacks",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "ExxonMobil a publié ses perspectives 2027 : le géant pétrolier vise une production d'environ 5 millions de barils équivalent pétrole par jour et 20 milliards $ de rachats d'actions, selon les manchettes d'Investing.com (article complet non consulté). Une offre américaine en hausse pèse sur l'équilibre du marché du pétrole WTI, alors que le brut vient de bondir de près de 5 % en début de décembre.",
       "summary_en": "ExxonMobil released its 2027 outlook: the oil major targets output of about 5 million barrels of oil equivalent per day and $20 billion in share buybacks, according to Investing.com headlines (full article not accessed). Higher U.S. supply weighs on the WTI market balance just as crude jumped nearly 5% at the start of December.",
+      "time": "19:07",
+      "title": "ExxonMobil prévoit une production plus élevée en 2027 : cible de 5 M bep/j et 20 G$ de rachats d'actions",
+      "title_en": "ExxonMobil forecasts higher output in 2027, targeting 5M boe/day and $20B in buybacks",
       "url": "https://www.investing.com/news/stock-market-news/exxonmobil-forecasts-higher-output-in-2027-5060060"
     },
     {
-      "date": "2026-12-01",
-      "time": "18:20",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "us30"
       ],
-      "title": "Warren Buffett est décédé à 96 ans, annonce Berkshire Hathaway",
-      "title_en": "Berkshire Hathaway says Warren Buffett has passed away at 96",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Berkshire Hathaway a annoncé mardi soir que Warren Buffett s'est éteint paisiblement à 96 ans. Il avait pris le contrôle de Berkshire en 1965 et l'a dirigée pendant environ 60 ans, avec un rendement composé d'environ 20 % par année; Greg Abel lui a succédé comme PDG à la fin de 2025. L'action de Berkshire, poids lourd du S&P 500, sera à surveiller à l'ouverture de mercredi.",
       "summary_en": "Berkshire Hathaway said Tuesday evening that Warren Buffett died peacefully at 96. He took control of Berkshire in 1965 and led it for about 60 years, with compounded returns of roughly 20% a year; Greg Abel succeeded him as CEO at the end of 2025. Berkshire shares, an S&P 500 heavyweight, will be in focus at Wednesday's open.",
+      "time": "18:20",
+      "title": "Warren Buffett est décédé à 96 ans, annonce Berkshire Hathaway",
+      "title_en": "Berkshire Hathaway says Warren Buffett has passed away at 96",
       "url": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969"
     },
     {
-      "date": "2026-12-01",
-      "time": "18:06",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "spx500"
       ],
-      "title": "La Chambre adopte une loi phare sur les permis d'énergie; Trump promet de la signer",
-      "title_en": "US House passes landmark energy permitting bill; Trump says he will sign it",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "La Chambre des représentants a adopté par 249 voix contre 176 la Bipartisan American Affordability and Jobs Act, qui accélère les approbations fédérales pour les centrales, les lignes de transport, les centres de données et d'autres grandes infrastructures. Le Sénat l'a déjà adoptée le mois dernier et Donald Trump a dit qu'il la signerait. La réforme vise les goulots d'étranglement accusés de faire grimper les coûts de l'énergie, un enjeu pour le secteur de l'énergie et la construction de centres de données liés à l'IA.",
       "summary_en": "The House passed the Bipartisan American Affordability and Jobs Act 249-176, speeding federal approvals for power plants, transmission lines, data centers and other major infrastructure. The Senate passed it last month and President Trump has said he will sign it. The reform targets permitting bottlenecks blamed for rising energy costs, a key issue for the energy sector and AI data-center buildout.",
+      "time": "18:06",
+      "title": "La Chambre adopte une loi phare sur les permis d'énergie; Trump promet de la signer",
+      "title_en": "US House passes landmark energy permitting bill; Trump says he will sign it",
       "url": "https://www.investing.com/news/commodities-news/us-house-passes-landmark-energy-permitting-bill-5059970"
     },
     {
-      "date": "2026-12-01",
-      "time": "16:30",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
@@ -2318,46 +2329,46 @@
         "usdjpy",
         "usd"
       ],
-      "title": "Wall Street termine en hausse : le Nasdaq gagne 1,31 %, le S&P 500 0,82 %, le pétrole bondit de 4,6 %",
-      "title_en": "U.S. stocks close higher: Nasdaq up 1.31%, S&P 500 up 0.82%, oil jumps 4.6%",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Dow Jones a fini en hausse de 0,22 % à 50 937,35, le S&P 500 de 0,82 % à 7 404,74 et le Nasdaq de 1,31 %, tandis que le VIX reculait de 12,34 % à 19,25. Le WTI de janvier a grimpé de 4,59 % à 86,18 $, l'or de février a cédé 0,96 % et l'USD/JPY a avancé de 0,77 % à 160,86. Nvidia (+2,78 %) et Cisco (+3,62 %) ont mené le Dow, alors que Microsoft (-2,41 %) a reculé.",
       "summary_en": "The Dow closed up 0.22% at 50,937.35, the S&P 500 rose 0.82% to 7,404.74 and the Nasdaq gained 1.31%, while the VIX fell 12.34% to 19.25. January WTI jumped 4.59% to $86.18, February gold slipped 0.96% and USD/JPY rose 0.77% to 160.86. Nvidia (+2.78%) and Cisco (+3.62%) led the Dow, while Microsoft (-2.41%) fell.",
+      "time": "16:30",
+      "title": "Wall Street termine en hausse : le Nasdaq gagne 1,31 %, le S&P 500 0,82 %, le pétrole bondit de 4,6 %",
+      "title_en": "U.S. stocks close higher: Nasdaq up 1.31%, S&P 500 up 0.82%, oil jumps 4.6%",
       "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-022-5059714"
     },
     {
-      "date": "2026-12-01",
-      "time": "16:28",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq"
       ],
-      "title": "Après la clôture : GitLab bondit de 22 %, Okta recule de 8 %, Credo et Marvell cèdent malgré de bons résultats",
-      "title_en": "After-hours movers: GitLab jumps 22%, Okta falls 8%, Credo and Marvell slip despite beats",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "GitLab gagne 22 % hors séance après un T3 supérieur aux attentes (BPA de 0,24 $ contre 0,20 $) et des prévisions annuelles relevées, et NetApp prend 3 %. Okta perd 8 % (prudence sur les dépenses TI des entreprises), Credo 6 %, MongoDB et Marvell 4 % chacun, des prises de profits malgré des résultats et prévisions supérieurs au consensus. Ces réactions donnent le ton aux valeurs technologiques du Nasdaq pour mercredi.",
       "summary_en": "GitLab jumped 22% after hours on a Q3 beat (EPS $0.24 vs. $0.20) and raised full-year guidance, and NetApp rose 3%. Okta fell 8% on cautious enterprise IT spending, Credo 6%, and MongoDB and Marvell 4% each, as investors took profits despite results and guidance above consensus. The moves set the tone for Nasdaq tech names on Wednesday.",
+      "time": "16:28",
+      "title": "Après la clôture : GitLab bondit de 22 %, Okta recule de 8 %, Credo et Marvell cèdent malgré de bons résultats",
+      "title_en": "After-hours movers: GitLab jumps 22%, Okta falls 8%, Credo and Marvell slip despite beats",
       "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685"
     },
     {
-      "date": "2026-12-01",
-      "time": "16:14",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Marvell dépasse les attentes au T3 et ses prévisions du T4 surpassent le consensus",
-      "title_en": "Marvell beats Q3 estimates, Q4 revenue outlook tops consensus",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Marvell affiche un BPA ajusté de 1,11 $ (vs 1,10 $ attendu) et des revenus records de 3,155 G$, en hausse de 52 % sur un an. Pour le T4, la société vise des revenus de 3,9 G$ (±5 %) contre 3,73 G$ attendus et un BPA ajusté de 1,47 $ (vs 1,36 $). Le titre recule tout de même d'environ 2 % après l'annonce, un signal à surveiller pour les semi-conducteurs liés à l'IA et le Nasdaq.",
       "summary_en": "Marvell posted adjusted EPS of $1.11 (vs $1.10 expected) and record revenue of $3.155B, up 52% year over year. For Q4 it guides revenue of $3.9B (±5%) vs $3.73B expected and adjusted EPS of $1.47 (vs $1.36). Shares still slipped about 2% after the release, a signal to watch for AI-linked chipmakers and the Nasdaq.",
+      "time": "16:14",
+      "title": "Marvell dépasse les attentes au T3 et ses prévisions du T4 surpassent le consensus",
+      "title_en": "Marvell beats Q3 estimates, Q4 revenue outlook tops consensus",
       "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
     },
     {
-      "date": "2026-12-01",
-      "time": "15:33",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
@@ -2369,128 +2380,132 @@
         "nzdusd",
         "xauusd"
       ],
-      "title": "Le dollar touche un sommet de près de 21 mois, prolongeant ses gains après son meilleur mois depuis juillet 2025",
-      "title_en": "Dollar hits nearly 21-month high, extending gains after best month since July 2025",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le dollar américain grimpe à un sommet de près de 21 mois, prolongeant la lancée d'un mois de novembre qui a été son meilleur depuis juillet 2025. Cette vigueur pèse sur les principales paires de devises face au billet vert et sur l'or, à l'approche du rapport sur l'emploi et de la décision de la Fed.",
       "summary_en": "The US dollar climbed to a nearly 21-month high, extending the run from a November that was its best month since July 2025. The strength weighs on major currency pairs against the greenback and on gold ahead of the jobs report and the Fed decision.",
+      "time": "15:33",
+      "title": "Le dollar touche un sommet de près de 21 mois, prolongeant ses gains après son meilleur mois depuis juillet 2025",
+      "title_en": "Dollar hits nearly 21-month high, extending gains after best month since July 2025",
       "url": "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432"
     },
     {
-      "date": "2026-12-01",
-      "time": "15:08",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Salesforce, baromètre du logiciel : de solides résultats pourraient relancer le secteur",
-      "title_en": "Strong software earnings could lift sector sentiment, with Salesforce as the bellwether",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Salesforce publie ses résultats mercredi 2 décembre après la clôture; le consensus attend un BPA de 3,45 $ sur des revenus de 11,46 G$, alors que le titre recule d'environ 30 % depuis le début de l'année. Les investisseurs veulent une croissance des abonnements de plus de 10 % et du cRPO de plus de 14 %. Un bon rapport avec des prévisions fermes pourrait apaiser les craintes que l'IA nuise au logiciel, un enjeu pour le Nasdaq.",
       "summary_en": "Salesforce reports Wednesday, Dec. 2, after the close; consensus expects EPS of $3.45 on revenue of $11.46B, with shares down about 30% year to date. Investors want subscription growth above 10% and cRPO growth above 14%. A strong print with firm guidance could ease fears that AI disrupts software, a key issue for the Nasdaq.",
+      "time": "15:08",
+      "title": "Salesforce, baromètre du logiciel : de solides résultats pourraient relancer le secteur",
+      "title_en": "Strong software earnings could lift sector sentiment, with Salesforce as the bellwether",
       "url": "https://www.investing.com/news/stock-market-news/strong-software-earnings-could-lift-sector-sentiment-with-salesforce-as-the-bellwether-93CH-5059484"
     },
     {
-      "date": "2026-12-01",
-      "time": "15:07",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq"
       ],
-      "title": "Accord AMD-Waymo : un gain de crédibilité stratégique, mais un effet limité sur les bénéfices à court terme",
-      "title_en": "AMD's Waymo deal: strategic credibility win but limited near-term earnings impact",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon une analyse d'Investing.com, l'entente entre AMD et Waymo renforce la crédibilité stratégique du fabricant de puces dans la conduite autonome. L'effet sur les bénéfices à court terme resterait toutefois limité (article non accessible; résumé tiré du titre).",
       "summary_en": "According to an Investing.com analysis, the AMD–Waymo agreement boosts the chipmaker's strategic credibility in autonomous driving. The near-term earnings impact is seen as limited (article not accessible; summary based on the headline).",
+      "time": "15:07",
+      "title": "Accord AMD-Waymo : un gain de crédibilité stratégique, mais un effet limité sur les bénéfices à court terme",
+      "title_en": "AMD's Waymo deal: strategic credibility win but limited near-term earnings impact",
       "url": "https://www.investing.com/news/stock-market-news/amds-waymo-deal-strategic-credibility-win-but-limited-nearterm-earnings-impact-93CH-5059483"
     },
     {
-      "date": "2026-12-01",
-      "time": "14:18",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq"
       ],
-      "title": "OpenAI s'attend à ce que ses pertes de trésorerie bondissent à 45 milliards $ en 2026, selon The Information",
-      "title_en": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon The Information, repris par Investing.com, OpenAI prévoit que sa consommation de trésorerie grimpera à 45 milliards $ en 2026. La nouvelle alimente les doutes sur le coût de la course à l'IA, un thème qui pèse sur les titres technologiques du Nasdaq.",
       "summary_en": "According to The Information, as carried by Investing.com, OpenAI expects its cash burn to rise to $45 billion in 2026. The report adds to doubts about the cost of the AI race, a theme weighing on Nasdaq tech stocks.",
+      "time": "14:18",
+      "title": "OpenAI s'attend à ce que ses pertes de trésorerie bondissent à 45 milliards $ en 2026, selon The Information",
+      "title_en": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
       "url": "https://www.investing.com/news/stock-market-news/openai-expects-cash-burn-to-surge-to-45-billion-in-2026-the-information-reports-5059434"
     },
     {
-      "date": "2026-12-01",
-      "time": "14:07",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdcad"
       ],
-      "title": "Le Brésil vise un accord commercial distinct avec le Canada, en rupture avec le Mercosur",
-      "title_en": "Brazil eyes solo trade deal with Canada, breaking with Mercosur, sources say",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon trois sources de Reuters, le Brésil et le Canada poursuivront un accord commercial hors du Mercosur, après les demandes d'adhésion de l'Uruguay et de l'Argentine au PTPGP; une source parle d'une conclusion possible « dans deux mois ». Le marché de consommation brésilien vaut 1 450 milliards $, et le sommet du Mercosur a lieu les 3 et 4 décembre. Un nouveau débouché commercial est un facteur à suivre pour le dollar canadien.",
       "summary_en": "Three sources told Reuters that Brazil and Canada will pursue a trade deal outside Mercosur after Uruguay and Argentina applied to join the CPTPP; one source said a deal could be concluded 'in two months.' Brazil's consumer market is worth $1.45 trillion, and the Mercosur summit is set for Dec. 3-4. A new trade outlet is a factor to watch for the Canadian dollar.",
+      "time": "14:07",
+      "title": "Le Brésil vise un accord commercial distinct avec le Canada, en rupture avec le Mercosur",
+      "title_en": "Brazil eyes solo trade deal with Canada, breaking with Mercosur, sources say",
       "url": "https://www.investing.com/news/commodities-news/exclusivebrazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say-5059404"
     },
     {
-      "date": "2026-12-01",
-      "time": "14:05",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "nasdaq",
         "us30"
       ],
-      "title": "Le Nasdaq gagne plus de 1 % : la reprise des titres liés à l'IA se poursuit, les courtiers misent sur un fort rallye de décembre",
-      "title_en": "Nasdaq up over 1% as AI trade extends rebound, traders eye strong December rally",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Nasdaq progresse de plus de 1 % en après-midi, prolongeant la remontée des titres liés à l'intelligence artificielle après la dure correction de novembre. À l'ouverture, le S&P 500 gagnait 0,32 % à 7 368,47 et le Nasdaq 0,36 %, tandis que le Dow reculait de 0,10 %. Les courtiers espèrent un rallye de fin d'année malgré des rendements obligataires près de 5 %.",
       "summary_en": "The Nasdaq is up more than 1% in the afternoon, extending the rebound in AI-linked stocks after November's bruising selloff. At the open, the S&P 500 rose 0.32% to 7,368.47 and the Nasdaq 0.36%, while the Dow slipped 0.10%. Traders are eyeing a year-end rally despite bond yields near 5%.",
+      "time": "14:05",
+      "title": "Le Nasdaq gagne plus de 1 % : la reprise des titres liés à l'IA se poursuit, les courtiers misent sur un fort rallye de décembre",
+      "title_en": "Nasdaq up over 1% as AI trade extends rebound, traders eye strong December rally",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133"
     },
     {
-      "date": "2026-12-01",
-      "time": "13:48",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Les alliés occidentaux envisagent davantage d'arraisonnements pour perturber la « flotte fantôme » russe",
-      "title_en": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Une note préparée pour une réunion ministérielle vendredi à Paris propose d'augmenter les arraisonnements et inspections en mer des pétroliers de la flotte fantôme russe, ainsi que de resserrer les sanctions sur les réseaux financiers et logistiques. Les pays européens ont saisi plus d'une douzaine de pétroliers suspects depuis le début de 2026. Une pression accrue sur les exportations russes s'ajoute aux risques d'offre qui soutiennent le pétrole.",
       "summary_en": "A note prepared for a Friday ministerial meeting in Paris proposes scaling up boardings and at-sea inspections of Russia's shadow fleet tankers and tightening sanctions on financial and logistics networks. European countries have seized more than a dozen suspected tankers since the start of 2026. Added pressure on Russian exports adds to supply risks supporting oil.",
+      "time": "13:48",
+      "title": "Les alliés occidentaux envisagent davantage d'arraisonnements pour perturber la « flotte fantôme » russe",
+      "title_en": "Western allies to weigh more ship boardings to disrupt Russia's shadow fleet",
       "url": "https://www.investing.com/news/commodities-news/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet-5059398"
     },
     {
-      "date": "2026-12-01",
-      "time": "13:22",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia : « tout est intact », dit la cheffe des finances pendant que Jensen Huang nie avoir partagé des secrets",
-      "title_en": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Devant le Congrès, Jensen Huang a dit ne pas croire avoir partagé d'informations sensibles avec une femme soupçonnée d'espionnage pour la Chine. À la conférence techno d'UBS, la cheffe des finances Colette Kress a assuré que « tout est encore complètement intact »; l'action a gagné environ 3 % après ses propos, après avoir perdu près du quart de sa valeur en novembre. Huang doit témoigner jeudi devant le comité bancaire du Sénat, un risque qui pèse encore sur le Nasdaq.",
       "summary_en": "Testifying to Congress, Jensen Huang said he did not believe he had shared sensitive information with a woman suspected of spying for China. At UBS's tech conference, CFO Colette Kress said 'everything is completely still intact'; shares rose about 3% after her remarks, having lost about a quarter of their value in November. Huang is set to testify before the Senate Banking Committee on Thursday, a lingering risk for the Nasdaq.",
+      "time": "13:22",
+      "title": "Nvidia : « tout est intact », dit la cheffe des finances pendant que Jensen Huang nie avoir partagé des secrets",
+      "title_en": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377"
     },
     {
-      "date": "2026-12-01",
-      "time": "13:13",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "usoil",
         "xauusd",
         "usd"
       ],
-      "title": "Trump affirme que les États-Unis ne cherchent pas d'accord avec l'Iran",
-      "title_en": "Trump says US is not looking for an agreement with Iran",
+      "date": "2026-12-01",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "Donald Trump a déclaré mardi que Washington ne cherche « d'aucune façon » un accord avec l'Iran et veut une fin durable de la guerre, pas une solution à court terme. Il dit ne pas viser un changement de régime, mais que ce serait acceptable s'il survenait. Ces propos réduisent l'espoir d'une désescalade et soutiennent le pétrole et les valeurs refuges.",
       "summary_en": "Donald Trump said on Tuesday that Washington is not looking for an agreement with Iran 'in any way, shape, or form' and wants a long-term end to the war, not a short-term one. He said he is not seeking a leadership change but it would be fine if one happened. The remarks dim hopes of de-escalation and support oil and safe havens.",
+      "time": "13:13",
+      "title": "Trump affirme que les États-Unis ne cherchent pas d'accord avec l'Iran",
+      "title_en": "Trump says US is not looking for an agreement with Iran",
       "url": "https://www.investing.com/news/commodities-news/trump-says-us-is-not-looking-for-an-agreement-with-iran-5059376"
     },
     {
@@ -2510,25 +2525,21 @@
       "url": "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
     },
     {
-      "date": "2026-12-01",
-      "time": "11:10",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Micron prévoit que la pénurie de mémoire s'aggravera jusqu'en 2028 sous l'effet de la demande liée à l'IA",
-      "title_en": "Micron sees memory shortages deepening through 2028 as AI demand reshapes industry",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon la manchette d'Investing.com, Micron s'attend à ce que les pénuries de puces mémoire s'accentuent jusqu'en 2028, la demande liée à l'intelligence artificielle transformant l'industrie. Un signal suivi de près pour les semi-conducteurs et le Nasdaq, au cœur de la reprise des titres liés à l'IA.",
       "summary_en": "According to the Investing.com headline, Micron expects memory chip shortages to deepen through 2028 as artificial-intelligence demand reshapes the industry. A closely watched signal for semiconductors and the Nasdaq, at the heart of the AI-stock recovery.",
+      "time": "11:10",
+      "title": "Micron prévoit que la pénurie de mémoire s'aggravera jusqu'en 2028 sous l'effet de la demande liée à l'IA",
+      "title_en": "Micron sees memory shortages deepening through 2028 as AI demand reshapes industry",
       "url": "https://www.investing.com/news/stock-market-news/micron-sees-memory-shortages-deepening-through-2028-as-ai-demand-reshapes-industry-5059182"
     },
     {
-      "date": "2026-12-01",
-      "time": "10:52",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "usd",
         "xauusd",
@@ -2536,77 +2547,64 @@
         "spx500",
         "usdjpy"
       ],
-      "title": "Les rendements du Trésor dépassent 5 % : l'ISM garde en vie les paris d'une hausse de taux de la Fed",
-      "title_en": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
+      "date": "2026-12-01",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "D'après la manchette d'Investing.com, les rendements des bons du Trésor américain se maintiennent au-dessus de 5 % après les données ISM, qui entretiennent les paris d'une hausse de taux de la Fed. Des taux plus élevés soutiennent généralement le dollar et pèsent sur l'or et les actions de croissance avant le rapport sur l'emploi et la décision de la Fed.",
       "summary_en": "According to the Investing.com headline, US Treasury yields are holding above 5% after the ISM data, which keeps bets on a Fed rate hike alive. Higher yields generally support the dollar and weigh on gold and growth stocks ahead of the jobs report and the Fed decision.",
+      "time": "10:52",
+      "title": "Les rendements du Trésor dépassent 5 % : l'ISM garde en vie les paris d'une hausse de taux de la Fed",
+      "title_en": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
       "url": "https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149"
     },
     {
-      "date": "2026-12-01",
-      "time": "10:47",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "xauusd"
       ],
-      "title": "L'Iran mettra bientôt en œuvre ses plans pour contrer le blocus américain, dit un responsable de la marine des Gardiens",
-      "title_en": "Iran will soon carry out plans to counter US blockade, Guards' navy official says",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Ali Mohammadi, chef politique adjoint de la marine des Gardiens de la révolution, a dit à l'agence Fars que l'Iran appliquera bientôt des plans opérationnels contre le blocus naval américain, pouvant viser des intérêts militaires et civils américains dans la région, dont la mer d'Arabie et le golfe d'Oman. Washington a réimposé le blocus après l'enlisement en juillet d'un accord intérim mettant fin à la guerre. Le risque d'escalade dans le Golfe soutient la prime de risque sur le pétrole et l'or.",
       "summary_en": "Ali Mohammadi, deputy political chief of the Revolutionary Guards' navy, told Fars news agency that Iran will soon implement operational plans against the US naval blockade, which could target US military and civilian interests in the region, including the Arabian Sea and Gulf of Oman. Washington reimposed the blockade after an interim deal to end the war stalled in July. Escalation risk in the Gulf supports the risk premium on oil and gold.",
+      "time": "10:47",
+      "title": "L'Iran mettra bientôt en œuvre ses plans pour contrer le blocus américain, dit un responsable de la marine des Gardiens",
+      "title_en": "Iran will soon carry out plans to counter US blockade, Guards' navy official says",
       "url": "https://www.investing.com/news/commodities-news/iran-will-soon-carry-out-plans-to-counter-us-blockade-guards-navy-official-says-5059143"
     },
     {
-      "date": "2026-12-01",
-      "time": "10:17",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
         "usdjpy",
         "xauusd"
       ],
-      "title": "L'élan du dollar américain s'essouffle avant le rapport sur l'emploi et la décision de la Fed",
-      "title_en": "US dollar rally momentum fades ahead of payrolls and Fed decision",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'indice du dollar (DXY) se situe à 104,67 (+0,23 %), en hausse de 2,74 % sur un mois, tout près de son sommet de 52 semaines (104,72), mais la conviction s'effrite : les spéculateurs ont réduit leurs paris haussiers nets à environ 27 G$ contre 32,6 G$. L'EUR/USD est à 1,086, à son creux de 52 semaines, et l'USD/JPY à 160,04. Les swaps anticipent toujours deux hausses de taux d'un quart de point d'ici janvier; l'emploi de vendredi et la décision de la Fed du 9 décembre seront les vrais tests.",
       "summary_en": "The US Dollar Index sits at 104.67 (+0.23%), up 2.74% over a month and near its 52-week high of 104.72, but conviction is thinning: speculators cut net bullish bets to about $27B from $32.6B. EUR/USD is at 1.086, its 52-week low, and USD/JPY at 160.04. Swaps still price two quarter-point hikes by January; Friday's payrolls and the Fed's Dec. 9 decision are the key tests.",
+      "time": "10:17",
+      "title": "L'élan du dollar américain s'essouffle avant le rapport sur l'emploi et la décision de la Fed",
+      "title_en": "US dollar rally momentum fades ahead of payrolls and Fed decision",
       "url": "https://www.investing.com/news/forex-news/us-dollar-rally-momentum-fades-ahead-of-payrolls-and-fed-decision-93CH-5059081"
     },
     {
-      "date": "2026-12-01",
-      "time": "10:07",
-      "source": "FXStreet",
-      "impact": "med",
       "assets": [
         "usd",
         "spx500",
         "xauusd",
         "eurusd"
       ],
-      "title": "JOLTS : les offres d'emploi aux États-Unis grimpent à 7,739 millions en octobre",
-      "title_en": "US JOLTS job openings increased to 7.739 million in October",
+      "date": "2026-12-01",
+      "impact": "med",
+      "source": "FXStreet",
       "summary": "Les offres d'emploi (JOLTS) ont augmenté à 7,739 millions en octobre, une hausse que Investing.com qualifie d'inattendue, signe d'une demande de main-d'œuvre robuste. Une demande d'emploi solide renforce le scénario d'une Fed restrictive avant le rapport sur l'emploi de vendredi, ce qui soutient le dollar et pèse sur l'or.",
       "summary_en": "JOLTS job openings rose to 7.739 million in October, an increase Investing.com described as unexpected, signaling robust labor demand. Solid labor demand reinforces the hawkish-Fed case ahead of Friday's payrolls report, supporting the dollar and weighing on gold.",
+      "time": "10:07",
+      "title": "JOLTS : les offres d'emploi aux États-Unis grimpent à 7,739 millions en octobre",
+      "title_en": "US JOLTS job openings increased to 7.739 million in October",
       "url": "https://www.fxstreet.com/news/us-jolts-job-openings-increased-to-7739-million-in-october-202612011507"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "10:05",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "usd",
-        "spx500",
-        "us30",
-        "rut"
-      ],
-      "title": "ISM : l'activité manufacturière américaine ralentit en novembre, mais reste près d'un sommet de quatre ans",
-      "title_en": "U.S. manufacturing activity eases in November, but hovers near four-year high",
-      "summary": "L'indice ISM manufacturier a légèrement reculé en novembre tout en demeurant près de son plus haut niveau en quatre ans, selon Investing.com; Reuters souligne que la forte demande maintient l'activité. Un secteur manufacturier encore vigoureux appuie la thèse d'une Fed qui reste ferme sur les taux.",
-      "summary_en": "The ISM manufacturing index eased slightly in November while staying near a four-year high, per Investing.com; Reuters notes strong demand is keeping activity elevated. A still-firm factory sector supports the case for a Fed that stays hawkish on rates.",
-      "url": "https://www.investing.com/news/economic-indicators/us-manufacturing-activity-eases-marginally-in-november--ism-5059093"
     }
   ],
   "live": {
