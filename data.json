@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T00:47:32Z",
+ "updatedAt": "2026-12-02T01:47:59Z",
  "econ": {
   "values": {
    "adp": {
@@ -1981,6 +1981,22 @@
  "news": [
   {
    "date": "2026-12-01",
+   "time": "20:10",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "spx500",
+    "nasdaq",
+    "us30"
+   ],
+   "title": "Les contrats à terme américains stables après un solide début de décembre à Wall Street",
+   "title_en": "U.S. stock futures steady after Wall St logs strong start to December",
+   "summary": "Vers 19 h 37 (HE), les contrats sur le S&P 500 cédaient 0,08 % à 7 408,50, ceux du Nasdaq 100 0,24 % à 27 498 et ceux du Dow étaient inchangés, après une 3e séance de hausse (S&P 500 +0,82 %, Nasdaq +1,31 %) menée par Nvidia (+2,8 %). Les investisseurs attendent le rapport sur l'emploi plus tard cette semaine et la réunion de la Fed la semaine prochaine, où une deuxième hausse de taux cette année est largement anticipée; Jensen Huang témoigne jeudi devant le comité bancaire du Sénat.",
+   "summary_en": "Around 7:37 PM ET, S&P 500 futures were down 0.08% at 7,408.50, Nasdaq 100 futures fell 0.24% to 27,498 and Dow futures were flat, after a third straight winning session (S&P 500 +0.82%, Nasdaq +1.31%) led by Nvidia (+2.8%). Investors await this week's nonfarm payrolls and next week's Fed meeting, where a second rate hike this year is widely expected; Jensen Huang testifies Thursday before the Senate Banking Committee.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
+  },
+  {
+   "date": "2026-12-01",
    "time": "19:07",
    "source": "Investing.com",
    "impact": "med",
@@ -2587,23 +2603,6 @@
    "title": "Les fabricants britanniques affichent leur plus forte croissance depuis mai selon l'indice PMI",
    "title_en": "UK manufacturers report strongest growth since May in PMI survey",
    "url": "https://www.investing.com/news/forex-news/uk-manufacturers-report-strongest-growth-since-may-in-pmi-survey-5057810"
-  },
-  {
-   "assets": [
-    "usd",
-    "usdjpy",
-    "xauusd",
-    "spx500"
-   ],
-   "date": "2026-12-01",
-   "impact": "med",
-   "source": "CNBC",
-   "summary": "Les rendements des obligations du Trésor américain montent légèrement mardi matin, les investisseurs se tournant vers les données sur l'emploi attendues cette semaine. Des rendements plus élevés soutiennent le dollar et pèsent sur l'or et les actions sensibles aux taux.",
-   "summary_en": "U.S. Treasury yields edged higher on Tuesday morning as investors looked ahead to this week's labor market data. Higher yields tend to support the dollar and weigh on gold and rate-sensitive stocks.",
-   "time": "03:56",
-   "title": "Les rendements du Trésor augmentent légèrement alors que les investisseurs attendent les données sur l'emploi",
-   "title_en": "Treasury yields inch higher as investors await jobs data",
-   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
   }
  ],
  "live": {
