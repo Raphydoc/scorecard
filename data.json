@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T15:15:16Z",
+ "updatedAt": "2026-12-02T15:45:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -99,8 +99,8 @@
    "cotLong": 54.87,
    "cotChange": 3.35,
    "uCot": "2026-12-01T13:50:00Z",
-   "crowdLong": 66,
-   "uCrowd": "2026-12-01T20:45:00Z"
+   "crowdLong": 67,
+   "uCrowd": "2026-12-02T15:45:00Z"
   },
   "spx500": {
    "season": "bull",
@@ -139,8 +139,8 @@
    "cotLong": 64.59,
    "cotChange": -2.44,
    "uCot": "2026-12-01T13:50:00Z",
-   "crowdLong": 88,
-   "uCrowd": "2026-12-01T13:41:00Z"
+   "crowdLong": 87,
+   "uCrowd": "2026-12-02T15:45:00Z"
   },
   "btcusd": {
    "season": "bull",
@@ -209,8 +209,8 @@
    "cotLong": 39.19,
    "cotChange": -1.54,
    "uCot": "2026-12-01T13:50:00Z",
-   "crowdLong": 67,
-   "uCrowd": "2026-12-01T13:41:00Z"
+   "crowdLong": 68,
+   "uCrowd": "2026-12-02T15:45:00Z"
   },
   "audusd": {
    "season": "neutral",
@@ -2013,8 +2013,8 @@
   }
  ],
  "fed": {
-  "asOf": "2026-12-01",
-  "checkedAt": "2026-12-01T20:45:00Z",
+  "asOf": "2026-12-02",
+  "checkedAt": "2026-12-02T15:45:00Z",
   "events": [
    {
     "date": "2026-11-18",
@@ -2030,16 +2030,16 @@
    "text": "Statu quo, vote 10-2 (2 membres voulaient une hausse)"
   },
   "next": "2026-12-09",
-  "prevDate": "2026-11-30",
+  "prevDate": "2026-12-01",
   "prevProbs": {
-   "cut": 0,
-   "hike": 98.9,
-   "hold": 1.1
-  },
-  "probs": {
    "cut": 0,
    "hike": 95.9,
    "hold": 4.1
+  },
+  "probs": {
+   "hike": 100,
+   "hold": 0,
+   "cut": 0
   },
   "rate": "3,75 % – 4,00 %",
   "source": "CME FedWatch",
