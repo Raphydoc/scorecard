@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:47:45Z",
+ "updatedAt": "2026-12-03T16:15:05Z",
  "econ": {
   "values": {
    "adp": {
@@ -39818,18 +39818,18 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-03T15:16:15Z",
+  "asOf": "2026-12-03T16:15:05Z",
   "summary": {
-   "fr": "La peur liée au chiffrement domine : l'appel de la NSA, appuyé par les géants de la techno, à adopter un chiffrement plus solide face à l'IA fait plonger le bitcoin vers 52 000 $ et propulse l'or, l'argent et les minières. Wall Street ouvre en baisse avec Nvidia pendant l'audition de Jensen Huang au Sénat et la chute de Salesforce, tandis que la cybersécurité bondit. Le dollar reste ferme avant une hausse de la Fed attendue la semaine prochaine, et le pétrole recule malgré Ormuz.",
-   "en": "Encryption fear dominates: the NSA call, backed by big tech, to adopt stronger encryption in the face of AI sends bitcoin toward $52,000 and lifts gold, silver and miners. Wall Street opens lower with Nvidia during Jensen Huang's Senate hearing and Salesforce sliding, while cybersecurity stocks jump. The dollar stays firm ahead of an expected Fed hike next week, and oil falls despite Hormuz.",
+   "fr": "La peur liée au chiffrement domine : l'appel de la NSA et des géants de la techno à passer plus vite à une cryptographie post-quantique fait plonger le bitcoin à un creux de deux ans et propulse l'or, l'argent et les minières. À Wall Street, les puces (AMD, Micron) et la cybersécurité bondissent pendant que Nvidia est interrogé au Sénat et que Salesforce chute, ce qui laisse le Nasdaq en hausse et le Dow en baisse. Le dollar reste ferme avant une hausse de la Fed attendue la semaine prochaine, et le pétrole recule malgré Ormuz.",
+   "en": "Encryption fear dominates: the call by the NSA and big tech to move faster to post-quantum cryptography sends bitcoin to a two-year low and lifts gold, silver and miners. On Wall Street, chips (AMD, Micron) and cybersecurity jump while Nvidia is grilled in the Senate and Salesforce slides, leaving the Nasdaq higher and the Dow lower. The dollar stays firm ahead of an expected Fed hike next week, and oil falls despite Hormuz.",
    "src": [
+    [
+     "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
+     "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
+    ],
     [
      "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
-    ],
-    [
-     "Reuters (Investing.com) : Wall Street ouvre en baisse avant l'audition de Huang",
-     "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
     ],
     [
      "Kitco (Reuters) : l'or à un sommet de deux semaines",
@@ -39839,7 +39839,7 @@
   },
   "items": {
    "xauusd": {
-    "move": "+3,0 %",
+    "move": "+2,9 %",
     "fr": "L'or bondit à un sommet de deux semaines près de 3 790 $ : la débâcle des cryptos après l'avertissement américain sur le chiffrement pousse les investisseurs vers le métal refuge, et l'embauche privée plus faible que prévu (ADP) l'aide aussi. La hausse de taux de la Fed attendue le 9 décembre limite un peu l'élan avant l'emploi de vendredi.",
     "en": "Gold jumps to a two-week high near $3,790: the crypto rout after the U.S. encryption warning sends investors into the safe-haven metal, and softer-than-expected private hiring (ADP) also helps. The Fed hike expected on Dec. 9 caps momentum somewhat ahead of Friday's jobs report.",
     "src": [
@@ -39865,22 +39865,22 @@
     ]
    },
    "btcusd": {
-    "move": "−10,3 %",
-    "fr": "Le bitcoin s'effondre vers 52 000 $, son plus bas depuis août 2024 : la NSA presse les agences et les entreprises de passer à un chiffrement plus solide, par crainte que l'IA affaiblisse la cryptographie actuelle, et Amazon, Apple, Google et Microsoft appuient cet avis. Coinbase et Strategy chutent de 12 à 15 %, même si les autorités parlent d'une menace ni immédiate ni généralisée.",
-    "en": "Bitcoin collapses toward $52,000, its lowest since August 2024: the NSA urges agencies and firms to move to stronger encryption on fears AI could weaken current cryptography, and Amazon, Apple, Google and Microsoft back the guidance. Coinbase and Strategy sink 12-15%, even though officials say the threat is neither immediate nor widespread.",
+    "move": "−7,9 %",
+    "fr": "Le bitcoin s'effondre, à son plus bas en deux ans : la NSA, appuyée par Amazon, Apple, Google et Microsoft, presse les organisations d'adopter plus vite une cryptographie post-quantique, ce qui ravive la crainte que la sécurité du réseau bitcoin soit un jour cassée. Coinbase et Strategy chutent lourdement.",
+    "en": "Bitcoin collapses to a two-year low: the NSA, backed by Amazon, Apple, Google and Microsoft, urges organizations to adopt post-quantum cryptography faster, reviving fears that bitcoin's security could one day be broken. Coinbase and Strategy sink sharply.",
     "src": [
-     [
-      "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
-     ],
      [
       "CNBC : le bitcoin plonge sur les craintes quantiques",
       "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+     ],
+     [
+      "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
      ]
     ]
    },
    "usoil": {
-    "move": "−2,6 %",
+    "move": "−1,9 %",
     "fr": "Le pétrole recule vers 85 $ malgré la reprise des attaques iraniennes dans le détroit d'Ormuz : la production américaine record et la hausse des stocks pèsent plus lourd, et la fuite du risque après l'avertissement sur le chiffrement fait vendre les matières premières cycliques.",
     "en": "Oil slides toward $85 despite renewed Iranian attacks in the Strait of Hormuz: record U.S. output and rising inventories weigh more, and the risk-off mood after the encryption warning hits cyclical commodities.",
     "src": [
@@ -39895,7 +39895,7 @@
     ]
    },
    "usd": {
-    "move": "+0,2 %",
+    "move": "+0,1 %",
     "fr": "Le dollar reste près d'un sommet de 21 mois : les demandes de chômage tombent à 181 000, bien sous les 195 000 attendues, ce qui conforte une hausse de taux de la Fed la semaine prochaine. Il profite aussi de son statut de refuge pendant la panique sur le chiffrement.",
     "en": "The dollar holds near a 21-month high: jobless claims fell to 181,000, well below the 195,000 expected, cementing a Fed hike next week. It also benefits from its safe-haven status during the encryption scare.",
     "src": [
@@ -39914,7 +39914,7 @@
     ]
    },
    "eurusd": {
-    "move": "−0,2 %",
+    "move": "−0,1 %",
     "fr": "L'euro recule un peu : des demandes de chômage américaines très basses renforcent les paris d'une hausse de la Fed et le dollar, même si une hausse de la BCE le 17 décembre, presque acquise, limite la baisse.",
     "en": "The euro slips: very low U.S. jobless claims strengthen Fed hike bets and the dollar, though a nearly certain ECB hike on Dec. 17 limits the decline.",
     "src": [
@@ -39929,7 +39929,7 @@
     ]
    },
    "gbpusd": {
-    "move": "−0,2 %",
+    "move": "−0,3 %",
     "fr": "La livre glisse à son plus bas depuis avril 2025 : le dollar se raffermit avec les paris d'une hausse de la Fed, appuyés par des demandes de chômage au plus bas, et le climat de prudence n'aide pas la devise britannique.",
     "en": "The pound slides to its lowest since April 2025: the dollar firms on Fed hike bets, backed by rock-bottom jobless claims, and the cautious mood doesn't help sterling.",
     "src": [
@@ -39944,7 +39944,7 @@
     ]
    },
    "usdjpy": {
-    "move": "−0,1 %",
+    "move": "0,0 %",
     "fr": "Le yen se raffermit un peu : l'aversion au risque après l'avertissement sur le chiffrement attire les achats de valeurs refuges et fait baisser les taux américains, et la crainte d'une intervention de Tokyo près de 161 freine les achats de dollars.",
     "en": "The yen firms slightly: risk aversion after the encryption warning draws safe-haven buying and pulls U.S. yields lower, and fear of Tokyo intervention near 161 holds back dollar buying.",
     "src": [
@@ -39959,7 +39959,7 @@
     ]
    },
    "audusd": {
-    "move": "−0,4 %",
+    "move": "−0,3 %",
     "fr": "L'aussie recule : devise sensible au risque, il souffre du climat de prudence après l'avertissement sur le chiffrement et la chute des cryptos, alors que la croissance australienne décevante (0,3 % au 3e trimestre) appuie une pause de la RBA face à une Fed qui hausse.",
     "en": "The Aussie falls: as a risk-sensitive currency, it suffers from the cautious mood after the encryption warning and the crypto rout, while weak Australian growth (0.3% in Q3) supports an RBA pause against a hiking Fed.",
     "src": [
@@ -39978,7 +39978,7 @@
     ]
    },
    "nzdusd": {
-    "move": "−0,7 %",
+    "move": "−0,6 %",
     "fr": "Le kiwi est la devise la plus faible : l'aversion au risque après la chute des cryptos le frappe, et la crainte que la RBNZ hésite à hausser ses taux la semaine prochaine pèse, face à une Fed qui reste ferme. De bons chiffres des services en Chine n'ont pas aidé.",
     "en": "The kiwi is the weakest currency: risk aversion after the crypto crash hits it, and worries the RBNZ may hesitate to hike next week weigh against a still-hawkish Fed. Strong Chinese services data didn't help.",
     "src": [
@@ -39989,7 +39989,7 @@
     ]
    },
    "usdcad": {
-    "move": "+0,3 %",
+    "move": "+0,2 %",
     "fr": "Le huard faiblit : le pétrole recule de plus de 2 %, ce qui pèse sur la devise d'un gros exportateur de brut, et la hausse à 50 % des tarifs américains sur l'auto canadienne prévue le 1er janvier inquiète toujours.",
     "en": "The loonie weakens: oil falls about 2%, weighing on a major crude exporter's currency, and the planned Jan. 1 hike to 50% U.S. tariffs on Canadian autos still worries.",
     "src": [
@@ -40019,7 +40019,7 @@
     ]
    },
    "eurgbp": {
-    "move": "+0,1 %",
+    "move": "+0,2 %",
     "fr": "L'euro monte face à la livre : la livre faiblit partout (plus bas depuis avril 2025 contre le dollar), tandis qu'une hausse de la BCE le 17 décembre est presque acquise.",
     "en": "The euro rises against the pound: sterling is weak across the board (lowest since April 2025 against the dollar), while an ECB hike on Dec. 17 is nearly locked in.",
     "src": [
@@ -40034,7 +40034,7 @@
     ]
    },
    "eurjpy": {
-    "move": "−0,3 %",
+    "move": "−0,1 %",
     "fr": "L'euro recule face au yen : la fuite vers les valeurs refuges après l'avertissement sur le chiffrement profite au yen, et la crainte d'une intervention de Tokyo l'appuie aussi.",
     "en": "The euro falls against the yen: the flight to safe havens after the encryption warning favors the yen, which is also supported by fear of Tokyo intervention.",
     "src": [
@@ -40045,17 +40045,6 @@
      [
       "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
       "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-     ]
-    ]
-   },
-   "eurchf": {
-    "move": "−0,1 %",
-    "fr": "L'euro cède un peu face au franc suisse : comme le yen, le franc profite de la recherche de valeurs refuges après l'avertissement américain sur le chiffrement.",
-    "en": "The euro gives up a little against the Swiss franc: like the yen, the franc benefits from safe-haven demand after the U.S. encryption warning.",
-    "src": [
-     [
-      "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
-      "https://longbridge.com/en/news/307618212"
      ]
     ]
    },
@@ -40074,44 +40063,29 @@
      ]
     ]
    },
-   "gbpaud": {
-    "move": "+0,1 %",
-    "fr": "La livre monte un peu face à l'aussie : les deux reculent contre le dollar, mais l'aussie davantage, plombé par le climat de prudence et une croissance australienne décevante.",
-    "en": "The pound edges up against the Aussie: both fall against the dollar, but the Aussie more, weighed by the cautious mood and weak Australian growth.",
-    "src": [
-     [
-      "Pound Sterling Live : le PIB australien déçoit, la RBA en pause",
-      "https://www.poundsterlinglive.com/aud/23973-australian-dollar-rate-support-gdp-q3-rba-hold-pound-to-aud"
-     ],
-     [
-      "Investing.com : la livre au plus bas depuis avril 2025",
-      "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
-     ]
-    ]
-   },
    "nasdaq": {
-    "move": "+0,1 %",
-    "fr": "Le Nasdaq 100 tient à peu près l'équilibre : Nvidia recule de 2 à 3 % pendant l'audition de Jensen Huang au Sénat sur les puces passées en Chine, et les titres liés aux cryptos plongent, mais les valeurs de cybersécurité (CrowdStrike, Palo Alto) bondissent de 7 à 10 % grâce à l'avertissement sur le chiffrement, et AMD et Micron montent.",
-    "en": "The Nasdaq 100 is roughly flat: Nvidia drops 2-3% during Jensen Huang's Senate hearing on chips diverted to China and crypto-linked stocks plunge, but cybersecurity names (CrowdStrike, Palo Alto) jump 7-10% on the encryption warning, and AMD and Micron rise.",
+    "move": "+0,9 %",
+    "fr": "Le Nasdaq 100 remonte en hausse : les fabricants de puces (AMD, Micron, Intel) et la cybersécurité (CrowdStrike, Palo Alto), dopée par l'avertissement sur la cryptographie post-quantique, compensent le recul de Nvidia pendant l'audition de Jensen Huang et la baisse d'Apple, Microsoft et Amazon.",
+    "en": "The Nasdaq 100 turns higher: chipmakers (AMD, Micron, Intel) and cybersecurity (CrowdStrike, Palo Alto), boosted by the post-quantum cryptography warning, offset Nvidia's slide during Jensen Huang's hearing and losses in Apple, Microsoft and Amazon.",
     "src": [
      [
-      "Reuters (Investing.com) : Wall Street ouvre en baisse avant l'audition de Huang",
-      "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
+      "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
+      "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
      ],
      [
-      "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+      "Investing.com : pourquoi AMD grimpe aujourd'hui",
+      "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5064933"
      ]
     ]
    },
    "spx500": {
-    "move": "−0,4 %",
-    "fr": "Le S&P 500 ouvre en baisse : la techno faiblit avec Nvidia pendant l'audition de son patron au Sénat, Salesforce chute d'environ 10 % sur des prévisions décevantes, et la peur sur le chiffrement fait fuir le risque. La hausse de taux de la Fed attendue la semaine prochaine pèse aussi.",
-    "en": "The S&P 500 opens lower: tech weakens with Nvidia during its CEO's Senate hearing, Salesforce sinks about 10% on disappointing guidance, and the encryption scare drives investors from risk. The Fed hike expected next week also weighs.",
+    "move": "−0,1 %",
+    "fr": "Le S&P 500 est à peu près stable après une ouverture en baisse : Salesforce chute d'environ 10 % sur des prévisions décevantes et Apple, Microsoft et Amazon reculent, mais la poussée des semi-conducteurs et de la cybersécurité limite les dégâts. Une hausse de taux de la Fed presque acquise la semaine prochaine freine aussi.",
+    "en": "The S&P 500 is roughly flat after a lower open: Salesforce sinks about 10% on disappointing guidance and Apple, Microsoft and Amazon slip, but the surge in chip and cybersecurity stocks limits the damage. A near-certain Fed hike next week also holds it back.",
     "src": [
      [
-      "Reuters (Investing.com) : Wall Street ouvre en baisse avant l'audition de Huang",
-      "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
+      "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
+      "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
      ],
      [
       "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
@@ -40120,13 +40094,13 @@
     ]
    },
    "us30": {
-    "move": "−0,6 %",
-    "fr": "Le Dow perd quelque 400 points à l'ouverture, ce qui casse sa série de hausses : Salesforce, membre de l'indice, chute d'environ 10 % sur des prévisions de revenus sous les attentes, et l'avertissement sur le chiffrement plombe le climat.",
-    "en": "The Dow loses about 400 points at the open, snapping its winning streak: index member Salesforce sinks about 10% on revenue guidance below expectations, and the encryption warning sours the mood.",
+    "move": "−0,4 %",
+    "fr": "Le Dow recule et casse sa série de hausses : Salesforce, membre de l'indice, chute d'environ 10 % sur des prévisions de revenus sous les attentes, et les financières mènent les baisses.",
+    "en": "The Dow falls, snapping its winning streak: index member Salesforce sinks about 10% on revenue guidance below expectations, and financials lead the losses.",
     "src": [
      [
-      "Reuters (Investing.com) : Wall Street ouvre en baisse avant l'audition de Huang",
-      "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
+      "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
+      "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
      ],
      [
       "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
@@ -40135,13 +40109,13 @@
     ]
    },
    "rut": {
-    "move": "−0,7 %",
+    "move": "−0,4 %",
     "fr": "Les petites capitalisations reculent avec le reste du marché : la fuite du risque après l'avertissement sur le chiffrement et une hausse de taux de la Fed presque acquise la semaine prochaine pèsent sur ces entreprises plus endettées.",
     "en": "Small caps fall with the rest of the market: the risk-off move after the encryption warning and a near-certain Fed hike next week weigh on these more indebted companies.",
     "src": [
      [
-      "Reuters (Investing.com) : Wall Street ouvre en baisse avant l'audition de Huang",
-      "https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-nvidia-ceo-huangs-senate-hearing-looms-5064813"
+      "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
+      "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
      ],
      [
       "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
@@ -40150,7 +40124,7 @@
     ]
    },
    "gdx": {
-    "move": "+3,8 %",
+    "move": "+3,0 %",
     "fr": "Les minières d'or bondissent : l'or touche un sommet de deux semaines, et Newmont, Barrick, Agnico Eagle et Kinross gagnent de 3 à 5 %, car leurs profits montent plus vite que le prix du métal.",
     "en": "Gold miners jump: gold hits a two-week high, and Newmont, Barrick, Agnico Eagle and Kinross gain 3-5%, since their profits rise faster than the metal price.",
     "src": [
@@ -40163,6 +40137,25 @@
       "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report"
      ]
     ]
+   },
+   "sox": {
+    "fr": "Les semi-conducteurs bondissent : les investisseurs se tournent vers AMD (+6 %) pendant que Nvidia est sur la sellette au Sénat pour ses puces passées en Chine, AMD étant aussi porté par une prévision de croissance de plus de 80 % en 2027. Micron monte après une recommandation d'achat de Goldman Sachs, et Intel suit.",
+    "en": "Chip stocks surge: investors rotate into AMD (+6%) while Nvidia is in the hot seat in the Senate over chips diverted to China, with AMD also lifted by a forecast of over 80% growth in 2027. Micron climbs after a Goldman Sachs buy upgrade, and Intel follows.",
+    "src": [
+     [
+      "Investing.com : pourquoi AMD grimpe aujourd'hui",
+      "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5064933"
+     ],
+     [
+      "24/7 Wall St. : AMD +6 %, Intel +4 %, Nvidia recule pendant l'audition",
+      "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/"
+     ],
+     [
+      "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
+      "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
+     ]
+    ],
+    "move": "+3,9 %"
    }
   }
  }
