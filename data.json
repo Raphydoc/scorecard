@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T16:15:05Z",
+ "updatedAt": "2026-12-03T16:48:09Z",
  "econ": {
   "values": {
    "adp": {
@@ -2158,6 +2158,38 @@
  "news": [
   {
    "date": "2026-12-03",
+   "time": "11:27",
+   "source": "CNBC",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Tesla et SpaceX visent à conclure leur fusion d'ici Noël, selon des sources de CNBC",
+   "title_en": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+   "summary": "Selon des sources citées par CNBC, Tesla et SpaceX visent à conclure leur projet de fusion d'ici Noël. La nouvelle survient alors que les actionnaires de Tesla s'apprêtent à se réunir. Une telle transaction toucherait l'un des plus gros poids du Nasdaq et du S&P 500.",
+   "summary_en": "According to sources cited by CNBC, Tesla and SpaceX are aiming to complete their merger by Christmas. The report comes as Tesla shareholders prepare to meet. Such a deal would involve one of the heaviest weights in the Nasdaq and S&P 500.",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:36",
+   "source": "Reuters via Investing.com",
+   "impact": "med",
+   "assets": [
+    "btcusd",
+    "nasdaq",
+    "gbpusd",
+    "eurusd"
+   ],
+   "title": "Gouvernements et banques centrales pressent la mise à niveau du chiffrement face aux risques liés à l'IA",
+   "title_en": "Governments, central banks push for encryption upgrade plans as AI risks mount",
+   "summary": "Après l'appel d'Anthropic, OpenAI, Amazon, Alphabet, Microsoft, Apple, Cloudflare et Oracle à adopter rapidement un chiffrement plus avancé, les autorités américaines (NSA, CISA) jugent la menace non immédiate mais demandent d'accélérer les mises à niveau; la Banque d'Angleterre travaille avec le NCSC sur la cryptographie post-quantique et la BCE surveille les risques pour l'infrastructure financière. Le marché crypto est passé sous 2 000 milliards $ et le bitcoin a chuté de 12 % à un creux de deux ans.",
+   "summary_en": "After Anthropic, OpenAI, Amazon, Alphabet, Microsoft, Apple, Cloudflare and Oracle urged rapid adoption of more advanced encryption, U.S. authorities (NSA, CISA) said the threat is not immediate but upgrades should be expedited; the Bank of England is working with the NCSC on post-quantum cryptography and the ECB is monitoring risks to financial infrastructure. The crypto market fell below $2 trillion and bitcoin dropped 12% to a two-year low.",
+   "url": "https://www.investing.com/news/stock-market-news/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount-5064994"
+  },
+  {
+   "date": "2026-12-03",
    "time": "10:02",
    "source": "Investing.com",
    "impact": "med",
@@ -2736,34 +2768,6 @@
    "summary": "Vers 13 h 10 (HE), le Dow Jones gagne 0,8 % à 51 337,54, le S&P 500 avance de 0,2 % à 7 419,24 et le Nasdaq recule de 0,3 % à 24 737,46, après avoir perdu jusqu'à 1 %. Nvidia cède environ 2,5 % alors que des élus accusent Jensen Huang d'« aveuglement volontaire » et que le DOJ aurait assigné l'entreprise dans l'enquête sur la contrebande de puces vers la Chine. Macy's chute de 14,1 %; un rapport sur l'emploi solide vendredi pourrait renforcer les paris sur une hausse de 50 points de base de la Fed la semaine prochaine.",
    "summary_en": "Around 1:10 p.m. ET, the Dow gained 0.8% to 51,337.54, the S&P 500 rose 0.2% to 7,419.24 and the Nasdaq fell 0.3% to 24,737.46 after clawing back losses of as much as 1%. Nvidia shed about 2.5% as lawmakers accused Jensen Huang of 'willful blindness' and the DOJ reportedly subpoenaed the company over AI chip smuggling to China. Macy's slumped 14.1%; a strong jobs report Friday could boost bets on a 50 basis point Fed hike next week.",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "11:06",
-   "source": "Investing.com",
-   "impact": "med",
-   "assets": [
-    "usoil"
-   ],
-   "title": "EIA : hausse surprise de 3,3 millions de barils des stocks de brut américains",
-   "title_en": "EIA reports rise in US crude, gasoline, distillate stocks",
-   "summary": "Les stocks de brut américains ont augmenté de 3,3 millions de barils à 422,2 millions la semaine terminée le 27 novembre, alors que les analystes attendaient seulement +363 000 barils. Les stocks d'essence ont grimpé de 1,1 million de barils à 218,8 millions, tandis que ceux de Cushing ont reculé de 590 000 barils. Une offre plus abondante que prévu tempère la hausse du WTI alimentée par les attaques contre la navigation dans le Golfe.",
-   "summary_en": "US crude inventories rose 3.3 million barrels to 422.2 million in the week ended November 27, versus expectations for a build of only 363,000 barrels. Gasoline stocks climbed 1.1 million barrels to 218.8 million, while Cushing stocks fell 590,000 barrels. A larger-than-expected supply build tempers the WTI rally driven by attacks on Gulf shipping.",
-   "url": "https://www.investing.com/news/commodities-news/eia-reports-rise-in-us-crude-gasoline-distillate-stocks-93CH-5062083"
-  },
-  {
-   "date": "2026-12-02",
-   "time": "10:26",
-   "source": "Investing.com",
-   "impact": "med",
-   "assets": [
-    "usdcad"
-   ],
-   "title": "Le Canada prend au sérieux la menace de nouveaux tarifs de Trump, affirme sa négociatrice",
-   "title_en": "Canada taking Trump's threat of new tariffs seriously, negotiator says",
-   "summary": "La négociatrice en chef du Canada, Janice Charette, affirme qu'Ottawa prend au sérieux la menace de Trump de faire passer de 25 % à 50 % les tarifs sur les voitures, camions et pièces canadiens dès le 1er janvier 2027. Elle vise « le taux le plus bas sur le panier de biens le plus étroit » et juge qu'un retour complet à l'ACEUM n'est peut-être pas possible; le sommet du G20 à Miami ce mois-ci serait une occasion logique pour un accord. Ce dossier commercial pèse sur le huard face au dollar américain.",
-   "summary_en": "Canada's chief US trade negotiator Janice Charette said Ottawa takes seriously Trump's threat to raise tariffs on Canadian cars, trucks and parts to 50% from 25% starting January 1, 2027. She is aiming for 'the lowest rate of tariffs on the narrowest basket of goods' and said a full return to USMCA may not be possible; this month's G20 summit in Miami is a 'logical opportunity' for a deal. The trade dispute weighs on the Canadian dollar versus the US dollar.",
-   "url": "https://www.investing.com/news/commodities-news/canada-taking-trumps-threat-of-new-tariffs-seriously-negotiator-says-5062026"
   }
  ],
  "live": {
