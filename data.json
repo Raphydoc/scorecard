@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:14:27Z",
+  "updatedAt": "2026-12-03T13:52:00Z",
   "econ": {
     "values": {
       "adp": {
@@ -9,10 +9,10 @@
         "u": "2026-12-02T13:55:00Z"
       },
       "claims": {
-        "a": 189,
-        "d": "2026-11-25",
-        "f": 200,
-        "u": "2026-11-25T13:58:00Z"
+        "a": 181,
+        "f": 195,
+        "d": "2026-12-03",
+        "u": "2026-12-03T13:52:00Z"
       },
       "conf": {
         "a": 103.3,
@@ -89,8 +89,8 @@
       "cotLong": 81.72,
       "cotChange": -0.99,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 79,
-      "uCrowd": "2026-12-02T13:55:00Z"
+      "crowdLong": 78,
+      "uCrowd": "2026-12-03T13:52:00Z"
     },
     "nasdaq": {
       "season": "neutral",
@@ -109,8 +109,8 @@
       "cotLong": 45.88,
       "cotChange": 4.02,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 57,
-      "uCrowd": "2026-12-02T13:55:00Z"
+      "crowdLong": 58,
+      "uCrowd": "2026-12-03T13:52:00Z"
     },
     "us30": {
       "season": "neutral",
@@ -149,8 +149,8 @@
       "cotLong": 55.44,
       "cotChange": 2.78,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 85,
-      "uCrowd": "2026-12-01T13:41:00Z"
+      "crowdLong": 84,
+      "uCrowd": "2026-12-03T13:52:00Z"
     },
     "usoil": {
       "season": "bull",
@@ -219,8 +219,8 @@
       "cotLong": 22.65,
       "cotChange": -0.92,
       "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 70,
-      "uCrowd": "2026-12-02T13:55:00Z"
+      "crowdLong": 69,
+      "uCrowd": "2026-12-03T13:52:00Z"
     },
     "usdchf": {
       "season": "bull",
@@ -1661,22 +1661,6 @@
       "time": "07:00"
     },
     {
-      "a": -0.3,
-      "assets": {
-        "usdcad": 1
-      },
-      "cc": "CA",
-      "date": "2026-11-30",
-      "f": -0.1,
-      "id": null,
-      "kind": "intl",
-      "name": "Canada · PIB MoM (septembre)",
-      "note": "Avec le PIB du T3",
-      "prev": 0,
-      "time": "08:30",
-      "unit": "%"
-    },
-    {
       "a": 3.7,
       "assets": {
         "eurusd": 2
@@ -1725,6 +1709,24 @@
       "note": "Après la clôture · Date à confirmer",
       "revA": 3.155,
       "revF": 3.15,
+      "time": "16:05"
+    },
+    {
+      "ai": false,
+      "assets": {
+        "nasdaq": 1,
+        "spx500": 1
+      },
+      "date": "2026-12-01",
+      "epsA": 0.34,
+      "epsF": 0.31,
+      "id": null,
+      "kind": "earn",
+      "move": -8.9,
+      "name": "Résultats CrowdStrike (CRWD)",
+      "note": "Après la clôture",
+      "revA": 1.583,
+      "revF": 1.528,
       "time": "16:05"
     },
     {
@@ -1788,12 +1790,12 @@
       "time": "16:05"
     },
     {
-      "a": null,
+      "a": 181,
       "date": "2026-12-03",
-      "f": 192,
+      "f": 195,
       "id": "claims",
       "name": "Demandes de chômage hebdo",
-      "prev": 189,
+      "prev": 191,
       "time": "08:30"
     },
     {
@@ -1959,6 +1961,36 @@
       "time": "16:05"
     },
     {
+      "a": null,
+      "date": "2026-12-15",
+      "f": null,
+      "id": null,
+      "name": "PPI MoM (novembre)",
+      "prev": null,
+      "time": "08:30",
+      "unit": "%"
+    },
+    {
+      "a": null,
+      "date": "2026-12-15",
+      "f": null,
+      "id": null,
+      "name": "PPI de base MoM (novembre)",
+      "note": "Sans énergie ni nourriture",
+      "prev": null,
+      "time": "08:30",
+      "unit": "%"
+    },
+    {
+      "a": null,
+      "date": "2026-12-16",
+      "f": null,
+      "id": "retail",
+      "name": "Ventes au détail MoM (novembre)",
+      "prev": 0.2,
+      "time": "08:30"
+    },
+    {
       "ai": false,
       "assets": {
         "spx500": 1
@@ -1974,6 +2006,15 @@
       "revA": null,
       "revF": 19.4,
       "time": "07:00"
+    },
+    {
+      "a": null,
+      "date": "2026-12-17",
+      "f": null,
+      "id": "claims",
+      "name": "Demandes de chômage hebdo",
+      "prev": null,
+      "time": "08:30"
     },
     {
       "ai": true,
@@ -2013,8 +2054,8 @@
     }
   ],
   "fed": {
-    "asOf": "2026-12-02",
-    "checkedAt": "2026-12-02T15:45:00Z",
+    "asOf": "2026-12-03",
+    "checkedAt": "2026-12-03T13:52:00Z",
     "events": [
       {
         "date": "2026-11-18",
@@ -2037,9 +2078,9 @@
       "hold": 4.1
     },
     "probs": {
+      "cut": 0,
       "hike": 100,
-      "hold": 0,
-      "cut": 0
+      "hold": 0
     },
     "rate": "3,75 % – 4,00 %",
     "source": "CME FedWatch",
