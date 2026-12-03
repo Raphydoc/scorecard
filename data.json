@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:16:13Z",
+  "updatedAt": "2026-12-03T14:48:16Z",
   "econ": {
     "values": {
       "adp": {
@@ -2090,6 +2090,20 @@
   "news": [
     {
       "date": "2026-12-03",
+      "time": "09:17",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usoil"
+      ],
+      "title": "Le pétrole recule dans un marché peu actif; les tensions au Moyen-Orient entretiennent les craintes sur l'offre",
+      "title_en": "Oil falls amid thin trading; Middle East tensions sustain supply concerns",
+      "summary": "Les prix du pétrole reculent jeudi matin dans des échanges peu animés, après une série de trois séances de hausse liée aux affrontements dans le détroit d'Ormuz. Les tensions au Moyen-Orient continuent toutefois d'alimenter les inquiétudes sur l'approvisionnement, ce qui limite la baisse du WTI.",
+      "summary_en": "Oil prices slip Thursday morning in thin trading, after a three-session rally tied to clashes in the Strait of Hormuz. Middle East tensions keep supply concerns alive, limiting the downside for WTI.",
+      "url": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
+    },
+    {
+      "date": "2026-12-03",
       "time": "08:13",
       "source": "CNBC",
       "impact": "high",
@@ -2148,6 +2162,20 @@
       "summary": "Le bitcoin chute de 14,55 % à 51 275 $, au bas de sa fourchette de 52 semaines, après l'appel de la NSA et des géants de la tech à accélérer la migration vers un chiffrement résistant au quantique. L'or grimpe de 2,13 % à 3 758 $ et l'argent de 2,90 % à 46,02 $, tandis que le taux américain à 10 ans recule à 5,016 % et que le VIX bondit de près de 18 %. Les marchés anticipent toujours une hausse de taux d'un quart de point de la Fed la semaine prochaine, avec l'emploi américain attendu cette semaine.",
       "summary_en": "Bitcoin fell 14.55% to $51,275, the bottom of its 52-week range, after the NSA and big tech urged a faster move to quantum-resistant encryption. Gold rose 2.13% to $3,758 and silver 2.90% to $46.02, while the US 10-year yield eased to 5.016% and the VIX jumped nearly 18%. Markets still price a quarter-point Fed hike next week, with US payrolls due this week.",
       "url": "https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "07:00",
+      "source": "Investing.com",
+      "impact": "high",
+      "assets": [
+        "btcusd"
+      ],
+      "title": "Le marché crypto passe sous 2 000 milliards $, le bitcoin sous 54 000 $",
+      "title_en": "Crypto market breaks below $2T, bitcoin below $54K",
+      "summary": "La capitalisation totale des cryptos a reculé d'environ 5 % en 24 h, à 1 950 G$, et le bitcoin est passé sous 54 000 $; l'analyste de FxPro situe la zone de consolidation la plus proche à 50 000-52 000 $. Les FNB bitcoin américains ont subi environ 4,1 G$ de retraits en 10 séances (CoinGlass). Le rapport sur l'emploi (NFP) du 4 décembre et la décision de la Fed du 9 décembre sont les prochains catalyseurs.",
+      "summary_en": "Total crypto market cap fell about 5% in 24 hours to $1.95T and bitcoin dropped below $54K; the FxPro analyst sees the nearest consolidation range at $50K-52K. U.S. bitcoin ETFs saw about $4.1B of outflows over 10 sessions (CoinGlass). The Dec. 4 NFP report and the Dec. 9 Fed decision are the next catalysts.",
+      "url": "https://www.investing.com/analysis/crypto-market-breaks-below-2t-bitcoin-below-54k-200692838"
     },
     {
       "date": "2026-12-03",
@@ -2429,22 +2457,6 @@
     },
     {
       "date": "2026-12-02",
-      "time": "20:10",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "usoil",
-        "usd",
-        "usdcad"
-      ],
-      "title": "Le pétrole prolonge sa remontée pour une 3e séance alors que les affrontements s'intensifient autour d'Ormuz",
-      "title_en": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
-      "summary": "Vers 19 h 55 (HE), le Brent gagnait 1,1 % à 95,82 $ le baril et le WTI 0,2 % à 87,16 $, après une hausse de plus de 5 % du WTI sur les deux séances précédentes. Selon le New York Times, les affrontements entre les États-Unis et l'Iran autour du détroit d'Ormuz ont atteint leur niveau le plus intense depuis l'été, et de nouvelles attaques de pétroliers ravivent les craintes sur l'approvisionnement. Les stocks commerciaux américains ont pourtant augmenté de 3,3 millions de barils et l'AIE prévoit un surplus mondial dès ce trimestre.",
-      "summary_en": "Around 7:55 p.m. ET, Brent was up 1.1% at $95.82 a barrel and WTI up 0.2% at $87.16, after WTI gained more than 5% over the prior two sessions. According to the New York Times, U.S.-Iran clashes around the Strait of Hormuz have reached their most intense level since summer, and renewed tanker attacks are reviving supply concerns. U.S. commercial crude inventories nevertheless rose 3.3 million barrels and the IEA expects a global surplus as early as this quarter.",
-      "url": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
-    },
-    {
-      "date": "2026-12-02",
       "time": "19:52",
       "source": "Investing.com",
       "impact": "med",
@@ -2685,21 +2697,6 @@
       "title": "L'or prolonge ses gains avant le rapport sur l'emploi américain",
       "title_en": "Gold extends gains as traders look ahead to U.S. jobs report",
       "url": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228"
-    },
-    {
-      "assets": [
-        "usoil",
-        "usdcad"
-      ],
-      "date": "2026-12-02",
-      "impact": "med",
-      "source": "Reuters",
-      "summary": "Vers 9 h 08 (HE), le Brent gagnait 76 cents (0,8 %) à 95,55 $ et le WTI 83 cents (0,96 %) à 87,24 $, après un bond de plus de 4 $ la veille. Les Gardiens de la révolution iraniens disent que deux pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz. ING s'attend à une prime de risque plus élevée, mais pas à une flambée des prix, vu les flux qui se maintiennent et un surplus prévu en 2027.",
-      "summary_en": "Around 9:08 a.m. ET, Brent rose 76 cents (0.8%) to $95.55 and WTI 83 cents (0.96%) to $87.24, after jumping more than $4 the previous session. Iran's Revolutionary Guards said two tankers caught fire after hitting sea mines in the Strait of Hormuz. ING expects a higher risk premium but no major price spike, citing continued flows and a projected 2027 surplus.",
-      "time": "09:30",
-      "title": "Le pétrole prolonge sa hausse alors que les attaques contre la navigation dans le Golfe se multiplient",
-      "title_en": "Oil extends rally as attacks on Gulf shipping mount",
-      "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
     }
   ],
   "live": {
