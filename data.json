@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:48:17Z",
+  "updatedAt": "2026-12-03T14:16:13Z",
   "econ": {
     "values": {
       "adp": {
@@ -39758,61 +39758,69 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-03T13:14:27Z",
+    "asOf": "2026-12-03T14:16:13Z",
     "summary": {
-      "fr": "Climat de prudence ce matin : la NSA et la Maison-Blanche pressent d'adopter un chiffrement résistant au quantique après des failles découvertes par des entreprises d'IA, ce qui fait plonger le bitcoin d'environ 11 % vers 52 000 $ et pousse l'or et l'argent nettement plus haut. Les contrats à terme de Wall Street reculent avant le témoignage de Jensen Huang (Nvidia) au Sénat à 10 h, et Salesforce chute sur ses prévisions. Le dollar reste près d'un sommet de 21 mois avec une hausse de la Fed attendue la semaine prochaine, la livre touche un creux depuis avril 2025 et le pétrole recule.",
-      "en": "A cautious mood this morning: the NSA and White House urged a move to quantum-resistant encryption after AI companies found weaknesses, sending bitcoin down about 11% toward $52,000 and pushing gold and silver sharply higher. Wall Street futures fall ahead of Nvidia CEO Jensen Huang's 10 a.m. Senate testimony, and Salesforce sinks on its outlook. The dollar stays near a 21-month high with a Fed hike expected next week, sterling hits its lowest since April 2025, and oil slips.",
+      "fr": "La peur domine ce matin : l'appel de la NSA et de la Maison-Blanche à adopter un chiffrement résistant au quantique fait plonger le bitcoin vers 53 000 $ et pousse l'or, l'argent, les obligations et le yen à la hausse. Les contrats à terme de Wall Street reculent avant le témoignage de Jensen Huang (Nvidia) au Sénat et avec la chute de Salesforce, tandis que des demandes de chômage au plus bas (181 000) gardent le dollar près d'un sommet de 21 mois en confortant une hausse de la Fed. Le pétrole recule sous le poids d'une production américaine record.",
+      "en": "Fear dominates this morning: the NSA and White House call to adopt quantum-resistant encryption sends bitcoin toward $53,000 and lifts gold, silver, bonds and the yen. Wall Street futures fall ahead of Nvidia CEO Jensen Huang's Senate testimony and with Salesforce sliding, while rock-bottom jobless claims (181,000) keep the dollar near a 21-month high by cementing a Fed hike. Oil falls under the weight of record U.S. output.",
       "src": [
         [
-          "CoinDesk : le bitcoin chute à 52 200 $ après l'appel au chiffrement post-quantique",
-          "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+          "CNBC : le bitcoin plonge de 13 % sur les craintes quantiques",
+          "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
         ],
         [
-          "Reuters (Investing.com) : les contrats à terme reculent avant l'audition de Huang",
-          "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+          "Yahoo Finance : contrats à terme en baisse avant l'audition de Nvidia, Salesforce recule",
+          "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html"
         ],
         [
-          "ProFarmer : l'avertissement de la NSA secoue les marchés",
-          "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
+          "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+          "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
         ]
       ]
     },
     "items": {
       "xauusd": {
-        "move": "+2,9 %",
-        "fr": "L'or grimpe vers 3 760 $ : l'avertissement américain sur des failles de chiffrement découvertes grâce à l'IA pousse les investisseurs vers les valeurs refuges, et le taux à 10 ans recule un peu. Le marché attend le rapport sur l'emploi vendredi, clé pour la hausse de la Fed.",
-        "en": "Gold climbs toward $3,760: the U.S. warning about encryption weaknesses uncovered with AI pushes investors into safe havens, and the 10-year yield eases a bit. Markets await Friday's jobs report, key for the Fed hike.",
+        "move": "+2,6 %",
+        "fr": "L'or grimpe vers 3 775 $ : l'avertissement de la NSA et de la Maison-Blanche sur des failles de chiffrement révélées par l'IA pousse les investisseurs vers les valeurs refuges, et le taux à 10 ans recule vers 5 %. Les paris sur une hausse de la Fed la semaine prochaine, renforcés par des demandes de chômage très basses, limitent un peu la hausse.",
+        "en": "Gold climbs toward $3,775: the NSA and White House warning about encryption weaknesses uncovered by AI sends investors into safe havens, and the 10-year yield eases toward 5%. Bets on a Fed hike next week, reinforced by very low jobless claims, cap the gain somewhat.",
         "src": [
           [
             "Investing.com : l'or prolonge sa hausse, demande de valeur refuge",
             "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087"
           ],
           [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
+            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
+            "https://longbridge.com/en/news/307618212"
+          ],
+          [
+            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
           ]
         ]
       },
       "xagusd": {
-        "move": "+4,1 %",
-        "fr": "L'argent bondit encore plus que l'or : il suit la ruée vers les valeurs refuges après l'avertissement sur le chiffrement, en amplifiant le mouvement comme d'habitude.",
-        "en": "Silver jumps even more than gold: it follows the rush into safe havens after the encryption warning, amplifying the move as usual.",
+        "move": "+2,9 %",
+        "fr": "L'argent suit l'or à la hausse : la fuite vers les valeurs refuges après l'avertissement sur le chiffrement le soutient, et comme d'habitude il amplifie le mouvement du métal jaune.",
+        "en": "Silver follows gold higher: the flight to safe havens after the encryption warning supports it, and as usual it amplifies the yellow metal's move.",
         "src": [
+          [
+            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
+            "https://longbridge.com/en/news/307618212"
+          ],
           [
             "Investing.com : l'or prolonge sa hausse, demande de valeur refuge",
             "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087"
-          ],
-          [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
           ]
         ]
       },
       "btcusd": {
-        "move": "−11,4 %",
-        "fr": "Le bitcoin plonge vers 52 000 $, un creux de plusieurs mois : la NSA et la Maison-Blanche pressent d'adopter un chiffrement résistant au quantique après des découvertes d'entreprises d'IA, ce qui fait craindre pour la cryptographie du bitcoin. Les autorités disent qu'il n'y a pas de menace immédiate, mais de gros détenteurs vendent, et les paris d'une hausse de taux de la Fed pèsent aussi.",
-        "en": "Bitcoin plunges toward $52,000, a multi-month low: the NSA and White House urged a faster move to quantum-resistant encryption after findings by AI companies, stoking fears for bitcoin's cryptography. Officials say there's no immediate threat, but large holders are selling, and Fed hike bets also weigh.",
+        "move": "−9,5 %",
+        "fr": "Le bitcoin plonge vers 53 000 $, un creux de plus de deux ans : la NSA et la Maison-Blanche pressent d'adopter un chiffrement résistant au quantique après des découvertes d'entreprises d'IA, ce qui fait craindre pour la cryptographie du bitcoin. Les autorités parlent d'une menace ni immédiate ni généralisée, mais les gros détenteurs vendent.",
+        "en": "Bitcoin plunges toward $53,000, a more than two-year low: the NSA and White House are urging a faster move to quantum-resistant encryption after AI companies' discoveries, stoking fears for bitcoin's cryptography. Officials say the threat is neither immediate nor widespread, but large holders are selling.",
         "src": [
+          [
+            "CNBC : le bitcoin plonge de 13 % sur les craintes quantiques",
+            "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+          ],
           [
             "CoinDesk : le bitcoin chute à 52 200 $ après l'appel au chiffrement post-quantique",
             "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
@@ -39820,90 +39828,90 @@
           [
             "CoinDesk : les découvertes de l'IA et la cryptographie du bitcoin",
             "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
-          ],
-          [
-            "CoinDesk : le bitcoin sous 57 000 $, retour des paris d'une hausse de 0,5 point",
-            "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
           ]
         ]
       },
       "usoil": {
-        "move": "−1,9 %",
-        "fr": "Le pétrole recule vers 85,50 $ : le climat de prudence après l'avertissement sur le chiffrement fait vendre les actifs risqués, et des données contradictoires sur les exportations du Golfe (Kpler voit une forte baisse, Vortexa beaucoup moins) tempèrent la prime de risque liée à Ormuz.",
-        "en": "Oil slips toward $85.50: the risk-off mood after the encryption warning hits risky assets, and conflicting data on Gulf exports (Kpler sees a steep drop, Vortexa much less) temper the Hormuz risk premium.",
+        "move": "−2,0 %",
+        "fr": "Le pétrole recule vers 85 $ : la production américaine atteint un record pour une sixième semaine et les stocks montent, ce qui pèse plus que les attaques iraniennes contre des pétroliers dans le Golfe. Les flux du Golfe restent au-dessus de 80 % de leur niveau d'avant-guerre, et le climat de prudence fait aussi vendre les actifs risqués.",
+        "en": "Oil slips toward $85: U.S. output hit a record for a sixth straight week and inventories are rising, outweighing Iranian attacks on Gulf tankers. Gulf flows remain above 80% of pre-war levels, and the risk-off mood also hits risky assets.",
         "src": [
+          [
+            "Reuters (BBC Bermuda) : le pétrole recule, l'offre abondante pèse",
+            "https://bbc.bm/oil-falls-as-investors-weigh-mounting-supply-against-gulf-shipping-attacks"
+          ],
           [
             "ProFarmer : l'avertissement de la NSA secoue les marchés",
             "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
-          ],
-          [
-            "FinScans : le pétrole glisse malgré les tensions à Ormuz",
-            "https://finscans.com/news/2026/12/03/oil-prices-slip-to-8660-and-9472-amidst-strait-of-hormuz"
           ]
         ]
       },
       "usd": {
-        "move": "+0,1 %",
-        "fr": "Le dollar reste près d'un sommet de 21 mois : le marché voit à plus de 90 % une hausse de taux de la Fed la semaine prochaine, et les investisseurs se positionnent avant l'emploi de vendredi. La légère baisse des taux américains limite le gain.",
-        "en": "The dollar stays near a 21-month high: markets see a better than 90% chance of a Fed hike next week, and traders position ahead of Friday's jobs data. A slight dip in U.S. yields caps the gain.",
+        "move": "+0,2 %",
+        "fr": "Le dollar reste près d'un sommet de 21 mois : les demandes de chômage tombent à 181 000, bien sous les 195 000 attendues, ce qui conforte une hausse de taux de la Fed la semaine prochaine. Il profite aussi de son statut de refuge pendant la panique sur le chiffrement.",
+        "en": "The dollar holds near a 21-month high: jobless claims fell to 181,000, well below the 195,000 expected, cementing a Fed hike next week. It also benefits from its safe-haven status during the encryption scare.",
         "src": [
+          [
+            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
+          ],
           [
             "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
             "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
           ],
           [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
+            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
+            "https://longbridge.com/en/news/307618212"
           ]
         ]
       },
       "eurusd": {
-        "move": "−0,1 %",
-        "fr": "L'euro bouge peu : une hausse de la BCE le 17 décembre est presque acquise, ce qui le soutient, mais les paris sur une hausse de la Fed la semaine prochaine gardent le dollar fort.",
-        "en": "The euro barely moves: an ECB hike on Dec. 17 is nearly locked in, which supports it, but bets on a Fed hike next week keep the dollar strong.",
+        "move": "−0,2 %",
+        "fr": "L'euro recule un peu : des demandes de chômage américaines très basses renforcent les paris d'une hausse de la Fed et le dollar, même si une hausse de la BCE le 17 décembre, presque acquise, limite la baisse.",
+        "en": "The euro slips: very low U.S. jobless claims strengthen Fed hike bets and the dollar, though a nearly certain ECB hike on Dec. 17 limits the decline.",
         "src": [
+          [
+            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
+          ],
           [
             "Investing.com : hausse de la BCE en décembre quasi acquise",
             "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
-          ],
-          [
-            "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
-            "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
           ]
         ]
       },
       "gbpusd": {
-        "move": "−0,2 %",
-        "fr": "La livre tombe à son plus bas depuis avril 2025 : le dollar se raffermit avec les paris sur une hausse de la Fed, et le climat de prudence des marchés n'aide pas la devise britannique.",
-        "en": "The pound falls to its lowest since April 2025: the dollar firms on Fed hike bets, and the cautious market mood doesn't help sterling.",
+        "move": "−0,4 %",
+        "fr": "La livre glisse à son plus bas depuis avril 2025 : le dollar se raffermit avec les paris d'une hausse de la Fed, appuyés par des demandes de chômage au plus bas, et le climat de prudence n'aide pas la devise britannique.",
+        "en": "The pound slides to its lowest since April 2025: the dollar firms on Fed hike bets, backed by rock-bottom jobless claims, and the cautious mood doesn't help sterling.",
         "src": [
           [
             "Investing.com : la livre au plus bas depuis avril 2025",
             "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
           ],
           [
-            "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
-            "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
+            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
           ]
         ]
       },
       "usdjpy": {
-        "move": "−0,3 %",
-        "fr": "Le yen se raffermit un peu : l'aversion au risque après l'avertissement sur le chiffrement fait baisser les taux américains, et la crainte d'une intervention de Tokyo près de 161 freine les achats de dollars.",
-        "en": "The yen firms slightly: risk aversion after the encryption warning pulls U.S. yields lower, and fear of Tokyo intervention near 161 holds back dollar buying.",
+        "move": "−0,2 %",
+        "fr": "Le yen se raffermit un peu : l'aversion au risque après l'avertissement sur le chiffrement attire les achats de valeurs refuges et fait baisser les taux américains, et la crainte d'une intervention de Tokyo près de 161 freine les achats de dollars.",
+        "en": "The yen firms slightly: risk aversion after the encryption warning draws safe-haven buying and pulls U.S. yields lower, and fear of Tokyo intervention near 161 holds back dollar buying.",
         "src": [
+          [
+            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
+            "https://longbridge.com/en/news/307618212"
+          ],
           [
             "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
             "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-          ],
-          [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
           ]
         ]
       },
       "audusd": {
-        "move": "−0,4 %",
+        "move": "−0,5 %",
         "fr": "L'aussie recule : devise sensible au risque, il souffre du climat de prudence après l'avertissement sur le chiffrement et la chute des cryptos, alors que la croissance australienne décevante (0,3 % au 3e trimestre) appuie une pause de la RBA face à une Fed qui hausse.",
         "en": "The Aussie falls: as a risk-sensitive currency, it suffers from the cautious mood after the encryption warning and the crypto rout, while weak Australian growth (0.3% in Q3) supports an RBA pause against a hiking Fed.",
         "src": [
@@ -39922,17 +39930,17 @@
         ]
       },
       "usdcad": {
-        "move": "+0,2 %",
-        "fr": "Le huard faiblit : le pétrole recule, ce qui pèse sur la devise d'un gros exportateur de brut, et la hausse à 50 % des tarifs américains sur l'auto canadienne prévue le 1er janvier, sans percée dans les négociations, inquiète.",
-        "en": "The loonie weakens: oil is falling, which weighs on a major crude exporter's currency, and the U.S. plan to raise tariffs on Canadian autos to 50% on Jan. 1, with no breakthrough in talks, is a worry.",
+        "move": "+0,3 %",
+        "fr": "Le huard faiblit : le pétrole recule d'environ 2 %, ce qui pèse sur la devise d'un gros exportateur de brut, et la hausse à 50 % des tarifs américains sur l'auto canadienne prévue le 1er janvier inquiète toujours.",
+        "en": "The loonie weakens: oil falls about 2%, weighing on a major crude exporter's currency, and the planned Jan. 1 hike to 50% U.S. tariffs on Canadian autos still worries.",
         "src": [
+          [
+            "Reuters (BBC Bermuda) : le pétrole recule, l'offre abondante pèse",
+            "https://bbc.bm/oil-falls-as-investors-weigh-mounting-supply-against-gulf-shipping-attacks"
+          ],
           [
             "Pound Sterling Live : le huard exposé à l'échéance des tarifs américains",
             "https://www.poundsterlinglive.com/cad/23987-canadian-dollar-forecast-us-tariff-deadline-mufg"
-          ],
-          [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
           ]
         ]
       },
@@ -39967,22 +39975,33 @@
         ]
       },
       "eurjpy": {
-        "move": "−0,4 %",
-        "fr": "L'euro recule face au yen : le climat d'aversion au risque après l'avertissement sur le chiffrement profite un peu au yen, et la crainte d'une intervention de Tokyo freine sa baisse.",
-        "en": "The euro falls against the yen: the risk-off mood after the encryption warning helps the yen a bit, and fear of Tokyo intervention limits its decline.",
+        "move": "−0,5 %",
+        "fr": "L'euro recule face au yen : la fuite vers les valeurs refuges après l'avertissement sur le chiffrement profite au yen, et la crainte d'une intervention de Tokyo l'appuie aussi.",
+        "en": "The euro falls against the yen: the flight to safe havens after the encryption warning favors the yen, which is also supported by fear of Tokyo intervention.",
         "src": [
+          [
+            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
+            "https://longbridge.com/en/news/307618212"
+          ],
           [
             "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
             "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-          ],
+          ]
+        ]
+      },
+      "eurchf": {
+        "move": "−0,1 %",
+        "fr": "L'euro cède un peu face au franc suisse : comme le yen, le franc profite de la recherche de valeurs refuges après l'avertissement américain sur le chiffrement.",
+        "en": "The euro gives up a little against the Swiss franc: like the yen, the franc benefits from safe-haven demand after the U.S. encryption warning.",
+        "src": [
           [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
+            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
+            "https://longbridge.com/en/news/307618212"
           ]
         ]
       },
       "euraud": {
-        "move": "+0,3 %",
+        "move": "+0,2 %",
         "fr": "L'euro monte face à l'aussie : l'aussie, sensible au risque, recule avec la prudence des marchés et une croissance australienne décevante, alors que l'euro profite d'une BCE qui doit hausser ses taux.",
         "en": "The euro rises against the Aussie: the risk-sensitive Aussie falls with the cautious market mood and weak Australian growth, while the euro benefits from an ECB set to hike.",
         "src": [
@@ -40013,16 +40032,16 @@
       },
       "nasdaq": {
         "move": "−0,6 %",
-        "fr": "Le Nasdaq a fini hier en baisse avec Nvidia (−3 %), visée par l'enquête sur ses puces passées en Chine. Ce matin, les contrats à terme reculent encore avant le témoignage de Jensen Huang au Sénat à 10 h, Salesforce chute d'environ 10 % sur des prévisions faibles, et l'avertissement sur le chiffrement fait fuir le risque.",
-        "en": "The Nasdaq ended lower yesterday with Nvidia (−3%), caught in the probe into chips sent to China. This morning futures fall further ahead of Jensen Huang's 10 a.m. Senate testimony, Salesforce sinks about 10% on a weak outlook, and the encryption warning curbs risk appetite.",
+        "fr": "Le Nasdaq a fini hier en baisse avec Nvidia (−3 %), visée par l'enquête sur ses puces passées en Chine. Ce matin, les contrats à terme reculent encore avant le témoignage de Jensen Huang au Sénat, Salesforce chute d'environ 10 % sur des prévisions faibles, et l'avertissement sur le chiffrement fait fuir le risque.",
+        "en": "The Nasdaq ended lower yesterday with Nvidia (−3%), targeted by the probe into chips diverted to China. This morning futures slip further ahead of Jensen Huang's Senate testimony, Salesforce sinks about 10% on weak guidance, and the encryption warning drives investors away from risk.",
         "src": [
+          [
+            "Yahoo Finance : contrats à terme en baisse avant l'audition de Nvidia, Salesforce recule",
+            "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html"
+          ],
           [
             "Reuters (Investing.com) : les contrats à terme reculent avant l'audition de Huang",
             "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
-          ],
-          [
-            "Al Jazeera : Jensen Huang devant le Sénat, les enjeux",
-            "https://aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake"
           ],
           [
             "CNBC : Salesforce chute après ses prévisions",
@@ -40032,50 +40051,50 @@
       },
       "spx500": {
         "move": "0,0 %",
-        "fr": "Le S&P 500 a fini hier presque inchangé : la chute de Nvidia a été compensée par la santé et l'énergie. Ce matin, les contrats à terme reculent avant l'audition de Jensen Huang au Sénat, et l'avertissement américain sur le chiffrement rend les investisseurs prudents.",
-        "en": "The S&P 500 ended nearly flat yesterday: Nvidia's slide was offset by health care and energy. This morning futures fall ahead of Jensen Huang's Senate hearing, and the U.S. encryption warning makes investors cautious.",
+        "fr": "Le S&P 500 a fini hier presque inchangé : la chute de Nvidia a été compensée par la santé et l'énergie. Ce matin, les contrats à terme reculent avant l'audition de Jensen Huang, et des demandes de chômage très basses confortent une hausse de la Fed la semaine prochaine, un frein pour les actions.",
+        "en": "The S&P 500 ended nearly flat yesterday: Nvidia's slide was offset by health care and energy. This morning futures fall ahead of Jensen Huang's hearing, and very low jobless claims reinforce a Fed hike next week, a headwind for stocks.",
         "src": [
           [
             "Reuters (GV Wire) : Wall Street finit en ordre dispersé, Nvidia pèse",
             "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/"
           ],
           [
-            "Reuters (Investing.com) : les contrats à terme reculent avant l'audition de Huang",
-            "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+            "Yahoo Finance : contrats à terme en baisse avant l'audition de Nvidia, Salesforce recule",
+            "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html"
           ],
           [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
+            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
           ]
         ]
       },
       "us30": {
         "move": "+0,6 %",
-        "fr": "Le Dow a gagné hier plus de 300 points, sa plus longue série de hausses depuis mai 2025, grâce à la rotation vers la santé et l'énergie. Ce matin, ses contrats à terme reculent aussi avant l'audition de Huang et dans un climat de prudence.",
-        "en": "The Dow gained over 300 points yesterday, its longest winning streak since May 2025, on a rotation into health care and energy. This morning its futures also slip ahead of Huang's hearing and amid a cautious mood.",
+        "fr": "Le Dow a gagné hier plus de 300 points, sa plus longue série de hausses depuis mai 2025, grâce à la rotation vers la santé et l'énergie. Ce matin, ses contrats à terme reculent avec la chute de Salesforce, membre de l'indice, et le climat de prudence.",
+        "en": "The Dow gained over 300 points yesterday, its longest winning streak since May 2025, on a rotation into health care and energy. This morning its futures fall with Salesforce, an index member, sliding and a cautious mood.",
         "src": [
           [
             "Investing.com : Wall Street finit partagée, le Dow aligne les gains",
             "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-063-5062652"
           ],
           [
-            "Reuters (Investing.com) : les contrats à terme reculent avant l'audition de Huang",
-            "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+            "Yahoo Finance : contrats à terme en baisse avant l'audition de Nvidia, Salesforce recule",
+            "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html"
           ]
         ]
       },
       "rut": {
         "move": "+0,6 %",
-        "fr": "Les petites capitalisations ont monté hier avec la rotation hors des géants de la techno plombés par Nvidia. Ce matin, les contrats à terme reculent, et une hausse de la Fed attendue la semaine prochaine reste un frein pour ces entreprises qui empruntent davantage.",
-        "en": "Small caps rose yesterday with the rotation away from tech giants dragged by Nvidia. This morning futures slip, and next week's expected Fed hike remains a headwind for these more indebted firms.",
+        "fr": "Les petites capitalisations ont monté hier avec la rotation hors des géants de la techno plombés par Nvidia. Ce matin, les contrats à terme reculent, et des demandes de chômage très basses confortent une hausse de la Fed, un frein pour ces entreprises qui empruntent davantage.",
+        "en": "Small caps rose yesterday with the rotation away from tech giants dragged by Nvidia. This morning futures fall, and very low jobless claims reinforce a Fed hike, a headwind for these more indebted companies.",
         "src": [
           [
             "Reuters (GV Wire) : Wall Street finit en ordre dispersé, Nvidia pèse",
             "https://gvwire.com/2026/12/02/wall-street-ends-mixed-nvidia-weighs-on-nasdaq/"
           ],
           [
-            "Reuters (Investing.com) : les contrats à terme reculent avant l'audition de Huang",
-            "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
+            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
           ]
         ]
       },
@@ -40100,8 +40119,8 @@
       },
       "gdx": {
         "move": "+1,8 %",
-        "fr": "Les minières d'or ont monté hier avec l'or qui approchait 3 700 $, et l'or grimpe encore d'environ 2 % ce matin grâce à la demande de valeurs refuges, un bon signe pour ces titres dont les profits montent plus vite que le métal.",
-        "en": "Gold miners rose yesterday as gold neared $3,700, and gold climbs about 2% more this morning on safe-haven demand, a good sign for these stocks whose profits rise faster than the metal.",
+        "fr": "Les minières d'or ont monté hier avec l'or qui approchait 3 700 $, et l'or bondit encore d'environ 2,5 % ce matin grâce à la demande de valeurs refuges, un bon signe pour ces titres dont les profits montent plus vite que le métal.",
+        "en": "Gold miners rose yesterday as gold neared $3,700, and gold jumps about 2.5% more this morning on safe-haven demand, a good sign for these stocks whose profits rise faster than the metal.",
         "src": [
           [
             "Kitco : l'or vers 3 700 $, l'argent bondit",
