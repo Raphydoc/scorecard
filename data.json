@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:20:09Z",
+  "updatedAt": "2026-12-07T12:43:46Z",
   "econ": {
     "values": {
       "adp": {
@@ -2158,6 +2158,22 @@
   "news": [
     {
       "date": "2026-12-07",
+      "time": "07:00",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500",
+        "us30"
+      ],
+      "title": "Les contrats à terme de Wall Street reculent après l'appel d'Anthropic à ralentir l'IA; la décision de la Fed approche",
+      "title_en": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
+      "summary": "Les contrats à terme sur les indices américains glissent avant l'ouverture, selon Investing.com, après l'appel du PDG d'Anthropic à un ralentissement mondial de l'IA. La décision de la Fed mercredi reste au centre de l'attention. (Article non lisible pour l'instant : résumé fondé sur le titre seulement.)",
+      "summary_en": "U.S. stock index futures slid before the open, according to Investing.com, after Anthropic's CEO called for a global AI slowdown. Wednesday's Fed decision remains in focus. (Article could not be read: summary based on the headline only.)",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-4816067"
+    },
+    {
+      "date": "2026-12-07",
       "time": "06:03",
       "source": "Reuters via Investing.com",
       "impact": "high",
@@ -2219,6 +2235,20 @@
       "summary": "Selon des sources de Reuters, la BoJ devrait porter son taux directeur de 1,25 % à 1,5 % à sa réunion des 17 et 18 décembre, une troisième hausse cette année et un sommet depuis 1995, mais reste prudente sur une hausse rapprochée par la suite. Le dollar a brièvement dépassé 160 yens, un niveau qui ravive le risque d'intervention; la PM Sanae Takaichi a affirmé lundi que le Japon et les États-Unis se coordonneront étroitement face à la chute du yen. Un facteur clé pour le yen et l'USD/JPY.",
       "summary_en": "According to Reuters sources, the BOJ is expected to raise its policy rate from 1.25% to 1.5% at its Dec. 17-18 meeting, a third hike this year and the highest since 1995, but is cautious about a back-to-back hike afterward. The dollar briefly rose above 160 yen, a level that revives intervention risk; PM Sanae Takaichi said Monday that Japan and the US will coordinate closely on the yen's falls. A key factor for the yen and USD/JPY.",
       "url": "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "00:54",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq"
+      ],
+      "title": "Anthropic recule de 2,46 % : Dario Amodei réclame un ralentissement mondial de l'IA",
+      "title_en": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
+      "summary": "L'action d'Anthropic perdait 2,46 % à 122,90 $ tôt en préouverture, après un bond de plus de 30 % la semaine dernière. Dario Amodei dit qu'il n'appuierait une pause de l'IA que si elle était mondiale, vérifiable et incluait la Chine, des chances « très faibles », et prône plutôt un ralentissement mondial avec une forte réglementation et des contrôles à l'exportation de puces. Le message pèse sur le sentiment envers la tech et l'IA, déjà fragile avant la Fed.",
+      "summary_en": "Anthropic shares fell 2.46% to $122.90 in early pre-market trading after surging more than 30% last week. Dario Amodei said he would back an AI pause only if it were global, verifiable and included China, which he called 'very low' odds, favouring instead a global slowdown with strong regulation and chip export controls. The message weighs on already fragile tech and AI sentiment ahead of the Fed.",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
     },
     {
       "assets": [
@@ -2751,37 +2781,6 @@
       "title": "Citigroup voit le S&P 500 atteindre 8 300 points d'ici la fin de 2027",
       "title_en": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
       "url": "https://www.investing.com/news/stock-market-news/citigroup-sees-sp-500-index-hitting-8300-by-end-of-2027-5064007"
-    },
-    {
-      "assets": [
-        "btcusd",
-        "nasdaq"
-      ],
-      "date": "2026-12-03",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Les actions liées à l'informatique quantique et à la cybersécurité progressent, tandis que les titres liés aux cryptomonnaies reculent, après l'avertissement américain pressant d'adopter un chiffrement résistant au quantique. Le mouvement prolonge la chute du bitcoin et pèse sur une partie du Nasdaq.",
-      "summary_en": "Quantum computing and cybersecurity stocks are rallying while crypto-linked shares sink after the U.S. warning urging a faster move to quantum-resistant encryption. The move extends bitcoin's slide and weighs on part of the Nasdaq.",
-      "time": "06:33",
-      "title": "Les titres de l'informatique quantique et de la cybersécurité grimpent, les actions crypto plongent après l'avertissement sur le chiffrement",
-      "title_en": "Quantum, security stocks rally as crypto shares sink on encryption warning",
-      "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
-    },
-    {
-      "assets": [
-        "xauusd",
-        "xagusd",
-        "usd"
-      ],
-      "date": "2026-12-03",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "L'or prolonge sa hausse, soutenu par une demande de valeur refuge après les avertissements sur les risques de sécurité liés à l'IA. Les investisseurs attendent maintenant les données d'emploi américaines, déterminantes pour les paris sur les taux de la Fed.",
-      "summary_en": "Gold is extending gains, supported by safe-haven demand after warnings about AI-related security risks. Investors now await U.S. jobs data, key for Fed rate bets.",
-      "time": "06:31",
-      "title": "L'or prolonge ses gains : les avertissements sur la sécurité liée à l'IA alimentent la demande de valeur refuge avant les données d'emploi américaines",
-      "title_en": "Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead",
-      "url": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087"
     }
   ],
   "live": {
