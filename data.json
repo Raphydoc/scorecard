@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:42:51Z",
+  "updatedAt": "2026-12-07T12:20:09Z",
   "econ": {
     "values": {
       "adp": {
@@ -39898,348 +39898,286 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-03T21:13:52Z",
+    "asOf": "2026-12-07T12:20:09Z",
     "summary": {
-      "fr": "La peur liée au chiffrement domine : l'appel de la NSA et des géants de la techno à passer plus vite à une cryptographie post-quantique fait plonger le bitcoin à un creux de deux ans et propulse l'or, l'argent et les minières. À Wall Street, les puces (AMD, Micron) et la cybersécurité bondissent pendant que Nvidia est interrogé au Sénat et que Salesforce chute, ce qui laisse le Nasdaq en hausse et le Dow en baisse. Le dollar reste ferme avant une hausse de la Fed attendue la semaine prochaine, et le pétrole recule malgré Ormuz.",
-      "en": "Encryption fear dominates: the call by the NSA and big tech to move faster to post-quantum cryptography sends bitcoin to a two-year low and lifts gold, silver and miners. On Wall Street, chips (AMD, Micron) and cybersecurity jump while Nvidia is grilled in the Senate and Salesforce slides, leaving the Nasdaq higher and the Dow lower. The dollar stays firm ahead of an expected Fed hike next week, and oil falls despite Hormuz.",
+      "fr": "Nvidia reste au cœur de la séance : son rapport retardé, des failles de contrôle et un examen de livraisons à Taïwan font encore reculer la tech et les puces, pendant que le Dow tient le coup. Le dollar recule un peu de ses sommets avant une semaine chargée en banques centrales (Fed mercredi, BoJ et BCE plus fermes), et le bitcoin poursuit son rebond après la panique sur le chiffrement.",
+      "en": "Nvidia remains the focus: its delayed report, control weaknesses and a Taiwan shipment review keep pressure on tech and chips while the Dow holds up. The dollar eases from its highs ahead of a heavy central-bank week (Fed Wednesday, firmer BOJ and ECB), and bitcoin extends its rebound after the encryption panic.",
       "src": [
         [
-          "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
-          "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
+          "Reuters (Investing.com) : contrats à terme hésitants, Nvidia encore sous pression",
+          "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
         ],
         [
-          "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-          "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+          "Investing.com : la Bourse de Taïwan chute, Nvidia revoit ses livraisons",
+          "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969"
         ],
         [
-          "Kitco (Reuters) : l'or à un sommet de deux semaines",
-          "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report"
+          "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
+          "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
         ]
       ]
     },
     "items": {
-      "xauusd": {
-        "move": "+2,4 %",
-        "fr": "L'or bondit à un sommet de deux semaines : la débâcle des cryptos après l'avertissement américain sur le chiffrement pousse les investisseurs vers le métal refuge, et l'embauche privée plus faible que prévu (ADP) l'aide aussi. La hausse de taux de la Fed attendue le 9 décembre limite un peu l'élan avant l'emploi de vendredi.",
-        "en": "Gold jumps to a two-week high: the crypto rout after the U.S. encryption warning sends investors into the safe-haven metal, and softer-than-expected private hiring (ADP) also helps. The Fed hike expected on Dec. 9 caps momentum somewhat ahead of Friday's jobs report.",
-        "src": [
-          [
-            "Kitco (Reuters) : l'or à un sommet de deux semaines",
-            "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report"
-          ],
-          [
-            "Investing.com : la vente du bitcoin profite à l'or, l'argent et le yen",
-            "https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140"
-          ]
-        ]
-      },
-      "xagusd": {
-        "move": "+3,4 %",
-        "fr": "L'argent grimpe à un sommet de plus de deux semaines : il profite de la même fuite vers les refuges que l'or, et Citi note des achats physiques (bijoutiers, investisseurs) et des rachats pour couvrir des ventes à découvert sur le COMEX.",
-        "en": "Silver climbs to a more-than-two-week high: it rides the same safe-haven flight as gold, and Citi notes physical buying (jewelers, investors) plus purchases to cover COMEX short positions.",
-        "src": [
-          [
-            "Kitco (Reuters) : l'or à un sommet de deux semaines",
-            "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report"
-          ]
-        ]
-      },
-      "btcusd": {
-        "move": "−11,6 %",
-        "fr": "Le bitcoin s'effondre d'environ 11 %, à son plus bas en deux ans : la NSA, appuyée par Amazon, Apple, Google et Microsoft, presse les organisations d'adopter plus vite une cryptographie post-quantique, ce qui ravive la crainte que la sécurité du réseau bitcoin soit un jour cassée. Coinbase et Strategy chutent lourdement.",
-        "en": "Bitcoin collapses about 11% to a two-year low: the NSA, backed by Amazon, Apple, Google and Microsoft, urges organizations to adopt post-quantum cryptography faster, reviving fears that bitcoin's security could one day be broken. Coinbase and Strategy sink sharply.",
-        "src": [
-          [
-            "CNBC : le bitcoin plonge sur les craintes quantiques",
-            "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-          ],
-          [
-            "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
-          ]
-        ]
-      },
-      "usoil": {
-        "move": "−3,1 %",
-        "fr": "Le pétrole recule vers 85 $ malgré la reprise des attaques iraniennes dans le détroit d'Ormuz : la production américaine record et la hausse des stocks pèsent plus lourd, et la fuite du risque après l'avertissement sur le chiffrement fait vendre les matières premières cycliques.",
-        "en": "Oil slides toward $85 despite renewed Iranian attacks in the Strait of Hormuz: record U.S. output and rising inventories weigh more, and the risk-off mood after the encryption warning hits cyclical commodities.",
-        "src": [
-          [
-            "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
-          ],
-          [
-            "BBC Bermuda (Reuters) : le pétrole recule, l'offre pèse plus que les attaques",
-            "https://bbc.bm/oil-falls-as-investors-weigh-mounting-supply-against-gulf-shipping-attacks"
-          ]
-        ]
-      },
-      "usd": {
-        "move": "+0,2 %",
-        "fr": "Le dollar reste près d'un sommet de 21 mois : les demandes de chômage tombent à 181 000, bien sous les 195 000 attendues, ce qui conforte une hausse de taux de la Fed la semaine prochaine. Il profite aussi de son statut de refuge pendant la panique sur le chiffrement.",
-        "en": "The dollar holds near a 21-month high: jobless claims fell to 181,000, well below the 195,000 expected, cementing a Fed hike next week. It also benefits from its safe-haven status during the encryption scare.",
-        "src": [
-          [
-            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
-            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
-          ],
-          [
-            "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
-            "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-          ],
-          [
-            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
-            "https://longbridge.com/en/news/307618212"
-          ]
-        ]
-      },
-      "eurusd": {
-        "move": "−0,2 %",
-        "fr": "L'euro recule un peu : des demandes de chômage américaines très basses renforcent les paris d'une hausse de la Fed et le dollar, même si une hausse de la BCE le 17 décembre, presque acquise, limite la baisse.",
-        "en": "The euro slips: very low U.S. jobless claims strengthen Fed hike bets and the dollar, though a nearly certain ECB hike on Dec. 17 limits the decline.",
-        "src": [
-          [
-            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
-            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
-          ],
-          [
-            "Investing.com : hausse de la BCE en décembre quasi acquise",
-            "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
-          ]
-        ]
-      },
-      "gbpusd": {
-        "move": "−0,3 %",
-        "fr": "La livre glisse à son plus bas depuis avril 2025 : le dollar se raffermit avec les paris d'une hausse de la Fed, appuyés par des demandes de chômage au plus bas, et le climat de prudence n'aide pas la devise britannique.",
-        "en": "The pound slides to its lowest since April 2025: the dollar firms on Fed hike bets, backed by rock-bottom jobless claims, and the cautious mood doesn't help sterling.",
-        "src": [
-          [
-            "Investing.com : la livre au plus bas depuis avril 2025",
-            "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
-          ],
-          [
-            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
-            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
-          ]
-        ]
-      },
-      "usdjpy": {
-        "move": "0,0 %",
-        "fr": "Le yen se raffermit un peu : l'aversion au risque après l'avertissement sur le chiffrement attire les achats de valeurs refuges et fait baisser les taux américains, et la crainte d'une intervention de Tokyo près de 161 freine les achats de dollars.",
-        "en": "The yen firms slightly: risk aversion after the encryption warning draws safe-haven buying and pulls U.S. yields lower, and fear of Tokyo intervention near 161 holds back dollar buying.",
-        "src": [
-          [
-            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
-            "https://longbridge.com/en/news/307618212"
-          ],
-          [
-            "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
-            "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-          ]
-        ]
-      },
-      "audusd": {
-        "move": "−0,3 %",
-        "fr": "L'aussie recule : devise sensible au risque, il souffre du climat de prudence après l'avertissement sur le chiffrement et la chute des cryptos, alors que la croissance australienne décevante (0,3 % au 3e trimestre) appuie une pause de la RBA face à une Fed qui hausse.",
-        "en": "The Aussie falls: as a risk-sensitive currency, it suffers from the cautious mood after the encryption warning and the crypto rout, while weak Australian growth (0.3% in Q3) supports an RBA pause against a hiking Fed.",
-        "src": [
-          [
-            "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
-            "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-          ],
-          [
-            "Pound Sterling Live : le PIB australien déçoit, la RBA en pause",
-            "https://www.poundsterlinglive.com/aud/23973-australian-dollar-rate-support-gdp-q3-rba-hold-pound-to-aud"
-          ],
-          [
-            "ProFarmer : l'avertissement de la NSA secoue les marchés",
-            "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-consolidate-ahead-export-sales-nsa-encryption-warning-weighs-markets"
-          ]
-        ]
-      },
-      "nzdusd": {
-        "move": "−0,7 %",
-        "fr": "Le kiwi est la devise la plus faible : l'aversion au risque après la chute des cryptos le frappe, et la crainte que la RBNZ hésite à hausser ses taux la semaine prochaine pèse, face à une Fed qui reste ferme. De bons chiffres des services en Chine n'ont pas aidé.",
-        "en": "The kiwi is the weakest currency: risk aversion after the crypto crash hits it, and worries the RBNZ may hesitate to hike next week weigh against a still-hawkish Fed. Strong Chinese services data didn't help.",
-        "src": [
-          [
-            "Tradingpedia : le kiwi glisse près de 0,5400",
-            "https://www.tradingpedia.com/2026/12/03/nzd-usd-slips-near-0-5400-despite-china-services-beat/"
-          ]
-        ]
-      },
-      "usdcad": {
-        "move": "+0,3 %",
-        "fr": "Le huard faiblit : le pétrole recule de plus de 2 %, ce qui pèse sur la devise d'un gros exportateur de brut, et la hausse à 50 % des tarifs américains sur l'auto canadienne prévue le 1er janvier inquiète toujours.",
-        "en": "The loonie weakens: oil falls about 2%, weighing on a major crude exporter's currency, and the planned Jan. 1 hike to 50% U.S. tariffs on Canadian autos still worries.",
-        "src": [
-          [
-            "Reuters (BBC Bermuda) : le pétrole recule, l'offre abondante pèse",
-            "https://bbc.bm/oil-falls-as-investors-weigh-mounting-supply-against-gulf-shipping-attacks"
-          ],
-          [
-            "Pound Sterling Live : le huard exposé à l'échéance des tarifs américains",
-            "https://www.poundsterlinglive.com/cad/23987-canadian-dollar-forecast-us-tariff-deadline-mufg"
-          ]
-        ]
-      },
-      "eurcad": {
-        "move": "+0,1 %",
-        "fr": "L'euro est stable face au huard : les deux reculent face au dollar ferme. Le pétrole en baisse et la menace des tarifs de 50 % sur l'auto canadienne pèsent sur le huard, alors qu'une hausse de la BCE presque acquise soutient l'euro.",
-        "en": "The euro is flat against the loonie: both slip against a firm dollar. Falling oil and the threat of 50% tariffs on Canadian autos weigh on the loonie, while a nearly certain ECB hike supports the euro.",
-        "src": [
-          [
-            "Pound Sterling Live : le huard exposé à l'échéance des tarifs américains",
-            "https://www.poundsterlinglive.com/cad/23987-canadian-dollar-forecast-us-tariff-deadline-mufg"
-          ],
-          [
-            "Investing.com : hausse de la BCE en décembre quasi acquise",
-            "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
-          ]
-        ]
-      },
-      "eurgbp": {
-        "move": "+0,2 %",
-        "fr": "L'euro monte face à la livre : la livre faiblit partout (plus bas depuis avril 2025 contre le dollar), tandis qu'une hausse de la BCE le 17 décembre est presque acquise.",
-        "en": "The euro rises against the pound: sterling is weak across the board (lowest since April 2025 against the dollar), while an ECB hike on Dec. 17 is nearly locked in.",
-        "src": [
-          [
-            "Investing.com : la livre au plus bas depuis avril 2025",
-            "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
-          ],
-          [
-            "Investing.com : hausse de la BCE en décembre quasi acquise",
-            "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
-          ]
-        ]
-      },
-      "eurjpy": {
-        "move": "−0,2 %",
-        "fr": "L'euro recule face au yen : la fuite vers les valeurs refuges après l'avertissement sur le chiffrement profite au yen, et la crainte d'une intervention de Tokyo l'appuie aussi.",
-        "en": "The euro falls against the yen: the flight to safe havens after the encryption warning favors the yen, which is also supported by fear of Tokyo intervention.",
-        "src": [
-          [
-            "Longbridge : la panique sur la sécurité de l'IA profite aux obligations, au dollar et aux métaux",
-            "https://longbridge.com/en/news/307618212"
-          ],
-          [
-            "Investing.com : le dollar à un sommet de 20 mois, le yen sous surveillance",
-            "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-          ]
-        ]
-      },
-      "euraud": {
-        "move": "+0,1 %",
-        "fr": "L'euro monte face à l'aussie : l'aussie, sensible au risque, recule avec la prudence des marchés et une croissance australienne décevante, alors que l'euro profite d'une BCE qui doit hausser ses taux.",
-        "en": "The euro rises against the Aussie: the risk-sensitive Aussie falls with the cautious market mood and weak Australian growth, while the euro benefits from an ECB set to hike.",
-        "src": [
-          [
-            "Pound Sterling Live : le PIB australien déçoit, la RBA en pause",
-            "https://www.poundsterlinglive.com/aud/23973-australian-dollar-rate-support-gdp-q3-rba-hold-pound-to-aud"
-          ],
-          [
-            "Investing.com : hausse de la BCE en décembre quasi acquise",
-            "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
-          ]
-        ]
-      },
       "nasdaq": {
-        "move": "+0,9 %",
-        "fr": "Le Nasdaq 100 remonte en hausse : les fabricants de puces (AMD, Micron, Intel) et la cybersécurité (CrowdStrike, Palo Alto), dopée par l'avertissement sur la cryptographie post-quantique, compensent le recul de Nvidia pendant l'audition de Jensen Huang et la baisse d'Apple, Microsoft et Amazon.",
-        "en": "The Nasdaq 100 turns higher: chipmakers (AMD, Micron, Intel) and cybersecurity (CrowdStrike, Palo Alto), boosted by the post-quantum cryptography warning, offset Nvidia's slide during Jensen Huang's hearing and losses in Apple, Microsoft and Amazon.",
+        "move": "−0,3 % (contrats)",
+        "fr": "Les contrats du Nasdaq reculent encore : Nvidia perd environ 3,5 % avant l'ouverture après avoir retardé son rapport trimestriel (10-Q), signalé des failles de contrôle interne et lancé un examen de certaines livraisons à Taïwan. La crainte d'un ralentissement de l'IA pèse sur les grosses technos.",
+        "en": "Nasdaq futures slip again: Nvidia is down about 3.5% premarket after delaying its quarterly 10-Q, flagging internal-control weaknesses and reviewing some shipments in Taiwan. Worries about an AI slowdown weigh on big tech.",
         "src": [
           [
-            "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
-            "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
+            "Reuters (Investing.com) : contrats à terme hésitants, Nvidia encore sous pression",
+            "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
           ],
           [
-            "Investing.com : pourquoi AMD grimpe aujourd'hui",
-            "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5064933"
+            "Investing.com : la Bourse de Taïwan chute, Nvidia revoit ses livraisons",
+            "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969"
           ]
         ]
       },
       "spx500": {
-        "move": "+0,1 %",
-        "fr": "Le S&P 500 est à peu près stable : Salesforce chute d'environ 10 % sur des prévisions décevantes, Hormel plonge d'environ 15 % sur des prévisions 2027 faibles qui montrent des consommateurs qui se serrent la ceinture, et Apple, Microsoft et Meta reculent, mais la poussée des semi-conducteurs et de la cybersécurité compense.",
-        "en": "The S&P 500 is roughly flat: Salesforce sinks about 10% on disappointing guidance, Hormel plunges about 15% on a weak 2027 outlook that shows consumers trading down, and Apple, Microsoft and Meta slip, but the surge in chip and cybersecurity stocks offsets it.",
+        "move": "≈ 0 % (contrats)",
+        "fr": "Le S&P 500 est presque stable en préouverture : la nouvelle baisse de Nvidia freine l'indice, mais les investisseurs restent prudents avant la hausse de taux de 25 pb attendue de la Fed mercredi et l'IPC jeudi, avec un 10 ans à 5 %.",
+        "en": "S&P 500 futures are roughly flat: Nvidia's further slide holds the index back, while investors stay cautious ahead of the 25 bp Fed hike expected Wednesday and Thursday's CPI, with the 10-year yield at 5%.",
         "src": [
           [
-            "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
-            "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
-          ],
-          [
-            "Investing.com (Reuters) : Hormel s'effondre sur ses prévisions 2027",
-            "https://www.investing.com/news/stock-market-news/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble-5065107"
-          ],
-          [
-            "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+            "Reuters (Investing.com) : contrats à terme hésitants, Nvidia encore sous pression",
+            "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
           ]
         ]
       },
       "us30": {
-        "move": "−0,2 %",
-        "fr": "Le Dow recule et casse sa série de hausses : Salesforce, membre de l'indice, chute d'environ 10 % sur des prévisions de revenus sous les attentes, et les financières mènent les baisses.",
-        "en": "The Dow falls, snapping its winning streak: index member Salesforce sinks about 10% on revenue guidance below expectations, and financials lead the losses.",
+        "move": "+0,2 % (contrats)",
+        "fr": "Le Dow avance légèrement en préouverture : les investisseurs délaissent les titres de l'IA (Nvidia) pour des valeurs plus traditionnelles, moins exposées à la correction de la tech.",
+        "en": "Dow futures edge higher as investors rotate away from AI names like Nvidia toward more traditional stocks less exposed to the tech selloff.",
         "src": [
           [
-            "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
-            "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
-          ],
-          [
-            "Yahoo Finance : Bourse en direct — les cryptos plongent sur les craintes de chiffrement",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
-          ]
-        ]
-      },
-      "rut": {
-        "move": "−0,1 %",
-        "fr": "Les petites capitalisations glissent légèrement, sans profiter du rebond des techs : la fuite du risque après l'avertissement sur le chiffrement et une hausse de taux de la Fed presque acquise la semaine prochaine pèsent sur ces entreprises plus endettées.",
-        "en": "Small caps slip slightly, missing out on the tech rebound: the risk-off move after the encryption warning and a near-certain Fed hike next week weigh on these more indebted companies.",
-        "src": [
-          [
-            "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
-            "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
-          ],
-          [
-            "Reuters (WBOW) : les demandes de chômage reculent à 181 000",
-            "https://1027wbow.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
-          ]
-        ]
-      },
-      "gdx": {
-        "move": "+1,9 %",
-        "fr": "Les minières d'or bondissent : l'or touche un sommet de deux semaines, et Newmont, Barrick, Agnico Eagle et Kinross gagnent de 3 à 5 %, car leurs profits montent plus vite que le prix du métal.",
-        "en": "Gold miners jump: gold hits a two-week high, and Newmont, Barrick, Agnico Eagle and Kinross gain 3-5%, since their profits rise faster than the metal price.",
-        "src": [
-          [
-            "Investing.com : les minières d'or montent avec l'or",
-            "https://www.investing.com/news/stock-market-news/gold-miner-stocks-climb-premarket-as-bullion-hits-2week-high-93CH-5064741"
-          ],
-          [
-            "Kitco (Reuters) : l'or à un sommet de deux semaines",
-            "https://www.kitco.com/news/off-the-wire/2026-12-03/gold-jumps-two-week-high-markets-brace-key-us-jobs-report"
+            "Reuters (Investing.com) : contrats à terme hésitants, Nvidia encore sous pression",
+            "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
           ]
         ]
       },
       "sox": {
-        "fr": "Les semi-conducteurs bondissent de près de 4 % : les investisseurs se tournent vers AMD (+6 %) pendant que Nvidia est sur la sellette au Sénat pour ses puces passées en Chine, AMD étant aussi porté par une prévision de croissance de plus de 80 % en 2027. Micron monte après une recommandation d'achat de Goldman Sachs, et Intel suit.",
-        "en": "Chip stocks surge: investors rotate into AMD (+6%) while Nvidia is in the hot seat in the Senate over chips diverted to China, with AMD also lifted by a forecast of over 80% growth in 2027. Micron climbs after a Goldman Sachs buy upgrade, and Intel follows.",
+        "move": "baisse en préouv.",
+        "fr": "Les semi-conducteurs restent sous pression : Nvidia recule avant l'ouverture, TSMC a perdu 4,4 % à Taïwan (indice −4,7 %), TrendForce a réduit sa prévision de livraisons de serveurs IA pour 2027 et Bernstein met en garde contre Micron.",
+        "en": "Chip stocks stay under pressure: Nvidia is lower premarket, TSMC fell 4.4% in Taiwan (index −4.7%), TrendForce cut its 2027 AI-server shipment forecast and Bernstein warned on Micron.",
         "src": [
           [
-            "Investing.com : pourquoi AMD grimpe aujourd'hui",
-            "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5064933"
+            "Investing.com : la Bourse de Taïwan chute, Nvidia revoit ses livraisons",
+            "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969"
           ],
           [
-            "24/7 Wall St. : AMD +6 %, Intel +4 %, Nvidia recule pendant l'audition",
-            "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/"
+            "Reuters (Investing.com) : contrats à terme hésitants, Nvidia encore sous pression",
+            "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
           ],
           [
-            "Reuters (MarketScreener) : Wall Street recule pendant l'audition de Huang",
-            "https://www.marketscreener.com/news/wall-st-falls-as-investors-focus-on-nvidia-ceo-huang-s-senate-hearing-ce7851dddf89fe21"
+            "MarketWatch : Bernstein met en garde contre Micron",
+            "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5"
           ]
-        ],
-        "move": "+3,9 %"
+        ]
+      },
+      "usd": {
+        "move": "−0,3 %",
+        "fr": "Le dollar recule un peu de ses sommets annuels : le yen se raffermit sur la coordination Japon–États-Unis et une hausse probable de la BoJ, et l'euro profite d'un ton ferme à la BCE, avant la hausse de la Fed mercredi déjà bien anticipée.",
+        "en": "The dollar eases from its yearly highs: the yen firms on Japan–U.S. coordination and a likely BOJ hike, and the euro benefits from hawkish ECB talk, ahead of a Fed hike Wednesday that is already well priced.",
+        "src": [
+          [
+            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
+            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
+          ],
+          [
+            "Investing.com : la BCE devrait encore hausser, dit Moulin",
+            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+          ],
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ]
+        ]
+      },
+      "eurusd": {
+        "move": "+0,4 %",
+        "fr": "L'euro monte : le responsable de la BCE Moulin juge probable une autre hausse de taux, ce qui renforce les paris d'un resserrement en zone euro et fait rebondir l'euro depuis ses creux de 20 mois.",
+        "en": "The euro rises: ECB policymaker Moulin said another rate hike is likely, boosting euro-area tightening bets and lifting the euro off its 20-month lows.",
+        "src": [
+          [
+            "Investing.com : la BCE devrait encore hausser, dit Moulin",
+            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+          ],
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ]
+        ]
+      },
+      "usdjpy": {
+        "move": "−0,2 %",
+        "fr": "Le yen se raffermit : selon Reuters, la BoJ devrait relever son taux à 1,5 % les 17-18 décembre, et la PM Takaichi dit que Tokyo et Washington se coordonnent sur la faiblesse du yen, ce qui ravive le risque d'intervention au-dessus de 160.",
+        "en": "The yen firms: Reuters sources say the BOJ is set to lift rates to 1.5% on Dec. 17-18, and PM Takaichi says Tokyo and Washington are coordinating on yen weakness, reviving intervention risk above 160.",
+        "src": [
+          [
+            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
+            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
+          ]
+        ]
+      },
+      "gbpusd": {
+        "move": "+0,1 %",
+        "fr": "La livre gagne un peu, surtout parce que le dollar recule de ses sommets ; elle reste près de ses creux de 20 mois avant la semaine des banques centrales.",
+        "en": "Sterling edges up, mostly because the dollar eases from its highs; it stays near 20-month lows ahead of central-bank week.",
+        "src": [
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ]
+        ]
+      },
+      "audusd": {
+        "move": "+0,3 %",
+        "fr": "L'aussie remonte avec le recul du dollar, près de ses creux de plusieurs années ; la RBA devrait garder son taux à 4,85 % mardi.",
+        "en": "The Aussie rises as the dollar eases, near multi-year lows; the RBA is expected to hold at 4.85% on Tuesday.",
+        "src": [
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ]
+        ]
+      },
+      "nzdusd": {
+        "move": "+0,5 %",
+        "fr": "Le kiwi monte : la RBNZ devrait hausser ses taux mercredi, et le recul du dollar aide.",
+        "en": "The kiwi rises: the RBNZ is expected to hike on Wednesday, and a softer dollar helps.",
+        "src": [
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ]
+        ]
+      },
+      "usdcad": {
+        "move": "−0,2 %",
+        "fr": "Le huard se raffermit : la Banque du Canada devrait hausser ses taux mercredi, et le pétrole plus cher ce matin soutient la devise.",
+        "en": "The loonie firms: the Bank of Canada is expected to hike on Wednesday, and firmer oil this morning supports the currency.",
+        "src": [
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ],
+          [
+            "Reuters (Investing.com) : les Bourses européennes reculent, la tech pèse",
+            "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140"
+          ]
+        ]
+      },
+      "eurgbp": {
+        "move": "+0,3 %",
+        "fr": "L'euro bat la livre : les propos de Moulin sur une autre hausse probable de la BCE donnent l'avantage à l'euro.",
+        "en": "The euro beats sterling: Moulin's remarks that another ECB hike is likely give the euro the edge.",
+        "src": [
+          [
+            "Investing.com : la BCE devrait encore hausser, dit Moulin",
+            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+          ]
+        ]
+      },
+      "eurchf": {
+        "move": "+0,3 %",
+        "fr": "L'euro gagne sur le franc : la BCE semble prête à hausser encore, alors que la BNS devrait garder ses taux inchangés cette semaine.",
+        "en": "The euro gains on the franc: the ECB looks ready to hike again while the SNB is expected to hold this week.",
+        "src": [
+          [
+            "Investing.com : la BCE devrait encore hausser, dit Moulin",
+            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+          ],
+          [
+            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+          ]
+        ]
+      },
+      "eurjpy": {
+        "move": "+0,2 %",
+        "fr": "L'euro monte un peu contre le yen : le ton ferme de la BCE (Moulin) l'emporte, même si le yen est soutenu par une hausse attendue de la BoJ.",
+        "en": "The euro edges up versus the yen: hawkish ECB talk (Moulin) wins out, even as the yen is supported by an expected BOJ hike.",
+        "src": [
+          [
+            "Investing.com : la BCE devrait encore hausser, dit Moulin",
+            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+          ],
+          [
+            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
+            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
+          ]
+        ]
+      },
+      "eurcad": {
+        "move": "+0,3 %",
+        "fr": "L'euro gagne sur le huard : la perspective d'une nouvelle hausse de la BCE pousse l'euro plus fort que le dollar canadien.",
+        "en": "The euro gains on the loonie: the prospect of another ECB hike lifts the euro more than the Canadian dollar.",
+        "src": [
+          [
+            "Investing.com : la BCE devrait encore hausser, dit Moulin",
+            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+          ]
+        ]
+      },
+      "xauusd": {
+        "move": "+0,3 %",
+        "fr": "L'or est presque stable : les paris d'une hausse de la Fed mercredi et de nouveaux resserrements en 2027 le freinent, mais le dollar plus faible ce matin et les tensions au Moyen-Orient (drone houthi sur Riyad) le soutiennent.",
+        "en": "Gold is nearly flat: bets on a Fed hike Wednesday and more tightening in 2027 cap it, while a softer dollar this morning and Middle East tensions (Houthi drone on Riyadh) support it.",
+        "src": [
+          [
+            "Investing.com : l'or recule sur les perspectives de resserrement de la Fed",
+            "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+          ],
+          [
+            "Reuters (Investing.com) : drone houthi sur la tour Faisaliah à Riyad",
+            "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681"
+          ]
+        ]
+      },
+      "xagusd": {
+        "move": "−0,8 %",
+        "fr": "L'argent recule : les marchés anticipent une hausse de 25 pb de la Fed cette semaine puis d'autres en 2027, ce qui pèse sur les métaux qui ne rapportent pas d'intérêt.",
+        "en": "Silver slips: markets price a 25 bp Fed hike this week and more in 2027, weighing on non-yielding metals.",
+        "src": [
+          [
+            "Investing.com : l'or recule sur les perspectives de resserrement de la Fed",
+            "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+          ]
+        ]
+      },
+      "usoil": {
+        "move": "+0,4 %",
+        "fr": "Le pétrole remonte un peu après trois séances de baisse : une nouvelle frappe de drone houthi sur une tour de Riyad garde une prime de risque au Moyen-Orient, même si l'offre en hausse et les rabais de prix d'Aramco limitent le gain.",
+        "en": "Oil edges up after three down sessions: a new Houthi drone strike on a Riyadh tower keeps a Middle East risk premium, though rising supply and Aramco price cuts limit gains.",
+        "src": [
+          [
+            "Reuters (Investing.com) : drone houthi sur la tour Faisaliah à Riyad",
+            "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681"
+          ],
+          [
+            "Reuters (Investing.com) : les Bourses européennes reculent, la tech pèse",
+            "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140"
+          ],
+          [
+            "Reuters (Investing.com) : le pétrole glisse sur l'offre croissante",
+            "https://au.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4816202"
+          ]
+        ]
+      },
+      "btcusd": {
+        "move": "+2,7 %",
+        "fr": "Le bitcoin poursuit son rebond au-dessus de 46 000 $ : les labos d'IA ont calmé la panique sur le chiffrement après une chute d'environ 20 % depuis jeudi, mais la volatilité reste très forte.",
+        "en": "Bitcoin extends its rebound above $46,000 as AI labs calm encryption fears after a roughly 20% drop since Thursday, though volatility remains very high.",
+        "src": [
+          [
+            "CNBC : le bitcoin repasse 46 000 $ alors que les labos d'IA calment la panique",
+            "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+          ],
+          [
+            "CoinDesk : la volatilité du bitcoin dépasse le sommet de FTX",
+            "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+          ]
+        ]
       }
     }
   }
