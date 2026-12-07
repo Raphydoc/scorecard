@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:48:30Z",
+  "updatedAt": "2026-12-07T00:47:48Z",
   "econ": {
     "values": {
       "adp": {
@@ -2158,128 +2158,156 @@
   "news": [
     {
       "date": "2026-12-06",
-      "time": "18:25",
-      "source": "Reuters via Investing.com",
+      "time": "19:06",
+      "source": "Investing.com",
       "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia : Taïwan collabore avec Washington sur le détournement de serveurs IA vers la Chine; le Congrès met Lutnick sur la sellette",
-      "title_en": "Nvidia: Taiwan working with US on AI server transshipment to China; lawmakers question Lutnick's oversight",
+      "title": "Le DOJ enquête sur Alice Huang, ex-dirigeante de Megaspeed, pour des liens présumés avec un gouvernement étranger (CBS)",
+      "title_en": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
+      "summary": "Selon CBS News, le FBI examine si Alice Huang, ex-dirigeante de Megaspeed et ressortissante chinoise, a enfreint la loi FARA sur les agents étrangers; elle n'a été accusée d'aucun crime et nie tout acte répréhensible. L'enquête est distincte de celle sur les exportations de puces IA vers la Chine, alors que le procureur général Todd Blanche dit n'avoir aucune preuve pour accuser Nvidia ou Jensen Huang. Le dossier garde Nvidia, poids lourd du Nasdaq et du S&P 500, sous pression politique.",
+      "summary_en": "According to CBS News, the FBI is examining whether Alice Huang, a former Megaspeed executive and Chinese national, violated the Foreign Agents Registration Act; she has not been charged and denies wrongdoing. The probe is separate from the investigation into AI chip exports to China, while Attorney General Todd Blanche said there is no evidence to charge Nvidia or Jensen Huang. The case keeps Nvidia, a Nasdaq and S&P 500 heavyweight, under political scrutiny.",
+      "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "19:00",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500",
+        "us30",
+        "usd"
+      ],
+      "title": "Les contrats à terme américains montent, soulagés pour Nvidia; hausse de taux de la Fed en vue mercredi",
+      "title_en": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "summary": "Dimanche soir à 18 h 20 (HE), les contrats sur le S&P 500 gagnaient 0,18 % à 7 319, ceux du Nasdaq 100 0,48 % à 27 058,50 et ceux du Dow 0,11 % à 50 866, après que le DOJ a dit n'avoir aucune preuve d'acte criminel de Nvidia ou de Jensen Huang. La Fed devrait relever son taux d'au moins 25 points de base, à 4,25 %, mercredi, plusieurs responsables jugeant l'inflation de plus en plus tenace. Les actions américaines se négocient désormais 23 heures sur 24, 5 jours sur 7, à compter de dimanche.",
+      "summary_en": "Sunday evening at 6:20 p.m. ET, S&P 500 futures rose 0.18% to 7,319, Nasdaq 100 futures 0.48% to 27,058.50 and Dow futures 0.11% to 50,866, after the DOJ said it had no evidence of criminal wrongdoing by Nvidia or Jensen Huang. The Fed is widely expected to raise rates by at least 25 basis points to 4.25% on Wednesday, with several officials warning inflation is turning increasingly sticky. U.S. equities now trade 23 hours a day, five days a week, starting Sunday.",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+    },
+    {
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Le ministère taïwanais de l'Économie dit coopérer avec les autorités américaines qui enquêtent sur le transbordement illégal de serveurs IA haut de gamme vers la Chine via des pays tiers; plusieurs dossiers sont déjà devant la justice. Aux États-Unis, des élus républicains et démocrates réclament des comptes au secrétaire au Commerce Howard Lutnick, qui sera entendu le 17 décembre par le comité bancaire du Sénat, lequel prépare un projet de loi bipartite pour bloquer l'exportation de puces avancées vers la Chine. Le dossier continue de peser sur Nvidia, poids lourd du Nasdaq et du S&P 500, avant l'ouverture de lundi.",
       "summary_en": "Taiwan's economy ministry says it is cooperating with US authorities investigating illegal transshipment of high-end AI servers to China via third countries, with several cases already under judicial investigation. In the US, Republican and Democratic lawmakers want answers from Commerce Secretary Howard Lutnick, who faces a December 17 Senate Banking Committee hearing as the panel pursues a bipartisan bill to block advanced chip exports to China. The affair keeps weighing on Nvidia, a Nasdaq and S&P 500 heavyweight, ahead of Monday's open.",
+      "time": "18:25",
+      "title": "Nvidia : Taïwan collabore avec Washington sur le détournement de serveurs IA vers la Chine; le Congrès met Lutnick sur la sellette",
+      "title_en": "Nvidia: Taiwan working with US on AI server transshipment to China; lawmakers question Lutnick's oversight",
       "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
     },
     {
-      "date": "2026-12-06",
-      "time": "17:59",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq"
       ],
-      "title": "Nouvelles restrictions américaines sur les puces : les banques resserrent le financement des centres de données IA en Asie",
-      "title_en": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Depuis le 19 novembre, des licences américaines sont exigées pour certaines puces avancées expédiées en Indonésie, en Malaisie, à Singapour, en Thaïlande et au Brésil, et les prêteurs freinent : le prêt à terme d'au plus 3,1 G$ de l'indonésienne Zankore est bloqué en syndication. Les emprunteurs d'Asie-Pacifique ont levé 36,9 G$ pour des centres de données cette année (+45 % sur 2025); un resserrement du crédit pourrait ralentir la demande de puces IA dont dépendent Nvidia et le Nasdaq.",
       "summary_en": "Since November 19, US licences are required for certain advanced chips shipped to Indonesia, Malaysia, Singapore, Thailand and Brazil, and lenders are pulling back: Indonesia's Zankore's up-to-$3.1 billion term loan has stalled in syndication. Asia-Pacific borrowers raised $36.9 billion for data centres this year (+45% vs 2025); tighter credit could slow demand for AI chips that Nvidia and the Nasdaq rely on.",
+      "time": "17:59",
+      "title": "Nouvelles restrictions américaines sur les puces : les banques resserrent le financement des centres de données IA en Asie",
+      "title_en": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782"
     },
     {
-      "date": "2026-12-06",
-      "time": "15:12",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Aucune preuve que Huang ou Nvidia aient commis un crime, mais l'enquête se poursuit, dit le procureur général Todd Blanche",
-      "title_en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Le procureur général américain Todd Blanche affirme n'avoir aucune preuve que Jensen Huang ou Nvidia aient commis un crime, tout en précisant que l'enquête se poursuit. L'incertitude juridique et politique autour du PDG de Nvidia pèse sur le poids lourd du Nasdaq et du S&P 500 à l'approche de la semaine. (Article non lisible : résumé fondé sur le titre.)",
       "summary_en": "U.S. Attorney General Todd Blanche says there is no evidence that Jensen Huang or Nvidia committed a crime, while noting the investigation continues. Legal and political uncertainty around Nvidia's CEO hangs over the Nasdaq and S&P 500 heavyweight heading into the week. (Article not readable: summary based on the headline.)",
+      "time": "15:12",
+      "title": "Aucune preuve que Huang ou Nvidia aient commis un crime, mais l'enquête se poursuit, dit le procureur général Todd Blanche",
+      "title_en": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
       "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
     },
     {
-      "date": "2026-12-06",
-      "time": "15:12",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "btcusd",
         "nasdaq"
       ],
-      "title": "Exclusif : la NSA envisage de restreindre la recherche en cryptographie assistée par l'IA",
-      "title_en": "Exclusive: US NSA weighing restrictions on AI-powered cryptography work",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Selon deux sources de Reuters, la NSA étudie l'obligation d'une habilitation de sécurité pour le personnel des entreprises d'IA qui fait de la cryptographie sensible, ainsi qu'un droit de regard préalable sur les découvertes importantes. Google, OpenAI et Anthropic auraient déjà suspendu ce type de recherche à la demande de l'agence. Le dossier entretient la nervosité autour du chiffrement qui a fait chuter le bitcoin cette semaine.",
       "summary_en": "According to two Reuters sources, the NSA is considering requiring security clearances for AI-industry staff doing sensitive cryptography work, plus a first look at significant findings. Google, OpenAI and Anthropic have reportedly already paused such research at the agency's request. The issue keeps alive the encryption jitters that knocked bitcoin lower this week.",
+      "time": "15:12",
+      "title": "Exclusif : la NSA envisage de restreindre la recherche en cryptographie assistée par l'IA",
+      "title_en": "Exclusive: US NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735"
     },
     {
-      "date": "2026-12-06",
-      "time": "11:54",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "xauusd"
       ],
-      "title": "Un drone houthi frappe la tour Faisaliah à Riyad",
-      "title_en": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Un drone a touché dimanche la tour Faisaliah, plus vieux gratte-ciel de Riyad, causant des dégâts limités et aucun blessé selon la défense civile saoudienne. C'est la cinquième frappe houthie contre une tour de bureaux de la capitale depuis novembre, après une attaque de la coalition saoudienne contre une installation pétrolière à Sanaa. L'escalade au Moyen-Orient garde une prime de risque sur le pétrole et soutient les valeurs refuges.",
       "summary_en": "A drone hit Riyadh's Faisaliah Tower, the city's oldest skyscraper, on Sunday, causing limited damage and no injuries according to Saudi civil defense. It was the fifth Houthi strike on a Riyadh office tower since November, following a Saudi-led coalition attack on an oil installation in Sanaa. Middle East escalation keeps a risk premium on oil and supports safe havens.",
+      "time": "11:54",
+      "title": "Un drone houthi frappe la tour Faisaliah à Riyad",
+      "title_en": "Riyadh's Faisaliah Tower struck by drone in Houthi attack",
       "url": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681"
     },
     {
-      "date": "2026-12-06",
-      "time": "11:31",
-      "source": "CoinDesk",
-      "impact": "high",
       "assets": [
         "btcusd"
       ],
-      "title": "Bitcoin : la volatilité implicite bat le record de l'effondrement de FTX; rebond vers 45 000 $",
-      "title_en": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "date": "2026-12-06",
+      "impact": "high",
+      "source": "CoinDesk",
       "summary": "L'indice de volatilité implicite à 30 jours du bitcoin (BVIV) a atteint un record de 146,56 % samedi, contre 112 % au pire de la crise FTX, avant de revenir vers 95 %. Le bitcoin, tombé vers 41 000 $ samedi, remontait autour de 44 900 $ dimanche; Investing.com notait une hausse quotidienne de 10,44 %, la plus forte depuis février. La panique liée aux risques pour le chiffrement reste le moteur principal.",
       "summary_en": "Bitcoin's 30-day implied volatility index (BVIV) hit a record 146.56% on Saturday, above the 112% peak of the FTX collapse, before easing to about 95%. Bitcoin, which fell to around $41,000 on Saturday, recovered to about $44,900 on Sunday; Investing.com noted a 10.44% daily gain, the biggest since February. Encryption-risk fears remain the main driver.",
+      "time": "11:31",
+      "title": "Bitcoin : la volatilité implicite bat le record de l'effondrement de FTX; rebond vers 45 000 $",
+      "title_en": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
       "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
     },
     {
-      "date": "2026-12-06",
-      "time": "09:07",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "us30",
         "rut"
       ],
-      "title": "Les Bourses américaines lancent la négociation 23 h sur 24, 5 jours sur 7",
-      "title_en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Selon CNBC, les Bourses américaines (Nasdaq, NYSE Arca) amorcent la négociation d'actions 23 heures par jour, cinq jours par semaine, un pas de plus vers un marché continu. Les actions américaines pourront donc réagir aux nouvelles du dimanche soir dès l'ouverture de la séance prolongée.",
       "summary_en": "According to CNBC, U.S. exchanges (Nasdaq, NYSE Arca) are starting 23-hours-a-day, five-days-a-week equity trading, a step closer to a continuous market. U.S. stocks will thus be able to react to Sunday-evening news as soon as the extended session opens.",
+      "time": "09:07",
+      "title": "Les Bourses américaines lancent la négociation 23 h sur 24, 5 jours sur 7",
+      "title_en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
       "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
     },
     {
-      "date": "2026-12-06",
-      "time": "04:05",
-      "source": "Reuters via Investing.com",
-      "impact": "high",
       "assets": [
         "usdjpy"
       ],
-      "title": "La Banque du Japon a avisé le gouvernement qu'elle relèverait son taux à 1,5 % (Kyodo)",
-      "title_en": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+      "date": "2026-12-06",
+      "impact": "high",
+      "source": "Reuters via Investing.com",
       "summary": "Selon Kyodo, la BoJ prévoit de relever son taux directeur de 1,25 % à 1,5 % à sa réunion des 17 et 18 décembre; une hausse de 25 points de base est jugée quasi certaine vu le ton ferme du gouverneur Ueda. Plusieurs acteurs du marché voient le taux atteindre 1,75 % ou 2 % d'ici juin, la BoJ anticipant plus de pressions sur les prix (yen faible, alimentation, dépenses publiques). Un facteur clé pour le yen et l'USD/JPY.",
       "summary_en": "According to Kyodo, the BOJ plans to raise its policy rate from 1.25% to 1.5% at its Dec. 17-18 meeting; a 25-basis-point hike is seen as all but certain given Governor Ueda's hawkish signals. Many market players see the rate reaching 1.75% or 2% by June, as the BOJ expects stronger price pressures (weak yen, food, government spending). A key factor for the yen and USD/JPY.",
+      "time": "04:05",
+      "title": "La Banque du Japon a avisé le gouvernement qu'elle relèverait son taux à 1,5 % (Kyodo)",
+      "title_en": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
       "url": "https://www.investing.com/news/economy-news/bojhas-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports-5069540"
     },
     {
-      "date": "2026-12-04",
-      "time": "07:34",
-      "source": "Reuters via Kitco",
-      "impact": "high",
       "assets": [
         "spx500",
         "nasdaq",
@@ -2291,46 +2319,46 @@
         "usdjpy",
         "btcusd"
       ],
-      "title": "Semaine à venir : la décision de la Fed du 9 décembre et l'IPC du 10 mettront à l'épreuve le rebond de Wall Street",
-      "title_en": "Wall St Week Ahead: Fed interest rate outlook set to test US stock market's rebound",
+      "date": "2026-12-04",
+      "impact": "high",
+      "source": "Reuters via Kitco",
       "summary": "La Fed tient sa dernière réunion de 2026 mercredi, avec projections économiques et conférence de presse du président Kevin Warsh; une hausse d'un quart de point est largement attendue (fourchette actuelle 3,75 %-4 %), et le « dot plot » devrait signaler environ deux hausses en 2027. L'IPC de novembre suit jeudi, alors que le PCE de base d'octobre était à 3,3 % sur un an. Le S&P 500 était environ 5 % sous son record du 6 octobre et en hausse de 8 % en 2026 : un ton plus agressif que prévu pourrait peser sur les actions et soutenir le dollar.",
       "summary_en": "The Fed holds its final 2026 meeting on Wednesday, with economic projections and a press conference by Chair Kevin Warsh; a quarter-point hike is widely expected (current range 3.75%-4%), and the dot plot is seen signaling about two hikes in 2027. November CPI follows on Thursday, with October core PCE at 3.3% year over year. The S&P 500 was about 5% below its Oct. 6 record and up 8% for 2026: a more hawkish tone than expected could weigh on stocks and support the dollar.",
+      "time": "07:34",
+      "title": "Semaine à venir : la décision de la Fed du 9 décembre et l'IPC du 10 mettront à l'épreuve le rebond de Wall Street",
+      "title_en": "Wall St Week Ahead: Fed interest rate outlook set to test US stock market's rebound",
       "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
     },
     {
-      "date": "2026-12-03",
-      "time": "15:13",
-      "source": "Reuters via Investing.com",
-      "impact": "high",
       "assets": [
         "btcusd"
       ],
-      "title": "La capitalisation crypto passe sous 2 000 G$ après l'alerte des géants techno sur le chiffrement",
-      "title_en": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+      "date": "2026-12-03",
+      "impact": "high",
+      "source": "Reuters via Investing.com",
       "summary": "La valeur totale du marché crypto est tombée sous 2 000 milliards $ pour la première fois depuis septembre 2024, effaçant environ 200 G$ en 24 heures (CoinGecko). Le bitcoin a glissé de près de 14 % jeudi, touchant 50 861 $, son plus bas depuis août 2024, et l'ether recule de 4,44 % à 1 583 $; 1,86 G$ de positions, presque toutes acheteuses, ont été liquidées. La vente suit l'appel d'OpenAI, Anthropic, Microsoft, Google, Oracle et Apple à adopter le chiffrement post-quantique, même si Binance juge qu'il n'y a pas de menace immédiate pour les grands réseaux.",
       "summary_en": "Total crypto market value fell below $2 trillion for the first time since September 2024, losing about $200 billion in 24 hours (CoinGecko). Bitcoin slumped nearly 14% on Thursday, hitting $50,861, its lowest since August 2024, while ether fell 4.44% to $1,583; $1.86 billion of positions, almost all long bets, were liquidated. The selloff follows a call by OpenAI, Anthropic, Microsoft, Google, Oracle and Apple to adopt post-quantum cryptography, though Binance said there is no immediate threat to major networks.",
+      "time": "15:13",
+      "title": "La capitalisation crypto passe sous 2 000 G$ après l'alerte des géants techno sur le chiffrement",
+      "title_en": "Crypto market value plunges below $2 trillion after big tech encryption warning",
       "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609"
     },
     {
-      "date": "2026-12-03",
-      "time": "14:09",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Amazon commande 120 lancements de plus à Blue Origin pour son réseau de satellites Kuiper",
-      "title_en": "Amazon orders 120 more Blue Origin launches for satellite network",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Amazon a commandé 120 lancements New Glenn supplémentaires (50 sur le 7x2 et 70 sur le 9x4) à compter de 2029 pour mettre en orbite au moins 5 000 satellites de nouvelle génération, en plus des 24 lancements déjà réservés. Amazon vise une constellation de plus de 7 000 satellites face aux plus de 11 000 de Starlink; l'action AMZN reculait d'environ 1,5 % dans un Nasdaq 100 en hausse.",
       "summary_en": "Amazon ordered 120 more New Glenn launches (50 on the 7x2 and 70 on the 9x4) starting in 2029 to put at least 5,000 next-generation satellites in orbit, on top of 24 launches already booked. Amazon targets a constellation of over 7,000 satellites versus Starlink's more than 11,000; AMZN shares were down about 1.5% while the Nasdaq 100 rose.",
+      "time": "14:09",
+      "title": "Amazon commande 120 lancements de plus à Blue Origin pour son réseau de satellites Kuiper",
+      "title_en": "Amazon orders 120 more Blue Origin launches for satellite network",
       "url": "https://www.investing.com/news/stock-market-news/amazon-orders-120-more-blue-origin-launches-for-satellite-network-5065258"
     },
     {
-      "date": "2026-12-03",
-      "time": "14:00",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "usd",
         "spx500",
@@ -2343,441 +2371,413 @@
         "usdcad",
         "gbpusd"
       ],
-      "title": "Rapport sur l'emploi et sentiment du Michigan au menu vendredi",
-      "title_en": "Jobs report and Michigan sentiment among key economic data due Friday",
+      "date": "2026-12-03",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "Vendredi à 8 h 30 (HE), le consensus prévoit 92 000 emplois non agricoles créés en novembre (165 000 le mois précédent), un chômage stable à 4,1 % et une hausse du salaire horaire de 0,3 %. À 10 h, le sentiment du Michigan est attendu à 53,1 (51,5 auparavant). Avec les craintes de hausse de taux de la Fed, ces chiffres pourraient faire bouger le dollar, les rendements, l'or et les indices.",
       "summary_en": "On Friday at 8:30 a.m. ET, consensus calls for 92,000 nonfarm payrolls in November (165,000 previously), unemployment steady at 4.1% and average hourly earnings up 0.3%. At 10 a.m., Michigan sentiment is expected at 53.1 (51.5 prior). With Fed rate-hike worries in play, the figures could move the dollar, yields, gold and stock indexes.",
+      "time": "14:00",
+      "title": "Rapport sur l'emploi et sentiment du Michigan au menu vendredi",
+      "title_en": "Jobs report and Michigan sentiment among key economic data due Friday",
       "url": "https://investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"
     },
     {
-      "date": "2026-12-03",
-      "time": "13:22",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Le pétrole chute de près de 2 $ : hausse de l'offre américaine malgré les attaques de pétroliers dans le Golfe",
-      "title_en": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Le Brent recule de 1,94 $ (-2 %) à 93,39 $ et le WTI de 2,20 $ (-2,5 %) à 84,79 $ le baril. Les stocks de brut américains augmentent (EIA), la production américaine atteint un record pour une sixième semaine et l'AIE prévoit un surplus d'offre jusqu'en 2027; les flux du Golfe sont restés au-dessus de 80 % des niveaux d'avant-guerre en novembre. Les attaques de navires près du détroit d'Ormuz et contre l'Arabie saoudite limitent toutefois la baisse.",
       "summary_en": "Brent fell $1.94 (-2%) to $93.39 and WTI dropped $2.20 (-2.5%) to $84.79 a barrel. US crude inventories rose (EIA), US output hit a record for a sixth straight week and the IEA forecasts a supply surplus into 2027; Gulf flows stayed above 80% of pre-war levels in November. Attacks on shipping near the Strait of Hormuz and on Saudi Arabia kept a floor under prices.",
+      "time": "13:22",
+      "title": "Le pétrole chute de près de 2 $ : hausse de l'offre américaine malgré les attaques de pétroliers dans le Golfe",
+      "title_en": "Oil falls nearly $2 as market weighs mounting supply and Gulf tanker attacks",
       "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084"
     },
     {
-      "date": "2026-12-03",
-      "time": "12:43",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "nasdaq",
         "us30",
         "btcusd"
       ],
-      "title": "Wall Street partagée malgré la débâcle crypto; le Nasdaq repasse dans le vert pendant que Jensen Huang est interrogé au Sénat",
-      "title_en": "Wall Street mixed amid crypto rout, Nasdaq turns higher as Huang grilled by Senate",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Après une ouverture en baisse, Wall Street est partagée en mi-séance : le Nasdaq repasse en hausse malgré la débâcle des cryptomonnaies et l'audition du PDG de Nvidia, Jensen Huang, devant le Sénat. Le rebond des technos limite la pression sur les indices américains.",
       "summary_en": "After a lower open, Wall Street is mixed at midday: the Nasdaq turned higher despite the crypto rout and Nvidia CEO Jensen Huang's Senate hearing. The tech rebound limits pressure on U.S. indexes.",
+      "time": "12:43",
+      "title": "Wall Street partagée malgré la débâcle crypto; le Nasdaq repasse dans le vert pendant que Jensen Huang est interrogé au Sénat",
+      "title_en": "Wall Street mixed amid crypto rout, Nasdaq turns higher as Huang grilled by Senate",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
     },
     {
-      "date": "2026-12-03",
-      "time": "12:37",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "xauusd",
         "btcusd"
       ],
-      "title": "L'or bondit de près de 3 % alors que le bitcoin glisse sur une nouvelle panique liée au chiffrement",
-      "title_en": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Selon CNBC, l'or grimpe de près de 3 % jeudi pendant que le bitcoin poursuit son recul, plombé par les craintes sur la sécurité du chiffrement face à l'informatique quantique. Le mouvement confirme un transfert vers les valeurs refuges au détriment de la crypto.",
       "summary_en": "According to CNBC, gold rose almost 3% on Thursday while bitcoin kept sliding, weighed down by fears over encryption security in the face of quantum computing. The move confirms a shift toward safe havens at crypto's expense.",
+      "time": "12:37",
+      "title": "L'or bondit de près de 3 % alors que le bitcoin glisse sur une nouvelle panique liée au chiffrement",
+      "title_en": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
     },
     {
-      "date": "2026-12-03",
-      "time": "11:59",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "us30"
       ],
-      "title": "Hormel s'effondre d'environ 15 % : prévisions 2027 décevantes, pression sur le détail et coûts du carburant",
-      "title_en": "Hormel tumbles about 15% on weak 2027 outlook, retail pressure and fuel costs",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Hormel Foods prévoit un BPA ajusté de 1,32 $ à 1,42 $ pour l'exercice 2027, sous les 1,54 $ attendus (LSEG); les volumes de son segment détail ont reculé de 8 % au 4e trimestre. Le titre a touché 18,84 $, un creux depuis 2013, en route vers sa pire séance de l'histoire, et General Mills et Conagra cèdent environ 3 %. Ces avertissements confirment un consommateur qui se tourne vers des produits moins chers et des détaillants qui résistent aux hausses de prix.",
       "summary_en": "Hormel Foods forecast fiscal 2027 adjusted EPS of $1.32 to $1.42, below the $1.54 analysts expected (LSEG), and retail segment volume fell 8% in Q4. Shares hit $18.84, the lowest since 2013, on track for their worst day ever, while General Mills and Conagra fell about 3%. The warning adds to signs of consumers trading down and retailers pushing back on price hikes.",
+      "time": "11:59",
+      "title": "Hormel s'effondre d'environ 15 % : prévisions 2027 décevantes, pression sur le détail et coûts du carburant",
+      "title_en": "Hormel tumbles about 15% on weak 2027 outlook, retail pressure and fuel costs",
       "url": "https://www.investing.com/news/stock-market-news/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble-5065107"
     },
     {
-      "date": "2026-12-03",
-      "time": "11:27",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Tesla et SpaceX visent à conclure leur fusion d'ici Noël, selon des sources de CNBC",
-      "title_en": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Selon des sources citées par CNBC, Tesla et SpaceX visent à conclure leur projet de fusion d'ici Noël. La nouvelle survient alors que les actionnaires de Tesla s'apprêtent à se réunir. Une telle transaction toucherait l'un des plus gros poids du Nasdaq et du S&P 500.",
       "summary_en": "According to sources cited by CNBC, Tesla and SpaceX are aiming to complete their merger by Christmas. The report comes as Tesla shareholders prepare to meet. Such a deal would involve one of the heaviest weights in the Nasdaq and S&P 500.",
+      "time": "11:27",
+      "title": "Tesla et SpaceX visent à conclure leur fusion d'ici Noël, selon des sources de CNBC",
+      "title_en": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
       "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
     },
     {
-      "date": "2026-12-03",
-      "time": "10:36",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "btcusd",
         "nasdaq",
         "gbpusd",
         "eurusd"
       ],
-      "title": "Gouvernements et banques centrales pressent la mise à niveau du chiffrement face aux risques liés à l'IA",
-      "title_en": "Governments, central banks push for encryption upgrade plans as AI risks mount",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Après l'appel d'Anthropic, OpenAI, Amazon, Alphabet, Microsoft, Apple, Cloudflare et Oracle à adopter rapidement un chiffrement plus avancé, les autorités américaines (NSA, CISA) jugent la menace non immédiate mais demandent d'accélérer les mises à niveau; la Banque d'Angleterre travaille avec le NCSC sur la cryptographie post-quantique et la BCE surveille les risques pour l'infrastructure financière. Le marché crypto est passé sous 2 000 milliards $ et le bitcoin a chuté de 12 % à un creux de deux ans.",
       "summary_en": "After Anthropic, OpenAI, Amazon, Alphabet, Microsoft, Apple, Cloudflare and Oracle urged rapid adoption of more advanced encryption, U.S. authorities (NSA, CISA) said the threat is not immediate but upgrades should be expedited; the Bank of England is working with the NCSC on post-quantum cryptography and the ECB is monitoring risks to financial infrastructure. The crypto market fell below $2 trillion and bitcoin dropped 12% to a two-year low.",
+      "time": "10:36",
+      "title": "Gouvernements et banques centrales pressent la mise à niveau du chiffrement face aux risques liés à l'IA",
+      "title_en": "Governments, central banks push for encryption upgrade plans as AI risks mount",
       "url": "https://www.investing.com/news/stock-market-news/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount-5064994"
     },
     {
-      "date": "2026-12-03",
-      "time": "10:02",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia glisse de plus de 2 % alors que Jensen Huang comparaît devant le comité bancaire du Sénat",
-      "title_en": "Nvidia slips over 2% as Jensen Huang appears before Senate Banking Committee",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'action Nvidia cédait plus de 2 % en début de séance pendant la comparution de son PDG, interrogé sur les activités du groupe en Chine et le détournement de puces vers ce pays. Dans sa déclaration d'ouverture, Huang dit que Nvidia prend des mesures pour mieux contrer les tentatives d'obtenir ses technologies restreintes; Deutsche Bank estime que les critiques pourraient alimenter de nouvelles restrictions d'exportation de puces, un risque pour le Nasdaq.",
       "summary_en": "Nvidia shares fell more than 2% in early trading as its CEO testified, questioned over the company's China operations and chip diversion to China. In his opening statement, Huang said Nvidia is taking steps to better counter efforts to obtain its restricted technology; Deutsche Bank said the criticism could fuel new chip export restrictions, a risk for the Nasdaq.",
+      "time": "10:02",
+      "title": "Nvidia glisse de plus de 2 % alors que Jensen Huang comparaît devant le comité bancaire du Sénat",
+      "title_en": "Nvidia slips over 2% as Jensen Huang appears before Senate Banking Committee",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148"
     },
     {
-      "date": "2026-12-03",
-      "time": "08:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdcad",
         "xauusd"
       ],
-      "title": "Les contrats à terme du TSX reculent : les avertissements sur la sécurité liée à l'IA poussent vers les valeurs refuges; résultats des banques en vue",
-      "title_en": "TSX futures dip as AI security warnings spark haven flight; bank earnings in focus",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les contrats à terme sur l'indice TSX de Toronto reculent avant l'ouverture, les mises en garde sur la sécurité cryptographique liée à l'IA poussant les investisseurs vers les valeurs refuges. Les résultats trimestriels des grandes banques canadiennes sont au centre de l'attention, un facteur à suivre pour le dollar canadien.",
       "summary_en": "Futures on Toronto's TSX index are lower ahead of the open as AI-related cryptographic security warnings push investors toward safe havens. Quarterly results from major Canadian banks are in focus, a factor to watch for the Canadian dollar.",
+      "time": "08:00",
+      "title": "Les contrats à terme du TSX reculent : les avertissements sur la sécurité liée à l'IA poussent vers les valeurs refuges; résultats des banques en vue",
+      "title_en": "TSX futures dip as AI security warnings spark haven flight; bank earnings in focus",
       "url": "https://www.investing.com/news/stock-market-news/tsx-futures-dip-as-ai-security-warnings-spark-haven-flight-bank-earnings-in-focus-5064317"
     },
     {
-      "date": "2026-12-03",
-      "time": "07:40",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Avant-Bourse : Snowflake et Five Below bondissent; C3.ai et American Eagle chutent",
-      "title_en": "Premarket movers: Snowflake, Five Below jump; C3.ai, American Eagle fall",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "En préouverture à Wall Street, Snowflake et Five Below progressent après leurs résultats, tandis que C3.ai et American Eagle reculent. Ces mouvements de titres individuels s'ajoutent à un climat prudent pour le Nasdaq et le S&P 500, pesé par les craintes sur la sécurité liée à l'IA.",
       "summary_en": "In U.S. premarket trading, Snowflake and Five Below rise after their results, while C3.ai and American Eagle fall. These single-stock moves add to a cautious backdrop for the Nasdaq and S&P 500, weighed by AI security worries.",
+      "time": "07:40",
+      "title": "Avant-Bourse : Snowflake et Five Below bondissent; C3.ai et American Eagle chutent",
+      "title_en": "Premarket movers: Snowflake, Five Below jump; C3.ai, American Eagle fall",
       "url": "https://www.investing.com/news/stock-market-news/premarket-movers-snowflake-five-below-jump-c3ai--american-eagle-fall-5064242"
     },
     {
-      "date": "2026-12-03",
-      "time": "07:17",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "btcusd",
         "xauusd",
         "xagusd",
         "usdjpy"
       ],
-      "title": "La débâcle du bitcoin pousse les investisseurs vers l'or, l'argent, les obligations et le yen",
-      "title_en": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
+      "date": "2026-12-03",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "Le bitcoin chute de 14,55 % à 51 275 $, au bas de sa fourchette de 52 semaines, après l'appel de la NSA et des géants de la tech à accélérer la migration vers un chiffrement résistant au quantique. L'or grimpe de 2,13 % à 3 758 $ et l'argent de 2,90 % à 46,02 $, tandis que le taux américain à 10 ans recule à 5,016 % et que le VIX bondit de près de 18 %. Les marchés anticipent toujours une hausse de taux d'un quart de point de la Fed la semaine prochaine, avec l'emploi américain attendu cette semaine.",
       "summary_en": "Bitcoin fell 14.55% to $51,275, the bottom of its 52-week range, after the NSA and big tech urged a faster move to quantum-resistant encryption. Gold rose 2.13% to $3,758 and silver 2.90% to $46.02, while the US 10-year yield eased to 5.016% and the VIX jumped nearly 18%. Markets still price a quarter-point Fed hike next week, with US payrolls due this week.",
+      "time": "07:17",
+      "title": "La débâcle du bitcoin pousse les investisseurs vers l'or, l'argent, les obligations et le yen",
+      "title_en": "Bitcoin selloff drives haven demand into gold, silver, bonds and yen",
       "url": "https://www.investing.com/news/commodities-news/bitcoin-selloff-drives-haven-demand-into-gold-silver-bonds-and-yen-93CH-5064140"
     },
     {
-      "date": "2026-12-03",
-      "time": "07:00",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "btcusd"
       ],
-      "title": "Le marché crypto passe sous 2 000 milliards $, le bitcoin sous 54 000 $",
-      "title_en": "Crypto market breaks below $2T, bitcoin below $54K",
+      "date": "2026-12-03",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "La capitalisation totale des cryptos a reculé d'environ 5 % en 24 h, à 1 950 G$, et le bitcoin est passé sous 54 000 $; l'analyste de FxPro situe la zone de consolidation la plus proche à 50 000-52 000 $. Les FNB bitcoin américains ont subi environ 4,1 G$ de retraits en 10 séances (CoinGlass). Le rapport sur l'emploi (NFP) du 4 décembre et la décision de la Fed du 9 décembre sont les prochains catalyseurs.",
       "summary_en": "Total crypto market cap fell about 5% in 24 hours to $1.95T and bitcoin dropped below $54K; the FxPro analyst sees the nearest consolidation range at $50K-52K. U.S. bitcoin ETFs saw about $4.1B of outflows over 10 sessions (CoinGlass). The Dec. 4 NFP report and the Dec. 9 Fed decision are the next catalysts.",
+      "time": "07:00",
+      "title": "Le marché crypto passe sous 2 000 milliards $, le bitcoin sous 54 000 $",
+      "title_en": "Crypto market breaks below $2T, bitcoin below $54K",
       "url": "https://www.investing.com/analysis/crypto-market-breaks-below-2t-bitcoin-below-54k-200692838"
     },
     {
-      "date": "2026-12-03",
-      "time": "06:53",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "us30"
       ],
-      "title": "Kroger rate les attentes de ventes comparables : les consommateurs se tournent vers moins cher",
-      "title_en": "Grocer Kroger misses comparable sales estimate as consumers trade down",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Les ventes à magasins comparables de Kroger (hors essence) n'ont progressé que de 0,1 % au 3e trimestre, contre 0,6 % attendu par les analystes (LSEG). Le détaillant vise maintenant le bas de ses fourchettes 2026 pour les ventes et le bénéfice d'exploitation ajusté; l'action recule d'environ 2 % avant l'ouverture. Un signal de prudence sur la consommation américaine.",
       "summary_en": "Kroger's Q3 identical sales excluding fuel rose just 0.1%, short of the 0.6% analysts expected (LSEG). The grocer now sees 2026 identical sales and adjusted operating profit at the low end of its ranges; shares fell about 2% premarket. A cautious signal on US consumer spending.",
+      "time": "06:53",
+      "title": "Kroger rate les attentes de ventes comparables : les consommateurs se tournent vers moins cher",
+      "title_en": "Grocer Kroger misses comparable sales estimate as consumers trade down",
       "url": "https://www.investing.com/news/stock-market-news/us-grocer-kroger-misses-quarterly-comparable-sales-expectations-5064015"
     },
     {
-      "date": "2026-12-03",
-      "time": "06:49",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "spx500"
       ],
-      "title": "Citigroup voit le S&P 500 atteindre 8 300 points d'ici la fin de 2027",
-      "title_en": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Citigroup fixe à 8 300 points sa cible pour le S&P 500 à la fin de 2027, selon le titre de la dépêche Reuters. La banque s'ajoute aux grandes maisons de Wall Street qui publient leurs perspectives boursières pour l'an prochain.",
       "summary_en": "Citigroup targets 8,300 for the S&P 500 by the end of 2027, according to the Reuters headline. The bank joins other major Wall Street firms publishing next-year equity outlooks.",
+      "time": "06:49",
+      "title": "Citigroup voit le S&P 500 atteindre 8 300 points d'ici la fin de 2027",
+      "title_en": "Citigroup sees S&P 500 index hitting 8,300 by end of 2027",
       "url": "https://www.investing.com/news/stock-market-news/citigroup-sees-sp-500-index-hitting-8300-by-end-of-2027-5064007"
     },
     {
-      "date": "2026-12-03",
-      "time": "06:33",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "btcusd",
         "nasdaq"
       ],
-      "title": "Les titres de l'informatique quantique et de la cybersécurité grimpent, les actions crypto plongent après l'avertissement sur le chiffrement",
-      "title_en": "Quantum, security stocks rally as crypto shares sink on encryption warning",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les actions liées à l'informatique quantique et à la cybersécurité progressent, tandis que les titres liés aux cryptomonnaies reculent, après l'avertissement américain pressant d'adopter un chiffrement résistant au quantique. Le mouvement prolonge la chute du bitcoin et pèse sur une partie du Nasdaq.",
       "summary_en": "Quantum computing and cybersecurity stocks are rallying while crypto-linked shares sink after the U.S. warning urging a faster move to quantum-resistant encryption. The move extends bitcoin's slide and weighs on part of the Nasdaq.",
+      "time": "06:33",
+      "title": "Les titres de l'informatique quantique et de la cybersécurité grimpent, les actions crypto plongent après l'avertissement sur le chiffrement",
+      "title_en": "Quantum, security stocks rally as crypto shares sink on encryption warning",
       "url": "https://www.investing.com/news/stock-market-news/quantum-security-stocks-rally-as-crypto-shares-sink-on-encryption-warning-5063963"
     },
     {
-      "date": "2026-12-03",
-      "time": "06:31",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd",
         "xagusd",
         "usd"
       ],
-      "title": "L'or prolonge ses gains : les avertissements sur la sécurité liée à l'IA alimentent la demande de valeur refuge avant les données d'emploi américaines",
-      "title_en": "Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'or prolonge sa hausse, soutenu par une demande de valeur refuge après les avertissements sur les risques de sécurité liés à l'IA. Les investisseurs attendent maintenant les données d'emploi américaines, déterminantes pour les paris sur les taux de la Fed.",
       "summary_en": "Gold is extending gains, supported by safe-haven demand after warnings about AI-related security risks. Investors now await U.S. jobs data, key for Fed rate bets.",
+      "time": "06:31",
+      "title": "L'or prolonge ses gains : les avertissements sur la sécurité liée à l'IA alimentent la demande de valeur refuge avant les données d'emploi américaines",
+      "title_en": "Gold extends gains as AI security warnings fuel haven demand; U.S. jobs data ahead",
       "url": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087"
     },
     {
-      "date": "2026-12-03",
-      "time": "05:12",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "btcusd"
       ],
-      "title": "La demande de stablecoins soutient le dollar et abaisse les rendements du Trésor, selon une étude de la BRI",
-      "title_en": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon une étude de la Banque des règlements internationaux (BRI) rapportée par Reuters, la demande de stablecoins renforce le dollar américain et fait baisser les rendements des bons du Trésor. Article non accessible au moment de la mise à jour : résumé limité au titre.",
       "summary_en": "A Bank for International Settlements (BIS) study, reported by Reuters, finds that stablecoin demand strengthens the U.S. dollar and lowers Treasury yields. The article could not be accessed at update time: summary limited to the headline.",
+      "time": "05:12",
+      "title": "La demande de stablecoins soutient le dollar et abaisse les rendements du Trésor, selon une étude de la BRI",
+      "title_en": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
       "url": "https://www.investing.com/news/stock-market-news/stablecoin-demand-bolsters-dollar-lowers-treasury-yields-bis-study-shows-5063781"
     },
     {
-      "date": "2026-12-03",
-      "time": "04:44",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "gbpusd",
         "usd"
       ],
-      "title": "La livre sterling tombe à son plus bas depuis avril 2025 face à un dollar plus ferme",
-      "title_en": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "La livre sterling a reculé jeudi à son plus bas niveau depuis avril 2025 face au dollar américain, qui se raffermit sur les paris de hausse de taux de la Fed. Article non accessible au moment de la mise à jour : résumé limité au titre et au contexte du dollar déjà rapporté.",
       "summary_en": "The pound fell Thursday to its lowest level since April 2025 against a firmer U.S. dollar, which is supported by Fed rate-hike bets. The article could not be accessed at update time: summary limited to the headline and previously reported dollar context.",
+      "time": "04:44",
+      "title": "La livre sterling tombe à son plus bas depuis avril 2025 face à un dollar plus ferme",
+      "title_en": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
       "url": "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759"
     },
     {
-      "date": "2026-12-03",
-      "time": "04:07",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd",
         "usd"
       ],
-      "title": "Les rendements de la zone euro restent près de leurs sommets de deux semaines; une hausse de la BCE en décembre semble acquise",
-      "title_en": "Euro yields steady near 2-week highs as hawkish signals lock in December ECB hike",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le rendement du Bund allemand à 10 ans se tient à 3,315 % après avoir touché environ 3,35 % mercredi, et le 2 ans est à 3,150 %. Les marchés intègrent massivement une hausse de 25 points de base de la BCE le 17 décembre, la troisième cette année (taux de dépôt vers 2,75 %), même si l'inflation de novembre a ralenti à 3,7 % (sous-jacente 2,4 %); Philip Lane juge « prudent » de relever les taux. Des taux européens plus élevés soutiennent l'euro face au dollar, alors que le 10 ans américain reste au-dessus de 5 %.",
       "summary_en": "Germany's 10-year Bund yield held at 3.315% after hitting about 3.35% on Wednesday, while the 2-year sat at 3.150%. Markets overwhelmingly price a 25 bp ECB hike on December 17, the third this year (deposit rate to about 2.75%), even as November inflation eased to 3.7% (core 2.4%); chief economist Philip Lane said it would be 'prudent' to hike. Higher European yields support the euro against the dollar, with the U.S. 10-year still above 5%.",
+      "time": "04:07",
+      "title": "Les rendements de la zone euro restent près de leurs sommets de deux semaines; une hausse de la BCE en décembre semble acquise",
+      "title_en": "Euro yields steady near 2-week highs as hawkish signals lock in December ECB hike",
       "url": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674"
     },
     {
-      "date": "2026-12-03",
-      "time": "03:07",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd",
         "nasdaq"
       ],
-      "title": "Les Bourses européennes marquent une pause après cinq séances de hausse, freinées par la tech",
-      "title_en": "European shares pause after five-day streak on tech fatigue",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les actions européennes font une pause à l'ouverture après cinq séances de gains consécutives, l'essoufflement du secteur technologique freinant le marché. Le ton prudent en Europe donne le pouls avant l'ouverture de Wall Street et du Nasdaq.",
       "summary_en": "European shares paused at the open after a five-session winning streak, with fatigue in the technology sector holding the market back. The cautious tone in Europe sets the mood ahead of the Wall Street and Nasdaq open.",
+      "time": "03:07",
+      "title": "Les Bourses européennes marquent une pause après cinq séances de hausse, freinées par la tech",
+      "title_en": "European shares pause after five-day streak on tech fatigue",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-pause-after-fiveday-streak-on-tech-fatigue-5063440"
     },
     {
-      "date": "2026-12-03",
-      "time": "02:28",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Avertissement américain sur l'IA et la cryptographie : les mathématiques du bitcoin sont-elles menacées?",
-      "title_en": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk?",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "La NSA affirme que des entreprises d'IA lui ont divulgué en privé des découvertes touchant certains systèmes cryptographiques existants et presse les réseaux gouvernementaux sensibles d'accélérer le passage aux technologies résistantes au quantique; trois agences de cybersécurité jugent toutefois qu'il n'y a pas de « menace immédiate et généralisée ». Aucune preuve publique ne montre que ces découvertes permettraient de voler des bitcoins, mais l'incertitude pèse sur le bitcoin, qui se négociait autour de 56 958 $.",
       "summary_en": "The NSA said AI companies privately disclosed findings affecting some existing cryptographic systems and urged sensitive government networks to speed up the move to quantum-resistant technology; three cybersecurity agencies said the findings pose no \"immediate and widespread threat.\" There is no public evidence the findings could be used to steal bitcoin, but the uncertainty weighs on bitcoin, which traded around $56,958.",
+      "time": "02:28",
+      "title": "Avertissement américain sur l'IA et la cryptographie : les mathématiques du bitcoin sont-elles menacées?",
+      "title_en": "U.S. says AI discoveries affect cryptography in use. Is bitcoin's math at risk?",
       "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
     },
     {
-      "date": "2026-12-03",
-      "time": "02:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdjpy",
         "xauusd",
         "usoil",
         "usd"
       ],
-      "title": "Tokyo clôture en hausse : le Nikkei 225 gagne 1,61 %",
-      "title_en": "Japan stocks higher at close of trade; Nikkei 225 up 1.61%",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Nikkei 225 a terminé en hausse de 1,61 %, porté par l'immobilier, les banques et le textile, avec 2 548 titres en hausse contre 938 en baisse à Tokyo. L'USD/JPY progressait de 0,06 % à 160,91, l'or (février) gagnait 0,73 % à 3 706,50 $ l'once, le WTI (janvier) cédait 0,31 % à 86,72 $ et les contrats sur l'indice dollar montaient de 0,17 % à 104,97.",
       "summary_en": "The Nikkei 225 closed up 1.61%, led by real estate, banking and textiles, with 2,548 advancers vs 938 decliners in Tokyo. USD/JPY rose 0.06% to 160.91, February gold gained 0.73% to $3,706.50 an ounce, January WTI fell 0.31% to $86.72 and US Dollar Index futures rose 0.17% to 104.97.",
+      "time": "02:00",
+      "title": "Tokyo clôture en hausse : le Nikkei 225 gagne 1,61 %",
+      "title_en": "Japan stocks higher at close of trade; Nikkei 225 up 1.61%",
       "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-161-5063436"
     },
     {
-      "date": "2026-12-03",
-      "time": "01:12",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia aurait accepté de garder des technologies clés hors des États-Unis pour obtenir l'aval de la Chine sur Mellanox, selon un élu",
-      "title_en": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon un législateur américain cité par Reuters, Nvidia aurait accepté de garder des technologies clés à l'extérieur des États-Unis afin d'obtenir l'approbation de la Chine pour son acquisition de Mellanox. Cette allégation s'ajoute à l'enquête du Congrès qui pèse sur Nvidia et sur le secteur de l'IA, donc sur le Nasdaq.",
       "summary_en": "According to a US lawmaker cited by Reuters, Nvidia agreed to keep key technology outside the United States to secure China's approval of its Mellanox acquisition. The claim adds to the congressional probe weighing on Nvidia and the AI trade, and thus on the Nasdaq.",
+      "time": "01:12",
+      "title": "Nvidia aurait accepté de garder des technologies clés hors des États-Unis pour obtenir l'aval de la Chine sur Mellanox, selon un élu",
+      "title_en": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-agreed-to-keep-key-tech-outside-us-to-secure-chinas-approval-of-mellanox-deal-lawmaker-says-5063373"
     },
     {
-      "date": "2026-12-03",
-      "time": "00:45",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd",
         "usd"
       ],
-      "title": "Le bitcoin glisse sous 57 000 $ alors que l'hypothèse d'une hausse de 50 points de base de la Fed refait surface",
-      "title_en": "Bitcoin slides below $57,000 as 50-basis-point Fed hike talk resurfaces",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin est passé sous 58 000 $, puis sous 56 500 $ pendant la séance asiatique, en baisse d'environ 4 % depuis minuit UTC; ETH, XRP, SOL et DOGE perdent aussi 4 % ou plus. Les marchés à terme accordent près de 10 % de chances à une hausse de 50 points de base de la Fed ce mois-ci (CME FedWatch), avec un taux de 10 ans au-dessus de 5 % et un indice du dollar à son plus haut depuis le début de 2025. Les moyennes mobiles de 50 et 200 jours du bitcoin approchent d'une « croix de la mort ».",
       "summary_en": "Bitcoin fell below $58,000, then below $56,500 in the Asian session, down about 4% since midnight UTC; ETH, XRP, SOL and DOGE each fell 4% or more. Futures put the odds of a 50-basis-point Fed hike this month near 10% (CME FedWatch), with the 10-year yield above 5% and the Dollar Index at its highest since early 2025. Bitcoin's 50- and 200-day moving averages are nearing a 'death cross'.",
+      "time": "00:45",
+      "title": "Le bitcoin glisse sous 57 000 $ alors que l'hypothèse d'une hausse de 50 points de base de la Fed refait surface",
+      "title_en": "Bitcoin slides below $57,000 as 50-basis-point Fed hike talk resurfaces",
       "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
     },
     {
-      "date": "2026-12-03",
-      "time": "00:14",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Trump Media a donné à son prêteur le droit de vendre les bitcoins garantissant un prêt de 200 M$",
-      "title_en": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+      "date": "2026-12-03",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Trump Media a refinancé 450 M$ de dette lundi : 200 M$ auprès de Blockchain.com à 8,15 %, dont les bitcoins donnés en garantie deviennent la « propriété absolue » du prêteur, qui peut les vendre sans préavis, et 250 M$ auprès de Coinbase Credit. L'entreprise détenait 15 649 BTC à la fin de septembre; CoinDesk estime à environ 10 600 BTC les garanties des deux prêts. Un éventuel écoulement de ces bitcoins pourrait peser sur le marché alors que le BTC tourne autour de 60 000 $.",
       "summary_en": "Trump Media refinanced $450 million of debt on Monday: $200 million from Blockchain.com at 8.15%, under which pledged bitcoin becomes the lender's \"absolute property\" that it can sell without notice, and $250 million from Coinbase Credit. The company held 15,649 BTC at end-September; CoinDesk estimates roughly 10,600 BTC back the two loans. Any sale of those coins could weigh on the market with BTC trading around $60,000.",
+      "time": "00:14",
+      "title": "Trump Media a donné à son prêteur le droit de vendre les bitcoins garantissant un prêt de 200 M$",
+      "title_en": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
       "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
     },
     {
-      "date": "2026-12-02",
-      "time": "23:34",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "usd",
         "usdjpy",
         "audusd",
         "eurusd"
       ],
-      "title": "Le dollar atteint un sommet de 20 mois sur les paris de hausse de taux; le yen sous surveillance d'intervention",
-      "title_en": "Dollar hits 20-month high on rate hike bets; yen on intervention watch",
+      "date": "2026-12-02",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "L'indice du dollar a gagné 0,2 % en Asie, à environ 105, son plus haut depuis mars 2025, alors que le CME FedWatch accorde 93,7 % de chances à une hausse de 25 pb de la Fed la semaine prochaine (6,3 % pour 50 pb). L'USD/JPY frôle 161 yens, une zone qui avait mené à une intervention conjointe États-Unis–Japon en septembre, et l'AUD/USD recule de 0,3 % après un PIB australien du 3e trimestre faible. Les marchés attendent l'emploi américain (NFP) vendredi.",
       "summary_en": "The Dollar Index rose 0.2% in Asia to around 105, its highest since March 2025, as CME FedWatch prices a 93.7% chance of a 25 bp Fed hike next week (6.3% for 50 bp). USD/JPY is near 161 yen, territory that prompted joint US-Japan intervention in September, and AUD/USD fell 0.3% after weak Australian Q3 GDP. Markets await US nonfarm payrolls on Friday.",
+      "time": "23:34",
+      "title": "Le dollar atteint un sommet de 20 mois sur les paris de hausse de taux; le yen sous surveillance d'intervention",
+      "title_en": "Dollar hits 20-month high on rate hike bets; yen on intervention watch",
       "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
     },
     {
-      "date": "2026-12-02",
-      "time": "23:02",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "usdjpy",
         "audusd"
       ],
-      "title": "Les Bourses asiatiques montent, portées par la Corée du Sud et Taïwan; l'enquête sur Nvidia assombrit le thème de l'IA",
-      "title_en": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+      "date": "2026-12-02",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les marchés asiatiques progressent en début de séance jeudi, menés par la Corée du Sud et Taïwan. L'enquête du Congrès américain visant Nvidia continue toutefois de peser sur le sentiment entourant les titres liés à l'IA, un thème clé pour le Nasdaq et le S&P 500.",
       "summary_en": "Asian markets rose early Thursday, led by South Korea and Taiwan. However, the U.S. congressional probe into Nvidia continues to weigh on sentiment around AI-linked stocks, a key theme for the Nasdaq and S&P 500.",
+      "time": "23:02",
+      "title": "Les Bourses asiatiques montent, portées par la Corée du Sud et Taïwan; l'enquête sur Nvidia assombrit le thème de l'IA",
+      "title_en": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
       "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "22:30",
-      "source": "CoinDesk",
-      "impact": "med",
-      "assets": [
-        "usd",
-        "btcusd",
-        "spx500",
-        "nasdaq"
-      ],
-      "title": "Les liquidités se raréfient de nouveau et l'indice du dollar grimpe",
-      "title_en": "Cash is getting tight again and the Dollar Index is rallying",
-      "summary": "Le DXY s'approche de 105, son plus haut depuis mars 2025, alors que le SOFR dépasse le taux des fonds fédéraux et que l'écart SOFR-IORB atteint 8 points de base, un sommet de l'année. Les banques ont emprunté près de 99 G$ en trois séances à la facilité de pension de la Fed et les marchés de taux anticipent 3,5 hausses sur 12 mois (Morgan Stanley). Un dollar fort et des liquidités serrées pèsent sur les actifs à risque comme le bitcoin.",
-      "summary_en": "The DXY is nearing 105, its highest since March 2025, as SOFR rises above the fed funds rate and the SOFR-IORB spread widens to 8 basis points, the year's high. Banks borrowed nearly $99 billion over three sessions at the Fed's standing repo facility, and rates markets price 3.5 hikes over 12 months (Morgan Stanley). A strong dollar and tight liquidity weigh on risk assets such as bitcoin.",
-      "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "21:33",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "title": "Affaire Nvidia : l'avocat de Nvidia témoigne qu'Alice Huang a demandé un emploi, selon un élu",
-      "title_en": "Nvidia lawyer testifies Alice Huang asked for a job, lawmaker says",
-      "summary": "Selon le démocrate Gregory Meeks, le chef du contentieux de Nvidia, Tim Teter, a témoigné qu'Alice Huang, dirigeante de Megaspeed soupçonnée d'espionnage pour la Chine, avait demandé un emploi à Jensen Huang, ce qui contredirait en partie le témoignage du PDG. Le républicain Brian Mast affirme que le scandale atteint l'administration Trump; Howard Lutnick doit témoigner au Sénat plus tard ce mois-ci. La pression politique continue de peser sur Nvidia et les indices technos.",
-      "summary_en": "According to Democrat Gregory Meeks, Nvidia general counsel Tim Teter testified that Alice Huang, a Megaspeed executive suspected of spying for China, had asked Jensen Huang for a job, partly contradicting the CEO's testimony. Republican Brian Mast says the scandal reaches into the Trump administration; Howard Lutnick is set to testify before the Senate later this month. Political pressure keeps weighing on Nvidia and tech indexes.",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-testifies-alice-huang-asked-for-a-job-lawmaker-says-5063101"
     }
   ],
   "live": {
