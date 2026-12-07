@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:13:57Z",
+  "updatedAt": "2026-12-07T21:42:09Z",
   "econ": {
     "values": {
       "adp": {
@@ -2223,6 +2223,25 @@
   "news": [
     {
       "date": "2026-12-07",
+      "time": "16:18",
+      "source": "Associated Press",
+      "impact": "high",
+      "assets": [
+        "nasdaq",
+        "spx500",
+        "us30",
+        "usd",
+        "usoil",
+        "btcusd"
+      ],
+      "title": "Clôture : Wall Street recule avant la Fed; Tesla chute de 10,9 %, Nvidia de 6,9 %",
+      "title_en": "Close: Wall Street falls ahead of the Fed as Tesla tumbles 10.9% and Nvidia drops 6.9%",
+      "summary": "Le S&P 500 a perdu 1 %, le Dow 0,7 % et le Nasdaq 1,5 %. Tesla a plongé de 10,9 % après la fin des discussions de fusion avec SpaceX, et Nvidia de 6,9 % après avoir reporté le dépôt de son rapport trimestriel (Micron -7,6 %). Le taux à 10 ans est resté à 5,01 %, le Brent a cédé 1,5 % à 90,24 $ et le bitcoin s'est stabilisé près de 47 000 $; la Fed, qui entame mardi sa dernière réunion de l'année, devrait relever ses taux.",
+      "summary_en": "The S&P 500 fell 1%, the Dow 0.7% and the Nasdaq 1.5%. Tesla sank 10.9% after ending merger talks with SpaceX, and Nvidia fell 6.9% after delaying its quarterly report filing (Micron -7.6%). The 10-year yield held at 5.01%, Brent fell 1.5% to $90.24 and bitcoin steadied near $47,000; the Fed, which starts its last meeting of the year Tuesday, is widely expected to hike rates.",
+      "url": "https://www.961bbb.com/2026/12/07/19770/"
+    },
+    {
+      "date": "2026-12-07",
       "time": "13:23",
       "source": "Investing.com",
       "impact": "med",
@@ -2234,6 +2253,22 @@
       "summary": "Eli Lilly annonce un nouveau programme de rachat d'actions de 30 milliards $, qui débutera une fois épuisés les 6 milliards restants du programme actuel, soit le double de celui autorisé il y a deux ans. Le dividende trimestriel augmente de 15 %; la santé sert de valeur refuge face au repli de la tech dans le S&P 500.",
       "summary_en": "Eli Lilly announced a new $30 billion share repurchase program, starting once the $6 billion left under its current plan is used, twice the size of the one authorized two years ago. The quarterly dividend rises 15%; healthcare is acting as a haven from the tech pullback in the S&P 500.",
       "url": "https://www.investing.com/news/stock-market-news/eli-lilly-launches-30b-buyback-and-raises-dividend-by-15-5071577"
+    },
+    {
+      "assets": [
+        "spx500",
+        "nasdaq",
+        "us30"
+      ],
+      "date": "2026-12-07",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
+      "summary": "La première séance de négociation de nuit des actions américaines s'est déroulée sans accroc dimanche, permettant aux investisseurs d'Asie et d'Europe de transiger hors des heures normales sur NYSE Arca, Nasdaq, EDGX de Cboe, MEMX et 24X. EDGX a traité environ 33,1 millions d'actions en quelque 132 000 transactions, contre un volume quotidien moyen d'environ 1,9 milliard d'actions en novembre. Les indices ont ouvert en baisse en heures asiatiques, le Nasdaq en tête des reculs; des courtiers jugent la liquidité de nuit encore insuffisante pour les institutionnels.",
+      "summary_en": "Wall Street's first overnight trading session launched smoothly on Sunday, letting investors in Asia and Europe trade US stocks outside normal hours on NYSE Arca, Nasdaq, Cboe's EDGX, MEMX and 24X. EDGX traded about 33.1 million shares across roughly 132,000 trades, versus average daily exchange volume of about 1.9 billion shares in November. Stocks opened lower in Asian hours with the Nasdaq leading declines; some traders say overnight liquidity is still too thin for institutions.",
+      "time": "12:45",
+      "title": "Wall Street prolonge la journée : la première séance de nuit met la liquidité à l'épreuve",
+      "title_en": "Wall Street extends the day, faces test of overnight liquidity",
+      "url": "https://www.investing.com/news/stock-market-news/wall-street-extends-the-day-faces-test-of-overnight-liquidity-5071529"
     },
     {
       "date": "2026-12-07",
@@ -2298,23 +2333,6 @@
       "summary": "Dans un essai de 80 semaines auprès de 863 patients, le rétatrutide d'Eli Lilly a fait perdre 25,7 % du poids corporel, contre 20,3 % pour Zepbound; les abandons pour effets indésirables ont toutefois été plus élevés (7,9 % contre 3,9 %). Le titre de Lilly, l'une des plus grosses capitalisations du S&P 500, bougeait peu (environ -0,3 %) alors que la santé sert de refuge face aux craintes sur la tech.",
       "summary_en": "In an 80-week trial of 863 patients, Eli Lilly's retatrutide produced 25.7% body-weight loss versus 20.3% for Zepbound, though discontinuations due to adverse events were higher (7.9% vs 3.9%). Lilly shares, among the largest S&P 500 weights, were little changed (about -0.3%) as healthcare serves as a haven from tech jitters.",
       "url": "https://www.investing.com/news/stock-market-news/lillys-nextgeneration-obesity-drug-tops-its-current-best-seller-in-headtohead-trial-5070577"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "10:24",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "us30",
-        "usd"
-      ],
-      "title": "Wall Street recule, les craintes sur l'IA s'aggravent; le Nasdaq mène les pertes avant la Fed",
-      "title_en": "Wall Street falls as AI jitters deepen, Nasdaq leads losses ahead of Fed decision",
-      "summary": "Vers 10 h 15, le Nasdaq cédait 1,23 % à 23 890, le S&P 500 0,72 % à 7 244 et le Dow 0,19 % à 50 664; Nvidia perdait 6,47 % et Tesla 10,73 % après la fin des discussions de fusion avec SpaceX. Les doutes sur la rentabilité des dépenses en IA persistent, alors que les marchés s'attendent à une hausse d'au moins 25 points de base de la Fed mercredi, ce qui porterait son taux à 4,25 %.",
-      "summary_en": "Around 10:15 a.m., the Nasdaq was down 1.23% at 23,890, the S&P 500 down 0.72% at 7,244 and the Dow down 0.19% at 50,664; Nvidia fell 6.47% and Tesla 10.73% after merger talks with SpaceX ended. Doubts over the payoff from AI spending persist, while markets expect the Fed to hike by at least 25 basis points on Wednesday, taking its rate to 4.25%.",
-      "url": "https://ca.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-4998254"
     },
     {
       "date": "2026-12-07",
@@ -2837,21 +2855,6 @@
       "title": "L'or bondit de près de 3 % alors que le bitcoin glisse sur une nouvelle panique liée au chiffrement",
       "title_en": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
-    },
-    {
-      "assets": [
-        "spx500",
-        "us30"
-      ],
-      "date": "2026-12-03",
-      "impact": "med",
-      "source": "Reuters via Investing.com",
-      "summary": "Hormel Foods prévoit un BPA ajusté de 1,32 $ à 1,42 $ pour l'exercice 2027, sous les 1,54 $ attendus (LSEG); les volumes de son segment détail ont reculé de 8 % au 4e trimestre. Le titre a touché 18,84 $, un creux depuis 2013, en route vers sa pire séance de l'histoire, et General Mills et Conagra cèdent environ 3 %. Ces avertissements confirment un consommateur qui se tourne vers des produits moins chers et des détaillants qui résistent aux hausses de prix.",
-      "summary_en": "Hormel Foods forecast fiscal 2027 adjusted EPS of $1.32 to $1.42, below the $1.54 analysts expected (LSEG), and retail segment volume fell 8% in Q4. Shares hit $18.84, the lowest since 2013, on track for their worst day ever, while General Mills and Conagra fell about 3%. The warning adds to signs of consumers trading down and retailers pushing back on price hikes.",
-      "time": "11:59",
-      "title": "Hormel s'effondre d'environ 15 % : prévisions 2027 décevantes, pression sur le détail et coûts du carburant",
-      "title_en": "Hormel tumbles about 15% on weak 2027 outlook, retail pressure and fuel costs",
-      "url": "https://www.investing.com/news/stock-market-news/hormel-foods-warns-of-retail-segment-pressure-and-fuel-hit-in-2027-shares-tumble-5065107"
     }
   ],
   "live": {
