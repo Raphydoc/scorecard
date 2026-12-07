@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:14:15Z",
+  "updatedAt": "2026-12-07T07:43:15Z",
   "econ": {
     "values": {
       "adp": {
@@ -2157,39 +2157,51 @@
   },
   "news": [
     {
-      "date": "2026-12-07",
-      "time": "00:53",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "La Bourse de Taïwan chute de 4,7 % : Nvidia revoit ses expéditions et les perspectives de l'IA s'assombrissent",
-      "title_en": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+      "date": "2026-12-07",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'indice Taiwan Weighted a perdu 4,7 % à 39 037,46 (jusqu'à -5 % en séance); TSMC a reculé de 4,4 %, Foxconn de 4,2 % et Largan de 7,3 %. Nvidia dit revoir certaines expéditions de produits contrôlés à Taïwan pour vérifier leur conformité aux règles américaines et reporte son rapport trimestriel après avoir relevé des faiblesses importantes de contrôle interne; TrendForce a abaissé sa prévision de croissance des livraisons de serveurs IA en 2027 à près de 30 % (contre 36 %). Un signal négatif pour les semi-conducteurs et le Nasdaq à l'ouverture de la semaine.",
       "summary_en": "The Taiwan Weighted index fell 4.7% to 39,037.46 (down as much as 5% intraday); TSMC lost 4.4%, Foxconn 4.2% and Largan 7.3%. Nvidia said it is reviewing shipments of certain controlled products in Taiwan for compliance with U.S. rules and is delaying its quarterly report after identifying material weaknesses in internal controls; TrendForce cut its 2027 AI server shipment growth forecast to nearly 30% from 36%. A negative signal for chipmakers and the Nasdaq heading into the week.",
+      "time": "00:53",
+      "title": "La Bourse de Taïwan chute de 4,7 % : Nvidia revoit ses expéditions et les perspectives de l'IA s'assombrissent",
+      "title_en": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
       "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969"
     },
     {
-      "date": "2026-12-07",
-      "time": "00:50",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd"
       ],
-      "title": "La BCE devrait relever ses taux de nouveau, selon Moulin",
-      "title_en": "ECB likely to raise rates again, Moulin says",
+      "date": "2026-12-07",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le membre du conseil de la BCE Moulin juge probable une nouvelle hausse des taux, à l'approche de la réunion de décembre de la banque centrale. Ce discours restrictif soutient les attentes de resserrement en zone euro, un facteur suivi de près pour l'EUR/USD.",
       "summary_en": "ECB policymaker Moulin said the bank is likely to raise rates again, ahead of its December meeting. The hawkish remarks reinforce euro-area tightening expectations, a key driver for EUR/USD.",
+      "time": "00:50",
+      "title": "La BCE devrait relever ses taux de nouveau, selon Moulin",
+      "title_en": "ECB likely to raise rates again, Moulin says",
       "url": "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
     },
     {
-      "date": "2026-12-06",
-      "time": "22:51",
-      "source": "Investing.com",
+      "assets": [
+        "xauusd",
+        "xagusd",
+        "usd"
+      ],
+      "date": "2026-12-07",
       "impact": "med",
+      "source": "Investing.com",
+      "summary": "Après quatre séances de hausse, l'or au comptant cède 0,7 % à 3 767,07 $ l'once, tandis que les contrats à terme américains gagnent 0,2 % à 3 792,10 $; l'argent recule de 1,1 % à 45,85 $. Le DXY monte de 0,13 % à 105,04 et les swaps intègrent une hausse de 25 points de base à la réunion de la Fed cette semaine, suivie d'un resserrement additionnel l'an prochain, ce qui pèse sur les métaux.",
+      "summary_en": "After four days of gains, spot gold fell 0.7% to $3,767.07 an ounce while U.S. gold futures rose 0.2% to $3,792.10; silver dropped 1.1% to $45.85. The dollar index rose 0.13% to 105.04 and swaps price a 25-basis-point hike at this week's Fed meeting, followed by further tightening next year, weighing on metals.",
+      "time": "00:06",
+      "title": "L'or recule, les investisseurs soupèsent le resserrement attendu de la Fed",
+      "title_en": "Gold prices retreat as investors weigh Fed tightening outlook",
+      "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
+    },
+    {
       "assets": [
         "usd",
         "usdjpy",
@@ -2200,131 +2212,120 @@
         "usdcad",
         "usdchf"
       ],
-      "title": "Devises asiatiques mitigées, le dollar près de ses sommets de l'année avant une semaine chargée en banques centrales",
-      "title_en": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le DXY gagne 0,12 % à 105,03 et l'USD/JPY monte de 0,2 % à 160,96, limité par la crainte d'une intervention japonaise; l'EUR/USD (1,0820) et le GBP/USD (1,2983) restent près de leurs creux de 20 mois touchés vendredi, l'AUD/USD (0,6581) et le NZD/USD (0,5377) près de creux pluriannuels. La RBA (mardi, maintien attendu), puis la Fed, la Banque du Canada et la RBNZ (mercredi, hausses attendues) et la BNS (maintien attendu) décident cette semaine; les marchés évaluent une hausse de 25 pb de la Fed, avec une plus faible probabilité de 50 pb.",
       "summary_en": "The DXY rose 0.12% to 105.03 and USD/JPY gained 0.2% to 160.96, capped by intervention fears; EUR/USD (1.0820) and GBP/USD (1.2983) stayed near the 20-month lows hit Friday, while AUD/USD (0.6581) and NZD/USD (0.5377) hovered near multi-year lows. The RBA (Tuesday, expected hold), then the Fed, Bank of Canada and RBNZ (Wednesday, hikes expected) and the SNB (expected hold) decide this week; traders price a 25 bp Fed hike, with a smaller chance of 50 bp.",
+      "time": "22:51",
+      "title": "Devises asiatiques mitigées, le dollar près de ses sommets de l'année avant une semaine chargée en banques centrales",
+      "title_en": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions",
       "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
     },
     {
-      "date": "2026-12-06",
-      "time": "22:24",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "usdjpy",
         "audusd"
       ],
-      "title": "Les Bourses d'Asie restent ternes, plombées par l'IA et la perspective d'une hausse de taux de la Fed",
-      "title_en": "Asia stocks subdued as AI concerns, Fed rate outlook weigh",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Lundi, le Nikkei 225 est stable, le TOPIX, le Shanghai Composite et l'ASX 200 cèdent 0,2 % et le Straits Times 1,1 %, tandis que le KOSPI gagne 0,9 %; les contrats à terme américains reculent après la chute de 2,4 % du Nasdaq et de 1,5 % du S&P 500 vendredi (Nvidia −11 %). Une hausse de 25 points de base de la Fed est largement attendue les 8 et 9 décembre, après des emplois non agricoles de novembre à −6 000 (attente +90 000). La RBA est attendue en pause à 4,85 %, la Banque du Canada et la RBNZ en hausse.",
       "summary_en": "On Monday the Nikkei 225 was flat, the TOPIX, Shanghai Composite and ASX 200 fell 0.2% and the Straits Times 1.1%, while the KOSPI rose 0.9%; U.S. stock futures slipped after Friday's 2.4% Nasdaq and 1.5% S&P 500 drops (Nvidia down more than 11%). A 25 basis-point Fed hike is widely expected on Dec. 8-9 after November payrolls fell 6,000 (vs. +90,000 expected). The RBA is seen on hold at 4.85%, while the Bank of Canada and RBNZ are expected to hike.",
+      "time": "22:24",
+      "title": "Les Bourses d'Asie restent ternes, plombées par l'IA et la perspective d'une hausse de taux de la Fed",
+      "title_en": "Asia stocks subdued as AI concerns, Fed rate outlook weigh",
       "url": "https://in.investing.com/news/stock-market-news/asia-stocks-subdued-as-ai-concerns-fed-rate-outlook-weigh-5742790"
     },
     {
-      "date": "2026-12-06",
-      "time": "22:22",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq"
       ],
-      "title": "Kioxia bondit de 7,4 % : rachat d'actions de 13,7 G$ et projet d'inscription aux États-Unis",
-      "title_en": "Kioxia shares surge on $13.7 bln buyback, U.S. listing plans",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le fabricant japonais de mémoire Kioxia a bondi de 7,4 % à 10 460 yens à Tokyo après l'annonce d'un rachat pouvant atteindre 2 200 milliards de yens (13,7 G$ US), soit jusqu'à 25 % de ses actions, du 21 décembre 2026 au 31 mars 2027. La société a aussi déposé un formulaire F-1 pour coter des ADR aux États-Unis, ce qui ajouterait un nom de la mémoire au marché américain; le titre reste plus de 70 % sous son record de juin.",
       "summary_en": "Japanese memory maker Kioxia jumped 7.4% to 10,460 yen in Tokyo after announcing a buyback of up to 2.2 trillion yen ($13.7 billion), up to 25% of its shares, from Dec. 21, 2026 to March 31, 2027. It also filed an F-1 draft registration to list ADRs in the U.S., adding a memory-chip name to the American market; the stock remains more than 70% below its June record.",
+      "time": "22:22",
+      "title": "Kioxia bondit de 7,4 % : rachat d'actions de 13,7 G$ et projet d'inscription aux États-Unis",
+      "title_en": "Kioxia shares surge on $13.7 bln buyback, U.S. listing plans",
       "url": "https://www.investing.com/news/stock-market-news/kioxia-shares-surge-on-137-bln-buyback-us-listing-plans-5069878"
     },
     {
-      "date": "2026-12-06",
-      "time": "21:37",
-      "source": "MarketWatch",
-      "impact": "med",
       "assets": [
         "nasdaq"
       ],
-      "title": "Micron pourrait reculer : Bernstein prévient que son avantage dans les puces mémoire pourrait s'inverser",
-      "title_en": "Micron's stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "MarketWatch",
       "summary": "Selon MarketWatch, l'action de Micron s'apprête à reculer après que Bernstein a averti que l'avantage du fabricant dans les puces mémoire pourrait s'inverser. Le titre pèse dans le Nasdaq et l'avertissement touche un secteur des semi-conducteurs déjà nerveux après les nouvelles restrictions américaines sur les puces.",
       "summary_en": "According to MarketWatch, Micron's stock is set to fall after Bernstein warned that the memory-chip maker's advantage could flip. Micron is a Nasdaq heavyweight, and the warning hits a chip sector already on edge after new US chip curbs.",
+      "time": "21:37",
+      "title": "Micron pourrait reculer : Bernstein prévient que son avantage dans les puces mémoire pourrait s'inverser",
+      "title_en": "Micron's stock set to fall as Bernstein warns its memory-chip advantage could flip",
       "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5"
     },
     {
-      "date": "2026-12-06",
-      "time": "21:30",
-      "source": "CNBC / Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Le bitcoin rebondit au-dessus de 46 000 $, les labos d'IA calment la panique sur le chiffrement",
-      "title_en": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "CNBC / Reuters via Investing.com",
       "summary": "Selon CNBC, le bitcoin repasse au-dessus de 46 000 $ dimanche soir, les laboratoires d'IA apaisant les craintes sur le chiffrement, mais des échanges agités sont attendus. Plus tôt, il était tombé en fin de semaine à 40 952,89 $, son plus bas depuis janvier 2024 (Reuters), après un recul de 20 % depuis jeudi; Standard Chartered a abaissé sa cible de fin 2027 à 100 000 $ (contre 200 000 $).",
       "summary_en": "According to CNBC, bitcoin climbed back above $46,000 on Sunday evening as AI labs eased encryption fears, though choppy trading is expected. It had slid over the weekend to $40,952.89, its lowest since January 2024 (Reuters), after a 20% drop since Thursday; Standard Chartered cut its end-2027 target to $100,000 from $200,000.",
+      "time": "21:30",
+      "title": "Le bitcoin rebondit au-dessus de 46 000 $, les labos d'IA calment la panique sur le chiffrement",
+      "title_en": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
       "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
     },
     {
-      "date": "2026-12-06",
-      "time": "19:55",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "usd"
       ],
-      "title": "Le pétrole recule pour une troisième séance, craintes sur l'offre et l'économie américaine",
-      "title_en": "Oil slips for third session on concerns about rising supplies, US economy",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Le Brent perd 3 cents à 91,60 $ et le WTI 5 cents à 83,10 $ en début de séance asiatique, après des reculs d'environ 1,4 % vendredi. Les pertes d'emplois inattendues de novembre aux États-Unis, des chargements au Moyen-Orient au-dessus de 80 % des niveaux d'avant-guerre et la baisse des prix de janvier de Saudi Aramco pour l'Asie pèsent sur le brut, malgré les tensions dans le Golfe.",
       "summary_en": "Brent eased 3 cents to $91.60 and WTI 5 cents to $83.10 in early Asian trade after falling about 1.4% on Friday. Unexpected US job losses in November, Middle East loadings above 80% of prewar levels and Saudi Aramco's January price cuts for Asia weigh on crude despite ongoing Gulf tensions.",
+      "time": "19:55",
+      "title": "Le pétrole recule pour une troisième séance, craintes sur l'offre et l'économie américaine",
+      "title_en": "Oil slips for third session on concerns about rising supplies, US economy",
       "url": "https://au.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-4816202"
     },
     {
-      "date": "2026-12-06",
-      "time": "19:48",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "xauusd",
-        "usd"
-      ],
-      "title": "L'or monte pour une quatrième séance, les courtiers revoient les attentes de hausse de taux de la Fed",
-      "title_en": "Gold rises for fourth day as traders reassess Fed rate outlook ahead of meeting",
-      "summary": "L'or au comptant gagne jusqu'à 0,6 %, vers 3 819 $ l'once, et les contrats à terme 1,6 % à 3 843,70 $, après un gain de près de 4 % la semaine dernière. Les swaps intègrent encore une hausse de 25 points de base mercredi, mais les signes de refroidissement de l'emploi réduisent l'ampleur du resserrement attendu; l'IPC de novembre sort jeudi.",
-      "summary_en": "Spot gold rose as much as 0.6% to around $3,819 an ounce and futures climbed 1.6% to $3,843.70, after a nearly 4% gain last week. Swaps still price a 25-basis-point Fed hike on Wednesday, but signs of a cooling labour market have trimmed expected total tightening; November CPI is due Thursday.",
-      "url": "https://ng.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-2845965"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "19:06",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Le DOJ enquête sur Alice Huang, ex-dirigeante de Megaspeed, pour des liens présumés avec un gouvernement étranger (CBS)",
-      "title_en": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon CBS News, le FBI examine si Alice Huang, ex-dirigeante de Megaspeed et ressortissante chinoise, a enfreint la loi FARA sur les agents étrangers; elle n'a été accusée d'aucun crime et nie tout acte répréhensible. L'enquête est distincte de celle sur les exportations de puces IA vers la Chine, alors que le procureur général Todd Blanche dit n'avoir aucune preuve pour accuser Nvidia ou Jensen Huang. Le dossier garde Nvidia, poids lourd du Nasdaq et du S&P 500, sous pression politique.",
       "summary_en": "According to CBS News, the FBI is examining whether Alice Huang, a former Megaspeed executive and Chinese national, violated the Foreign Agents Registration Act; she has not been charged and denies wrongdoing. The probe is separate from the investigation into AI chip exports to China, while Attorney General Todd Blanche said there is no evidence to charge Nvidia or Jensen Huang. The case keeps Nvidia, a Nasdaq and S&P 500 heavyweight, under political scrutiny.",
+      "time": "19:06",
+      "title": "Le DOJ enquête sur Alice Huang, ex-dirigeante de Megaspeed, pour des liens présumés avec un gouvernement étranger (CBS)",
+      "title_en": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
       "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
     },
     {
-      "date": "2026-12-06",
-      "time": "19:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "us30",
         "usd"
       ],
-      "title": "Les contrats à terme américains montent, soulagés pour Nvidia; hausse de taux de la Fed en vue mercredi",
-      "title_en": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+      "date": "2026-12-06",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Dimanche soir à 18 h 20 (HE), les contrats sur le S&P 500 gagnaient 0,18 % à 7 319, ceux du Nasdaq 100 0,48 % à 27 058,50 et ceux du Dow 0,11 % à 50 866, après que le DOJ a dit n'avoir aucune preuve d'acte criminel de Nvidia ou de Jensen Huang. La Fed devrait relever son taux d'au moins 25 points de base, à 4,25 %, mercredi, plusieurs responsables jugeant l'inflation de plus en plus tenace. Les actions américaines se négocient désormais 23 heures sur 24, 5 jours sur 7, à compter de dimanche.",
       "summary_en": "Sunday evening at 6:20 p.m. ET, S&P 500 futures rose 0.18% to 7,319, Nasdaq 100 futures 0.48% to 27,058.50 and Dow futures 0.11% to 50,866, after the DOJ said it had no evidence of criminal wrongdoing by Nvidia or Jensen Huang. The Fed is widely expected to raise rates by at least 25 basis points to 4.25% on Wednesday, with several officials warning inflation is turning increasingly sticky. U.S. equities now trade 23 hours a day, five days a week, starting Sunday.",
+      "time": "19:00",
+      "title": "Les contrats à terme américains montent, soulagés pour Nvidia; hausse de taux de la Fed en vue mercredi",
+      "title_en": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
     },
     {
