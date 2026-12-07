@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:14:24Z",
+  "updatedAt": "2026-12-07T17:47:54Z",
   "econ": {
     "values": {
       "adp": {
@@ -2223,6 +2223,41 @@
   "news": [
     {
       "date": "2026-12-07",
+      "time": "12:09",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "Nasdaq 100 : correction profonde, mais marché baissier pas encore confirmé",
+      "title_en": "Nasdaq 100 bear market status: deep correction, not yet confirmed",
+      "summary": "Le Nasdaq 100 se situait à 26 451,92 points vers midi, environ 15,3 % sous son sommet de clôture record de 31 224,7 du 6 octobre. Le plancher de clôture du 20 novembre (25 029, -19,8 %) est resté juste au-dessus du seuil de -20 %, alors que le creux intrajournalier de 24 910,48 l'a franchi. Investing.com cite la zone de 24 910–25 300 comme soutien et 27 750 (sommet du 3 décembre) comme résistance.",
+      "summary_en": "The Nasdaq 100 stood at 26,451.92 around midday, about 15.3% below its record close of 31,224.7 on Oct. 6. The Nov. 20 closing low (25,029, -19.8%) stayed just above the -20% threshold, while the 24,910.48 intraday low breached it. Investing.com cites 24,910–25,300 as support and 27,750 (the Dec. 3 high) as resistance.",
+      "url": "https://www.investing.com/news/stock-market-news/nasdaq-100-bear-market-status-deep-correction-not-yet-confirmed-93CH-5071480"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "11:23",
+      "source": "CNBC",
+      "impact": "med",
+      "assets": [
+        "usd",
+        "spx500",
+        "nasdaq",
+        "us30",
+        "xauusd",
+        "eurusd",
+        "usdjpy"
+      ],
+      "title": "La Fed devrait relever ses taux le 9 décembre : ce que ça signifie pour les emprunteurs",
+      "title_en": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "summary": "Selon CNBC, la Réserve fédérale devrait vraisemblablement hausser ses taux directeurs à l'issue de sa réunion du 9 décembre, ce qui renchérirait le coût des emprunts. Une hausse soutiendrait le dollar et pèserait sur les actions et l'or, déjà sous pression avant la décision.",
+      "summary_en": "According to CNBC, the Federal Reserve is likely to raise its policy rate at the end of its Dec. 9 meeting, making borrowing more expensive. A hike would support the dollar and weigh on stocks and gold, already under pressure ahead of the decision.",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+    },
+    {
+      "date": "2026-12-07",
       "time": "10:42",
       "source": "Reuters via Investing.com",
       "impact": "med",
@@ -2816,38 +2851,6 @@
       "title": "Tesla et SpaceX visent à conclure leur fusion d'ici Noël, selon des sources de CNBC",
       "title_en": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
       "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-    },
-    {
-      "assets": [
-        "btcusd",
-        "nasdaq",
-        "gbpusd",
-        "eurusd"
-      ],
-      "date": "2026-12-03",
-      "impact": "med",
-      "source": "Reuters via Investing.com",
-      "summary": "Après l'appel d'Anthropic, OpenAI, Amazon, Alphabet, Microsoft, Apple, Cloudflare et Oracle à adopter rapidement un chiffrement plus avancé, les autorités américaines (NSA, CISA) jugent la menace non immédiate mais demandent d'accélérer les mises à niveau; la Banque d'Angleterre travaille avec le NCSC sur la cryptographie post-quantique et la BCE surveille les risques pour l'infrastructure financière. Le marché crypto est passé sous 2 000 milliards $ et le bitcoin a chuté de 12 % à un creux de deux ans.",
-      "summary_en": "After Anthropic, OpenAI, Amazon, Alphabet, Microsoft, Apple, Cloudflare and Oracle urged rapid adoption of more advanced encryption, U.S. authorities (NSA, CISA) said the threat is not immediate but upgrades should be expedited; the Bank of England is working with the NCSC on post-quantum cryptography and the ECB is monitoring risks to financial infrastructure. The crypto market fell below $2 trillion and bitcoin dropped 12% to a two-year low.",
-      "time": "10:36",
-      "title": "Gouvernements et banques centrales pressent la mise à niveau du chiffrement face aux risques liés à l'IA",
-      "title_en": "Governments, central banks push for encryption upgrade plans as AI risks mount",
-      "url": "https://www.investing.com/news/stock-market-news/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount-5064994"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-12-03",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "L'action Nvidia cédait plus de 2 % en début de séance pendant la comparution de son PDG, interrogé sur les activités du groupe en Chine et le détournement de puces vers ce pays. Dans sa déclaration d'ouverture, Huang dit que Nvidia prend des mesures pour mieux contrer les tentatives d'obtenir ses technologies restreintes; Deutsche Bank estime que les critiques pourraient alimenter de nouvelles restrictions d'exportation de puces, un risque pour le Nasdaq.",
-      "summary_en": "Nvidia shares fell more than 2% in early trading as its CEO testified, questioned over the company's China operations and chip diversion to China. In his opening statement, Huang said Nvidia is taking steps to better counter efforts to obtain its restricted technology; Deutsche Bank said the criticism could fuel new chip export restrictions, a risk for the Nasdaq.",
-      "time": "10:02",
-      "title": "Nvidia glisse de plus de 2 % alors que Jensen Huang comparaît devant le comité bancaire du Sénat",
-      "title_en": "Nvidia slips over 2% as Jensen Huang appears before Senate Banking Committee",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148"
     }
   ],
   "live": {
