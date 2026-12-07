@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:14:30Z",
+  "updatedAt": "2026-12-07T13:45:00Z",
   "econ": {
     "values": {
       "adp": {
@@ -40,9 +40,10 @@
         "u": "2026-12-01T15:42:00Z"
       },
       "nfp": {
-        "a": 165,
-        "d": "2026-11-06",
-        "f": 65
+        "a": -6,
+        "d": "2026-12-04",
+        "f": 90,
+        "u": "2026-12-07T13:45:00Z"
       },
       "pce": {
         "a": 3.8,
@@ -74,9 +75,10 @@
         "u": "2026-11-17T13:50:00Z"
       },
       "unemp": {
-        "a": 4.1,
-        "d": "2026-11-06",
-        "f": 4.2
+        "a": 4.0,
+        "d": "2026-12-04",
+        "f": 4.1,
+        "u": "2026-12-07T13:45:00Z"
       }
     },
     "yield10y": "rising",
@@ -87,69 +89,69 @@
       "season": "bear",
       "seasonPct": -4.3,
       "seasonPeriod": "août à octobre",
-      "cotLong": 81.72,
-      "cotChange": -0.99,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 78,
-      "uCrowd": "2026-12-03T13:52:00Z"
+      "cotLong": 79.22,
+      "cotChange": -2.49,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 82,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "nasdaq": {
       "season": "neutral",
       "seasonPct": 0.4,
       "seasonPeriod": "août à octobre",
-      "cotLong": 54.87,
-      "cotChange": 3.35,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 66,
-      "uCrowd": "2026-12-03T15:41:00Z"
+      "cotLong": 55.8,
+      "cotChange": 0.93,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 69,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "spx500": {
       "season": "bull",
       "seasonPct": 1.5,
       "seasonPeriod": "août à octobre",
-      "cotLong": 45.88,
-      "cotChange": 4.02,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 58,
-      "uCrowd": "2026-12-03T13:52:00Z"
+      "cotLong": 46.61,
+      "cotChange": 0.72,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 57,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "us30": {
       "season": "neutral",
       "seasonPct": -1,
       "seasonPeriod": "août à octobre",
-      "cotLong": 68.79,
-      "cotChange": 10.83,
-      "crowdLong": 58,
-      "uCrowd": "2026-12-03T19:45:00Z",
-      "uCot": "2026-12-01T13:50:00Z"
+      "cotLong": 58.33,
+      "cotChange": -10.46,
+      "crowdLong": 57,
+      "uCrowd": "2026-12-07T13:45:00Z",
+      "uCot": "2026-12-07T13:45:00Z"
     },
     "usd": {
       "season": "bull",
       "seasonPct": 2,
       "seasonPeriod": "août à octobre",
-      "cotLong": 61.43,
-      "cotChange": 0.28,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 37,
-      "uCrowd": "2026-12-02T20:45:00Z"
+      "cotLong": 61.5,
+      "cotChange": 0.07,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 31,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "xagusd": {
       "season": "bear",
       "seasonPct": -14.8,
       "seasonPeriod": "août à octobre",
-      "cotLong": 64.59,
-      "cotChange": -2.44,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 87,
-      "uCrowd": "2026-12-02T15:45:00Z"
+      "cotLong": 62.99,
+      "cotChange": -1.6,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 89,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "btcusd": {
       "season": "bull",
       "seasonPct": 23.3,
       "seasonPeriod": "août à octobre",
-      "cotLong": 55.44,
-      "cotChange": 2.78,
-      "uCot": "2026-12-01T13:50:00Z",
+      "cotLong": 56.03,
+      "cotChange": 0.59,
+      "uCot": "2026-12-07T13:45:00Z",
       "crowdLong": 84,
       "uCrowd": "2026-12-03T13:52:00Z"
     },
@@ -157,19 +159,19 @@
       "season": "bull",
       "seasonPct": 30.6,
       "seasonPeriod": "août à octobre",
-      "cotLong": 52.11,
-      "cotChange": -0.6,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 57,
-      "uCrowd": "2026-12-02T13:55:00Z"
+      "cotLong": 52.17,
+      "cotChange": 0.06,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 61,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "rut": {
       "season": "bear",
       "seasonPct": -3.8,
       "seasonPeriod": "août à octobre",
-      "cotLong": 50.65,
-      "cotChange": 4.02,
-      "uCot": "2026-12-01T13:50:00Z",
+      "cotLong": 46.21,
+      "cotChange": -4.43,
+      "uCot": "2026-12-07T13:45:00Z",
       "crowdLong": 64,
       "uCrowd": "2026-12-02T20:45:00Z"
     },
@@ -177,49 +179,49 @@
       "season": "bear",
       "seasonPct": -3.1,
       "seasonPeriod": "août à octobre",
-      "cotLong": 39.57,
-      "cotChange": 1.41,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 63,
-      "uCrowd": "2026-12-02T20:45:00Z"
+      "cotLong": 41.65,
+      "cotChange": 2.08,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 69,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "usdjpy": {
       "season": "bear",
       "seasonPct": -1.1,
       "seasonPeriod": "août à octobre",
-      "cotLong": 32.77,
-      "cotChange": -2.73,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 34,
-      "uCrowd": "2026-12-03T20:45:00Z"
+      "cotLong": 37.77,
+      "cotChange": 5.0,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 31,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "usdcad": {
       "season": "neutral",
       "seasonPct": -0.5,
       "seasonPeriod": "août à octobre",
-      "cotLong": 56.77,
-      "cotChange": -1.63,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 42,
-      "uCrowd": "2026-12-03T19:45:00Z"
+      "cotLong": 65.78,
+      "cotChange": 9.01,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 38,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "gbpusd": {
       "season": "neutral",
       "seasonPct": -0.6,
       "seasonPeriod": "août à octobre",
-      "cotLong": 39.19,
-      "cotChange": -1.54,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 65,
-      "uCrowd": "2026-12-03T15:41:00Z"
+      "cotLong": 39.27,
+      "cotChange": 0.08,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 70,
+      "uCrowd": "2026-12-07T13:45:00Z"
     },
     "audusd": {
       "season": "neutral",
       "seasonPct": 0,
       "seasonPeriod": "août à octobre",
-      "cotLong": 22.65,
-      "cotChange": -0.92,
-      "uCot": "2026-12-01T13:50:00Z",
+      "cotLong": 21.17,
+      "cotChange": -1.47,
+      "uCot": "2026-12-07T13:45:00Z",
       "crowdLong": 69,
       "uCrowd": "2026-12-03T13:52:00Z"
     },
@@ -227,9 +229,9 @@
       "season": "bull",
       "seasonPct": 2.2,
       "seasonPeriod": "août à octobre",
-      "cotLong": 52.64,
-      "cotChange": -2.87,
-      "uCot": "2026-12-01T13:50:00Z",
+      "cotLong": 57.04,
+      "cotChange": 4.4,
+      "uCot": "2026-12-07T13:45:00Z",
       "crowdLong": 76,
       "uCrowd": "2026-12-03T20:45:00Z"
     },
@@ -238,10 +240,10 @@
       "seasonPct": -4.1,
       "seasonPeriod": "août à octobre",
       "cotLong": 18.94,
-      "cotChange": 1.26,
-      "uCot": "2026-12-01T13:50:00Z",
-      "crowdLong": 72,
-      "uCrowd": "2026-12-03T19:45:00Z"
+      "cotChange": 0.0,
+      "uCot": "2026-12-07T13:45:00Z",
+      "crowdLong": 78,
+      "uCrowd": "2026-12-07T13:45:00Z"
     }
   },
   "history": [
@@ -1425,6 +1427,73 @@
         "sent": -1,
         "macro": -13
       }
+    },
+    {
+      "date": "2026-12-07",
+      "xauusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "xagusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "nasdaq": {
+        "sent": 1,
+        "macro": 2
+      },
+      "spx500": {
+        "sent": 0,
+        "macro": 5
+      },
+      "us30": {
+        "sent": 0,
+        "macro": 6
+      },
+      "rut": {
+        "sent": -3,
+        "macro": 3
+      },
+      "usd": {
+        "sent": 3,
+        "macro": 9
+      },
+      "usoil": {
+        "sent": 1,
+        "macro": 7
+      },
+      "btcusd": {
+        "sent": 1,
+        "macro": 5
+      },
+      "eurusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "usdjpy": {
+        "sent": 1,
+        "macro": 9
+      },
+      "usdcad": {
+        "sent": 3,
+        "macro": 9
+      },
+      "gbpusd": {
+        "sent": -1,
+        "macro": -9
+      },
+      "audusd": {
+        "sent": -3,
+        "macro": -9
+      },
+      "usdchf": {
+        "sent": 1,
+        "macro": 9
+      },
+      "nzdusd": {
+        "sent": -2,
+        "macro": -9
+      }
     }
   ],
   "calendar": [
@@ -1729,57 +1798,6 @@
       "time": "07:00"
     },
     {
-      "a": 3.7,
-      "assets": {
-        "eurusd": 2
-      },
-      "cc": "EU",
-      "date": "2026-12-01",
-      "f": 3.8,
-      "id": null,
-      "kind": "intl",
-      "name": "Zone euro · Inflation (CPI) YoY flash (novembre)",
-      "prev": 4,
-      "time": "05:00",
-      "unit": "%"
-    },
-    {
-      "a": 55.4,
-      "date": "2026-12-01",
-      "f": 55,
-      "id": "pmi_mfg",
-      "name": "ISM manufacturier (novembre)",
-      "prev": 55.5,
-      "time": "10:00"
-    },
-    {
-      "a": 7.74,
-      "date": "2026-12-01",
-      "f": 7.45,
-      "id": "jolts",
-      "name": "JOLTS, postes à pourvoir (octobre)",
-      "prev": 7.52,
-      "time": "10:00"
-    },
-    {
-      "ai": true,
-      "assets": {
-        "nasdaq": 1,
-        "spx500": 1
-      },
-      "date": "2026-12-01",
-      "epsA": 1.11,
-      "epsF": 1.1,
-      "id": null,
-      "kind": "earn",
-      "move": -3.7,
-      "name": "Résultats Marvell (MRVL)",
-      "note": "Après la clôture · Date à confirmer",
-      "revA": 3.155,
-      "revF": 3.15,
-      "time": "16:05"
-    },
-    {
       "ai": false,
       "assets": {
         "nasdaq": 1,
@@ -1798,28 +1816,22 @@
       "time": "16:05"
     },
     {
-      "a": 1.4,
+      "ai": true,
       "assets": {
-        "usdchf": 2
+        "nasdaq": 1,
+        "spx500": 1
       },
-      "cc": "CH",
-      "date": "2026-12-02",
-      "f": null,
+      "date": "2026-12-01",
+      "epsA": 1.11,
+      "epsF": 1.1,
       "id": null,
-      "kind": "intl",
-      "name": "Suisse · Inflation (CPI) YoY (novembre)",
-      "prev": 1.5,
-      "time": "02:30",
-      "unit": "%"
-    },
-    {
-      "a": 76,
-      "date": "2026-12-02",
-      "f": 80,
-      "id": "adp",
-      "name": "ADP emploi privé (novembre)",
-      "prev": 67,
-      "time": "08:15"
+      "kind": "earn",
+      "move": -3.7,
+      "name": "Résultats Marvell (MRVL)",
+      "note": "Après la clôture · Date à confirmer",
+      "revA": 3.155,
+      "revF": 3.15,
+      "time": "16:05"
     },
     {
       "ai": true,
@@ -1858,81 +1870,12 @@
       "time": "16:05"
     },
     {
-      "a": 181,
-      "date": "2026-12-03",
-      "f": 195,
-      "id": "claims",
-      "name": "Demandes de chômage hebdo",
-      "prev": 191,
-      "time": "08:30"
-    },
-    {
-      "a": 55.8,
-      "date": "2026-12-03",
-      "f": 54.6,
-      "id": "pmi_srv",
-      "name": "ISM services (novembre)",
-      "prev": 54.5,
-      "time": "10:00"
-    },
-    {
-      "a": null,
-      "assets": {
-        "usdcad": 1
-      },
-      "cc": "CA",
-      "date": "2026-12-04",
-      "f": 19.2,
-      "id": null,
-      "kind": "intl",
-      "name": "Canada · Emploi (novembre)",
-      "note": "Variation des emplois, en milliers",
-      "prev": -4.7,
-      "time": "08:30"
-    },
-    {
-      "a": null,
-      "date": "2026-12-04",
-      "f": 92,
-      "id": "nfp",
-      "name": "Emplois non agricoles NFP (novembre)",
-      "prev": 165,
-      "time": "08:30"
-    },
-    {
-      "a": null,
-      "date": "2026-12-04",
-      "f": 4.1,
-      "id": "unemp",
-      "name": "Taux de chômage (novembre)",
-      "prev": 4.1,
-      "time": "08:30"
-    },
-    {
       "date": "2026-12-09",
       "id": null,
       "kind": "fed",
       "name": "Décision de taux de la Fed (FOMC)",
       "note": "Voir la page Fed pour les probabilités",
       "time": "14:00"
-    },
-    {
-      "ai": true,
-      "assets": {
-        "nasdaq": 2,
-        "spx500": 1
-      },
-      "date": "2026-12-09",
-      "epsA": null,
-      "epsF": 3.45,
-      "id": null,
-      "kind": "earn",
-      "move": null,
-      "name": "Résultats Broadcom (AVGO)",
-      "note": "Après la clôture",
-      "revA": null,
-      "revF": 34.9,
-      "time": "16:05"
     },
     {
       "ai": true,
@@ -1953,9 +1896,27 @@
       "time": "16:05"
     },
     {
+      "ai": true,
+      "assets": {
+        "nasdaq": 2,
+        "spx500": 1
+      },
+      "date": "2026-12-09",
+      "epsA": null,
+      "epsF": 3.45,
+      "id": null,
+      "kind": "earn",
+      "move": null,
+      "name": "Résultats Broadcom (AVGO)",
+      "note": "Après la clôture",
+      "revA": null,
+      "revF": 34.9,
+      "time": "16:05"
+    },
+    {
       "a": null,
       "date": "2026-12-10",
-      "f": null,
+      "f": -0.1,
       "id": null,
       "name": "CPI MoM (novembre)",
       "prev": 0.4,
@@ -1965,7 +1926,7 @@
     {
       "a": null,
       "date": "2026-12-10",
-      "f": null,
+      "f": 3.7,
       "id": "cpi",
       "name": "CPI YoY (novembre)",
       "note": "Compte dans ton score",
@@ -1975,21 +1936,21 @@
     {
       "a": null,
       "date": "2026-12-10",
-      "f": null,
+      "f": 0.2,
       "id": null,
       "name": "CPI de base MoM (novembre)",
       "note": "Sans énergie ni nourriture",
-      "prev": null,
+      "prev": 0.3,
       "time": "08:30",
       "unit": "%"
     },
     {
       "a": null,
       "date": "2026-12-10",
-      "f": null,
+      "f": 193,
       "id": "claims",
       "name": "Demandes de chômage hebdo",
-      "prev": null,
+      "prev": 181,
       "time": "08:30"
     },
     {
@@ -2011,6 +1972,21 @@
       "time": "16:05"
     },
     {
+      "date": "2026-12-14",
+      "time": "08:30",
+      "id": null,
+      "kind": "intl",
+      "cc": "CA",
+      "name": "Canada · Inflation (CPI) YoY (novembre)",
+      "unit": "%",
+      "prev": 3.1,
+      "f": null,
+      "a": null,
+      "assets": {
+        "usdcad": 2
+      }
+    },
+    {
       "ai": true,
       "assets": {
         "nasdaq": 1,
@@ -2027,6 +2003,21 @@
       "revA": null,
       "revF": 21.3,
       "time": "16:05"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "02:00",
+      "id": null,
+      "kind": "intl",
+      "cc": "GB",
+      "name": "Royaume-Uni · Emploi : taux de chômage (3 mois à octobre)",
+      "unit": "%",
+      "prev": 4.6,
+      "f": null,
+      "a": null,
+      "assets": {
+        "gbpusd": 1
+      }
     },
     {
       "a": null,
@@ -2050,6 +2041,21 @@
       "unit": "%"
     },
     {
+      "date": "2026-12-16",
+      "time": "02:00",
+      "id": null,
+      "kind": "intl",
+      "cc": "GB",
+      "name": "Royaume-Uni · Inflation (CPI) YoY (novembre)",
+      "unit": "%",
+      "prev": 3.6,
+      "f": null,
+      "a": null,
+      "assets": {
+        "gbpusd": 2
+      }
+    },
+    {
       "a": null,
       "date": "2026-12-16",
       "f": null,
@@ -2057,6 +2063,21 @@
       "name": "Ventes au détail MoM (novembre)",
       "prev": 0.2,
       "time": "08:30"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:30",
+      "id": null,
+      "kind": "intl",
+      "cc": "AU",
+      "name": "Australie · Emploi (novembre)",
+      "note": "Variation des emplois, en milliers",
+      "prev": -43.5,
+      "f": null,
+      "a": null,
+      "assets": {
+        "audusd": 2
+      }
     },
     {
       "ai": false,
@@ -2119,6 +2140,50 @@
       "revA": null,
       "revF": 11.1,
       "time": "16:05"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:00",
+      "id": "conf",
+      "name": "Confiance des consommateurs Conference Board (décembre)",
+      "prev": 103.3,
+      "f": null,
+      "a": null
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "id": null,
+      "kind": "intl",
+      "cc": "CA",
+      "name": "Canada · PIB MoM (octobre)",
+      "unit": "%",
+      "prev": -0.3,
+      "f": null,
+      "a": null,
+      "assets": {
+        "usdcad": 1
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "id": null,
+      "name": "PCE de base MoM (novembre)",
+      "note": "Sans énergie ni nourriture · la mesure préférée de la Fed",
+      "unit": "%",
+      "prev": null,
+      "f": null,
+      "a": null
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "id": "gdp",
+      "name": "PIB QoQ annualisé, 3e estimation (T3)",
+      "prev": 4.3,
+      "f": null,
+      "a": null
     }
   ],
   "fed": {
