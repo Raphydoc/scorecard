@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T10:55:12Z",
+ "asOf": "2026-12-07T10:55:55Z",
  "values": {
   "eu_cpi": {
    "a": 3.7,
@@ -25,9 +25,9 @@
   "eu_gdp": {
    "a": 0.4,
    "f": 0.4,
-   "d": "2026-11-13",
-   "u": "2026-11-29T21:43:31Z",
-   "p": "T3"
+   "d": "2026-12-07",
+   "u": "2026-12-07T10:55:55Z",
+   "p": "T3 (3e estimation)"
   },
   "eu_unemp": {
    "a": 6.6,
@@ -100,11 +100,11 @@
    "p": "octobre"
   },
   "ca_jobs": {
-   "a": -4.7,
-   "f": 13.6,
-   "d": "2026-11-06",
-   "u": "2026-11-29T21:43:31Z",
-   "p": "octobre"
+   "a": 23.9,
+   "f": 20.0,
+   "d": "2026-12-04",
+   "u": "2026-12-07T10:55:55Z",
+   "p": "novembre"
   },
   "ca_gdp": {
    "a": -0.3,
@@ -114,11 +114,11 @@
    "p": "septembre"
   },
   "ca_unemp": {
-   "a": 6.7,
-   "f": 6.5,
-   "d": "2026-11-06",
-   "u": "2026-11-29T21:43:31Z",
-   "p": "octobre"
+   "a": 6.4,
+   "f": 6.6,
+   "d": "2026-12-04",
+   "u": "2026-12-07T10:55:55Z",
+   "p": "novembre"
   },
   "au_jobs": {
    "a": -43.5,
@@ -149,11 +149,11 @@
    "p": "T3"
   },
   "ch_cpi": {
-   "a": 1.5,
-   "f": 1.3,
-   "d": "2026-11-03",
-   "u": "2026-11-29T21:43:31Z",
-   "p": "octobre"
+   "a": 1.4,
+   "f": 1.4,
+   "d": "2026-12-02",
+   "u": "2026-12-07T10:55:55Z",
+   "p": "novembre"
   },
   "cn_pmi": {
    "a": 49.4,
@@ -179,79 +179,39 @@
  },
  "crowd": {
   "eurgbp": {
-   "long": 72,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 75,
+   "u": "2026-12-07T10:55:55Z"
   },
   "eurjpy": {
-   "long": 53,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 52,
+   "u": "2026-12-07T10:55:55Z"
   },
   "eurchf": {
-   "long": 74,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 73,
+   "u": "2026-12-07T10:55:55Z"
   },
   "eurcad": {
-   "long": 52,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 58,
+   "u": "2026-12-07T10:55:55Z"
   },
   "euraud": {
-   "long": 42,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 48,
+   "u": "2026-12-07T10:55:55Z"
   },
   "gbpaud": {
-   "long": 46,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 41,
+   "u": "2026-12-07T10:55:55Z"
   },
   "sox": {
-   "long": 76,
-   "u": "2026-12-03T10:55:12Z"
+   "long": 77,
+   "u": "2026-12-07T10:55:55Z"
   },
   "gdx": {
    "long": 92,
-   "u": "2026-12-03T10:55:12Z"
+   "u": "2026-12-07T10:55:55Z"
   }
  },
  "calendar": [
-  {
-   "date": "2026-12-01",
-   "time": "05:00",
-   "kind": "intl",
-   "cc": "EU",
-   "key": "eu_core",
-   "name": "Zone euro · Inflation de base YoY flash (novembre)",
-   "unit": "%",
-   "prev": 2.6,
-   "f": 2.6,
-   "a": 2.4,
-   "assets": {
-    "eurusd": 2,
-    "eurjpy": 2,
-    "eurgbp": 2,
-    "eurcad": 2,
-    "eurchf": 2,
-    "euraud": 2
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "time": "05:00",
-   "kind": "intl",
-   "cc": "EU",
-   "key": "eu_cpi",
-   "name": "Zone euro · Inflation (CPI) YoY flash (novembre)",
-   "unit": "%",
-   "prev": 4.0,
-   "f": 3.9,
-   "a": 3.7,
-   "assets": {
-    "eurusd": 2,
-    "eurjpy": 2,
-    "eurgbp": 2,
-    "eurcad": 2,
-    "eurchf": 2,
-    "euraud": 2
-   }
-  },
   {
    "date": "2026-12-07",
    "time": "05:00",
@@ -261,8 +221,8 @@
    "name": "Zone euro · PIB QoQ (T3, estimation)",
    "unit": "%",
    "prev": 0.4,
-   "f": null,
-   "a": null,
+   "f": 0.4,
+   "a": 0.4,
    "assets": {
     "eurusd": 1,
     "eurjpy": 1,
@@ -296,6 +256,22 @@
    "cc": "JP",
    "name": "Japon · Tankan grands manufacturiers (T4)",
    "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "usdjpy": 2,
+    "eurjpy": 2
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:30",
+   "kind": "intl",
+   "cc": "JP",
+   "key": "jp_cpi",
+   "name": "Japon · Inflation nationale (CPI) YoY (novembre)",
+   "unit": "%",
+   "prev": 2.3,
    "f": null,
    "a": null,
    "assets": {
