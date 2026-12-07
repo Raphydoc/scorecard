@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:47:35Z",
+  "updatedAt": "2026-12-07T03:47:13Z",
   "econ": {
     "values": {
       "adp": {
@@ -2158,17 +2158,31 @@
   "news": [
     {
       "date": "2026-12-06",
-      "time": "20:42",
-      "source": "Reuters via Investing.com",
+      "time": "21:37",
+      "source": "MarketWatch",
+      "impact": "med",
+      "assets": [
+        "nasdaq"
+      ],
+      "title": "Micron pourrait reculer : Bernstein prévient que son avantage dans les puces mémoire pourrait s'inverser",
+      "title_en": "Micron's stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "summary": "Selon MarketWatch, l'action de Micron s'apprête à reculer après que Bernstein a averti que l'avantage du fabricant dans les puces mémoire pourrait s'inverser. Le titre pèse dans le Nasdaq et l'avertissement touche un secteur des semi-conducteurs déjà nerveux après les nouvelles restrictions américaines sur les puces.",
+      "summary_en": "According to MarketWatch, Micron's stock is set to fall after Bernstein warned that the memory-chip maker's advantage could flip. Micron is a Nasdaq heavyweight, and the warning hits a chip sector already on edge after new US chip curbs.",
+      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "21:30",
+      "source": "CNBC / Reuters via Investing.com",
       "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Le bitcoin oscille près de son plus bas en presque 3 ans, plombé par la menace de l'IA sur le chiffrement",
-      "title_en": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
-      "summary": "Le bitcoin cède 0,6 % à 46 272,5 $ en Asie après être tombé en fin de semaine à 40 952,89 $, son plus bas depuis janvier 2024; il a perdu 20 % depuis le début de la liquidation jeudi. Standard Chartered abaisse sa cible de fin 2027 à 100 000 $ (contre 200 000 $), tandis qu'Anthropic et OpenAI disent accélérer leurs protections contre les attaques sur la cryptographie.",
-      "summary_en": "Bitcoin was down 0.6% at $46,272.5 in Asia after sliding over the weekend to $40,952.89, its lowest since January 2024; it has fallen 20% since the sell-off began Thursday. Standard Chartered cut its end-2027 target to $100,000 from $200,000, while Anthropic and OpenAI said they are speeding up safeguards against attacks on cryptography.",
-      "url": "https://www.investing.com/news/stock-market-news/bitcoin-hovers-at-lowest-in-almost-3-years-hurt-by-ai-threat-to-encryption-5069843"
+      "title": "Le bitcoin rebondit au-dessus de 46 000 $, les labos d'IA calment la panique sur le chiffrement",
+      "title_en": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Selon CNBC, le bitcoin repasse au-dessus de 46 000 $ dimanche soir, les laboratoires d'IA apaisant les craintes sur le chiffrement, mais des échanges agités sont attendus. Plus tôt, il était tombé en fin de semaine à 40 952,89 $, son plus bas depuis janvier 2024 (Reuters), après un recul de 20 % depuis jeudi; Standard Chartered a abaissé sa cible de fin 2027 à 100 000 $ (contre 200 000 $).",
+      "summary_en": "According to CNBC, bitcoin climbed back above $46,000 on Sunday evening as AI labs eased encryption fears, though choppy trading is expected. It had slid over the weekend to $40,952.89, its lowest since January 2024 (Reuters), after a 20% drop since Thursday; Standard Chartered cut its end-2027 target to $100,000 from $200,000.",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
     },
     {
       "date": "2026-12-06",
@@ -2759,21 +2773,6 @@
       "title": "Nvidia aurait accepté de garder des technologies clés hors des États-Unis pour obtenir l'aval de la Chine sur Mellanox, selon un élu",
       "title_en": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-agreed-to-keep-key-tech-outside-us-to-secure-chinas-approval-of-mellanox-deal-lawmaker-says-5063373"
-    },
-    {
-      "assets": [
-        "btcusd",
-        "usd"
-      ],
-      "date": "2026-12-03",
-      "impact": "med",
-      "source": "CoinDesk",
-      "summary": "Le bitcoin est passé sous 58 000 $, puis sous 56 500 $ pendant la séance asiatique, en baisse d'environ 4 % depuis minuit UTC; ETH, XRP, SOL et DOGE perdent aussi 4 % ou plus. Les marchés à terme accordent près de 10 % de chances à une hausse de 50 points de base de la Fed ce mois-ci (CME FedWatch), avec un taux de 10 ans au-dessus de 5 % et un indice du dollar à son plus haut depuis le début de 2025. Les moyennes mobiles de 50 et 200 jours du bitcoin approchent d'une « croix de la mort ».",
-      "summary_en": "Bitcoin fell below $58,000, then below $56,500 in the Asian session, down about 4% since midnight UTC; ETH, XRP, SOL and DOGE each fell 4% or more. Futures put the odds of a 50-basis-point Fed hike this month near 10% (CME FedWatch), with the 10-year yield above 5% and the Dollar Index at its highest since early 2025. Bitcoin's 50- and 200-day moving averages are nearing a 'death cross'.",
-      "time": "00:45",
-      "title": "Le bitcoin glisse sous 57 000 $ alors que l'hypothèse d'une hausse de 50 points de base de la Fed refait surface",
-      "title_en": "Bitcoin slides below $57,000 as 50-basis-point Fed hike talk resurfaces",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
     }
   ],
   "live": {
