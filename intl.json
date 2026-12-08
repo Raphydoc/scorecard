@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T00:54:19Z",
+ "asOf": "2026-12-08T10:59:22Z",
  "values": {
   "eu_cpi": {
    "a": 3.7,
@@ -180,35 +180,35 @@
  "crowd": {
   "eurgbp": {
    "long": 74,
-   "u": "2026-12-08T00:54:19Z"
+   "u": "2026-12-08T10:59:22Z"
   },
   "eurjpy": {
    "long": 52,
-   "u": "2026-12-07T10:55:55Z"
+   "u": "2026-12-08T10:59:22Z"
   },
   "eurchf": {
-   "long": 73,
-   "u": "2026-12-08T00:54:19Z"
+   "long": 71,
+   "u": "2026-12-08T05:50:00Z"
   },
   "eurcad": {
-   "long": 59,
-   "u": "2026-12-08T00:54:19Z"
+   "long": 57,
+   "u": "2026-12-08T10:59:22Z"
   },
   "euraud": {
-   "long": 48,
-   "u": "2026-12-07T10:55:55Z"
+   "long": 54,
+   "u": "2026-12-08T10:59:22Z"
   },
   "gbpaud": {
-   "long": 41,
-   "u": "2026-12-07T10:55:55Z"
+   "long": 46,
+   "u": "2026-12-08T10:59:22Z"
   },
   "sox": {
-   "long": 75,
-   "u": "2026-12-08T00:54:19Z"
+   "long": 77,
+   "u": "2026-12-08T10:59:22Z"
   },
   "gdx": {
    "long": 92,
-   "u": "2026-12-07T10:55:55Z"
+   "u": "2026-12-08T10:59:22Z"
   }
  },
  "calendar": [
@@ -255,12 +255,67 @@
    "kind": "intl",
    "cc": "JP",
    "name": "Japon · Tankan grands manufacturiers (T4)",
-   "prev": null,
+   "prev": 24,
    "f": null,
    "a": null,
    "assets": {
     "usdjpy": 2,
     "eurjpy": 2
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "04:00",
+   "kind": "intl",
+   "cc": "EU",
+   "key": "eu_pmi",
+   "name": "Zone euro · PMI composite flash (décembre)",
+   "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 2,
+    "eurjpy": 2,
+    "eurgbp": 2,
+    "eurcad": 2,
+    "eurchf": 2,
+    "euraud": 2
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "04:00",
+   "kind": "intl",
+   "cc": "EU",
+   "name": "Zone euro · PMI manufacturier flash (décembre)",
+   "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 2,
+    "eurjpy": 2,
+    "eurgbp": 2,
+    "eurcad": 2,
+    "eurchf": 2,
+    "euraud": 2
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "04:00",
+   "kind": "intl",
+   "cc": "EU",
+   "name": "Zone euro · PMI services flash (décembre)",
+   "prev": null,
+   "f": null,
+   "a": null,
+   "assets": {
+    "eurusd": 2,
+    "eurjpy": 2,
+    "eurgbp": 2,
+    "eurcad": 2,
+    "eurchf": 2,
+    "euraud": 2
    }
   },
   {
