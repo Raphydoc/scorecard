@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:47:31Z",
+  "updatedAt": "2026-12-08T08:47:16Z",
   "econ": {
     "values": {
       "adp": {
@@ -2223,6 +2223,24 @@
   "news": [
     {
       "date": "2026-12-08",
+      "time": "03:30",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usoil",
+        "eurusd",
+        "gbpusd",
+        "spx500",
+        "nasdaq"
+      ],
+      "title": "Les Bourses européennes montent grâce au recul du pétrole, avant une réunion cruciale de la Fed",
+      "title_en": "European shares rise on falling oil ahead of high-stakes Fed meeting",
+      "summary": "Les actions européennes progressent mardi matin, soutenues par la baisse des prix du pétrole, alors que les investisseurs se positionnent avant la réunion de la Fed de cette semaine. Un pétrole plus faible allège les craintes d'inflation et donne le ton aux contrats à terme américains avant la décision de mercredi. (Article non accessible pour le moment : résumé fondé sur le titre.)",
+      "summary_en": "European stocks gained Tuesday morning, supported by lower oil prices, as investors position ahead of this week's Fed meeting. Weaker oil eases inflation worries and sets the tone for U.S. futures before Wednesday's decision. (Article not accessible at the moment: summary based on the headline.)",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-rise-on-falling-oil-ahead-of-highstakes-fed-meeting-5072713"
+    },
+    {
+      "date": "2026-12-08",
       "time": "02:17",
       "source": "CNBC",
       "impact": "med",
@@ -2329,6 +2347,22 @@
       "title": "Les Bourses asiatiques prolongent leur glissade sur les craintes liées à l'IA; pétrole et dollar australien en baisse",
       "title_en": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
       "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "20:00",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "xauusd",
+        "xagusd",
+        "usd"
+      ],
+      "title": "L'or évolue en ordre dispersé, les investisseurs soupèsent les perspectives de la Fed avant sa réunion",
+      "title_en": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
+      "summary": "Les prix de l'or sont partagés en séance asiatique, les investisseurs évaluant l'orientation de la Réserve fédérale avant sa réunion de politique monétaire de cette semaine. La décision de la Fed reste le principal moteur à court terme du métal jaune et du dollar. (Article non accessible pour le moment : résumé fondé sur le titre.)",
+      "summary_en": "Gold prices were mixed in Asian trading as investors weighed the Federal Reserve's outlook ahead of this week's policy meeting. The Fed decision remains the key near-term driver for gold and the dollar. (Article not accessible at the moment: summary based on the headline.)",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260"
     },
     {
       "assets": [
@@ -2817,35 +2851,6 @@
       "title": "Le DOJ enquête sur Alice Huang, ex-dirigeante de Megaspeed, pour des liens présumés avec un gouvernement étranger (CBS)",
       "title_en": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
       "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-12-06",
-      "impact": "med",
-      "source": "Reuters via Investing.com",
-      "summary": "Le ministère taïwanais de l'Économie dit coopérer avec les autorités américaines qui enquêtent sur le transbordement illégal de serveurs IA haut de gamme vers la Chine via des pays tiers; plusieurs dossiers sont déjà devant la justice. Aux États-Unis, des élus républicains et démocrates réclament des comptes au secrétaire au Commerce Howard Lutnick, qui sera entendu le 17 décembre par le comité bancaire du Sénat, lequel prépare un projet de loi bipartite pour bloquer l'exportation de puces avancées vers la Chine. Le dossier continue de peser sur Nvidia, poids lourd du Nasdaq et du S&P 500, avant l'ouverture de lundi.",
-      "summary_en": "Taiwan's economy ministry says it is cooperating with US authorities investigating illegal transshipment of high-end AI servers to China via third countries, with several cases already under judicial investigation. In the US, Republican and Democratic lawmakers want answers from Commerce Secretary Howard Lutnick, who faces a December 17 Senate Banking Committee hearing as the panel pursues a bipartisan bill to block advanced chip exports to China. The affair keeps weighing on Nvidia, a Nasdaq and S&P 500 heavyweight, ahead of Monday's open.",
-      "time": "18:25",
-      "title": "Nvidia : Taïwan collabore avec Washington sur le détournement de serveurs IA vers la Chine; le Congrès met Lutnick sur la sellette",
-      "title_en": "Nvidia: Taiwan working with US on AI server transshipment to China; lawmakers question Lutnick's oversight",
-      "url": "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794"
-    },
-    {
-      "assets": [
-        "nasdaq"
-      ],
-      "date": "2026-12-06",
-      "impact": "med",
-      "source": "Reuters via Investing.com",
-      "summary": "Depuis le 19 novembre, des licences américaines sont exigées pour certaines puces avancées expédiées en Indonésie, en Malaisie, à Singapour, en Thaïlande et au Brésil, et les prêteurs freinent : le prêt à terme d'au plus 3,1 G$ de l'indonésienne Zankore est bloqué en syndication. Les emprunteurs d'Asie-Pacifique ont levé 36,9 G$ pour des centres de données cette année (+45 % sur 2025); un resserrement du crédit pourrait ralentir la demande de puces IA dont dépendent Nvidia et le Nasdaq.",
-      "summary_en": "Since November 19, US licences are required for certain advanced chips shipped to Indonesia, Malaysia, Singapore, Thailand and Brazil, and lenders are pulling back: Indonesia's Zankore's up-to-$3.1 billion term loan has stalled in syndication. Asia-Pacific borrowers raised $36.9 billion for data centres this year (+45% vs 2025); tighter credit could slow demand for AI chips that Nvidia and the Nasdaq rely on.",
-      "time": "17:59",
-      "title": "Nouvelles restrictions américaines sur les puces : les banques resserrent le financement des centres de données IA en Asie",
-      "title_en": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-      "url": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782"
     }
   ],
   "live": {
