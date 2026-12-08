@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:47:28Z",
+  "updatedAt": "2026-12-08T12:20:09Z",
   "econ": {
     "values": {
       "adp": {
@@ -39916,322 +39916,201 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-07T22:13:56Z",
+    "asOf": "2026-12-08T12:20:09Z",
     "summary": {
-      "fr": "La tech plombe Wall Street : Tesla perd environ 11 % après l'abandon de sa fusion avec SpaceX et les puces dégringolent (SOX −4 %) avec Nvidia et Micron. Avant une grosse semaine de banques centrales (Fed mercredi, BCE et BoJ plus fermes), le dollar recule, le pétrole perd plus de 1 %, l'argent chute de 2 %, l'or est stable et le bitcoin rebondit au-dessus de 47 000 $.",
-      "en": "Tech drags Wall Street: Tesla loses about 11% after its SpaceX merger talks collapsed, and chipmakers tumble (SOX −4%) led by Nvidia and Micron. Ahead of a big central-bank week (Fed Wednesday, firmer ECB and BOJ), the dollar eases, oil drops more than 1%, silver drops, gold is flat and bitcoin rebounds above $47,000.",
+      "fr": "Semaine de la Fed : les contrats à terme américains remontent un peu grâce au rebond des titres de l'IA (Nvidia environ +2 % avant l'ouverture après une chute de 16 %). Le dollar se raffermit alors que les taux baissent en Europe et en Australie (pause de la RBA) et qu'une hausse de taux de la Fed mercredi est presque certaine; l'or monte et le bitcoin reste stable.",
+      "en": "Fed week: U.S. futures edge up as AI stocks rebound (Nvidia about +2% pre-market after a 16% slide). The dollar firms as yields fall in Europe and Australia (RBA pause) and a Fed hike on Wednesday is nearly certain; gold rises and bitcoin holds steady.",
       "src": [
         [
-          "CNBC : Tesla et SpaceX mettent fin aux discussions de fusion",
-          "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+          "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
+          "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
         ],
         [
-          "Yahoo Finance : en direct, la tech et les puces reculent",
-          "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+          "Investing.com : les obligations mondiales se redressent avant la Fed",
+          "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
         ],
         [
-          "CNBC : le bitcoin rebondit au-dessus de 48 000 $",
-          "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+          "Investing.com : la RBA maintient son taux, l'aussie glisse",
+          "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
         ]
       ]
     },
     "items": {
       "xauusd": {
-        "move": "+0,2 %",
-        "fr": "L'or est presque stable après avoir touché un sommet de deux semaines : la hausse de taux de la Fed attendue mercredi rend le métal sans rendement moins attrayant, mais le recul du dollar l'empêche de baisser davantage.",
-        "en": "Gold is roughly flat after touching a two-week high: the Fed hike expected Wednesday makes the non-yielding metal less attractive, but the softer dollar keeps it from falling further.",
+        "move": "+0,5 %",
+        "fr": "L'or monte : les taux obligataires reculent ailleurs dans le monde (Bund allemand en baisse une 4e journée, pause de la RBA), ce qui aide un métal qui ne verse pas d'intérêt. La hausse de taux de la Fed attendue mercredi limite toutefois les gains.",
+        "en": "Gold rises: bond yields are falling outside the U.S. (German Bund down a fourth day, RBA pause), which helps a metal that pays no interest. The Fed hike expected Wednesday caps the gains.",
         "src": [
           [
-            "Kitco (Reuters) : l'or recule après un sommet de deux semaines",
-            "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight"
+            "Investing.com : les obligations mondiales se redressent avant la Fed",
+            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
           ]
         ]
       },
       "nasdaq": {
-        "move": "−1,8 %",
-        "fr": "Le Nasdaq 100 glisse de près de 2 % : Tesla perd près de 11 % après l'échec de sa fusion avec SpaceX, et les puces plongent (Nvidia −5 % avec un 10-Q retardé et une cible réduite par Citi; Micron abaissé par Bernstein). Meta et Alphabet, en hausse, limitent les dégâts.",
-        "en": "The Nasdaq 100 slides nearly 2%: Tesla loses nearly 11% after its SpaceX merger fell through, and chips sink (Nvidia −5% on a delayed 10-Q and a Citi target cut; Micron downgraded by Bernstein). Gains in Meta and Alphabet limit the damage.",
+        "move": "légère hausse (contrats)",
+        "fr": "Les contrats du Nasdaq remontent un peu : les titres de l'IA rebondissent, Nvidia gagne environ 2 % avant l'ouverture après avoir perdu plus de 16 % en quatre séances (10-Q en retard). La prudence reste de mise avant la Fed mercredi.",
+        "en": "Nasdaq futures edge up: AI stocks bounce, with Nvidia up about 2% pre-market after losing more than 16% in four sessions (late 10-Q). Caution remains ahead of Wednesday's Fed.",
         "src": [
           [
-            "CNBC : Tesla et SpaceX mettent fin aux discussions de fusion",
-            "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+            "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
+            "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
           ],
           [
-            "Yahoo Finance : en direct, la tech et les puces reculent",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
-          ],
-          [
-            "CNBC : le Nasdaq perd 1 %, Nvidia encore sous pression",
-            "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+            "Investing.com : pourquoi Nvidia remonte aujourd'hui",
+            "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
           ]
         ]
       },
       "spx500": {
-        "move": "−1,0 %",
-        "fr": "Le S&P 500 recule de plus de 1 %, entraîné par Tesla (fusion avec SpaceX annulée) et la vente des semi-conducteurs; la prudence domine avant la hausse de taux de la Fed attendue mercredi et l'IPC jeudi.",
-        "en": "The S&P 500 falls more than 1%, dragged by Tesla (SpaceX merger called off) and the chip selloff; caution rules ahead of the Fed hike expected Wednesday and Thursday's CPI.",
+        "move": "légère hausse (contrats)",
+        "fr": "Les contrats du S&P 500 avancent légèrement grâce au rebond des titres liés à l'IA après la vente de lundi, mais les investisseurs restent prudents avant la hausse de taux attendue de la Fed mercredi.",
+        "en": "S&P 500 futures edge higher on a rebound in AI-linked stocks after Monday's selloff, but investors stay cautious ahead of the Fed hike expected Wednesday.",
         "src": [
           [
-            "CNBC : Tesla et SpaceX mettent fin aux discussions de fusion",
-            "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-          ],
-          [
-            "Yahoo Finance : en direct, la tech et les puces reculent",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
-          ],
-          [
-            "CNBC : le Nasdaq perd 1 %, Nvidia encore sous pression",
-            "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+            "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
+            "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
           ]
         ]
       },
       "us30": {
-        "move": "−0,6 %",
-        "fr": "Le Dow baisse moins que le Nasdaq : il contient peu de titres d'IA et de puces, mais la prudence avant la hausse de taux de la Fed de mercredi le fait quand même glisser.",
-        "en": "The Dow falls less than the Nasdaq: it holds few AI and chip names, but caution ahead of Wednesday's Fed hike still pulls it lower.",
+        "move": "légère hausse (contrats)",
+        "fr": "Les contrats du Dow suivent le mouvement en légère hausse, portés par la reprise des titres technos, en attendant la décision de la Fed mercredi.",
+        "en": "Dow futures follow with a small gain, helped by the tech recovery, while waiting for Wednesday's Fed decision.",
         "src": [
           [
-            "Yahoo Finance : en direct, la tech et les puces reculent",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
-          ],
-          [
-            "Reuters (Investing.com) : contrats à terme hésitants avant la Fed",
-            "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
-          ]
-        ]
-      },
-      "usd": {
-        "move": "−0,3 %",
-        "fr": "Le dollar recule de ses sommets annuels : le yen profite d'une hausse probable de la BoJ en décembre et l'euro du ton ferme de la BCE, alors que la hausse de la Fed de mercredi est déjà bien anticipée.",
-        "en": "The dollar eases from yearly highs: the yen benefits from a likely BOJ hike in December and the euro from hawkish ECB talk, while Wednesday's Fed hike is already well priced.",
-        "src": [
-          [
-            "FXStreet : le dollar stable au début d'une semaine Fed",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-holds-steady-to-start-critical-fed-week-202612070732"
-          ],
-          [
-            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
-            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
-          ],
-          [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
-          ]
-        ]
-      },
-      "xagusd": {
-        "move": "−2,0 %",
-        "fr": "L'argent chute plus que l'or : la perspective d'une hausse de taux de la Fed cette semaine et un dollar fort pèsent, et le cuivre recule aussi, ce qui frappe les métaux plus industriels.",
-        "en": "Silver falls harder than gold: the prospect of a Fed hike this week and a strong dollar weigh, and copper is also down, hitting the more industrial metals.",
-        "src": [
-          [
-            "Kitco (Reuters) : l'or recule après un sommet de deux semaines",
-            "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight"
-          ]
-        ]
-      },
-      "btcusd": {
-        "move": "+3,0 %",
-        "fr": "Le bitcoin rebondit de plus de 2 % vers 47 500 $ : OpenAI et Anthropic ont minimisé la menace de l'IA sur le chiffrement, ce qui calme la panique après sa pire semaine depuis 2022; la Fed de mercredi garde la volatilité élevée.",
-        "en": "Bitcoin rebounds more than 2% toward $47,500: OpenAI and Anthropic played down AI's threat to encryption, easing the panic after its worst week since 2022; Wednesday's Fed keeps volatility high.",
-        "src": [
-          [
-            "CNBC : le bitcoin rebondit au-dessus de 48 000 $",
-            "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
-          ],
-          [
-            "CoinDesk : le bitcoin rebondit de son plus bas depuis 2024",
-            "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
-          ]
-        ]
-      },
-      "usoil": {
-        "move": "−1,2 %",
-        "fr": "Le pétrole recule de plus de 1 % : les craintes d'une offre abondante (production américaine record) et d'une économie américaine plus faible effacent la prime liée aux attaques contre des pétroliers dans le Golfe.",
-        "en": "Oil falls more than 1%: worries about ample supply (record U.S. output) and a weaker U.S. economy erase the premium from tanker attacks in the Gulf.",
-        "src": [
-          [
-            "CNBC : le pétrole glisse pour une 3e séance",
-            "https://www.cnbc.com/amp/2026/12/07/wti-brent-oil-prices.html"
-          ],
-          [
-            "Reuters (Investing.com) : le pétrole stable, tensions dans le Golfe",
-            "https://www.investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814"
-          ]
-        ]
-      },
-      "eurusd": {
-        "move": "+0,5 %",
-        "fr": "L'euro gagne environ 0,5 % : Moulin, de la BCE, juge probable une autre hausse de taux, ce qui soutient l'euro face à un dollar qui s'essouffle avant la Fed.",
-        "en": "The euro gains about 0.5%: the ECB's Moulin sees another rate hike as likely, supporting the euro against a dollar that is losing steam before the Fed.",
-        "src": [
-          [
-            "FXStreet : l'euro soutenu par les perspectives de la Fed et de la BCE",
-            "https://www.fxstreet.com/news/euro-finds-support-as-traders-assess-fed-and-ecb-tightening-prospects-202612071547"
-          ],
-          [
-            "FXStreet : Moulin (BCE) voit une hausse probable",
-            "https://www.fxstreet.com/news/ecbs-moulin-says-central-bank-will-likely-need-to-hike-rates-at-upcoming-meeting-202612070047"
-          ]
-        ]
-      },
-      "usdjpy": {
-        "move": "−0,3 %",
-        "fr": "Le yen se raffermit : selon Reuters, la BoJ devrait relever son taux à 1,5 % les 17-18 décembre, et le passage au-dessus de 160 yens ravive le risque d'intervention de Tokyo.",
-        "en": "The yen firms: Reuters sources say the BOJ is set to lift rates to 1.5% on Dec. 17-18, and the move above 160 yen revives the risk of Tokyo intervening.",
-        "src": [
-          [
-            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
-            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
-          ]
-        ]
-      },
-      "usdcad": {
-        "move": "+0,1 %",
-        "fr": "Le huard est stable : le rebond du pétrole sur les risques au Moyen-Orient s'est presque effacé, et la Banque du Canada devrait hausser son taux mercredi pour une deuxième fois de suite.",
-        "en": "The loonie is flat: oil's rebound on Middle East risks has mostly faded, and the Bank of Canada is expected to hike on Wednesday for a second straight time.",
-        "src": [
-          [
-            "Investing.com : le TSX monte avec le rebond du pétrole, la BdC mercredi",
-            "https://ca.investing.com/news/stock-market-news/tsx-futures--rise-on-oil-rebound-boc-rate-call-looms-4999175"
-          ]
-        ]
-      },
-      "gbpusd": {
-        "move": "+0,1 %",
-        "fr": "La livre est stable contre le dollar : le recul du billet vert l'aide un peu, mais l'euro, porté par le ton ferme de la BCE, lui vole la vedette; elle reste près de ses creux de 20 mois.",
-        "en": "Sterling is flat against the dollar: the softer greenback helps a little, but the euro, boosted by a hawkish ECB tone, steals the spotlight; it stays near 20-month lows.",
-        "src": [
-          [
-            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
-          ],
-          [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
-          ]
-        ]
-      },
-      "audusd": {
-        "move": "+0,1 %",
-        "fr": "L'aussie est presque stable : le recul du dollar l'aide un peu, mais il reste près de ses creux de plusieurs années avant la RBA mardi (statu quo attendu à 4,85 %).",
-        "en": "The Aussie is nearly flat: the softer dollar helps a little, but it stays near multi-year lows ahead of Tuesday's RBA meeting (hold at 4.85% expected).",
-        "src": [
-          [
-            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
-          ]
-        ]
-      },
-      "usdchf": {
-        "move": "−0,2 %",
-        "fr": "Le franc gagne sur le dollar : le billet vert recule de ses sommets annuels avant une semaine chargée en banques centrales, la BNS devant garder ses taux inchangés.",
-        "en": "The franc gains on the dollar: the greenback eases from yearly highs ahead of a busy central-bank week, with the SNB expected to hold rates.",
-        "src": [
-          [
-            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
-          ],
-          [
-            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
-            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
-          ]
-        ]
-      },
-      "nzdusd": {
-        "move": "+0,5 %",
-        "fr": "Le kiwi monte : la RBNZ devrait hausser ses taux mercredi, et le recul du dollar aide.",
-        "en": "The kiwi rises: the RBNZ is expected to hike on Wednesday, and a softer dollar helps.",
-        "src": [
-          [
-            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+            "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
+            "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
           ]
         ]
       },
       "sox": {
-        "move": "−4,0 %",
-        "fr": "Les semi-conducteurs chutent d'environ 4 % : Nvidia recule encore (10-Q retardé, cible abaissée par Citi), Micron plonge après une décote de Bernstein (commandes chinoises en baisse avec les contrôles à l'exportation), et AMD, Intel et Broadcom suivent.",
-        "en": "Chip stocks drop about 4%: Nvidia slides again (delayed 10-Q, Citi target cut), Micron sinks after a Bernstein downgrade (lower Chinese orders amid export controls), and AMD, Intel and Broadcom follow.",
+        "move": "rebond en préouv.",
+        "fr": "Les puces tentent un rebond : Nvidia remonte d'environ 2 % avant l'ouverture après sa dégringolade. Mais l'ambiance reste fragile : JPMorgan a coupé de 42 % sa cible pour la Bourse coréenne (Samsung, SK Hynix) à cause des craintes sur l'IA.",
+        "en": "Chips try to bounce: Nvidia gains about 2% pre-market after its slide. The mood stays fragile, though: JPMorgan cut its Korean stock-market target by 42% (Samsung, SK Hynix) on AI worries.",
         "src": [
           [
-            "Yahoo Finance : en direct, la tech et les puces reculent",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+            "Investing.com : pourquoi Nvidia remonte aujourd'hui",
+            "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
           ],
           [
-            "CNBC : le Nasdaq perd 1 %, Nvidia encore sous pression",
-            "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
-          ],
-          [
-            "Investing.com : pourquoi Lam Research recule",
-            "https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-sliding-today-93CH-5071323"
+            "Investing.com : JPMorgan coupe sa cible pour le Kospi",
+            "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-koreas-kospi-target-by-42-on-ai-concerns-93CH-5072845"
           ]
         ]
       },
-      "eurcad": {
-        "move": "+0,6 %",
-        "fr": "L'euro gagne sur le huard : la perspective d'une nouvelle hausse de la BCE pousse l'euro plus fort que le dollar canadien.",
-        "en": "The euro gains on the loonie: the prospect of another ECB hike lifts the euro more than the Canadian dollar.",
+      "usd": {
+        "move": "+0,2 %",
+        "fr": "Le dollar se raffermit : les taux baissent en Europe et en Australie (pause de la RBA) alors que le 10 ans américain reste près de 5 %, et le marché voit à environ 95 % une hausse de taux de la Fed mercredi.",
+        "en": "The dollar firms: yields are falling in Europe and Australia (RBA pause) while the U.S. 10-year holds near 5%, and markets see about a 95% chance of a Fed hike on Wednesday.",
         "src": [
           [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+            "Investing.com : les obligations mondiales se redressent avant la Fed",
+            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+          ],
+          [
+            "Investing.com : la RBA maintient son taux, l'aussie glisse",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
+          ]
+        ]
+      },
+      "eurusd": {
+        "move": "−0,2 %",
+        "fr": "L'euro recule : le rendement du Bund allemand baisse pour une 4e séance, ce qui creuse l'écart avec les taux américains autour de 5 % avant la hausse attendue de la Fed.",
+        "en": "The euro slips: Germany's Bund yield falls for a fourth session, widening the gap with U.S. yields near 5% ahead of the expected Fed hike.",
+        "src": [
+          [
+            "Investing.com : les obligations mondiales se redressent avant la Fed",
+            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+          ]
+        ]
+      },
+      "usdjpy": {
+        "move": "+0,2 %",
+        "fr": "Le yen faiblit encore (dollar vers 160,5 yens) : le PIB japonais du 3e trimestre a été révisé à une contraction de 0,8 % annualisée, et une Fed qui monte ses taux mercredi garde l'écart de taux en faveur du dollar.",
+        "en": "The yen weakens again (dollar near 160.5 yen): Japan's Q3 GDP was revised to a 0.8% annualized contraction, and a Fed hiking on Wednesday keeps the rate gap in the dollar's favor.",
+        "src": [
+          [
+            "Investing.com (Reuters) : PIB du Japon révisé en baisse",
+            "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194"
+          ],
+          [
+            "Investing.com : la RBA maintient son taux, l'aussie glisse",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
+          ]
+        ]
+      },
+      "audusd": {
+        "move": "−0,1 %",
+        "fr": "L'aussie reste près d'un creux d'un an : la RBA a maintenu son taux à 4,85 % et ANZ évoque le risque de baisses de taux plus tôt, pendant que le dollar se raffermit avant la Fed.",
+        "en": "The Aussie stays near a one-year low: the RBA held at 4.85% and ANZ flagged the risk of earlier rate cuts, while the dollar firms ahead of the Fed.",
+        "src": [
+          [
+            "Investing.com : la RBA maintient son taux, l'aussie glisse",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
+          ]
+        ]
+      },
+      "usdchf": {
+        "move": "+0,4 %",
+        "fr": "Le franc perd du terrain face à un dollar qui se raffermit avant la hausse de taux de la Fed attendue mercredi, alors que les taux baissent hors des États-Unis.",
+        "en": "The franc loses ground to a firmer dollar ahead of the Fed hike expected Wednesday, as yields fall outside the U.S.",
+        "src": [
+          [
+            "Investing.com : les obligations mondiales se redressent avant la Fed",
+            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+          ],
+          [
+            "Investing.com : la RBA maintient son taux, l'aussie glisse",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
+          ]
+        ]
+      },
+      "btcusd": {
+        "move": "+0,3 %",
+        "fr": "Le bitcoin est presque stable vers 47 500 $ : des sociétés ont dû vendre ou céder environ 1 100 BTC pour rembourser des prêts après la chute jusqu'à 40 800 $, et les sorties des FNB bitcoin pèsent encore sur le moral.",
+        "en": "Bitcoin is roughly flat near $47,500: companies had to sell or hand over about 1,100 BTC to repay loans after the drop to $40,800, and bitcoin ETF outflows still weigh on sentiment.",
+        "src": [
+          [
+            "CoinDesk : des sociétés vendent 1 100 BTC pour rembourser des prêts",
+            "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+          ],
+          [
+            "CNBC : la Deutsche Bank et l'« effet Clochette » du bitcoin",
+            "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html"
           ]
         ]
       },
       "eurgbp": {
-        "move": "+0,4 %",
-        "fr": "L'euro bat la livre : les propos de Moulin sur une autre hausse probable de la BCE donnent l'avantage à l'euro.",
-        "en": "The euro beats sterling: Moulin's remarks that another ECB hike is likely give the euro the edge.",
+        "move": "−0,1 %",
+        "fr": "L'euro cède un peu face à la livre : la baisse continue des taux allemands (Bund en recul une 4e journée) rend l'euro moins payant.",
+        "en": "The euro gives up a little to sterling: the ongoing drop in German yields (Bund down a fourth day) makes the euro less rewarding.",
         "src": [
           [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
+            "Investing.com : les obligations mondiales se redressent avant la Fed",
+            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
           ]
         ]
       },
-      "eurjpy": {
-        "move": "+0,2 %",
-        "fr": "L'euro monte un peu contre le yen : le ton ferme de la BCE (Moulin) l'emporte, même si le yen est soutenu par une hausse attendue de la BoJ.",
-        "en": "The euro edges up versus the yen: hawkish ECB talk (Moulin) wins out, even as the yen is supported by an expected BOJ hike.",
+      "eurcad": {
+        "move": "−0,2 %",
+        "fr": "L'euro recule face au huard : la baisse des taux allemands pour une 4e séance pèse sur l'euro.",
+        "en": "The euro slips against the loonie: a fourth straight drop in German yields weighs on the euro.",
         "src": [
           [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
-          ],
-          [
-            "Reuters (Investing.com) : la BoJ prête à hausser en décembre",
-            "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
+            "Investing.com : les obligations mondiales se redressent avant la Fed",
+            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
           ]
         ]
       },
-      "eurchf": {
-        "move": "+0,3 %",
-        "fr": "L'euro gagne sur le franc : la BCE semble prête à hausser encore, alors que la BNS devrait garder ses taux inchangés cette semaine.",
-        "en": "The euro gains on the franc: the ECB looks ready to hike again while the SNB is expected to hold this week.",
+      "gbpaud": {
+        "move": "+0,1 %",
+        "fr": "La livre gagne un peu sur l'aussie : la RBA a gardé son taux à 4,85 % et laisse entrevoir des baisses plus tôt, ce qui affaiblit le dollar australien.",
+        "en": "Sterling edges up against the Aussie: the RBA held at 4.85% and hinted at earlier cuts, weakening the Australian dollar.",
         "src": [
           [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
-          ],
-          [
-            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
-          ]
-        ]
-      },
-      "euraud": {
-        "move": "+0,5 %",
-        "fr": "L'euro gagne sur l'aussie : la BCE semble prête à hausser encore (Moulin), alors que la RBA devrait garder son taux inchangé mardi.",
-        "en": "The euro gains on the Aussie: the ECB looks ready to hike again (Moulin), while the RBA is expected to hold rates on Tuesday.",
-        "src": [
-          [
-            "Investing.com : la BCE devrait encore hausser, dit Moulin",
-            "https://www.investing.com/news/stock-market-news/ecb-likely-to-raise-rates-again-moulin-says-93CH-5069968"
-          ],
-          [
-            "Investing.com : devises asiatiques, le dollar près de ses sommets avant les banques centrales",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906"
+            "Investing.com : la RBA maintient son taux, l'aussie glisse",
+            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
           ]
         ]
       }
