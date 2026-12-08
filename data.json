@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T19:13:58Z",
+ "updatedAt": "2026-12-08T19:44:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -202,8 +202,8 @@
    "cotLong": 65.78,
    "cotChange": 9.01,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 37,
-   "uCrowd": "2026-12-07T15:48:00Z"
+   "crowdLong": 41,
+   "uCrowd": "2026-12-08T19:44:00Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -1476,6 +1476,73 @@
    },
    "usdcad": {
     "sent": 3,
+    "macro": 9
+   },
+   "gbpusd": {
+    "sent": -1,
+    "macro": -9
+   },
+   "audusd": {
+    "sent": -3,
+    "macro": -9
+   },
+   "usdchf": {
+    "sent": 1,
+    "macro": 9
+   },
+   "nzdusd": {
+    "sent": -2,
+    "macro": -9
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "xauusd": {
+    "sent": -1,
+    "macro": -9
+   },
+   "xagusd": {
+    "sent": -1,
+    "macro": -9
+   },
+   "nasdaq": {
+    "sent": 1,
+    "macro": 2
+   },
+   "spx500": {
+    "sent": 0,
+    "macro": 5
+   },
+   "us30": {
+    "sent": 0,
+    "macro": 6
+   },
+   "rut": {
+    "sent": -3,
+    "macro": 3
+   },
+   "usd": {
+    "sent": 3,
+    "macro": 9
+   },
+   "usoil": {
+    "sent": 1,
+    "macro": 7
+   },
+   "btcusd": {
+    "sent": 1,
+    "macro": 5
+   },
+   "eurusd": {
+    "sent": -1,
+    "macro": -9
+   },
+   "usdjpy": {
+    "sent": 1,
+    "macro": 9
+   },
+   "usdcad": {
+    "sent": 2,
     "macro": 9
    },
    "gbpusd": {
