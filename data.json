@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:13:57Z",
+  "updatedAt": "2026-12-08T13:42:26Z",
   "econ": {
     "values": {
       "adp": {
@@ -2240,6 +2240,20 @@
     },
     {
       "date": "2026-12-08",
+      "time": "06:37",
+      "source": "CoinDesk",
+      "impact": "med",
+      "assets": [
+        "btcusd"
+      ],
+      "title": "Le bitcoin stable vers 47 900 $ : retour des entrées dans les FNB, mais la peur persiste dans les options avant la Fed",
+      "title_en": "Bitcoin holds steady as ETF inflows return and options show lingering fear",
+      "summary": "Le bitcoin s'échange autour de 47 900 $, en hausse d'environ 1 % depuis minuit UTC. Les FNB bitcoin au comptant américains ont reçu 214 M$ lundi, leur première entrée nette depuis mercredi (FBTC +340,4 M$, IBIT −119,6 M$), mais restent en sortie d'environ 1,2 G$ en décembre. Dans les options, la volatilité implicite à court terme dépasse 80 % et les puts restent plus chers que les calls, alors qu'une hausse d'un quart de point de la Fed est escomptée à environ 95 % pour mercredi.",
+      "summary_en": "Bitcoin trades around $47,900, up about 1% since midnight UTC. U.S. spot bitcoin ETFs took in $214.0 million on Monday, their first net inflow since Wednesday (FBTC +$340.4M, IBIT −$119.6M), but remain down about $1.2 billion in December. In options, near-dated implied volatility is above 80% and puts remain pricier than calls, with a quarter-point Fed hike about 95% priced in for Wednesday.",
+      "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+    },
+    {
+      "date": "2026-12-08",
       "time": "04:54",
       "source": "Investing.com",
       "impact": "med",
@@ -2836,21 +2850,6 @@
       "title": "Anthropic recule de 2,46 % : Dario Amodei réclame un ralentissement mondial de l'IA",
       "title_en": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-12-07",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "L'indice Taiwan Weighted a perdu 4,7 % à 39 037,46 (jusqu'à -5 % en séance); TSMC a reculé de 4,4 %, Foxconn de 4,2 % et Largan de 7,3 %. Nvidia dit revoir certaines expéditions de produits contrôlés à Taïwan pour vérifier leur conformité aux règles américaines et reporte son rapport trimestriel après avoir relevé des faiblesses importantes de contrôle interne; TrendForce a abaissé sa prévision de croissance des livraisons de serveurs IA en 2027 à près de 30 % (contre 36 %). Un signal négatif pour les semi-conducteurs et le Nasdaq à l'ouverture de la semaine.",
-      "summary_en": "The Taiwan Weighted index fell 4.7% to 39,037.46 (down as much as 5% intraday); TSMC lost 4.4%, Foxconn 4.2% and Largan 7.3%. Nvidia said it is reviewing shipments of certain controlled products in Taiwan for compliance with U.S. rules and is delaying its quarterly report after identifying material weaknesses in internal controls; TrendForce cut its 2027 AI server shipment growth forecast to nearly 30% from 36%. A negative signal for chipmakers and the Nasdaq heading into the week.",
-      "time": "00:53",
-      "title": "La Bourse de Taïwan chute de 4,7 % : Nvidia revoit ses expéditions et les perspectives de l'IA s'assombrissent",
-      "title_en": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
-      "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969"
     }
   ],
   "live": {
