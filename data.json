@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T02:42:15Z",
+ "updatedAt": "2026-12-08T03:47:33Z",
  "econ": {
   "values": {
    "adp": {
@@ -2223,40 +2223,52 @@
  "news": [
   {
    "date": "2026-12-07",
-   "time": "21:30",
-   "source": "Reuters via Investing.com",
+   "time": "22:30",
+   "source": "Reuters via Investing.com / FXStreet",
    "impact": "med",
+   "assets": [
+    "audusd",
+    "nzdusd",
+    "usd"
+   ],
+   "title": "La RBA maintient son taux directeur à 4,85 %; le dollar australien près d'un creux de quatre jours",
+   "title_en": "RBA keeps cash rate at 4.85%; Aussie dollar near four-day low",
+   "summary": "La Banque de réserve d'Australie a laissé son taux inchangé à 4,85 %, comme l'anticipaient les swaps (96,1 % de probabilité d'un statu quo). Avant l'annonce, l'AUD/USD reculait de 0,2 % à 0,6572 $, près d'un creux de quatre jours, après une chute des conditions d'affaires australiennes à des niveaux de la pandémie; le NZD restait à 0,5400 $, près de son plus bas depuis 2009. Les marchés se tournent vers la Fed, qui devrait relever ses taux de 25 points de base le 9 décembre (93,6 % selon CME FedWatch), avec un DXY stable à 104,60.",
+   "summary_en": "The Reserve Bank of Australia left its cash rate unchanged at 4.85%, as swaps had priced (96.1% chance of a hold). Ahead of the decision, AUD/USD was down 0.2% at $0.6572, near a four-day low, after Australian business conditions fell to pandemic-era lows; NZD was flat at $0.5400, near its lowest since 2009. Focus turns to the Fed, expected to hike 25 basis points on December 9 (93.6% per CME FedWatch), with the dollar index flat at 104.60.",
+   "url": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261"
+  },
+  {
    "assets": [
     "audusd",
     "usoil",
     "nasdaq",
     "spx500"
    ],
-   "title": "Les Bourses asiatiques prolongent leur glissade sur les craintes liées à l'IA; pétrole et dollar australien en baisse",
-   "title_en": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Les marchés asiatiques poursuivent leur recul mardi, plombés par les inquiétudes entourant l'intelligence artificielle qui ont déjà fait chuter Wall Street lundi. Le pétrole et le dollar australien reculent aussi, à quelques heures de la décision de la RBA et deux jours avant celle de la Fed. (Article non lisible pour l'instant; résumé tiré du titre seulement.)",
    "summary_en": "Asian markets extend their decline on Tuesday, weighed by the artificial-intelligence jitters that already hit Wall Street on Monday. Oil and the Australian dollar also fall, hours before the RBA decision and two days before the Fed's. (Article not readable for now; summary based on the headline only.)",
+   "time": "21:30",
+   "title": "Les Bourses asiatiques prolongent leur glissade sur les craintes liées à l'IA; pétrole et dollar australien en baisse",
+   "title_en": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
    "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303"
   },
   {
-   "date": "2026-12-07",
-   "time": "19:04",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "usdjpy"
    ],
-   "title": "Japon : le PIB du 3e trimestre révisé à une contraction annualisée de 0,8 %",
-   "title_en": "Japan revises Q3 GDP down to annualised 0.8% contraction",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Le PIB japonais a reculé de 0,8 % en rythme annualisé au 3e trimestre (‑0,2 % sur un trimestre), contre ‑0,1 % en première estimation et une stabilité attendue, plombé par les exportations. Les investissements des entreprises ont toutefois été révisés à +1,8 %. La révision ne devrait pas empêcher la Banque du Japon de relever son taux de 25 points à 1,5 % la semaine prochaine, mais une Fed plus restrictive menace d'affaiblir encore le yen.",
    "summary_en": "Japan's GDP shrank an annualised 0.8% in Q3 (-0.2% q/q), versus an initial -0.1% and a flat forecast, dragged by exports. Business capex was revised up to +1.8%. The revision is unlikely to stop the BOJ from hiking 25 bp to 1.5% next week, though a more hawkish Fed threatens fresh yen weakness.",
+   "time": "19:04",
+   "title": "Japon : le PIB du 3e trimestre révisé à une contraction annualisée de 0,8 %",
+   "title_en": "Japan revises Q3 GDP down to annualised 0.8% contraction",
    "url": "https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194"
   },
   {
-   "date": "2026-12-07",
-   "time": "17:01",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500",
@@ -2267,31 +2279,31 @@
     "usoil",
     "btcusd"
    ],
-   "title": "Bilan de séance : l'IA et Nvidia assombrissent le ton; dollar, or et pétrole en baisse avant la Fed",
-   "title_en": "Trading Day: AI, Nvidia jitters set gloomy tone; dollar, gold and oil lower ahead of the Fed",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Le Nasdaq a cédé 1,5 %, le S&P 500 1 % et le Dow 0,7 % lundi, plombés par les craintes liées à l'IA et à Nvidia, et les contrats à terme pointent vers une ouverture en baisse mardi. Le dollar a reculé pour une deuxième séance, les rendements du Trésor sont restés stables à 2 points de base plus bas après une adjudication à 3 ans très demandée, tandis que l'or a perdu 1 %, l'argent 3 % et le pétrole 2 %; le bitcoin a gagné environ 2 %. La décision de la Fed tombe mercredi.",
    "summary_en": "The Nasdaq fell 1.5%, the S&P 500 1% and the Dow 0.7% on Monday as AI and Nvidia worries weighed, and futures point to a lower open on Tuesday. The dollar dipped for a second day, Treasury yields were flat to 2 bps lower after a strongly bid 3-year auction, gold fell 1%, silver 3% and oil 2%, while bitcoin rose about 2%. The Fed's decision is due Wednesday.",
+   "time": "17:01",
+   "title": "Bilan de séance : l'IA et Nvidia assombrissent le ton; dollar, or et pétrole en baisse avant la Fed",
+   "title_en": "Trading Day: AI, Nvidia jitters set gloomy tone; dollar, gold and oil lower ahead of the Fed",
    "url": "https://www.investing.com/news/economy-news/trading-day-ai-nvidia-jitters-set-gloomy-tone-5071998"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:42",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "Bitcoin : un consortium (BlackRock, Coinbase, Fidelity) appuie un plan anti-quantique; Empery Digital vend ses derniers BTC",
-   "title_en": "Bitcoin: BlackRock, Coinbase, Fidelity-backed consortium supports quantum-resistant plan; Empery Digital sells remaining BTC",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Un consortium de sécurité réunissant notamment BlackRock, Coinbase et Fidelity appuie le plan des développeurs visant à protéger le bitcoin contre les attaques quantiques grâce à de nouvelles signatures numériques. Le bitcoin est remonté juste sous 48 000 $ après un creux de 40 800 $ en fin de semaine, malgré le recul de Wall Street avant la hausse de taux attendue de la Fed mercredi. Empery Digital a vendu ses derniers bitcoins (environ 1 067), invoquant la volatilité et des besoins de liquidités.",
    "summary_en": "A security consortium including BlackRock, Coinbase and Fidelity backed developers' plan to protect bitcoin from quantum attacks using new digital signatures. Bitcoin recovered to just below $48,000 after a weekend low of $40,800, despite Wall Street's slide ahead of the Fed's expected rate hike on Wednesday. Empery Digital sold its remaining bitcoin (about 1,067 coins), citing volatility and liquidity needs.",
+   "time": "16:42",
+   "title": "Bitcoin : un consortium (BlackRock, Coinbase, Fidelity) appuie un plan anti-quantique; Empery Digital vend ses derniers BTC",
+   "title_en": "Bitcoin: BlackRock, Coinbase, Fidelity-backed consortium supports quantum-resistant plan; Empery Digital sells remaining BTC",
    "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
   },
   {
-   "date": "2026-12-07",
-   "time": "16:18",
-   "source": "Associated Press",
-   "impact": "high",
    "assets": [
     "nasdaq",
     "spx500",
@@ -2300,24 +2312,28 @@
     "usoil",
     "btcusd"
    ],
-   "title": "Clôture : Wall Street recule avant la Fed; Tesla chute de 10,9 %, Nvidia de 6,9 %",
-   "title_en": "Close: Wall Street falls ahead of the Fed as Tesla tumbles 10.9% and Nvidia drops 6.9%",
+   "date": "2026-12-07",
+   "impact": "high",
+   "source": "Associated Press",
    "summary": "Le S&P 500 a perdu 1 %, le Dow 0,7 % et le Nasdaq 1,5 %. Tesla a plongé de 10,9 % après la fin des discussions de fusion avec SpaceX, et Nvidia de 6,9 % après avoir reporté le dépôt de son rapport trimestriel (Micron -7,6 %). Le taux à 10 ans est resté à 5,01 %, le Brent a cédé 1,5 % à 90,24 $ et le bitcoin s'est stabilisé près de 47 000 $; la Fed, qui entame mardi sa dernière réunion de l'année, devrait relever ses taux.",
    "summary_en": "The S&P 500 fell 1%, the Dow 0.7% and the Nasdaq 1.5%. Tesla sank 10.9% after ending merger talks with SpaceX, and Nvidia fell 6.9% after delaying its quarterly report filing (Micron -7.6%). The 10-year yield held at 5.01%, Brent fell 1.5% to $90.24 and bitcoin steadied near $47,000; the Fed, which starts its last meeting of the year Tuesday, is widely expected to hike rates.",
+   "time": "16:18",
+   "title": "Clôture : Wall Street recule avant la Fed; Tesla chute de 10,9 %, Nvidia de 6,9 %",
+   "title_en": "Close: Wall Street falls ahead of the Fed as Tesla tumbles 10.9% and Nvidia drops 6.9%",
    "url": "https://www.961bbb.com/2026/12/07/19770/"
   },
   {
-   "date": "2026-12-07",
-   "time": "13:23",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "spx500"
    ],
-   "title": "Eli Lilly lance un rachat d'actions de 30 G$ et hausse son dividende de 15 %",
-   "title_en": "Eli Lilly launches $30B buyback and raises dividend by 15%",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Eli Lilly annonce un nouveau programme de rachat d'actions de 30 milliards $, qui débutera une fois épuisés les 6 milliards restants du programme actuel, soit le double de celui autorisé il y a deux ans. Le dividende trimestriel augmente de 15 %; la santé sert de valeur refuge face au repli de la tech dans le S&P 500.",
    "summary_en": "Eli Lilly announced a new $30 billion share repurchase program, starting once the $6 billion left under its current plan is used, twice the size of the one authorized two years ago. The quarterly dividend rises 15%; healthcare is acting as a haven from the tech pullback in the S&P 500.",
+   "time": "13:23",
+   "title": "Eli Lilly lance un rachat d'actions de 30 G$ et hausse son dividende de 15 %",
+   "title_en": "Eli Lilly launches $30B buyback and raises dividend by 15%",
    "url": "https://www.investing.com/news/stock-market-news/eli-lilly-launches-30b-buyback-and-raises-dividend-by-15-5071577"
   },
   {
@@ -2337,40 +2353,36 @@
    "url": "https://www.investing.com/news/stock-market-news/wall-street-extends-the-day-faces-test-of-overnight-liquidity-5071529"
   },
   {
-   "date": "2026-12-07",
-   "time": "12:19",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad"
    ],
-   "title": "Le pétrole glisse dans une séance agitée, perspectives d'offre mitigées",
-   "title_en": "Oil slips in choppy session on mixed supply outlook",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Après une hausse en début de séance, le WTI reculait de 73 cents (0,88 %) à 82,42 $ et le Brent de 50 cents à 91,13 $ vers 11 h 28. Les attaques contre des pétroliers dans le Golfe soutiennent les prix, mais l'AIE prévoit un surplus mondial ce trimestre, l'OPEP+ maintient ses quotas jusqu'en 2027 et Saudi Aramco a réduit ses prix de janvier pour l'Asie à leur plus bas depuis au moins 2003.",
    "summary_en": "After rising early, WTI was down 73 cents (0.88%) at $82.42 and Brent down 50 cents at $91.13 around 11:28 a.m. Tanker attacks in the Gulf support prices, but the IEA expects a global surplus this quarter, OPEC+ is keeping quotas into 2027 and Saudi Aramco cut January prices for Asia to their lowest since at least 2003.",
+   "time": "12:19",
+   "title": "Le pétrole glisse dans une séance agitée, perspectives d'offre mitigées",
+   "title_en": "Oil slips in choppy session on mixed supply outlook",
    "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
   },
   {
-   "date": "2026-12-07",
-   "time": "12:09",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Nasdaq 100 : correction profonde, mais marché baissier pas encore confirmé",
-   "title_en": "Nasdaq 100 bear market status: deep correction, not yet confirmed",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le Nasdaq 100 se situait à 26 451,92 points vers midi, environ 15,3 % sous son sommet de clôture record de 31 224,7 du 6 octobre. Le plancher de clôture du 20 novembre (25 029, -19,8 %) est resté juste au-dessus du seuil de -20 %, alors que le creux intrajournalier de 24 910,48 l'a franchi. Investing.com cite la zone de 24 910–25 300 comme soutien et 27 750 (sommet du 3 décembre) comme résistance.",
    "summary_en": "The Nasdaq 100 stood at 26,451.92 around midday, about 15.3% below its record close of 31,224.7 on Oct. 6. The Nov. 20 closing low (25,029, -19.8%) stayed just above the -20% threshold, while the 24,910.48 intraday low breached it. Investing.com cites 24,910–25,300 as support and 27,750 (the Dec. 3 high) as resistance.",
+   "time": "12:09",
+   "title": "Nasdaq 100 : correction profonde, mais marché baissier pas encore confirmé",
+   "title_en": "Nasdaq 100 bear market status: deep correction, not yet confirmed",
    "url": "https://www.investing.com/news/stock-market-news/nasdaq-100-bear-market-status-deep-correction-not-yet-confirmed-93CH-5071480"
   },
   {
-   "date": "2026-12-07",
-   "time": "11:23",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "usd",
     "spx500",
@@ -2380,211 +2392,215 @@
     "eurusd",
     "usdjpy"
    ],
-   "title": "La Fed devrait relever ses taux le 9 décembre : ce que ça signifie pour les emprunteurs",
-   "title_en": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "Selon CNBC, la Réserve fédérale devrait vraisemblablement hausser ses taux directeurs à l'issue de sa réunion du 9 décembre, ce qui renchérirait le coût des emprunts. Une hausse soutiendrait le dollar et pèserait sur les actions et l'or, déjà sous pression avant la décision.",
    "summary_en": "According to CNBC, the Federal Reserve is likely to raise its policy rate at the end of its Dec. 9 meeting, making borrowing more expensive. A hike would support the dollar and weigh on stocks and gold, already under pressure ahead of the decision.",
+   "time": "11:23",
+   "title": "La Fed devrait relever ses taux le 9 décembre : ce que ça signifie pour les emprunteurs",
+   "title_en": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
    "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
   },
   {
-   "date": "2026-12-07",
-   "time": "10:42",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "spx500"
    ],
-   "title": "Eli Lilly : son médicament anti-obésité de nouvelle génération, le rétatrutide, surpasse Zepbound dans un essai comparatif",
-   "title_en": "Lilly's next-generation obesity drug retatrutide tops its best seller Zepbound in head-to-head trial",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Dans un essai de 80 semaines auprès de 863 patients, le rétatrutide d'Eli Lilly a fait perdre 25,7 % du poids corporel, contre 20,3 % pour Zepbound; les abandons pour effets indésirables ont toutefois été plus élevés (7,9 % contre 3,9 %). Le titre de Lilly, l'une des plus grosses capitalisations du S&P 500, bougeait peu (environ -0,3 %) alors que la santé sert de refuge face aux craintes sur la tech.",
    "summary_en": "In an 80-week trial of 863 patients, Eli Lilly's retatrutide produced 25.7% body-weight loss versus 20.3% for Zepbound, though discontinuations due to adverse events were higher (7.9% vs 3.9%). Lilly shares, among the largest S&P 500 weights, were little changed (about -0.3%) as healthcare serves as a haven from tech jitters.",
+   "time": "10:42",
+   "title": "Eli Lilly : son médicament anti-obésité de nouvelle génération, le rétatrutide, surpasse Zepbound dans un essai comparatif",
+   "title_en": "Lilly's next-generation obesity drug retatrutide tops its best seller Zepbound in head-to-head trial",
    "url": "https://www.investing.com/news/stock-market-news/lillys-nextgeneration-obesity-drug-tops-its-current-best-seller-in-headtohead-trial-5070577"
   },
   {
-   "date": "2026-12-07",
-   "time": "10:19",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "audusd",
     "nzdusd"
    ],
-   "title": "BofA recommande de vendre l'AUD/NZD avant les décisions de la RBA et de la RBNZ",
-   "title_en": "BofA recommends selling AUD/NZD ahead of central bank meetings",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Bank of America recommande une position vendeuse sur l'AUD/NZD, avec une cible à 1,1951 et un arrêt à 1,24; la paire a reculé de 0,2 % à 1,2207 lundi. La banque s'attend à un statu quo de la RBA et à une hausse de taux de la RBNZ cette semaine, et juge que la baisse des prix de l'énergie et un ralentissement de la Chine pèseront davantage sur le dollar australien que sur le kiwi.",
    "summary_en": "Bank of America recommends a short AUD/NZD position, targeting 1.1951 with a stop at 1.24; the pair fell 0.2% to 1.2207 on Monday. The bank expects the RBA to hold and the RBNZ to hike this week, and sees lower energy prices and weaker Chinese growth weighing more on the Aussie than the kiwi.",
+   "time": "10:19",
+   "title": "BofA recommande de vendre l'AUD/NZD avant les décisions de la RBA et de la RBNZ",
+   "title_en": "BofA recommends selling AUD/NZD ahead of central bank meetings",
    "url": "https://investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381"
   },
   {
-   "date": "2026-12-07",
-   "time": "10:04",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "xauusd",
     "xagusd",
     "usd"
    ],
-   "title": "L'or recule avant la Fed : les investisseurs soupèsent la perspective d'un resserrement",
-   "title_en": "Gold prices retreat as investors weigh Fed tightening outlook",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'or au comptant cède 0,35 % à 3 781,07 $ l'once vers 10 h (HE), tandis que les contrats à terme américains gagnent 0,56 % à 3 804,10 $; l'argent perd 1,4 % à 45,50 $. Les swaps anticipent une hausse de 25 points de base à la réunion de la Fed de mercredi, suivie de l'IPC de novembre jeudi. Malgré un gain de près de 4 % la semaine dernière, l'or reste en voie de connaître sa pire année depuis 2013.",
    "summary_en": "Spot gold fell 0.35% to $3,781.07/oz around 10:00 ET, while U.S. gold futures rose 0.56% to $3,804.10; silver dropped 1.4% to $45.50. Swaps point to a 25-basis-point hike at Wednesday's Fed meeting, followed by November CPI on Thursday. Despite a nearly 4% gain last week, gold remains on course for its weakest year since 2013.",
+   "time": "10:04",
+   "title": "L'or recule avant la Fed : les investisseurs soupèsent la perspective d'un resserrement",
+   "title_en": "Gold prices retreat as investors weigh Fed tightening outlook",
    "url": "https://www.investing.com/news/commodities-news/gold-rises-for-fourth-day-as-traders-reassess-fed-rate-outlook-ahead-of-meeting-5069815"
   },
   {
-   "date": "2026-12-07",
-   "time": "08:46",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "spx500",
     "nasdaq",
     "us30",
     "usd"
    ],
-   "title": "Aperçu de la semaine pour le Dow, le Nasdaq et le S&P 500 : la Fed approche après la vente de l'IA",
-   "title_en": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Vendredi, le S&P 500 a perdu 1,47 % à 7 297,07, le Nasdaq 2,37 % à 24 186,78 et le Dow 0,77 % à 50 760,79, Nvidia chutant de près de 8 % sur un possible retard de son rapport 10-Q. La Fed devrait relever son taux mercredi (fourchette actuelle de 3,75 % à 4 %, PCE de base à 3,3 % en octobre), avec la conférence de Kevin Warsh et les projections, puis l'IPC jeudi. Les marchés guetteront les signaux sur d'autres hausses en 2027.",
    "summary_en": "On Friday the S&P 500 fell 1.47% to 7,297.07, the Nasdaq 2.37% to 24,186.78 and the Dow 0.77% to 50,760.79, with Nvidia down nearly 8% on a possible delay to its 10-Q filing. The Fed is widely expected to hike on Wednesday (current range 3.75%-4%, October core PCE at 3.3%), with Chair Kevin Warsh's press conference and projections, followed by CPI on Thursday. Investors will watch for signals on further hikes in 2027.",
+   "time": "08:46",
+   "title": "Aperçu de la semaine pour le Dow, le Nasdaq et le S&P 500 : la Fed approche après la vente de l'IA",
+   "title_en": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
    "url": "https://www.investing.com/news/stock-market-news/dow-jones-nasdaq-sp-500-weekly-preview-fed-decision-looms-after-ailed-selloff-5071108"
   },
   {
-   "date": "2026-12-07",
-   "time": "07:58",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad",
     "xauusd"
    ],
-   "title": "Les contrats à terme du TSX montent avec le rebond du pétrole; la Banque du Canada décide mercredi",
-   "title_en": "TSX futures rise on oil rebound; BoC rate call looms",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les contrats à terme du S&P/TSX gagnent 0,1 % alors que le pétrole rebondit après deux jours de baisse : le Brent monte de 1,4 % vers 92,90 $ et le WTI de 1,4 % à environ 84,30 $, les risques sur le transport maritime au Moyen-Orient refaisant surface. L'once d'or recule de 0,5 % près de 3 778 $. La Banque du Canada annonce sa décision mercredi à 9 h 45 HE; économistes et marchés s'attendent largement à une deuxième hausse de suite du taux directeur, actuellement à 2,5 %.",
    "summary_en": "S&P/TSX futures are up 0.1% as crude rebounds after two days of losses: Brent rises 1.4% toward $92.90 and WTI 1.4% to about $84.30 as Middle East shipping risks resurface. Spot gold slips 0.5% to near $3,778. The Bank of Canada decides Wednesday at 9:45 a.m. ET; economists and markets widely expect a second straight hike from the current 2.5% policy rate.",
+   "time": "07:58",
+   "title": "Les contrats à terme du TSX montent avec le rebond du pétrole; la Banque du Canada décide mercredi",
+   "title_en": "TSX futures rise on oil rebound; BoC rate call looms",
    "url": "https://ca.investing.com/news/stock-market-news/tsx-futures--rise-on-oil-rebound-boc-rate-call-looms-4999175"
   },
   {
-   "date": "2026-12-07",
-   "time": "07:00",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500",
     "us30"
    ],
-   "title": "Les contrats à terme de Wall Street reculent après l'appel d'Anthropic à ralentir l'IA; la décision de la Fed approche",
-   "title_en": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les contrats à terme sur les indices américains glissent avant l'ouverture, selon Investing.com, après l'appel du PDG d'Anthropic à un ralentissement mondial de l'IA. La décision de la Fed mercredi reste au centre de l'attention. (Article non lisible pour l'instant : résumé fondé sur le titre seulement.)",
    "summary_en": "U.S. stock index futures slid before the open, according to Investing.com, after Anthropic's CEO called for a global AI slowdown. Wednesday's Fed decision remains in focus. (Article could not be read: summary based on the headline only.)",
+   "time": "07:00",
+   "title": "Les contrats à terme de Wall Street reculent après l'appel d'Anthropic à ralentir l'IA; la décision de la Fed approche",
+   "title_en": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-4816067"
   },
   {
-   "date": "2026-12-07",
-   "time": "06:52",
-   "source": "Reuters via Investing.com",
-   "impact": "high",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Tesla et SpaceX mettent fin à leurs discussions de fusion; Tesla chute de plus de 10 % avant l'ouverture",
-   "title_en": "Tesla, SpaceX call off merger talks after valuation deadlock",
+   "date": "2026-12-07",
+   "impact": "high",
+   "source": "Reuters via Investing.com",
    "summary": "Tesla et SpaceX abandonnent leurs discussions de fusion, faute d'entente sur les conditions, dont l'évaluation et la gouvernance. Tesla valait 1 620 G$ à la dernière clôture et SpaceX 1 790 G$; l'action Tesla recule de plus de 10 % avant l'ouverture, tandis que SpaceX gagne 2 %. La transaction aurait été la plus grosse fusion de l'histoire; le recul de Tesla pèse sur les contrats à terme du Nasdaq.",
    "summary_en": "Tesla and SpaceX have called off merger talks after failing to agree on terms including valuation and governance. Tesla was valued at $1.62 trillion at the last close and SpaceX at $1.79 trillion; Tesla shares fell more than 10% premarket while SpaceX gained 2%. The deal would have been the largest merger in history; Tesla's drop weighs on Nasdaq futures.",
+   "time": "06:52",
+   "title": "Tesla et SpaceX mettent fin à leurs discussions de fusion; Tesla chute de plus de 10 % avant l'ouverture",
+   "title_en": "Tesla, SpaceX call off merger talks after valuation deadlock",
    "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
   },
   {
-   "date": "2026-12-07",
-   "time": "06:41",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "Le bitcoin rebondit de plus de 17 % depuis son creux de deux ans, les craintes sur le chiffrement s'apaisent avant la Fed",
-   "title_en": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Le bitcoin gagnait environ 3,2 % depuis minuit UTC, prolongeant un rebond de plus de 17 % depuis son creux de samedi près de 40 800 $, son plus bas depuis janvier 2024, après que les firmes d'IA eurent dit que les failles de chiffrement découvertes ne posaient pas de menace immédiate. Il sort d'une baisse d'environ 23 % la semaine dernière, une neuvième semaine de recul d'affilée, et les FNB bitcoin au comptant ont perdu 1,8 G$ sur la semaine. L'indice Fear and Greed est à 4 (« peur extrême ») avant la décision de la Fed mercredi et l'IPC de jeudi.",
    "summary_en": "Bitcoin was up about 3.2% since midnight UTC, extending a rebound of more than 17% from Saturday's low near $40,800, its weakest since January 2024, after AI firms said the encryption weaknesses they found pose no immediate threat. It follows a roughly 23% drop last week, a ninth straight weekly decline, with spot bitcoin ETFs losing $1.8 billion over the week. The Fear and Greed Index sits at 4 ('extreme fear') ahead of Wednesday's Fed decision and Thursday's CPI.",
+   "time": "06:41",
+   "title": "Le bitcoin rebondit de plus de 17 % depuis son creux de deux ans, les craintes sur le chiffrement s'apaisent avant la Fed",
+   "title_en": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
    "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
   },
   {
-   "date": "2026-12-07",
-   "time": "06:03",
-   "source": "Reuters via Investing.com",
-   "impact": "high",
    "assets": [
     "spx500",
     "nasdaq",
     "us30",
     "usd"
    ],
-   "title": "Contrats à terme : le Dow monte, le Nasdaq recule; Nvidia encore sous pression avant la Fed",
-   "title_en": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
+   "date": "2026-12-07",
+   "impact": "high",
+   "source": "Reuters via Investing.com",
    "summary": "Vers 5 h 25 HE, les contrats du Dow gagnent 124 points (+0,24 %), ceux du S&P 500 sont stables (+0,02 %) et ceux du Nasdaq 100 cèdent 90 points (-0,33 %). Nvidia perd 3,5 % avant l'ouverture, après une chute de 7,8 % à la séance précédente, ayant retardé son 10-Q et signalé des lacunes de contrôle interne. La Fed devrait relever ses taux de 25 pb mercredi (LSEG), et l'IPC sort jeudi; le 10 ans américain est à 5,02 %.",
    "summary_en": "Around 5:25 a.m. ET, Dow futures rose 124 points (+0.24%), S&P 500 futures were flat (+0.02%) and Nasdaq 100 futures fell 90 points (-0.33%). Nvidia was down 3.5% premarket after a 7.8% drop in the prior session, having delayed its 10-Q and flagged internal-control gaps. The Fed is expected to hike 25 bps on Wednesday (LSEG), with CPI due Thursday; the U.S. 10-year yield is at 5.02%.",
+   "time": "06:03",
+   "title": "Contrats à terme : le Dow monte, le Nasdaq recule; Nvidia encore sous pression avant la Fed",
+   "title_en": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
    "url": "https://www.investing.com/news/economy-news/sp-dow-futures-drift-as-investors-reassess-ai-trade-before-fed-meet-5070398"
   },
   {
-   "date": "2026-12-07",
-   "time": "05:30",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "spx500",
     "nasdaq",
     "us30"
    ],
-   "title": "Goldman : un virage de la Fed, plutôt que l'IA, serait la voie la moins coûteuse vers une hausse des actions en 2027",
-   "title_en": "Goldman says Fed pivot, not AI, is cheapest path to 2027 upside for stocks",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Selon Goldman Sachs, un changement de cap de la Fed offrirait aux investisseurs une façon moins coûteuse que les titres liés à l'IA de miser sur une hausse des actions en 2027. L'avis tombe en pleine correction de la tech et avant la décision de la Fed mercredi, où une hausse de taux est attendue.",
    "summary_en": "Goldman Sachs says a Fed pivot, rather than AI-linked stocks, offers investors the cheapest path to equity upside in 2027. The view comes amid a tech selloff and ahead of Wednesday's Fed decision, where a rate hike is expected.",
+   "time": "05:30",
+   "title": "Goldman : un virage de la Fed, plutôt que l'IA, serait la voie la moins coûteuse vers une hausse des actions en 2027",
+   "title_en": "Goldman says Fed pivot, not AI, is cheapest path to 2027 upside for stocks",
    "url": "https://www.investing.com/news/stock-market-news/goldman-says-fed-pivot-not-ai-is-cheapest-path-to-2027-upside-for-stocks-5070297"
   },
   {
-   "date": "2026-12-07",
-   "time": "03:28",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "usoil",
     "eurusd"
    ],
-   "title": "Les Bourses européennes reculent légèrement, la tech pèse; PIB et Fed en vue",
-   "title_en": "European shares edge lower as tech weighs; GDP data, Fed in focus",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Le STOXX 600 cédait 0,17 % à 655,47 points tôt lundi, après deux semaines de hausse, plombé par la tech (-0,4 %; Infineon -2 %, ASML -0,8 %) et la prudence sur l'IA avant le rapport retardé de Nvidia. La hausse du pétrole pesait sur les transporteurs aériens. Les investisseurs attendent le PIB révisé de la zone euro au 3e trimestre et la décision de taux de la Fed plus tard cette semaine.",
    "summary_en": "The STOXX 600 was down 0.17% at 655.47 points early Monday after two straight weekly gains, weighed by tech (-0.4%; Infineon -2%, ASML -0.8%) amid AI caution ahead of Nvidia's delayed report. Higher oil prices weighed on airlines. Investors await revised euro zone Q3 GDP and the Fed's rate decision later this week.",
+   "time": "03:28",
+   "title": "Les Bourses européennes reculent légèrement, la tech pèse; PIB et Fed en vue",
+   "title_en": "European shares edge lower as tech weighs; GDP data, Fed in focus",
    "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140"
   },
   {
-   "date": "2026-12-07",
-   "time": "02:51",
-   "source": "Reuters via Investing.com",
-   "impact": "high",
    "assets": [
     "usdjpy",
     "usd"
    ],
-   "title": "La Banque du Japon s'apprête à relever son taux à 1,5 % en décembre, prudente sur une hausse rapprochée (sources)",
-   "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+   "date": "2026-12-07",
+   "impact": "high",
+   "source": "Reuters via Investing.com",
    "summary": "Selon des sources de Reuters, la BoJ devrait porter son taux directeur de 1,25 % à 1,5 % à sa réunion des 17 et 18 décembre, une troisième hausse cette année et un sommet depuis 1995, mais reste prudente sur une hausse rapprochée par la suite. Le dollar a brièvement dépassé 160 yens, un niveau qui ravive le risque d'intervention; la PM Sanae Takaichi a affirmé lundi que le Japon et les États-Unis se coordonneront étroitement face à la chute du yen. Un facteur clé pour le yen et l'USD/JPY.",
    "summary_en": "According to Reuters sources, the BOJ is expected to raise its policy rate from 1.25% to 1.5% at its Dec. 17-18 meeting, a third hike this year and the highest since 1995, but is cautious about a back-to-back hike afterward. The dollar briefly rose above 160 yen, a level that revives intervention risk; PM Sanae Takaichi said Monday that Japan and the US will coordinate closely on the yen's falls. A key factor for the yen and USD/JPY.",
+   "time": "02:51",
+   "title": "La Banque du Japon s'apprête à relever son taux à 1,5 % en décembre, prudente sur une hausse rapprochée (sources)",
+   "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
    "url": "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
   },
   {
-   "date": "2026-12-07",
-   "time": "00:54",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq"
    ],
-   "title": "Anthropic recule de 2,46 % : Dario Amodei réclame un ralentissement mondial de l'IA",
-   "title_en": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
+   "date": "2026-12-07",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'action d'Anthropic perdait 2,46 % à 122,90 $ tôt en préouverture, après un bond de plus de 30 % la semaine dernière. Dario Amodei dit qu'il n'appuierait une pause de l'IA que si elle était mondiale, vérifiable et incluait la Chine, des chances « très faibles », et prône plutôt un ralentissement mondial avec une forte réglementation et des contrôles à l'exportation de puces. Le message pèse sur le sentiment envers la tech et l'IA, déjà fragile avant la Fed.",
    "summary_en": "Anthropic shares fell 2.46% to $122.90 in early pre-market trading after surging more than 30% last week. Dario Amodei said he would back an AI pause only if it were global, verifiable and included China, which he called 'very low' odds, favouring instead a global slowdown with strong regulation and chip export controls. The message weighs on already fragile tech and AI sentiment ahead of the Fed.",
+   "time": "00:54",
+   "title": "Anthropic recule de 2,46 % : Dario Amodei réclame un ralentissement mondial de l'IA",
+   "title_en": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
    "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
   },
   {
@@ -2669,17 +2685,17 @@
    "url": "https://www.investing.com/news/stock-market-news/kioxia-shares-surge-on-137-bln-buyback-us-listing-plans-5069878"
   },
   {
-   "date": "2026-12-06",
-   "time": "21:54",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "audusd"
    ],
-   "title": "Aperçu RBA : statu quo attendu à 4,85 % mardi, la croissance australienne ralentit",
-   "title_en": "RBA preview Dec: hold expected amid signs of cooling economic growth",
+   "date": "2026-12-06",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "La Banque de réserve d'Australie devrait maintenir son taux directeur à 4,85 %, son plus haut depuis 2008, après 125 points de base de hausses cette année; l'emploi a déçu en septembre et octobre et le PIB du 3e trimestre a été faible, mais l'inflation reste au-dessus de la cible de 2 à 3 %. Les marchés voient une baisse de taux seulement en 2027; l'AUD/USD a touché un creux d'un an la semaine dernière et recule de 1,5 % en 2026.",
    "summary_en": "The Reserve Bank of Australia is expected to hold its cash rate at 4.85%, its highest since 2008, after 125 basis points of hikes this year; jobs data disappointed in September and October and Q3 GDP underwhelmed, but inflation remains above the 2%-3% target. Markets see the next move as a cut only in 2027; AUD/USD hit a one-year low last week and is down 1.5% in 2026.",
+   "time": "21:54",
+   "title": "Aperçu RBA : statu quo attendu à 4,85 % mardi, la croissance australienne ralentit",
+   "title_en": "RBA preview Dec: hold expected amid signs of cooling economic growth",
    "url": "https://investing.com/news/economy-news/rba-preview-dec-hold-expected-amid-signs-of-cooling-economic-growth-5069869"
   },
   {
@@ -2830,28 +2846,6 @@
    "title": "Les Bourses américaines lancent la négociation 23 h sur 24, 5 jours sur 7",
    "title_en": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
    "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
-  },
-  {
-   "assets": [
-    "spx500",
-    "nasdaq",
-    "us30",
-    "rut",
-    "usd",
-    "xauusd",
-    "eurusd",
-    "usdjpy",
-    "btcusd"
-   ],
-   "date": "2026-12-04",
-   "impact": "high",
-   "source": "Reuters via Kitco",
-   "summary": "La Fed tient sa dernière réunion de 2026 mercredi, avec projections économiques et conférence de presse du président Kevin Warsh; une hausse d'un quart de point est largement attendue (fourchette actuelle 3,75 %-4 %), et le « dot plot » devrait signaler environ deux hausses en 2027. L'IPC de novembre suit jeudi, alors que le PCE de base d'octobre était à 3,3 % sur un an. Le S&P 500 était environ 5 % sous son record du 6 octobre et en hausse de 8 % en 2026 : un ton plus agressif que prévu pourrait peser sur les actions et soutenir le dollar.",
-   "summary_en": "The Fed holds its final 2026 meeting on Wednesday, with economic projections and a press conference by Chair Kevin Warsh; a quarter-point hike is widely expected (current range 3.75%-4%), and the dot plot is seen signaling about two hikes in 2027. November CPI follows on Thursday, with October core PCE at 3.3% year over year. The S&P 500 was about 5% below its Oct. 6 record and up 8% for 2026: a more hawkish tone than expected could weigh on stocks and support the dollar.",
-   "time": "07:34",
-   "title": "Semaine à venir : la décision de la Fed du 9 décembre et l'IPC du 10 mettront à l'épreuve le rebond de Wall Street",
-   "title_en": "Wall St Week Ahead: Fed interest rate outlook set to test US stock market's rebound",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
   }
  ],
  "live": {
