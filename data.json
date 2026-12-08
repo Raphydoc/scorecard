@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T15:46:00Z",
+ "updatedAt": "2026-12-08T15:42:28Z",
  "econ": {
   "values": {
    "adp": {
@@ -2238,6 +2238,22 @@
  "news": [
   {
    "date": "2026-12-08",
+   "time": "09:46",
+   "source": "Reuters via Investing.com",
+   "impact": "med",
+   "assets": [
+    "spx500",
+    "nasdaq",
+    "us30"
+   ],
+   "title": "Wall Street ouvre en hausse après la chute alimentée par l'IA",
+   "title_en": "Wall St opens higher after AI-led drop",
+   "summary": "Les principaux indices américains ont ouvert en hausse mardi après une baisse alimentée par le scepticisme sur la croissance de l'IA : le Dow gagnait 28,3 points (+0,06 %) à 50 448,94, le S&P 500 12,8 points (+0,18 %) à 7 235,29 et le Nasdaq 73,2 points (+0,31 %) à 23 899,27. Nvidia était en voie de briser une série de quatre séances de baisse, alors que les investisseurs attendent la dernière réunion de l'année de la Fed.",
+   "summary_en": "Wall Street's main indexes opened higher on Tuesday after a fall fueled by AI growth skepticism: the Dow rose 28.3 points (0.06%) to 50,448.94, the S&P 500 gained 12.8 points (0.18%) to 7,235.29 and the Nasdaq added 73.2 points (0.31%) to 23,899.27. Nvidia was on track to snap a four-session losing streak as investors await the Fed's final meeting of the year.",
+   "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-after-ailed-drop-5074043"
+  },
+  {
+   "date": "2026-12-08",
    "time": "07:15",
    "source": "CoinDesk",
    "impact": "med",
@@ -2250,6 +2266,21 @@
    "summary": "Le bitcoin, autour de 47 446 $, a perdu environ 43 % depuis septembre, alors que son rendement médian au T4 depuis 2010 est de +28 %; il faut remonter à 2018 pour un T4 aussi mauvais. À l'inverse, l'indice du dollar (DXY) a gagné plus de 3 % ce trimestre, porté par la hausse de taux attendue de la Fed. Les marchés anticipent presque entièrement une hausse de 25 points de base mercredi et en voient deux autres en 2027.",
    "summary_en": "Bitcoin, around $47,446, has fallen about 43% since September, versus a median Q4 return of +28% since 2010; the last Q4 this bad was 2018. Meanwhile the dollar index (DXY) is up more than 3% this quarter on the expected Fed rate hike. Markets almost fully price a 25-basis-point hike on Wednesday and see two more increases in 2027.",
    "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "07:14",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Avant l'ouverture : Nvidia rebondit, Toll Brothers chute de 9 % et Cogent plonge de 20 %",
+   "title_en": "Premarket movers: Nvidia rebounds, Cogent plunges on FDA safety requirements",
+   "summary": "Nvidia gagnait 2,4 % avant l'ouverture après avoir perdu plus de 16 % en quatre séances; Jensen Huang témoigne devant le Congrès le 10 décembre. Toll Brothers reculait de 9 % (BPA ajusté de 4,11 $ contre environ 4,85 $ attendu), Cogent Biosciences plongeait de 20 % après des exigences de sécurité de la FDA, et Tesla cédait 1,48 % après l'échec des pourparlers de fusion avec SpaceX.",
+   "summary_en": "Nvidia rose 2.4% premarket after losing more than 16% over four sessions; Jensen Huang testifies before Congress on Dec. 10. Toll Brothers fell 9% (adjusted EPS of $4.11 vs. about $4.85 expected), Cogent Biosciences plunged 20% after FDA safety requirements, and Tesla slipped 1.48% after merger talks with SpaceX collapsed.",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-rebounds-cogent-plunges-on-fda-safety-requirements-5073374"
   },
   {
    "assets": [
@@ -2835,37 +2866,6 @@
    "title": "Goldman : un virage de la Fed, plutôt que l'IA, serait la voie la moins coûteuse vers une hausse des actions en 2027",
    "title_en": "Goldman says Fed pivot, not AI, is cheapest path to 2027 upside for stocks",
    "url": "https://www.investing.com/news/stock-market-news/goldman-says-fed-pivot-not-ai-is-cheapest-path-to-2027-upside-for-stocks-5070297"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "usoil",
-    "eurusd"
-   ],
-   "date": "2026-12-07",
-   "impact": "med",
-   "source": "Reuters via Investing.com",
-   "summary": "Le STOXX 600 cédait 0,17 % à 655,47 points tôt lundi, après deux semaines de hausse, plombé par la tech (-0,4 %; Infineon -2 %, ASML -0,8 %) et la prudence sur l'IA avant le rapport retardé de Nvidia. La hausse du pétrole pesait sur les transporteurs aériens. Les investisseurs attendent le PIB révisé de la zone euro au 3e trimestre et la décision de taux de la Fed plus tard cette semaine.",
-   "summary_en": "The STOXX 600 was down 0.17% at 655.47 points early Monday after two straight weekly gains, weighed by tech (-0.4%; Infineon -2%, ASML -0.8%) amid AI caution ahead of Nvidia's delayed report. Higher oil prices weighed on airlines. Investors await revised euro zone Q3 GDP and the Fed's rate decision later this week.",
-   "time": "03:28",
-   "title": "Les Bourses européennes reculent légèrement, la tech pèse; PIB et Fed en vue",
-   "title_en": "European shares edge lower as tech weighs; GDP data, Fed in focus",
-   "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140"
-  },
-  {
-   "assets": [
-    "usdjpy",
-    "usd"
-   ],
-   "date": "2026-12-07",
-   "impact": "high",
-   "source": "Reuters via Investing.com",
-   "summary": "Selon des sources de Reuters, la BoJ devrait porter son taux directeur de 1,25 % à 1,5 % à sa réunion des 17 et 18 décembre, une troisième hausse cette année et un sommet depuis 1995, mais reste prudente sur une hausse rapprochée par la suite. Le dollar a brièvement dépassé 160 yens, un niveau qui ravive le risque d'intervention; la PM Sanae Takaichi a affirmé lundi que le Japon et les États-Unis se coordonneront étroitement face à la chute du yen. Un facteur clé pour le yen et l'USD/JPY.",
-   "summary_en": "According to Reuters sources, the BOJ is expected to raise its policy rate from 1.25% to 1.5% at its Dec. 17-18 meeting, a third hike this year and the highest since 1995, but is cautious about a back-to-back hike afterward. The dollar briefly rose above 160 yen, a level that revives intervention risk; PM Sanae Takaichi said Monday that Japan and the US will coordinate closely on the yen's falls. A key factor for the yen and USD/JPY.",
-   "time": "02:51",
-   "title": "La Banque du Japon s'apprête à relever son taux à 1,5 % en décembre, prudente sur une hausse rapprochée (sources)",
-   "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-   "url": "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
   }
  ],
  "live": {
