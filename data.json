@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:47:18Z",
+  "updatedAt": "2026-12-08T10:47:13Z",
   "econ": {
     "values": {
       "adp": {
@@ -2223,24 +2223,53 @@
   "news": [
     {
       "date": "2026-12-08",
-      "time": "03:57",
+      "time": "04:54",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usd",
+        "eurusd",
+        "audusd",
+        "usdjpy",
+        "xauusd"
+      ],
+      "title": "Les obligations mondiales se redressent avec la pause de la RBA et la nervosité techno, avant la Fed",
+      "title_en": "Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
+      "summary": "Le rendement du Bund allemand à 10 ans recule à 3,212 % (4e baisse d'affilée) et celui de l'Australie à 10 ans à 4,784 %, après le maintien du taux de la RBA à 4,85 %. Le 10 ans américain reste autour de 5,00 %, alors que les contrats à terme donnent environ 95 % de chances d'une hausse de 25 points de base de la Fed (à 4 %–4,25 %) mercredi à 14 h. Des taux en repli hors États-Unis influencent l'EUR/USD, l'AUD/USD et l'USD/JPY à l'approche de la décision.",
+      "summary_en": "Germany's 10-year Bund yield fell to 3.212% (fourth straight decline) and Australia's 10-year to 4.784% after the RBA held its cash rate at 4.85%. The U.S. 10-year held around 5.00%, with futures pricing about a 95% chance of a 25-basis-point Fed hike to 4%–4.25% on Wednesday at 2 p.m. ET. Falling yields outside the U.S. weigh on EUR/USD, AUD/USD and USD/JPY ahead of the decision.",
+      "url": "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "04:41",
       "source": "Investing.com",
       "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "JPMorgan sabre de 42 % sa cible du Kospi coréen sur fond de craintes liées à l'IA",
-      "title_en": "JPMorgan cuts Korea's Kospi target by 42% on AI concerns",
+      "title": "Nvidia rebondit de 2,4 % avant l'ouverture après une chute de plus de 16 % en quatre séances",
+      "title_en": "Why is NVIDIA stock climbing today?",
+      "summary": "L'action Nvidia gagne 2,4 % avant l'ouverture mardi, après avoir perdu plus de 16 % en quatre séances à la suite du retard de son rapport 10-Q (le premier depuis 2006) et de faiblesses importantes reconnues dans ses contrôles financiers internes. UBS, Citigroup et Baird ont réduit leurs cibles lundi tout en gardant surtout des recommandations positives ou neutres; Jensen Huang retourne devant le Congrès le 10 décembre. Le poids de Nvidia en fait un moteur clé du Nasdaq et du S&P 500.",
+      "summary_en": "Nvidia shares rose 2.4% pre-market Tuesday after falling more than 16% over four sessions following its delayed 10-Q filing (its first late one since 2006) and acknowledged material weaknesses in internal financial controls. UBS, Citigroup and Baird cut price targets Monday while mostly keeping buy or neutral ratings; Jensen Huang returns before Congress on Dec. 10. Nvidia's weight makes it a key driver for the Nasdaq and S&P 500.",
+      "url": "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
+    },
+    {
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "JPMorgan abaisse sa cible 2027 du Kospi de 12 500 à 7 200 points (scénario de base) et de 15 000 à 9 000 (scénario optimiste), invoquant la détérioration du sentiment envers l'IA. Le Kospi, sommet au-dessus de 9 000 en juin, tourne autour de 5 000; Bernstein réduit aussi d'au moins 40 % ses cibles pour Samsung Electronics et SK Hynix. Le recul des valeurs des puces mémoire alimente la nervosité autour des titres technos de l'IA, poids lourds du Nasdaq et du S&P 500.",
       "summary_en": "JPMorgan cut its 2027 Kospi base-case target from 12,500 to 7,200 and its bull case from 15,000 to 9,000, citing worsening AI sentiment. The Kospi, which topped 9,000 in June, is now around 5,000; Bernstein also cut Samsung Electronics and SK Hynix targets by at least 40%. The memory-chip pullback adds to nervousness around AI tech stocks, heavyweights in the Nasdaq and S&P 500.",
+      "time": "03:57",
+      "title": "JPMorgan sabre de 42 % sa cible du Kospi coréen sur fond de craintes liées à l'IA",
+      "title_en": "JPMorgan cuts Korea's Kospi target by 42% on AI concerns",
       "url": "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-koreas-kospi-target-by-42-on-ai-concerns-93CH-5072845"
     },
     {
-      "date": "2026-12-08",
-      "time": "03:30",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "eurusd",
@@ -2248,117 +2277,121 @@
         "spx500",
         "nasdaq"
       ],
-      "title": "Les Bourses européennes montent grâce au recul du pétrole, avant une réunion cruciale de la Fed",
-      "title_en": "European shares rise on falling oil ahead of high-stakes Fed meeting",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les actions européennes progressent mardi matin, soutenues par la baisse des prix du pétrole, alors que les investisseurs se positionnent avant la réunion de la Fed de cette semaine. Un pétrole plus faible allège les craintes d'inflation et donne le ton aux contrats à terme américains avant la décision de mercredi. (Article non accessible pour le moment : résumé fondé sur le titre.)",
       "summary_en": "European stocks gained Tuesday morning, supported by lower oil prices, as investors position ahead of this week's Fed meeting. Weaker oil eases inflation worries and sets the tone for U.S. futures before Wednesday's decision. (Article not accessible at the moment: summary based on the headline.)",
+      "time": "03:30",
+      "title": "Les Bourses européennes montent grâce au recul du pétrole, avant une réunion cruciale de la Fed",
+      "title_en": "European shares rise on falling oil ahead of high-stakes Fed meeting",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-rise-on-falling-oil-ahead-of-highstakes-fed-meeting-5072713"
     },
     {
-      "date": "2026-12-08",
-      "time": "02:36",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "usdcad"
       ],
-      "title": "Le pétrole prolonge son repli, les craintes de surplus l'emportant sur le risque dans le détroit d'Ormuz",
-      "title_en": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Les cours du pétrole poursuivent leur baisse mardi, les inquiétudes quant à un surplus d'offre l'emportant sur les risques pour la navigation dans le détroit d'Ormuz. Un pétrole plus faible touche directement le WTI et peut peser sur le dollar canadien, devise liée au brut. (Article non lisible pour l'instant; résumé fondé sur le titre.)",
       "summary_en": "Oil prices extended their decline on Tuesday as concerns about a supply surplus outweighed shipping risks in the Strait of Hormuz. Weaker crude directly hits WTI and can weigh on the oil-linked Canadian dollar. (Article not readable for now; summary based on the headline.)",
+      "time": "02:36",
+      "title": "Le pétrole prolonge son repli, les craintes de surplus l'emportant sur le risque dans le détroit d'Ormuz",
+      "title_en": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
       "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314"
     },
     {
-      "date": "2026-12-08",
-      "time": "02:17",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "usd",
         "spx500",
         "nasdaq",
         "xauusd"
       ],
-      "title": "Les rendements des bons du Trésor peu changés avant la réunion de décembre de la Fed",
-      "title_en": "Treasury yields little changed ahead of Fed's December meeting",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Les rendements des obligations du Trésor américain bougent peu en début de journée, les investisseurs restant prudents avant la décision de la Réserve fédérale attendue cette semaine. L'attente de la Fed fige le marché obligataire, ce qui pèse sur l'orientation du dollar, de l'or et des indices boursiers.",
       "summary_en": "U.S. Treasury yields are little changed early in the day as investors stay cautious ahead of the Federal Reserve's decision this week. Waiting on the Fed keeps the bond market in a holding pattern, which matters for the direction of the dollar, gold and stock indexes.",
+      "time": "02:17",
+      "title": "Les rendements des bons du Trésor peu changés avant la réunion de décembre de la Fed",
+      "title_en": "Treasury yields little changed ahead of Fed's December meeting",
       "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
     },
     {
-      "date": "2026-12-08",
-      "time": "01:29",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia peu susceptible de livrer la RTX Pro 5500 à la Chine, la contrebande de puces se déplaçant vers l'Europe (rapport)",
-      "title_en": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon un rapport relayé par Investing.com, Nvidia ne devrait probablement pas livrer sa puce RTX Pro 5500 en Chine, tandis que la contrebande de puces se déplacerait vers l'Europe. La nouvelle s'ajoute aux pressions sur Nvidia, qui pèse lourd dans le Nasdaq et le S&P 500. (Article non lisible pour l'instant; résumé basé sur le titre.)",
       "summary_en": "According to a report carried by Investing.com, Nvidia is unlikely to ship its RTX Pro 5500 chip to China, while chip smuggling is reportedly shifting to Europe. It adds to the pressure on Nvidia, a heavyweight in the Nasdaq and S&P 500. (Article not readable for now; summary based on the headline.)",
+      "time": "01:29",
+      "title": "Nvidia peu susceptible de livrer la RTX Pro 5500 à la Chine, la contrebande de puces se déplaçant vers l'Europe (rapport)",
+      "title_en": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614"
     },
     {
-      "date": "2026-12-08",
-      "time": "01:00",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Le repli du bitcoin met à l'épreuve son « effet Clochette », selon la Deutsche Bank",
-      "title_en": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Selon la Deutsche Bank, la chute du bitcoin met à l'épreuve son « effet Clochette », soit l'idée que sa valeur tient surtout à la confiance des investisseurs. L'article de CNBC présente les points à surveiller, dont la sécurité face à l'informatique quantique et les sorties de fonds des FNB bitcoin.",
       "summary_en": "According to Deutsche Bank, bitcoin's slump is testing its 'Tinkerbell effect' — the idea that its value depends largely on investor belief. CNBC outlines what to watch, including quantum-computing security and outflows from bitcoin ETFs.",
+      "time": "01:00",
+      "title": "Le repli du bitcoin met à l'épreuve son « effet Clochette », selon la Deutsche Bank",
+      "title_en": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank",
       "url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html"
     },
     {
-      "date": "2026-12-08",
-      "time": "00:21",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Krach du bitcoin : quatre entreprises vendent ou cèdent environ 1 100 BTC pour rembourser des prêts",
-      "title_en": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "La chute du bitcoin vers environ 40 800 $ a forcé quatre sociétés à vendre ou remettre leurs BTC à des créanciers : The Smarter Web Company a vendu 805 BTC (environ 28 % de ses avoirs) à une moyenne d'environ 44 400 $ pour rembourser sa ligne de crédit Coinbase, et Matador a cédé environ 139 BTC pour régler un prêt de 10,5 M$. Empery Digital a vendu le reste de ses bitcoins pour rembourser un prêt d'environ 35 M$. Ces ventes forcées illustrent la pression sur les entreprises qui empruntent contre leurs bitcoins.",
       "summary_en": "Bitcoin's drop to about $40,800 forced four companies to sell or hand over BTC to creditors: The Smarter Web Company sold 805 BTC (about 28% of holdings) at an average of roughly $44,400 to repay its Coinbase credit line, and Matador handed over about 139 BTC to settle a $10.5 million loan. Empery Digital sold its remaining bitcoin to repay a loan of about $35 million. The forced sales show the pressure on companies borrowing against their bitcoin.",
+      "time": "00:21",
+      "title": "Krach du bitcoin : quatre entreprises vendent ou cèdent environ 1 100 BTC pour rembourser des prêts",
+      "title_en": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
       "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
     },
     {
-      "date": "2026-12-07",
-      "time": "23:05",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "audusd",
         "usd",
         "usdjpy",
         "nzdusd"
       ],
-      "title": "La RBA maintient son taux à 4,85 %; le dollar australien glisse près d'un creux d'un an, le dollar US se raffermit",
-      "title_en": "RBA holds at 4.85%; Aussie dollar slides near one-year low as US dollar firms",
+      "date": "2026-12-07",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "La Banque de réserve d'Australie a laissé son taux directeur à 4,85 %; l'AUD/USD a reculé de 0,3 % à 0,6561 $, près de son plus bas en un an, et ANZ évoque le risque d'assouplissements plus hâtifs. Le DXY a gagné 0,1 % à 104,73 et l'USD/JPY 0,1 % à 160,46. Les marchés tiennent pour quasi certaine une hausse de 25 points de base de la Fed mercredi; le dollar a pris environ 5,5 % depuis le début septembre.",
       "summary_en": "The Reserve Bank of Australia left its cash rate at 4.85%; AUD/USD fell 0.3% to $0.6561, near a one-year low, and ANZ flagged risks of earlier easing. The dollar index rose 0.1% to 104.73 and USD/JPY 0.1% to 160.46. Markets see a 25-basis-point Fed hike on Wednesday as almost certain; the dollar is up about 5.5% since early September.",
+      "time": "23:05",
+      "title": "La RBA maintient son taux à 4,85 %; le dollar australien glisse près d'un creux d'un an, le dollar US se raffermit",
+      "title_en": "RBA holds at 4.85%; Aussie dollar slides near one-year low as US dollar firms",
       "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
     },
     {
-      "date": "2026-12-07",
-      "time": "22:48",
-      "source": "Reuters via Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia : des administrateurs envisagent de retarder encore le dépôt du 10-Q, selon Semafor",
-      "title_en": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+      "date": "2026-12-07",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Selon Semafor, certains administrateurs de Nvidia hésitent à respecter l'échéance de mercredi 10 décembre pour déposer le rapport trimestriel (10-Q) retardé, préférant prendre plus de temps pour régler les questions d'information financière et de contrôles internes; l'équipe financière vise toujours mercredi. Le retard est lié à une enquête sur les liens de Jensen Huang avec une ex-dirigeante de Megaspeed, et pourrait compliquer le programme de rachat de 150 G$. Un nouveau retard pèserait sur le Nasdaq et le S&P 500, déjà secoués par les craintes liées à l'IA.",
       "summary_en": "Per Semafor, some Nvidia directors are reluctant to rush to meet Wednesday's (Dec. 10) deadline for the delayed quarterly 10-Q, preferring more time to address financial reporting and internal-control questions; the finance team still aims for Wednesday. The delay stems from a probe into Jensen Huang's ties to a former Megaspeed executive and could complicate the recently expanded $150 billion buyback. A further delay would weigh on the Nasdaq and S&P 500, already shaken by AI jitters.",
+      "time": "22:48",
+      "title": "Nvidia : des administrateurs envisagent de retarder encore le dépôt du 10-Q, selon Semafor",
+      "title_en": "Nvidia directors mull further delay in filing earnings report, Semafor says",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356"
     },
     {
@@ -2379,19 +2412,19 @@
       "url": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303"
     },
     {
-      "date": "2026-12-07",
-      "time": "20:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd",
         "xagusd",
         "usd"
       ],
-      "title": "L'or évolue en ordre dispersé, les investisseurs soupèsent les perspectives de la Fed avant sa réunion",
-      "title_en": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
+      "date": "2026-12-07",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les prix de l'or sont partagés en séance asiatique, les investisseurs évaluant l'orientation de la Réserve fédérale avant sa réunion de politique monétaire de cette semaine. La décision de la Fed reste le principal moteur à court terme du métal jaune et du dollar. (Article non accessible pour le moment : résumé fondé sur le titre.)",
       "summary_en": "Gold prices were mixed in Asian trading as investors weighed the Federal Reserve's outlook ahead of this week's policy meeting. The Fed decision remains the key near-term driver for gold and the dollar. (Article not accessible at the moment: summary based on the headline.)",
+      "time": "20:00",
+      "title": "L'or évolue en ordre dispersé, les investisseurs soupèsent les perspectives de la Fed avant sa réunion",
+      "title_en": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
       "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260"
     },
     {
@@ -2823,34 +2856,6 @@
       "title": "Kioxia bondit de 7,4 % : rachat d'actions de 13,7 G$ et projet d'inscription aux États-Unis",
       "title_en": "Kioxia shares surge on $13.7 bln buyback, U.S. listing plans",
       "url": "https://www.investing.com/news/stock-market-news/kioxia-shares-surge-on-137-bln-buyback-us-listing-plans-5069878"
-    },
-    {
-      "assets": [
-        "audusd"
-      ],
-      "date": "2026-12-06",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "La Banque de réserve d'Australie devrait maintenir son taux directeur à 4,85 %, son plus haut depuis 2008, après 125 points de base de hausses cette année; l'emploi a déçu en septembre et octobre et le PIB du 3e trimestre a été faible, mais l'inflation reste au-dessus de la cible de 2 à 3 %. Les marchés voient une baisse de taux seulement en 2027; l'AUD/USD a touché un creux d'un an la semaine dernière et recule de 1,5 % en 2026.",
-      "summary_en": "The Reserve Bank of Australia is expected to hold its cash rate at 4.85%, its highest since 2008, after 125 basis points of hikes this year; jobs data disappointed in September and October and Q3 GDP underwhelmed, but inflation remains above the 2%-3% target. Markets see the next move as a cut only in 2027; AUD/USD hit a one-year low last week and is down 1.5% in 2026.",
-      "time": "21:54",
-      "title": "Aperçu RBA : statu quo attendu à 4,85 % mardi, la croissance australienne ralentit",
-      "title_en": "RBA preview Dec: hold expected amid signs of cooling economic growth",
-      "url": "https://investing.com/news/economy-news/rba-preview-dec-hold-expected-amid-signs-of-cooling-economic-growth-5069869"
-    },
-    {
-      "assets": [
-        "nasdaq"
-      ],
-      "date": "2026-12-06",
-      "impact": "med",
-      "source": "MarketWatch",
-      "summary": "Selon MarketWatch, l'action de Micron s'apprête à reculer après que Bernstein a averti que l'avantage du fabricant dans les puces mémoire pourrait s'inverser. Le titre pèse dans le Nasdaq et l'avertissement touche un secteur des semi-conducteurs déjà nerveux après les nouvelles restrictions américaines sur les puces.",
-      "summary_en": "According to MarketWatch, Micron's stock is set to fall after Bernstein warned that the memory-chip maker's advantage could flip. Micron is a Nasdaq heavyweight, and the warning hits a chip sector already on edge after new US chip curbs.",
-      "time": "21:37",
-      "title": "Micron pourrait reculer : Bernstein prévient que son avantage dans les puces mémoire pourrait s'inverser",
-      "title_en": "Micron's stock set to fall as Bernstein warns its memory-chip advantage could flip",
-      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5"
     }
   ],
   "live": {
