@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:15:23Z",
+  "updatedAt": "2026-12-08T14:42:51Z",
   "econ": {
     "values": {
       "adp": {
@@ -2238,40 +2238,51 @@
   "news": [
     {
       "date": "2026-12-08",
-      "time": "06:45",
-      "source": "Reuters via Investing.com",
+      "time": "07:15",
+      "source": "CoinDesk",
       "impact": "med",
+      "assets": [
+        "btcusd",
+        "usd"
+      ],
+      "title": "Le bitcoin et le dollar rompent avec leur scénario habituel du quatrième trimestre",
+      "title_en": "Bitcoin and the dollar scrap their usual fourth-quarter playbooks",
+      "summary": "Le bitcoin, autour de 47 446 $, a perdu environ 43 % depuis septembre, alors que son rendement médian au T4 depuis 2010 est de +28 %; il faut remonter à 2018 pour un T4 aussi mauvais. À l'inverse, l'indice du dollar (DXY) a gagné plus de 3 % ce trimestre, porté par la hausse de taux attendue de la Fed. Les marchés anticipent presque entièrement une hausse de 25 points de base mercredi et en voient deux autres en 2027.",
+      "summary_en": "Bitcoin, around $47,446, has fallen about 43% since September, versus a median Q4 return of +28% since 2010; the last Q4 this bad was 2018. Meanwhile the dollar index (DXY) is up more than 3% this quarter on the expected Fed rate hike. Markets almost fully price a 25-basis-point hike on Wednesday and see two more increases in 2027.",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+    },
+    {
       "assets": [
         "nasdaq",
         "spx500",
         "us30",
         "rut"
       ],
-      "title": "Les contrats à terme de Wall Street progressent légèrement, les titres de l'IA se reprennent; la Fed au centre de l'attention",
-      "title_en": "Wall St futures edge up as AI firms recover; Fed in focus",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Reuters via Investing.com",
       "summary": "Les contrats à terme sur les indices américains montent légèrement avant l'ouverture, portés par un rebond des sociétés liées à l'intelligence artificielle après plusieurs séances de repli. Les investisseurs restent prudents à l'approche de la décision de la Réserve fédérale cette semaine. (Article non lisible pour l'instant; résumé tiré du titre seulement.)",
       "summary_en": "U.S. index futures edge higher ahead of the open, lifted by a rebound in AI-related companies after several sessions of losses. Investors remain cautious ahead of this week's Federal Reserve decision. (Article could not be read at this time; summary based on the headline only.)",
+      "time": "06:45",
+      "title": "Les contrats à terme de Wall Street progressent légèrement, les titres de l'IA se reprennent; la Fed au centre de l'attention",
+      "title_en": "Wall St futures edge up as AI firms recover; Fed in focus",
       "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
     },
     {
-      "date": "2026-12-08",
-      "time": "06:37",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Le bitcoin stable vers 47 900 $ : retour des entrées dans les FNB, mais la peur persiste dans les options avant la Fed",
-      "title_en": "Bitcoin holds steady as ETF inflows return and options show lingering fear",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin s'échange autour de 47 900 $, en hausse d'environ 1 % depuis minuit UTC. Les FNB bitcoin au comptant américains ont reçu 214 M$ lundi, leur première entrée nette depuis mercredi (FBTC +340,4 M$, IBIT −119,6 M$), mais restent en sortie d'environ 1,2 G$ en décembre. Dans les options, la volatilité implicite à court terme dépasse 80 % et les puts restent plus chers que les calls, alors qu'une hausse d'un quart de point de la Fed est escomptée à environ 95 % pour mercredi.",
       "summary_en": "Bitcoin trades around $47,900, up about 1% since midnight UTC. U.S. spot bitcoin ETFs took in $214.0 million on Monday, their first net inflow since Wednesday (FBTC +$340.4M, IBIT −$119.6M), but remain down about $1.2 billion in December. In options, near-dated implied volatility is above 80% and puts remain pricier than calls, with a quarter-point Fed hike about 95% priced in for Wednesday.",
+      "time": "06:37",
+      "title": "Le bitcoin stable vers 47 900 $ : retour des entrées dans les FNB, mais la peur persiste dans les options avant la Fed",
+      "title_en": "Bitcoin holds steady as ETF inflows return and options show lingering fear",
       "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     },
     {
-      "date": "2026-12-08",
-      "time": "04:54",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
@@ -2279,69 +2290,73 @@
         "usdjpy",
         "xauusd"
       ],
-      "title": "Les obligations mondiales se redressent avec la pause de la RBA et la nervosité techno, avant la Fed",
-      "title_en": "Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le rendement du Bund allemand à 10 ans recule à 3,212 % (4e baisse d'affilée) et celui de l'Australie à 10 ans à 4,784 %, après le maintien du taux de la RBA à 4,85 %. Le 10 ans américain reste autour de 5,00 %, alors que les contrats à terme donnent environ 95 % de chances d'une hausse de 25 points de base de la Fed (à 4 %–4,25 %) mercredi à 14 h. Des taux en repli hors États-Unis influencent l'EUR/USD, l'AUD/USD et l'USD/JPY à l'approche de la décision.",
       "summary_en": "Germany's 10-year Bund yield fell to 3.212% (fourth straight decline) and Australia's 10-year to 4.784% after the RBA held its cash rate at 4.85%. The U.S. 10-year held around 5.00%, with futures pricing about a 95% chance of a 25-basis-point Fed hike to 4%–4.25% on Wednesday at 2 p.m. ET. Falling yields outside the U.S. weigh on EUR/USD, AUD/USD and USD/JPY ahead of the decision.",
+      "time": "04:54",
+      "title": "Les obligations mondiales se redressent avec la pause de la RBA et la nervosité techno, avant la Fed",
+      "title_en": "Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
       "url": "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
     },
     {
-      "date": "2026-12-08",
-      "time": "04:41",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia rebondit de 2,4 % avant l'ouverture après une chute de plus de 16 % en quatre séances",
-      "title_en": "Why is NVIDIA stock climbing today?",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'action Nvidia gagne 2,4 % avant l'ouverture mardi, après avoir perdu plus de 16 % en quatre séances à la suite du retard de son rapport 10-Q (le premier depuis 2006) et de faiblesses importantes reconnues dans ses contrôles financiers internes. UBS, Citigroup et Baird ont réduit leurs cibles lundi tout en gardant surtout des recommandations positives ou neutres; Jensen Huang retourne devant le Congrès le 10 décembre. Le poids de Nvidia en fait un moteur clé du Nasdaq et du S&P 500.",
       "summary_en": "Nvidia shares rose 2.4% pre-market Tuesday after falling more than 16% over four sessions following its delayed 10-Q filing (its first late one since 2006) and acknowledged material weaknesses in internal financial controls. UBS, Citigroup and Baird cut price targets Monday while mostly keeping buy or neutral ratings; Jensen Huang returns before Congress on Dec. 10. Nvidia's weight makes it a key driver for the Nasdaq and S&P 500.",
+      "time": "04:41",
+      "title": "Nvidia rebondit de 2,4 % avant l'ouverture après une chute de plus de 16 % en quatre séances",
+      "title_en": "Why is NVIDIA stock climbing today?",
       "url": "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
     },
     {
-      "date": "2026-12-08",
-      "time": "04:36",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Un investisseur de Nvidia poursuit le conseil d'administration pour les dommages causés par la réembauche de Huang",
-      "title_en": "Nvidia investor sues board for damage caused by rehiring Huang",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon Investing.com, un actionnaire de Nvidia a intenté une poursuite contre le conseil d'administration, lui reprochant les dommages causés par la réembauche de Jensen Huang. La nouvelle s'ajoute à la crise de gouvernance qui pèse sur le titre et sur les indices technos (Nasdaq, S&P 500) avant la décision de la Fed.",
       "summary_en": "According to Investing.com, a Nvidia shareholder has sued the board over damage caused by rehiring Jensen Huang. It adds to the governance crisis weighing on the stock and on tech-heavy indexes (Nasdaq, S&P 500) ahead of the Fed decision.",
+      "time": "04:36",
+      "title": "Un investisseur de Nvidia poursuit le conseil d'administration pour les dommages causés par la réembauche de Huang",
+      "title_en": "Nvidia investor sues board for damage caused by rehiring Huang",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang-5071700"
     },
     {
-      "date": "2026-12-08",
-      "time": "04:33",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "L'IATA prévoit que les profits des compagnies aériennes diminueront de moitié en 2026 et reculeront encore en 2027 à cause du carburant",
-      "title_en": "IATA sees airline profits halving in 2026, falling further in 2027 on fuel costs",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'Association du transport aérien international (IATA) s'attend à ce que les profits mondiaux des transporteurs aériens soient réduits de moitié en 2026 et reculent davantage en 2027, en raison de la hausse des coûts du carburant. Ce signal illustre le poids du prix du pétrole sur les secteurs consommateurs d'énergie. (Article non lisible pour l'instant; résumé tiré du titre seulement.)",
       "summary_en": "The International Air Transport Association (IATA) expects global airline profits to halve in 2026 and fall further in 2027 due to higher fuel costs. The outlook highlights the weight of oil prices on energy-intensive sectors. (Article could not be read at this time; summary based on the headline only.)",
+      "time": "04:33",
+      "title": "L'IATA prévoit que les profits des compagnies aériennes diminueront de moitié en 2026 et reculeront encore en 2027 à cause du carburant",
+      "title_en": "IATA sees airline profits halving in 2026, falling further in 2027 on fuel costs",
       "url": "https://www.investing.com/news/stock-market-news/iata-sees-airline-profits-halving-in-2026-falling-further-in-2027-on-fuel-costs-5072897"
     },
     {
-      "date": "2026-12-08",
-      "time": "04:06",
-      "source": "MarketWatch",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia se démène pour respecter l'échéance de dépôt auprès de la SEC; l'historique montre que les retardataires voient leur titre peiner",
-      "title_en": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+      "date": "2026-12-08",
+      "impact": "med",
+      "source": "MarketWatch",
       "summary": "MarketWatch souligne que Nvidia court contre la montre pour déposer son rapport trimestriel (10-Q) auprès de la SEC, déjà retardé. Selon l'article, l'historique montre que les titres des entreprises qui déposent en retard ont tendance à sous-performer, un risque de plus pour le Nasdaq et le S&P 500 où Nvidia pèse lourd.",
       "summary_en": "MarketWatch notes Nvidia is racing to file its already-delayed quarterly report (10-Q) with the SEC. According to the piece, history shows late filers' stocks tend to struggle, an added risk for the Nasdaq and S&P 500, where Nvidia carries heavy weight.",
+      "time": "04:06",
+      "title": "Nvidia se démène pour respecter l'échéance de dépôt auprès de la SEC; l'historique montre que les retardataires voient leur titre peiner",
+      "title_en": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
       "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508"
     },
     {
@@ -2851,20 +2866,6 @@
       "title": "La Banque du Japon s'apprête à relever son taux à 1,5 % en décembre, prudente sur une hausse rapprochée (sources)",
       "title_en": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
       "url": "https://investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070"
-    },
-    {
-      "assets": [
-        "nasdaq"
-      ],
-      "date": "2026-12-07",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "L'action d'Anthropic perdait 2,46 % à 122,90 $ tôt en préouverture, après un bond de plus de 30 % la semaine dernière. Dario Amodei dit qu'il n'appuierait une pause de l'IA que si elle était mondiale, vérifiable et incluait la Chine, des chances « très faibles », et prône plutôt un ralentissement mondial avec une forte réglementation et des contrôles à l'exportation de puces. Le message pèse sur le sentiment envers la tech et l'IA, déjà fragile avant la Fed.",
-      "summary_en": "Anthropic shares fell 2.46% to $122.90 in early pre-market trading after surging more than 30% last week. Dario Amodei said he would back an AI pause only if it were global, verifiable and included China, which he called 'very low' odds, favouring instead a global slowdown with strong regulation and chip export controls. The message weighs on already fragile tech and AI sentiment ahead of the Fed.",
-      "time": "00:54",
-      "title": "Anthropic recule de 2,46 % : Dario Amodei réclame un ralentissement mondial de l'IA",
-      "title_en": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
     }
   ],
   "live": {
