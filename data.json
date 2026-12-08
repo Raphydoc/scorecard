@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:15:36Z",
+ "updatedAt": "2026-12-08T17:09:02Z",
  "econ": {
   "values": {
    "adp": {
@@ -36698,34 +36698,34 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-08T07:09:19Z",
+  "asOf": "2026-12-08T17:09:02Z",
   "bankcalls": [
    {
     "bank": "Scotiabank",
     "cat": "fx",
-    "market": "USD/CAD",
-    "market_en": "USD/CAD",
+    "date": "2026-12-07",
     "dir": "range",
-    "target": "1,4150 – 1,4250 (juste valeur 1,4312)",
-    "target_en": "1.4150–1.4250 (fair value 1.4312)",
     "horizon": "court terme",
     "horizon_en": "near term",
-    "date": "2026-12-07",
+    "market": "USD/CAD",
+    "market_en": "USD/CAD",
     "src": "FXStreet (via TMGM)",
+    "target": "1,4150 – 1,4250 (juste valeur 1,4312)",
+    "target_en": "1.4150–1.4250 (fair value 1.4312)",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-yield-spreads-aid-recovery-against-us-dollar-scotiabank-202612071504"
    },
    {
     "bank": "UOB",
     "cat": "asia",
-    "market": "USD/CNH",
-    "market_en": "USD/CNH",
+    "date": "2026-12-07",
     "dir": "range",
-    "target": "6,6540 – 6,6780",
-    "target_en": "6.6540–6.6780",
     "horizon": "1 à 3 semaines",
     "horizon_en": "1–3 weeks",
-    "date": "2026-12-07",
+    "market": "USD/CNH",
+    "market_en": "USD/CNH",
     "src": "FXStreet (via TMGM)",
+    "target": "6,6540 – 6,6780",
+    "target_en": "6.6540–6.6780",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/chinese-yuan-limited-downside-against-us-dollar-uob-202612071647"
    },
    {
@@ -37956,33 +37956,67 @@
   "recaps": [
    {
     "date": "2026-12-08",
-    "session": "tok",
-    "title": "Tokyo : SoftBank bondit de 7,5 % et le Nikkei efface sa chute d’ouverture; la RBA garde son taux à 4,85 % avant la Fed",
-    "title_en": "Tokyo: SoftBank jumps 7.5% and the Nikkei erases its opening slide; RBA holds at 4.85% ahead of the Fed",
-    "body": "Les bourses d’Asie ont d’abord suivi la chute de Nvidia à Wall Street, le Nikkei ouvrant en baisse d’environ 1,4 %, avant de se reprendre grâce à SoftBank (+7,5 %) et Tokyo Electron (+5,4 %) : le Nikkei a fini en hausse d’environ 0,65 % au-dessus de 60 000 points et le Kospi d’environ 2 % (Reuters, Chip Dispatch). La Banque de réserve d’Australie a maintenu son taux directeur à 4,85 % à l’unanimité, après cinq hausses cette année, en prévenant que l’inflation resterait au-dessus de 3 % pendant la majeure partie de 2027 (ABC). Au Japon, la croissance du troisième trimestre a été révisée à une contraction annualisée de 0,8 %, et le yen s’est affaibli vers 160,54 par dollar (AP). L’or est resté stable vers 3 786 $ à la veille de la décision de la Fed, où le marché évalue à 94 % une hausse de 25 points de base (Reuters).",
-    "body_en": "Asian markets first followed Nvidia’s slide on Wall Street, with the Nikkei opening about 1.4% lower, before recovering on SoftBank (+7.5%) and Tokyo Electron (+5.4%): the Nikkei ended about 0.65% higher above 60,000 and the Kospi rose about 2% (Reuters, Chip Dispatch). The Reserve Bank of Australia unanimously held its cash rate at 4.85% after five hikes this year, warning inflation would stay above 3% for most of 2027 (ABC). Japan’s third-quarter growth was revised to a 0.8% annualized contraction, and the yen weakened toward 160.54 per dollar (AP). Gold held steady near $3,786 ahead of the Fed decision, where markets price a 94% chance of a 25-basis-point hike (Reuters).",
+    "session": "lon",
+    "title": "Londres : les banques relancent le STOXX 600, Thyssenkrupp chute; l’argent recule de 1 % avant la Fed",
+    "title_en": "London: banks lift the STOXX 600 as Thyssenkrupp slumps; silver drops 1% ahead of the Fed",
+    "body": "Les bourses européennes ont rebondi après le recul de lundi : le STOXX 600 gagnait 0,46 % à 657,98 points vers 9 h 24 GMT, porté par les banques (+1,6 %) et la techno (+1,3 %), alors que Thyssenkrupp perdait 6,2 % après avoir prévenu d’un flux de trésorerie négatif (Reuters). Le dollar est resté ferme (+0,11 % sur la séance) et l’euro a glissé de 0,17 %, à la veille d’une décision de la Fed où CME FedWatch évalue à 95 % une hausse de 25 points de base. L’or a cédé 0,31 % et l’argent 1,05 % sur la séance, après un sommet de 3 822,83 $ lundi pour l’or (Reuters). Le Brent a glissé sous 90 $ pour une quatrième baisse de suite, l’AIE voyant un retour au surplus ce trimestre (Investing.com).",
+    "body_en": "European stocks rebounded from Monday’s dip: the STOXX 600 was up 0.46% at 657.98 points around 09:24 GMT, led by banks (+1.6%) and tech (+1.3%), while Thyssenkrupp fell 6.2% after warning of negative cash flow (Reuters). The dollar stayed firm (+0.11% over the session) and the euro slipped 0.17%, a day before a Fed decision where CME FedWatch puts a 25-basis-point hike at 95%. Gold lost 0.31% and silver 1.05% over the session, after gold peaked at $3,822.83 on Monday (Reuters). Brent slipped below $90 for a fourth straight decline as the IEA sees the market returning to surplus this quarter (Investing.com).",
     "sections": {
      "indices": {
-      "fr": "Le Nikkei, en baisse de 1,7 % au pire de la séance, a clôturé à 60 012,33 (+0,65 %), porté par SoftBank (+7,52 %) et Tokyo Electron (+5,37 %), tandis que Kioxia reculait; le Kospi a gagné 2 % à 5 328,41 et l’ASX 200 est resté quasi stable (Reuters, Chip Dispatch, AP).",
-      "en": "The Nikkei, down as much as 1.7% during the session, closed at 60,012.33 (+0.65%), lifted by SoftBank (+7.52%) and Tokyo Electron (+5.37%) while Kioxia fell; the Kospi gained 2% to 5,328.41 and the ASX 200 was nearly flat (Reuters, Chip Dispatch, AP)."
+      "fr": "STOXX 600 +0,46 % à 657,98 vers 9 h 24 GMT (DAX +0,5 %, CAC 40 +0,6 %, FTSE 100 +0,3 % en matinée); BNP Paribas +2,4 %, Société Générale +3,1 %, Dassault Aviation +1,8 % après une hausse de recommandation de JPMorgan, Thyssenkrupp −6,2 % (Reuters, Investing.com).",
+      "en": "STOXX 600 +0.46% at 657.98 around 09:24 GMT (DAX +0.5%, CAC 40 +0.6%, FTSE 100 +0.3% in the morning); BNP Paribas +2.4%, Société Générale +3.1%, Dassault Aviation +1.8% after a JPMorgan upgrade, Thyssenkrupp −6.2% (Reuters, Investing.com)."
      },
      "metals": {
-      "fr": "L’or au comptant était quasi inchangé à 3 785,74 $ en début de séance asiatique, sous son sommet de lundi (3 822,83 $), et l’argent gagnait 1 % à 45,71 $; un analyste de VT Markets voit l’or dans une fourchette de 3 700 $ à 3 850 $ jusqu’à la Fed (Reuters).",
-      "en": "Spot gold was nearly unchanged at $3,785.74 early in the Asian session, below Monday’s high of $3,822.83, and silver rose 1% to $45.71; a VT Markets analyst sees gold ranging between $3,700 and $3,850 until the Fed (Reuters)."
+      "fr": "Or −0,31 % et argent −1,05 % sur la séance; à 9 h 33 HE, l’or au comptant valait 3 783,56 $ et l’argent 45,33 $, le platine reculant de 1,1 % et le palladium de 1,6 % (Reuters).",
+      "en": "Gold −0.31% and silver −1.05% over the session; at 9:33 a.m. ET spot gold was $3,783.56 and silver $45.33, with platinum down 1.1% and palladium down 1.6% (Reuters)."
      },
      "forex": {
-      "fr": "Le dollar s’est raffermi face au yen à 160,54 (contre 160,35) après la révision à la baisse du PIB japonais, l’euro a glissé à 1,0865 $ et le rendement du 10 ans américain s’est tenu à 5,00 % (AP).",
-      "en": "The dollar firmed against the yen to 160.54 (from 160.35) after Japan’s GDP was revised lower, the euro slipped to $1.0865 and the U.S. 10-year yield held at 5.00% (AP)."
+      "fr": "Dollar (DXY) +0,11 %, EUR/USD −0,17 % vers 1,085, USD/JPY +0,07 % vers 160,6 et USD/CAD +0,06 % avant les décisions de la Fed et de la Banque du Canada mercredi.",
+      "en": "Dollar (DXY) +0.11%, EUR/USD −0.17% near 1.085, USD/JPY +0.07% near 160.6 and USD/CAD +0.06% ahead of Wednesday’s Fed and Bank of Canada decisions."
      },
      "crypto": {
-      "fr": "Le bitcoin est resté vers 47 000 $ pendant la séance, alors que CoinDesk rapporte que quatre sociétés cotées ont vendu ou cédé plus de 1 100 BTC la semaine dernière pour rembourser des prêts après le krach.",
-      "en": "Bitcoin stayed near $47,000 during the session, as CoinDesk reported that four listed companies sold or handed over more than 1,100 BTC last week to repay loans after the crash."
+      "fr": "Bitcoin −0,27 % sur la séance, encore environ 43 % sous son niveau de septembre; les options d’échéance 11 décembre impliquent une fourchette d’environ 38 000 à 50 000 $ (CoinDesk).",
+      "en": "Bitcoin −0.27% over the session, still about 43% below its September level; options expiring Dec. 11 imply a range of roughly $38,000 to $50,000 (CoinDesk)."
      },
      "energy": {
-      "fr": "Le pétrole a reculé : le Brent a cédé 0,4 % à 89,51 $ et le brut américain 0,6 % à 81,14 $ le baril (AP).",
-      "en": "Oil eased: Brent lost 0.4% to $89.51 and U.S. crude 0.6% to $81.14 a barrel (AP)."
+      "fr": "Brent sous 90 $ (−0,5 % à 89,40 $) et WTI vers 81 $ en matinée, une quatrième baisse de suite avec le surplus prévu par l’AIE (Investing.com); le WTI mesuré a ensuite regagné 0,29 % sur la séance.",
+      "en": "Brent below $90 (−0.5% at $89.40) and WTI near $81 in the morning, a fourth straight decline with the IEA forecasting a surplus (Investing.com); measured WTI later gained 0.29% over the session."
      }
     },
+    "sources": [
+     "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-lower-oil-082845594.html",
+     "https://finance.yahoo.com/markets/world-indices/articles/european-shares-rise-falling-oil-084248994.html",
+     "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
+     "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
+    ]
+   },
+   {
+    "body": "Les bourses d’Asie ont d’abord suivi la chute de Nvidia à Wall Street, le Nikkei ouvrant en baisse d’environ 1,4 %, avant de se reprendre grâce à SoftBank (+7,5 %) et Tokyo Electron (+5,4 %) : le Nikkei a fini en hausse d’environ 0,65 % au-dessus de 60 000 points et le Kospi d’environ 2 % (Reuters, Chip Dispatch). La Banque de réserve d’Australie a maintenu son taux directeur à 4,85 % à l’unanimité, après cinq hausses cette année, en prévenant que l’inflation resterait au-dessus de 3 % pendant la majeure partie de 2027 (ABC). Au Japon, la croissance du troisième trimestre a été révisée à une contraction annualisée de 0,8 %, et le yen s’est affaibli vers 160,54 par dollar (AP). L’or est resté stable vers 3 786 $ à la veille de la décision de la Fed, où le marché évalue à 94 % une hausse de 25 points de base (Reuters).",
+    "body_en": "Asian markets first followed Nvidia’s slide on Wall Street, with the Nikkei opening about 1.4% lower, before recovering on SoftBank (+7.5%) and Tokyo Electron (+5.4%): the Nikkei ended about 0.65% higher above 60,000 and the Kospi rose about 2% (Reuters, Chip Dispatch). The Reserve Bank of Australia unanimously held its cash rate at 4.85% after five hikes this year, warning inflation would stay above 3% for most of 2027 (ABC). Japan’s third-quarter growth was revised to a 0.8% annualized contraction, and the yen weakened toward 160.54 per dollar (AP). Gold held steady near $3,786 ahead of the Fed decision, where markets price a 94% chance of a 25-basis-point hike (Reuters).",
+    "date": "2026-12-08",
+    "sections": {
+     "crypto": {
+      "en": "Bitcoin stayed near $47,000 during the session, as CoinDesk reported that four listed companies sold or handed over more than 1,100 BTC last week to repay loans after the crash.",
+      "fr": "Le bitcoin est resté vers 47 000 $ pendant la séance, alors que CoinDesk rapporte que quatre sociétés cotées ont vendu ou cédé plus de 1 100 BTC la semaine dernière pour rembourser des prêts après le krach."
+     },
+     "energy": {
+      "en": "Oil eased: Brent lost 0.4% to $89.51 and U.S. crude 0.6% to $81.14 a barrel (AP).",
+      "fr": "Le pétrole a reculé : le Brent a cédé 0,4 % à 89,51 $ et le brut américain 0,6 % à 81,14 $ le baril (AP)."
+     },
+     "forex": {
+      "en": "The dollar firmed against the yen to 160.54 (from 160.35) after Japan’s GDP was revised lower, the euro slipped to $1.0865 and the U.S. 10-year yield held at 5.00% (AP).",
+      "fr": "Le dollar s’est raffermi face au yen à 160,54 (contre 160,35) après la révision à la baisse du PIB japonais, l’euro a glissé à 1,0865 $ et le rendement du 10 ans américain s’est tenu à 5,00 % (AP)."
+     },
+     "indices": {
+      "en": "The Nikkei, down as much as 1.7% during the session, closed at 60,012.33 (+0.65%), lifted by SoftBank (+7.52%) and Tokyo Electron (+5.37%) while Kioxia fell; the Kospi gained 2% to 5,328.41 and the ASX 200 was nearly flat (Reuters, Chip Dispatch, AP).",
+      "fr": "Le Nikkei, en baisse de 1,7 % au pire de la séance, a clôturé à 60 012,33 (+0,65 %), porté par SoftBank (+7,52 %) et Tokyo Electron (+5,37 %), tandis que Kioxia reculait; le Kospi a gagné 2 % à 5 328,41 et l’ASX 200 est resté quasi stable (Reuters, Chip Dispatch, AP)."
+     },
+     "metals": {
+      "en": "Spot gold was nearly unchanged at $3,785.74 early in the Asian session, below Monday’s high of $3,822.83, and silver rose 1% to $45.71; a VT Markets analyst sees gold ranging between $3,700 and $3,850 until the Fed (Reuters).",
+      "fr": "L’or au comptant était quasi inchangé à 3 785,74 $ en début de séance asiatique, sous son sommet de lundi (3 822,83 $), et l’argent gagnait 1 % à 45,71 $; un analyste de VT Markets voit l’or dans une fourchette de 3 700 $ à 3 850 $ jusqu’à la Fed (Reuters)."
+     }
+    },
+    "session": "tok",
     "sources": [
      "https://www.whio.com/news/business/asian-stocks-are/4R42MFCJWQ5B3D6D44343ETEEI/",
      "https://brecorder.com/news/40452594/japans-nikkei-falls-as-tech-shares-track-us-peer-weakness",
@@ -37990,37 +38024,37 @@
      "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
      "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision",
      "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
-    ]
+    ],
+    "title": "Tokyo : SoftBank bondit de 7,5 % et le Nikkei efface sa chute d’ouverture; la RBA garde son taux à 4,85 % avant la Fed",
+    "title_en": "Tokyo: SoftBank jumps 7.5% and the Nikkei erases its opening slide; RBA holds at 4.85% ahead of the Fed"
    },
    {
-    "date": "2026-12-07",
-    "session": "ny",
-    "title": "New York : Tesla chute de 10 % et Nvidia de 5,7 %, le Nasdaq perd 1,5 % à deux jours d’une hausse attendue de la Fed",
-    "title_en": "New York: Tesla sinks 10% and Nvidia 5.7%, Nasdaq loses 1.5% two days before an expected Fed hike",
     "body": "Wall Street a fini en baisse, entraînée par Nvidia (−5,7 %), qui a retardé son rapport trimestriel, et par Tesla (−10,4 %), après la fin des pourparlers de fusion avec SpaceX : le S&P 500 a cédé environ 1 %, le Dow 0,7 % et le Nasdaq environ 1,5 % (AP). Le dollar a reculé et le rendement du 10 ans américain s’est replié vers 5,00 %, alors que la Fed, qui entame mardi une réunion de deux jours, devrait relever ses taux de 25 points de base mercredi (AP, Reuters). Le pétrole a effacé ses gains du matin liés aux attaques de pétroliers et a fini en baisse de près de 2 %, tandis que le bitcoin s’est stabilisé vers 47 000 $ après sa chute du week-end (Reuters, AP). L’indice des prix à la consommation de novembre, attendu jeudi, est la prochaine donnée clé (AP).",
     "body_en": "Wall Street closed lower, dragged down by Nvidia (−5.7%), which delayed its quarterly report, and Tesla (−10.4%), after it ended merger talks with SpaceX: the S&P 500 fell about 1%, the Dow 0.7% and the Nasdaq about 1.5% (AP). The dollar eased and the U.S. 10-year yield slipped toward 5.00%, with the Fed, which begins a two-day meeting Tuesday, expected to raise rates by 25 basis points on Wednesday (AP, Reuters). Oil erased morning gains tied to tanker attacks and ended down almost 2%, while bitcoin steadied near $47,000 after its weekend slide (Reuters, AP). November consumer prices, due Thursday, are the next key data point (AP).",
+    "date": "2026-12-07",
     "sections": {
-     "indices": {
-      "fr": "Le S&P 500 a perdu 74,53 points (environ −1 %) à 7 222,54, le Dow 340,18 points (−0,7 %) à 50 420,61 et le Nasdaq 360,74 points (environ −1,5 %) à 23 826,04; Micron a chuté de 6,8 % et Broadcom de 2,2 %, tandis que SpaceX a reculé de 2,9 % (AP).",
-      "en": "The S&P 500 lost 74.53 points (about −1%) to 7,222.54, the Dow 340.18 points (−0.7%) to 50,420.61 and the Nasdaq 360.74 points (about −1.5%) to 23,826.04; Micron fell 6.8% and Broadcom 2.2%, while SpaceX slipped 2.9% (AP)."
-     },
-     "metals": {
-      "fr": "L’or est resté sous pression avant la Fed, vers 3 761,70 $ (−0,85 %) en début de séance new-yorkaise, freiné par la hausse de taux attendue, et l’argent cédait 2,85 % vers 44,92 $ (Kitco, Reuters).",
-      "en": "Gold stayed under pressure ahead of the Fed, near $3,761.70 (−0.85%) early in the New York session, held back by the expected rate hike, while silver fell 2.85% to about $44.92 (Kitco, Reuters)."
-     },
-     "forex": {
-      "fr": "L’indice du dollar reculait de 0,26 % à 104,67 en après-midi, l’euro gagnait 0,38 % à 1,0867 $ et l’USD/JPY cédait 0,24 % à 160,3 (Reuters); le huard gagnait 0,2 % avec le resserrement des écarts de taux, une hausse de 25 pb de la Banque du Canada mercredi étant entièrement anticipée (Scotiabank).",
-      "en": "The dollar index was down 0.26% at 104.67 in the afternoon, the euro rose 0.38% to $1.0867 and USD/JPY fell 0.24% to 160.3 (Reuters); the loonie gained 0.2% as yield spreads narrowed, with a 25 bp Bank of Canada hike on Wednesday fully priced in (Scotiabank)."
-     },
      "crypto": {
-      "fr": "Le bitcoin gagnait environ 2 % et se tenait vers 47 000 $, après être tombé vers 40 000 $ pendant le week-end et avoir perdu près de 22 % la semaine dernière (AP, Reuters).",
-      "en": "Bitcoin rose about 2% and held near $47,000 after dropping to about $40,000 over the weekend and losing almost 22% last week (AP, Reuters)."
+      "en": "Bitcoin rose about 2% and held near $47,000 after dropping to about $40,000 over the weekend and losing almost 22% last week (AP, Reuters).",
+      "fr": "Le bitcoin gagnait environ 2 % et se tenait vers 47 000 $, après être tombé vers 40 000 $ pendant le week-end et avoir perdu près de 22 % la semaine dernière (AP, Reuters)."
      },
      "energy": {
-      "fr": "Le Brent a clôturé en baisse de 1,74 $ (−1,9 %) à 89,89 $ et le WTI de 1,56 $ (−1,88 %) à 81,59 $ : les attaques de pétroliers au large des Émirats et dans le détroit d’Ormuz ont fait grimper les prix en début de séance, mais l’excédent prévu par l’AIE et la baisse des prix de janvier de Saudi Aramco pour l’Asie l’ont emporté (Reuters).",
-      "en": "Brent settled down $1.74 (−1.9%) at $89.89 and WTI fell $1.56 (−1.88%) to $81.59: tanker attacks off the UAE and in the Strait of Hormuz lifted prices early, but the IEA’s expected surplus and Saudi Aramco’s cut to January prices for Asia won out (Reuters)."
+      "en": "Brent settled down $1.74 (−1.9%) at $89.89 and WTI fell $1.56 (−1.88%) to $81.59: tanker attacks off the UAE and in the Strait of Hormuz lifted prices early, but the IEA’s expected surplus and Saudi Aramco’s cut to January prices for Asia won out (Reuters).",
+      "fr": "Le Brent a clôturé en baisse de 1,74 $ (−1,9 %) à 89,89 $ et le WTI de 1,56 $ (−1,88 %) à 81,59 $ : les attaques de pétroliers au large des Émirats et dans le détroit d’Ormuz ont fait grimper les prix en début de séance, mais l’excédent prévu par l’AIE et la baisse des prix de janvier de Saudi Aramco pour l’Asie l’ont emporté (Reuters)."
+     },
+     "forex": {
+      "en": "The dollar index was down 0.26% at 104.67 in the afternoon, the euro rose 0.38% to $1.0867 and USD/JPY fell 0.24% to 160.3 (Reuters); the loonie gained 0.2% as yield spreads narrowed, with a 25 bp Bank of Canada hike on Wednesday fully priced in (Scotiabank).",
+      "fr": "L’indice du dollar reculait de 0,26 % à 104,67 en après-midi, l’euro gagnait 0,38 % à 1,0867 $ et l’USD/JPY cédait 0,24 % à 160,3 (Reuters); le huard gagnait 0,2 % avec le resserrement des écarts de taux, une hausse de 25 pb de la Banque du Canada mercredi étant entièrement anticipée (Scotiabank)."
+     },
+     "indices": {
+      "en": "The S&P 500 lost 74.53 points (about −1%) to 7,222.54, the Dow 340.18 points (−0.7%) to 50,420.61 and the Nasdaq 360.74 points (about −1.5%) to 23,826.04; Micron fell 6.8% and Broadcom 2.2%, while SpaceX slipped 2.9% (AP).",
+      "fr": "Le S&P 500 a perdu 74,53 points (environ −1 %) à 7 222,54, le Dow 340,18 points (−0,7 %) à 50 420,61 et le Nasdaq 360,74 points (environ −1,5 %) à 23 826,04; Micron a chuté de 6,8 % et Broadcom de 2,2 %, tandis que SpaceX a reculé de 2,9 % (AP)."
+     },
+     "metals": {
+      "en": "Gold stayed under pressure ahead of the Fed, near $3,761.70 (−0.85%) early in the New York session, held back by the expected rate hike, while silver fell 2.85% to about $44.92 (Kitco, Reuters).",
+      "fr": "L’or est resté sous pression avant la Fed, vers 3 761,70 $ (−0,85 %) en début de séance new-yorkaise, freiné par la hausse de taux attendue, et l’argent cédait 2,85 % vers 44,92 $ (Kitco, Reuters)."
      }
     },
+    "session": "ny",
     "sources": [
      "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html",
      "https://live.euronext.com/en/financial-news/stocks-drop-tesla-nvidia-yields-and-dollar-ease-ahead-fed",
@@ -38028,37 +38062,37 @@
      "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
      "https://www.kitco.com/news/off-the-wire/2026-12-07/gold-eases-after-touching-two-week-high-fed-meeting-spotlight",
      "https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-yield-spreads-aid-recovery-against-us-dollar-scotiabank-202612071504"
-    ]
+    ],
+    "title": "New York : Tesla chute de 10 % et Nvidia de 5,7 %, le Nasdaq perd 1,5 % à deux jours d’une hausse attendue de la Fed",
+    "title_en": "New York: Tesla sinks 10% and Nvidia 5.7%, Nasdaq loses 1.5% two days before an expected Fed hike"
    },
    {
-    "date": "2026-12-07",
-    "session": "lon",
-    "title": "Londres : la méfiance envers Nvidia fait ouvrir le Nasdaq en baisse de 1,1 %, l’euro rebondit et le dollar recule avant la Fed",
-    "title_en": "London: Nvidia jitters send the Nasdaq 1.1% lower at the open, euro rebounds as the dollar eases before the Fed",
     "body": "La séance européenne a été dominée par la prudence envers l’IA : Nvidia, qui a jusqu’à mercredi pour déposer son rapport 10-Q retardé par des « faiblesses importantes » de contrôle interne, a pesé sur les semi-conducteurs, et le Nasdaq a ouvert en baisse de 1,10 % à New York (Reuters). En Europe, le STOXX 600 a oscillé autour de l’équilibre, la tech et Vestas (−14,8 %) faisant contrepoids à la hausse des banques, alors que le PIB de la zone euro a été confirmé à +0,4 % au 3e trimestre (Reuters, Eurostat). Le dollar a reculé de ses sommets de 21 mois et l’euro est remonté vers 1,087 $, les marchés misant presque entièrement sur une hausse de 25 points de base de la Fed mercredi malgré les 6 000 emplois perdus en novembre (Reuters, Kitco). L’or a abandonné son sommet de deux semaines touché en Asie, l’argent a reculé davantage, et le pétrole est resté soutenu par des attaques de pétroliers au large des Émirats (Reuters).",
     "body_en": "The European session was dominated by caution on AI: Nvidia, which has until Wednesday to file its 10-Q report delayed by “material weaknesses” in internal controls, weighed on chipmakers, and the Nasdaq opened 1.10% lower in New York (Reuters). In Europe, the STOXX 600 hovered around flat as tech and Vestas (−14.8%) offset gains in banks, while euro zone GDP growth was confirmed at 0.4% for the third quarter (Reuters, Eurostat). The dollar eased from 21-month highs and the euro climbed back toward $1.087, with markets almost fully pricing a 25 bp Fed hike on Wednesday despite 6,000 jobs lost in November (Reuters, Kitco). Gold gave up the two-week high it reached in Asia, silver fell further, and oil stayed supported by tanker attacks off the UAE (Reuters).",
+    "date": "2026-12-07",
     "sections": {
-     "indices": {
-      "fr": "Le STOXX 600 cédait 0,17 % à 655,47 points à 8 h 12 GMT puis gagnait 0,11 % à 657,33 vers 9 h 39 GMT, les banques (+0,6 %) compensant Vestas (−14,8 % après un incident de pale), RENK (−4,8 % après une dégradation de JPMorgan) et les puces (Infineon −1,5 %, STMicro −2 %); à New York, le Dow a ouvert en hausse de 0,09 % à 50 808,52, le S&P 500 en baisse de 0,52 % à 7 259,1 et le Nasdaq de 1,10 %, Tesla glissant après la fin des pourparlers de fusion avec SpaceX (Reuters).",
-      "en": "The STOXX 600 was down 0.17% at 655.47 at 0812 GMT, then up 0.11% at 657.33 around 0939 GMT, as banks (+0.6%) offset Vestas (−14.8% after a blade incident), RENK (−4.8% after a JPMorgan downgrade) and chipmakers (Infineon −1.5%, STMicro −2%); in New York the Dow opened 0.09% higher at 50,808.52, the S&P 500 0.52% lower at 7,259.1 and the Nasdaq down 1.10%, with Tesla sliding after ending merger talks with SpaceX (Reuters)."
-     },
-     "metals": {
-      "fr": "L’or au comptant a touché 3 822,83 $, un sommet depuis le 18 novembre, avant de revenir à 3 770,91 $ (−0,5 %) à 11 h 28 GMT, puis vers 3 761,70 $ (−0,85 %) en début de matinée à New York, freiné par un dollar ferme et la hausse de taux attendue; l’argent perdait 2,85 % vers 44,92 $ sur des prises de profit (Reuters, Kitco).",
-      "en": "Spot gold hit $3,822.83, its highest since Nov. 18, before easing to $3,770.91 (−0.5%) at 1128 GMT and to about $3,761.70 (−0.85%) in early New York trading, held back by a firm dollar and the expected rate hike; silver fell 2.85% to about $44.92 on profit-taking (Reuters, Kitco)."
-     },
-     "forex": {
-      "fr": "L’indice du dollar a reculé de 0,3 % après son sommet de 21 mois de vendredi : l’EUR/USD gagnait 0,4 % à 1,0869, l’USD/JPY reculait vers 160,37, freiné par le risque d’intervention, et la livre restait stable à 1,2990 (Reuters); l’USD/CAD a peu bougé (−0,10 % de 3 h à 6 h 40), à deux jours des hausses de taux attendues de la Fed et de la Banque du Canada.",
-      "en": "The dollar index fell 0.3% after Friday’s 21-month high: EUR/USD rose 0.4% to 1.0869, USD/JPY eased toward 160.37, capped by intervention risk, and sterling held steady at 1.2990 (Reuters); USD/CAD barely moved (−0.10% from 3:00 to 6:40 a.m. ET), two days before the rate hikes expected from the Fed and the Bank of Canada."
-     },
      "crypto": {
-      "fr": "Le bitcoin s’est stabilisé après une chute de près de 22 % la semaine dernière : il gagnait 2 % à 47 479 $ en début de matinée, puis se tenait vers 46 632 $, tandis que l’ether gagnait 1,2 % à 1 457 $ (Reuters).",
-      "en": "Bitcoin steadied after falling almost 22% last week: it was up 2% at $47,479 in the morning, then held near $46,632, while ether rose 1.2% to $1,457 (Reuters)."
+      "en": "Bitcoin steadied after falling almost 22% last week: it was up 2% at $47,479 in the morning, then held near $46,632, while ether rose 1.2% to $1,457 (Reuters).",
+      "fr": "Le bitcoin s’est stabilisé après une chute de près de 22 % la semaine dernière : il gagnait 2 % à 47 479 $ en début de matinée, puis se tenait vers 46 632 $, tandis que l’ether gagnait 1,2 % à 1 457 $ (Reuters)."
      },
      "energy": {
-      "fr": "Le Brent gagnait 0,6 % à 92,18 $ et le WTI 0,19 % à 83,31 $ à 14 h 13 GMT, soutenus par six attaques de pétroliers au large des Émirats en 48 heures, mais freinés par la hausse des stocks américains et la prévision d’excédent mondial de l’AIE (Reuters).",
-      "en": "Brent rose 0.6% to $92.18 and WTI 0.19% to $83.31 at 1413 GMT, supported by six tanker attacks off the UAE within 48 hours but held back by rising U.S. inventories and the IEA’s forecast of a global surplus (Reuters)."
+      "en": "Brent rose 0.6% to $92.18 and WTI 0.19% to $83.31 at 1413 GMT, supported by six tanker attacks off the UAE within 48 hours but held back by rising U.S. inventories and the IEA’s forecast of a global surplus (Reuters).",
+      "fr": "Le Brent gagnait 0,6 % à 92,18 $ et le WTI 0,19 % à 83,31 $ à 14 h 13 GMT, soutenus par six attaques de pétroliers au large des Émirats en 48 heures, mais freinés par la hausse des stocks américains et la prévision d’excédent mondial de l’AIE (Reuters)."
+     },
+     "forex": {
+      "en": "The dollar index fell 0.3% after Friday’s 21-month high: EUR/USD rose 0.4% to 1.0869, USD/JPY eased toward 160.37, capped by intervention risk, and sterling held steady at 1.2990 (Reuters); USD/CAD barely moved (−0.10% from 3:00 to 6:40 a.m. ET), two days before the rate hikes expected from the Fed and the Bank of Canada.",
+      "fr": "L’indice du dollar a reculé de 0,3 % après son sommet de 21 mois de vendredi : l’EUR/USD gagnait 0,4 % à 1,0869, l’USD/JPY reculait vers 160,37, freiné par le risque d’intervention, et la livre restait stable à 1,2990 (Reuters); l’USD/CAD a peu bougé (−0,10 % de 3 h à 6 h 40), à deux jours des hausses de taux attendues de la Fed et de la Banque du Canada."
+     },
+     "indices": {
+      "en": "The STOXX 600 was down 0.17% at 655.47 at 0812 GMT, then up 0.11% at 657.33 around 0939 GMT, as banks (+0.6%) offset Vestas (−14.8% after a blade incident), RENK (−4.8% after a JPMorgan downgrade) and chipmakers (Infineon −1.5%, STMicro −2%); in New York the Dow opened 0.09% higher at 50,808.52, the S&P 500 0.52% lower at 7,259.1 and the Nasdaq down 1.10%, with Tesla sliding after ending merger talks with SpaceX (Reuters).",
+      "fr": "Le STOXX 600 cédait 0,17 % à 655,47 points à 8 h 12 GMT puis gagnait 0,11 % à 657,33 vers 9 h 39 GMT, les banques (+0,6 %) compensant Vestas (−14,8 % après un incident de pale), RENK (−4,8 % après une dégradation de JPMorgan) et les puces (Infineon −1,5 %, STMicro −2 %); à New York, le Dow a ouvert en hausse de 0,09 % à 50 808,52, le S&P 500 en baisse de 0,52 % à 7 259,1 et le Nasdaq de 1,10 %, Tesla glissant après la fin des pourparlers de fusion avec SpaceX (Reuters)."
+     },
+     "metals": {
+      "en": "Spot gold hit $3,822.83, its highest since Nov. 18, before easing to $3,770.91 (−0.5%) at 1128 GMT and to about $3,761.70 (−0.85%) in early New York trading, held back by a firm dollar and the expected rate hike; silver fell 2.85% to about $44.92 on profit-taking (Reuters, Kitco).",
+      "fr": "L’or au comptant a touché 3 822,83 $, un sommet depuis le 18 novembre, avant de revenir à 3 770,91 $ (−0,5 %) à 11 h 28 GMT, puis vers 3 761,70 $ (−0,85 %) en début de matinée à New York, freiné par un dollar ferme et la hausse de taux attendue; l’argent perdait 2,85 % vers 44,92 $ sur des prises de profit (Reuters, Kitco)."
      }
     },
+    "session": "lon",
     "sources": [
      "https://www.aol.com/articles/european-shares-edge-lower-tech-082525000.html",
      "https://kelo.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
@@ -38069,37 +38103,37 @@
      "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
      "https://live.euronext.com/en/financial-news/oil-rises-tanker-attacks-add-supply-concerns",
      "https://www.eunews.it/en/2026/12/07/eurozone-economy-grew-0-4-per-cent-in-the-third-quarter/"
-    ]
+    ],
+    "title": "Londres : la méfiance envers Nvidia fait ouvrir le Nasdaq en baisse de 1,1 %, l’euro rebondit et le dollar recule avant la Fed",
+    "title_en": "London: Nvidia jitters send the Nasdaq 1.1% lower at the open, euro rebounds as the dollar eases before the Fed"
    },
    {
-    "date": "2026-12-07",
-    "session": "tok",
-    "title": "Tokyo : Taïwan s’effondre de 4,7 % sur Nvidia, l’or recule de son sommet de deux semaines avant la Fed",
-    "title_en": "Tokyo: Taiwan sinks 4.7% on Nvidia, gold retreats from two-week high ahead of the Fed",
     "body": "Les déboires de Nvidia ont dominé l’ouverture de la semaine en Asie : le géant des puces dit revoir certaines expéditions de produits contrôlés à Taïwan et a reporté son rapport trimestriel après avoir relevé des faiblesses de contrôle interne, ce qui a fait chuter la Bourse de Taïwan de 4,7 % (Investing.com, AP). Ailleurs, la prudence l’a emporté à l’approche de la décision de la Fed mercredi, où une hausse de 25 points de base est largement attendue malgré les 6 000 emplois perdus en novembre (AP). L’or a franchi 3 800 $, un sommet depuis le 18 novembre, avant de reculer vers 3 750-3 760 $ (Business Standard, FXStreet), tandis que le pétrole remontait d’environ 1,3 % et que le dollar restait près de ses sommets de l’année (AP, Investing.com).",
     "body_en": "Nvidia’s troubles dominated the start of the week in Asia: the chipmaker said it is reviewing shipments of certain controlled products in Taiwan and delayed its quarterly report after finding internal-control weaknesses, sending Taiwan’s stock market down 4.7% (Investing.com, AP). Elsewhere caution prevailed ahead of Wednesday’s Fed decision, where a 25 bp hike is widely expected despite 6,000 jobs lost in November (AP). Gold topped $3,800, its highest since Nov. 18, before slipping toward $3,750-3,760 (Business Standard, FXStreet), while oil rose about 1.3% and the dollar held near its highs of the year (AP, Investing.com).",
+    "date": "2026-12-07",
     "sections": {
-     "indices": {
-      "fr": "Le Taiex a perdu 4,7 % à 39 037,46 (TSMC −4,4 %, Foxconn −4,2 %); en après-midi, le Nikkei cédait 0,4 % à 59 729,82, le Kospi 0,7 %, le Shanghai Composite 0,9 % et l’ASX 200 0,2 %, alors que le Hang Seng gagnait 0,5 %; Kioxia a bondi de 7,4 % sur un rachat d’actions de 2 200 milliards de yens, et les contrats à terme américains étaient peu changés (AP, Investing.com).",
-      "en": "The Taiex lost 4.7% to 39,037.46 (TSMC −4.4%, Foxconn −4.2%); in afternoon trading the Nikkei was down 0.4% at 59,729.82, the Kospi 0.7%, the Shanghai Composite 0.9% and the ASX 200 0.2%, while the Hang Seng gained 0.5%; Kioxia jumped 7.4% on a ¥2.2 trillion buyback, and U.S. stock futures were little changed (AP, Investing.com)."
-     },
-     "metals": {
-      "fr": "L’or a touché 3 847,80 $ en début de séance avant de reculer vers 3 750-3 760 $, pénalisé par un dollar ferme, un rendement à 10 ans américain au-dessus de 5 % et la hausse de taux attendue de la Fed; l’argent est retombé vers 46 $ après une pointe à 47,42 $ (Business Standard, FXStreet).",
-      "en": "Gold hit $3,847.80 early in the session before slipping toward $3,750-3,760, weighed by a firm dollar, a U.S. 10-year yield above 5% and the expected Fed hike; silver fell back toward $46 after peaking at $47.42 (Business Standard, FXStreet)."
-     },
-     "forex": {
-      "fr": "Le dollar est resté près de ses sommets de l’année (DXY vers 105) : l’USD/JPY s’est maintenu vers 160,8, freiné par la crainte d’une intervention japonaise, et l’EUR/USD vers 1,0828 (AP, Investing.com); l’USD/CAD a peu bougé vers 1,4235, à deux jours des décisions de la Fed et de la Banque du Canada.",
-      "en": "The dollar held near its highs of the year (DXY around 105): USD/JPY stayed near 160.8, capped by fears of Japanese intervention, and EUR/USD near 1.0828 (AP, Investing.com); USD/CAD barely moved near 1.4235, two days before the Fed and Bank of Canada decisions."
-     },
      "crypto": {
-      "fr": "Le bitcoin a oscillé entre 45 838 $ et 46 659 $, au-dessus de 46 000 $ après être tombé en fin de semaine à 40 952,89 $, son plus bas depuis janvier 2024, les laboratoires d’IA ayant apaisé les craintes sur le chiffrement (CNBC, Reuters).",
-      "en": "Bitcoin swung between $45,838 and $46,659, back above $46,000 after falling over the weekend to $40,952.89, its lowest since January 2024, as AI labs eased encryption fears (CNBC, Reuters)."
+      "en": "Bitcoin swung between $45,838 and $46,659, back above $46,000 after falling over the weekend to $40,952.89, its lowest since January 2024, as AI labs eased encryption fears (CNBC, Reuters).",
+      "fr": "Le bitcoin a oscillé entre 45 838 $ et 46 659 $, au-dessus de 46 000 $ après être tombé en fin de semaine à 40 952,89 $, son plus bas depuis janvier 2024, les laboratoires d’IA ayant apaisé les craintes sur le chiffrement (CNBC, Reuters)."
      },
      "energy": {
-      "fr": "Le pétrole a rebondi : le WTI gagnait 1,3 % à 84,25 $ et le Brent 1,4 % à 92,87 $ (AP).",
-      "en": "Oil rebounded: WTI rose 1.3% to $84.25 and Brent 1.4% to $92.87 (AP)."
+      "en": "Oil rebounded: WTI rose 1.3% to $84.25 and Brent 1.4% to $92.87 (AP).",
+      "fr": "Le pétrole a rebondi : le WTI gagnait 1,3 % à 84,25 $ et le Brent 1,4 % à 92,87 $ (AP)."
+     },
+     "forex": {
+      "en": "The dollar held near its highs of the year (DXY around 105): USD/JPY stayed near 160.8, capped by fears of Japanese intervention, and EUR/USD near 1.0828 (AP, Investing.com); USD/CAD barely moved near 1.4235, two days before the Fed and Bank of Canada decisions.",
+      "fr": "Le dollar est resté près de ses sommets de l’année (DXY vers 105) : l’USD/JPY s’est maintenu vers 160,8, freiné par la crainte d’une intervention japonaise, et l’EUR/USD vers 1,0828 (AP, Investing.com); l’USD/CAD a peu bougé vers 1,4235, à deux jours des décisions de la Fed et de la Banque du Canada."
+     },
+     "indices": {
+      "en": "The Taiex lost 4.7% to 39,037.46 (TSMC −4.4%, Foxconn −4.2%); in afternoon trading the Nikkei was down 0.4% at 59,729.82, the Kospi 0.7%, the Shanghai Composite 0.9% and the ASX 200 0.2%, while the Hang Seng gained 0.5%; Kioxia jumped 7.4% on a ¥2.2 trillion buyback, and U.S. stock futures were little changed (AP, Investing.com).",
+      "fr": "Le Taiex a perdu 4,7 % à 39 037,46 (TSMC −4,4 %, Foxconn −4,2 %); en après-midi, le Nikkei cédait 0,4 % à 59 729,82, le Kospi 0,7 %, le Shanghai Composite 0,9 % et l’ASX 200 0,2 %, alors que le Hang Seng gagnait 0,5 %; Kioxia a bondi de 7,4 % sur un rachat d’actions de 2 200 milliards de yens, et les contrats à terme américains étaient peu changés (AP, Investing.com)."
+     },
+     "metals": {
+      "en": "Gold hit $3,847.80 early in the session before slipping toward $3,750-3,760, weighed by a firm dollar, a U.S. 10-year yield above 5% and the expected Fed hike; silver fell back toward $46 after peaking at $47.42 (Business Standard, FXStreet).",
+      "fr": "L’or a touché 3 847,80 $ en début de séance avant de reculer vers 3 750-3 760 $, pénalisé par un dollar ferme, un rendement à 10 ans américain au-dessus de 5 % et la hausse de taux attendue de la Fed; l’argent est retombé vers 46 $ après une pointe à 47,42 $ (Business Standard, FXStreet)."
      }
     },
+    "session": "tok",
     "sources": [
      "https://www.investing.com/news/stock-market-news/taiwan-stocks-slide-as-nvidia-reviews-shipments-ai-outlook-weakens-5069969",
      "https://www.ksat.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
@@ -38108,42 +38142,44 @@
      "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
      "https://www.investing.com/news/stock-market-news/kioxia-shares-surge-on-137-bln-buyback-us-listing-plans-5069878",
      "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
-    ]
+    ],
+    "title": "Tokyo : Taïwan s’effondre de 4,7 % sur Nvidia, l’or recule de son sommet de deux semaines avant la Fed",
+    "title_en": "Tokyo: Taiwan sinks 4.7% on Nvidia, gold retreats from two-week high ahead of the Fed"
    },
    {
-    "date": "2026-12-03",
-    "session": "lon",
-    "title": "Londres : le bitcoin plonge vers 51 000 $ sur les craintes pour le chiffrement, l’or bondit de 2,4 %",
-    "title_en": "London: bitcoin plunges toward $51,000 on encryption fears, gold jumps 2.4%",
     "body": "L’avertissement de la NSA, qui presse agences et entreprises de renforcer leur chiffrement face aux progrès de l’IA, a déclenché une vente massive des cryptos : le bitcoin a touché 50 762 $, son plus bas depuis août 2024, avant de rebondir partiellement (Yahoo Finance, Reuters). Ce mouvement de fuite vers la sécurité a propulsé l’or vers 3 778 $, et ce, malgré la baisse de la cible à 0-3 mois de Citi à 3 700 $ (Newsquawk). Les bourses européennes ont glissé et Wall Street a ouvert en baisse en attendant le témoignage de Jensen Huang au Sénat, sur fond de hausse de taux de la Fed presque entièrement escomptée pour la semaine prochaine (Reuters). Aux États-Unis, l’ISM des services a grimpé à 55,8 (54,6 attendu) et les inscriptions au chômage sont tombées à 181 000 (Newsquawk).",
     "body_en": "An NSA warning urging agencies and companies to upgrade their encryption in light of AI advances triggered a heavy crypto selloff: bitcoin hit $50,762, its lowest since August 2024, before a partial rebound (Yahoo Finance, Reuters). The flight to safety lifted gold toward $3,778, even as Citi cut its 0-3 month target to $3,700 (Newsquawk). European bourses slipped and Wall Street opened lower ahead of Jensen Huang’s Senate testimony, with a Fed rate hike next week almost fully priced (Reuters). In the U.S., the ISM services index rose to 55.8 (54.6 expected) and jobless claims fell to 181,000 (Newsquawk).",
+    "date": "2026-12-03",
     "sections": {
-     "indices": {
-      "fr": "Le DAX, en hausse de 0,6 % en début de séance, s’apprêtait à finir en baisse d’environ 0,2 %; Wall Street a ouvert en recul avec Nvidia (−3 %) et Salesforce (−10 % sur des prévisions décevantes), tandis que Coinbase et Strategy chutaient de 10 % à 15 % et que les titres de cybersécurité gagnaient de 7 % à 10 % (Reuters, Newsquawk).",
-      "en": "The DAX, up 0.6% early, was heading for a close about 0.2% lower; Wall Street opened lower with Nvidia (−3%) and Salesforce (−10% on disappointing guidance), while Coinbase and Strategy fell 10% to 15% and cybersecurity stocks gained 7% to 10% (Reuters, Newsquawk)."
-     },
-     "metals": {
-      "fr": "L’or a gagné 2,43 % sur la séance vers 3 778 $ (sommet de 3 803,60 $) grâce à la demande de valeur refuge, et l’argent 1,13 % vers 46,35 $, après une pointe à 46,81 $.",
-      "en": "Gold gained 2.43% over the session to around $3,778 (high of $3,803.60) on safe-haven demand, and silver 1.13% to around $46.35 after peaking at $46.81."
-     },
-     "forex": {
-      "fr": "L’indice dollar est resté autour de 105 (+0,03 %); l’EUR/USD a touché un creux de 20 mois à 1,0811 avant de finir à peu près stable (−0,03 %), l’USD/JPY a reculé de 0,10 % à 160,66 après l’appel Bessent-Katayama, où Tokyo a promis d’agir contre les mouvements rapides et unilatéraux, et l’USD/CAD est resté stable à 1,4269.",
-      "en": "The dollar index held around 105 (+0.03%); EUR/USD hit a 20-month low at 1.0811 before ending little changed (−0.03%), USD/JPY eased 0.10% to 160.66 after the Bessent-Katayama call, in which Tokyo pledged to act against rapid, one-sided moves, and USD/CAD held steady at 1.4269."
-     },
      "crypto": {
-      "fr": "Le bitcoin a perdu 4,63 % sur la séance vers 53 460 $, après un creux à 50 762 $, soit plus de 10 % de baisse en 24 heures, sa pire chute depuis février (Yahoo Finance).",
-      "en": "Bitcoin lost 4.63% over the session to around $53,460 after a low of $50,762, a drop of more than 10% over 24 hours, its steepest since February (Yahoo Finance)."
+      "en": "Bitcoin lost 4.63% over the session to around $53,460 after a low of $50,762, a drop of more than 10% over 24 hours, its steepest since February (Yahoo Finance).",
+      "fr": "Le bitcoin a perdu 4,63 % sur la séance vers 53 460 $, après un creux à 50 762 $, soit plus de 10 % de baisse en 24 heures, sa pire chute depuis février (Yahoo Finance)."
      },
      "energy": {
-      "fr": "Le WTI a cédé 2,04 % vers 85,03 $ (creux de 84,67 $) avec le recul de l’appétit pour le risque et les propos de Trump selon lesquels les États-Unis pourraient vite mettre fin au conflit avec l’Iran, malgré de nouvelles explosions de pétroliers dans le détroit d’Ormuz rapportées par les Gardiens de la révolution (Newsquawk).",
-      "en": "WTI fell 2.04% to around $85.03 (low of $84.67) on weaker risk appetite and Trump’s remarks that the U.S. could quickly end the Iran conflict, despite IRGC claims of further tanker explosions in the Strait of Hormuz (Newsquawk)."
+      "en": "WTI fell 2.04% to around $85.03 (low of $84.67) on weaker risk appetite and Trump’s remarks that the U.S. could quickly end the Iran conflict, despite IRGC claims of further tanker explosions in the Strait of Hormuz (Newsquawk).",
+      "fr": "Le WTI a cédé 2,04 % vers 85,03 $ (creux de 84,67 $) avec le recul de l’appétit pour le risque et les propos de Trump selon lesquels les États-Unis pourraient vite mettre fin au conflit avec l’Iran, malgré de nouvelles explosions de pétroliers dans le détroit d’Ormuz rapportées par les Gardiens de la révolution (Newsquawk)."
+     },
+     "forex": {
+      "en": "The dollar index held around 105 (+0.03%); EUR/USD hit a 20-month low at 1.0811 before ending little changed (−0.03%), USD/JPY eased 0.10% to 160.66 after the Bessent-Katayama call, in which Tokyo pledged to act against rapid, one-sided moves, and USD/CAD held steady at 1.4269.",
+      "fr": "L’indice dollar est resté autour de 105 (+0,03 %); l’EUR/USD a touché un creux de 20 mois à 1,0811 avant de finir à peu près stable (−0,03 %), l’USD/JPY a reculé de 0,10 % à 160,66 après l’appel Bessent-Katayama, où Tokyo a promis d’agir contre les mouvements rapides et unilatéraux, et l’USD/CAD est resté stable à 1,4269."
+     },
+     "indices": {
+      "en": "The DAX, up 0.6% early, was heading for a close about 0.2% lower; Wall Street opened lower with Nvidia (−3%) and Salesforce (−10% on disappointing guidance), while Coinbase and Strategy fell 10% to 15% and cybersecurity stocks gained 7% to 10% (Reuters, Newsquawk).",
+      "fr": "Le DAX, en hausse de 0,6 % en début de séance, s’apprêtait à finir en baisse d’environ 0,2 %; Wall Street a ouvert en recul avec Nvidia (−3 %) et Salesforce (−10 % sur des prévisions décevantes), tandis que Coinbase et Strategy chutaient de 10 % à 15 % et que les titres de cybersécurité gagnaient de 7 % à 10 % (Reuters, Newsquawk)."
+     },
+     "metals": {
+      "en": "Gold gained 2.43% over the session to around $3,778 (high of $3,803.60) on safe-haven demand, and silver 1.13% to around $46.35 after peaking at $46.81.",
+      "fr": "L’or a gagné 2,43 % sur la séance vers 3 778 $ (sommet de 3 803,60 $) grâce à la demande de valeur refuge, et l’argent 1,13 % vers 46,35 $, après une pointe à 46,81 $."
      }
     },
+    "session": "lon",
     "sources": [
      "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---3rd-december-2026",
      "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
-    ]
+    ],
+    "title": "Londres : le bitcoin plonge vers 51 000 $ sur les craintes pour le chiffrement, l’or bondit de 2,4 %",
+    "title_en": "London: bitcoin plunges toward $51,000 on encryption fears, gold jumps 2.4%"
    },
    {
     "body": "Les valeurs technologiques ont mené l’Asie malgré l’élargissement de l’enquête américaine sur Nvidia : le Nikkei a gagné 1,6 % à 61 571,19 et la Kospi 3,1 % à 5 516,86, alors que Hong Kong a reculé de 1 % (AP). Les attentes d’une hausse de taux de la Fed continuent de peser sur le sentiment et de soutenir le dollar, qui a atteint 160,94 yens (AP). En Chine, l’indice PMI des services RatingDog est monté à 51,4 en novembre, contre 50,8 en octobre, mieux que prévu. Le bitcoin a cédé 2,32 % sur la séance vers 57 500 $, après dix séances consécutives de sorties des FNB au comptant américains (Farside, via Bloomingbit).",
@@ -39384,88 +39420,51 @@
     ],
     "title": "L’Asie prolonge la vente de la techno avant Nvidia : Nikkei −1,2 %, ASX −1,5 %; l’or rebondit de 0,30 %",
     "title_en": "Asia extends the tech selloff ahead of Nvidia: Nikkei −1.2%, ASX −1.5%; gold rebounds 0.30%"
-   },
-   {
-    "body": "Wall Street a fini en forte baisse, la techno menant la vente dans la foulée de la démission de Jensen Huang chez Nvidia et d’une nouvelle règle de Washington limitant l’accès de la Chine aux puces d’IA les plus avancées : le S&P 500 a perdu 1,92 % à 7 416,59, le Nasdaq composite 2,49 % (plus de 10 % sous son sommet du 6 octobre, donc en correction) et le Dow 1,41 % (Reuters). Le marché attend les résultats de Nvidia mardi, le compte rendu du FOMC mercredi et l’entrée en Bourse d’Anthropic jeudi; CME FedWatch donne environ 96 % de chances d’une hausse d’un quart de point en décembre. Le dollar est resté ferme (+0,11 % à 103,60), l’or a cédé 0,37 % en séance et le pétrole a reculé nettement (WTI −2,46 %) avec le retour quasi complet des flux par le détroit d’Ormuz. Le bitcoin a fait exception (+1,40 % sur la séance mesurée).",
-    "body_en": "Wall Street closed sharply lower, with tech leading the selling in the wake of Jensen Huang’s resignation at Nvidia and a new Washington rule restricting China’s access to top AI chips: the S&P 500 lost 1.92% to 7,416.59, the Nasdaq Composite 2.49% (more than 10% below its October 6 high, confirming a correction) and the Dow 1.41% (Reuters). Markets await Nvidia’s results Tuesday, FOMC minutes Wednesday and Anthropic’s market debut Thursday; CME FedWatch puts the odds of a quarter-point December hike at about 96%. The dollar stayed firm (+0.11% to 103.60), gold lost 0.37% in session and oil fell sharply (WTI −2.46%) as flows through the Strait of Hormuz nearly returned to normal. Bitcoin was the exception (+1.40% over the measured session).",
-    "date": "2026-11-16",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin gained 1.40% to $65,012 over the session, erasing its daily losses despite the tech sell-off, after a sharp November correction.",
-      "fr": "Le bitcoin a gagné 1,40 % à 65 012 $ sur la séance, effaçant ses pertes de la journée malgré la vente sur la techno, après une forte correction en novembre."
-     },
-     "energy": {
-      "en": "WTI lost 2.46% to $85.53 over the session (December contract −3.66% to $85.32), with Brent back near $92 as shipments through the Strait of Hormuz nearly returned to pre-war levels; Goldman Sachs sees a surplus of about 2 million barrels per day in 2027 (Reuters).",
-      "fr": "Le WTI a perdu 2,46 % à 85,53 $ sur la séance (contrat de décembre −3,66 % à 85,32 $), le Brent revenant vers 92 $, les expéditions par le détroit d’Ormuz étant presque revenues à leur niveau d’avant-guerre; Goldman Sachs prévoit un surplus d’environ 2 millions de barils par jour en 2027 (Reuters)."
-     },
-     "forex": {
-      "en": "The dollar index gained 0.11% to 103.60, near its highest since April 2025; EUR/USD slipped 0.15% to 1.0999, USD/JPY 0.09% to 159.48, close to the zone where MUFG sees intervention risk, and USD/CAD held steady at 1.4300.",
-      "fr": "L’indice dollar a gagné 0,11 % à 103,60, près de son plus haut depuis avril 2025; l’EUR/USD a reculé de 0,15 % à 1,0999, l’USD/JPY de 0,09 % à 159,48, près de la zone où MUFG voit un risque d’intervention, et l’USD/CAD est resté stable à 1,4300."
-     },
-     "indices": {
-      "en": "Over the measured session, the Nasdaq 100 lost 1.19%, the S&P 500 1.25%, the Dow 1.22% and the Russell 2000 1.22%, after an already lower open; the SOX semiconductor index sank 5.3%, Nvidia 4.1%, Intel and Micron more than 7% (Reuters), and the VIX jumped to 23.12 (Yahoo Finance).",
-      "fr": "Sur la séance mesurée, le Nasdaq 100 a perdu 1,19 %, le S&P 500 1,25 %, le Dow 1,22 % et le Russell 2000 1,22 %, après une ouverture déjà en baisse; l’indice des semi-conducteurs SOX a chuté de 5,3 %, Nvidia de 4,1 %, Intel et Micron de plus de 7 % (Reuters), et le VIX a bondi à 23,12 (Yahoo Finance)."
-     },
-     "metals": {
-      "en": "Gold lost 0.37% to $3,854.60 and silver 0.59% to $46.91, weighed down by bets on a December Fed hike and dollar strength; gold is trading at its lowest in more than a year (Kitco, Yahoo Finance).",
-      "fr": "L’or a cédé 0,37 % à 3 854,60 $ et l’argent 0,59 % à 46,91 $, pénalisés par les paris sur une hausse de la Fed en décembre et la vigueur du dollar; l’or évolue à son plus bas en plus d’un an (Kitco, Yahoo Finance)."
-     }
-    },
-    "session": "ny",
-    "sources": [
-     "https://www.staradvertiser.com/2026/11/16/breaking-news/wall-street-tumbles-as-ai-jitters-hit-tech-stocks/",
-     "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html",
-     "https://www.kitco.com/news/article/2026-11-16/gold-price-slides-fed-hike-bets-rise-silver-bar-and-coin-sales-drop-despite",
-     "https://boereport.com/2026/11/15/goldman-sees-brent-easing-to-78-a-barrel-by-end-2027-as-markets-adapt/",
-     "https://www.mufgresearch.com/fx/fx-weekly-13-november-2026/"
-    ],
-    "title": "Le Nasdaq entre en correction avant Nvidia : S&P 500 −1,92 % à la clôture, WTI −2,46 % en séance",
-    "title_en": "Nasdaq slides into correction ahead of Nvidia: S&P 500 −1.92% at the close, WTI −2.46% in session"
    }
   ],
   "research": [
    {
     "bank": "Scotiabank",
     "date": "2026-12-07",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "Scotiabank : les écarts de taux freinent la remontée de l’euro face au dollar",
-    "title_en": "Scotiabank: yield spreads cap the euro’s recovery against the dollar",
     "summary": "L’euro a gagné 0,4 % après des données d’emploi américaines plus faibles, mais des écarts de taux zone euro–É.-U. peu changés pourraient limiter ses gains; soutien à 1,0815/1,0820 et résistance majeure à 1,1000/1,1010.",
     "summary_en": "The euro gained 0.4% after weaker U.S. jobs data, but little-changed euro zone–U.S. yield spreads could limit further gains; support at 1.0815/1.0820 and major resistance at 1.1000/1.1010.",
+    "title": "Scotiabank : les écarts de taux freinent la remontée de l’euro face au dollar",
+    "title_en": "Scotiabank: yield spreads cap the euro’s recovery against the dollar",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/euro-yield-spreads-limit-recovery-against-us-dollar-scotiabank-202612071548"
    },
    {
     "bank": "Scotiabank",
     "date": "2026-12-07",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "Scotiabank : le resserrement des écarts de taux aide le huard, USD/CAD vu entre 1,4150 et 1,4250",
-    "title_en": "Scotiabank: narrowing yield spreads help the loonie, USD/CAD seen between 1.4150 and 1.4250",
     "summary": "Scotiabank situe la juste valeur de l’USD/CAD à 1,4312 et anticipe une fourchette de 1,4150 à 1,4250 à court terme; une hausse de 25 pb de la Banque du Canada mercredi est entièrement anticipée.",
     "summary_en": "Scotiabank puts USD/CAD fair value at 1.4312 and expects a near-term range of 1.4150 to 1.4250; a 25 bp Bank of Canada hike on Wednesday is fully priced in.",
+    "title": "Scotiabank : le resserrement des écarts de taux aide le huard, USD/CAD vu entre 1,4150 et 1,4250",
+    "title_en": "Scotiabank: narrowing yield spreads help the loonie, USD/CAD seen between 1.4150 and 1.4250",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-yield-spreads-aid-recovery-against-us-dollar-scotiabank-202612071504"
    },
    {
     "bank": "UOB",
     "date": "2026-12-07",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "UOB : baisse limitée du yuan face au dollar, USD/CNH entre 6,6540 et 6,6780",
-    "title_en": "UOB: limited downside for the yuan against the dollar, USD/CNH within 6.6540–6.6780",
     "summary": "Les stratèges de UOB s’attendent à un léger affaiblissement du yuan offshore sur 1 à 3 semaines, toute hausse de l’USD/CNH devant rester dans la fourchette de 6,6540 à 6,6780.",
     "summary_en": "UOB strategists expect the offshore yuan to weaken slightly over the next 1–3 weeks, with any USD/CNH advance likely to stay within 6.6540–6.6780.",
+    "title": "UOB : baisse limitée du yuan face au dollar, USD/CNH entre 6,6540 et 6,6780",
+    "title_en": "UOB: limited downside for the yuan against the dollar, USD/CNH within 6.6540–6.6780",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/chinese-yuan-limited-downside-against-us-dollar-uob-202612071647"
    },
    {
     "bank": "MUFG",
     "date": "2026-12-07",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "MUFG : l’USD/JPY s’installe au-dessus de 160 pour l’instant",
-    "title_en": "MUFG: USD/JPY settles above 160 for now",
     "summary": "Dans sa revue hebdomadaire, MUFG note que l’USD/JPY a touché 161,47 le 2 décembre et que les croisements du yen restent vulnérables, les devises européennes étant faibles face à un dollar passé au-dessus de 105 (indice DXY).",
     "summary_en": "In its weekly review, MUFG notes USD/JPY hit 161.47 on Dec. 2 and that yen crosses remain vulnerable, with European currencies weak against a dollar index that rose above 105.",
+    "title": "MUFG : l’USD/JPY s’installe au-dessus de 160 pour l’instant",
+    "title_en": "MUFG: USD/JPY settles above 160 for now",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.mufgresearch.com/fx/jpy-weekly-7-december-2026"
    },
    {
