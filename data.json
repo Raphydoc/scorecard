@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:52:00Z",
+  "updatedAt": "2026-12-08T14:15:23Z",
   "econ": {
     "values": {
       "adp": {
@@ -39961,31 +39961,35 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-08T13:13:57Z",
+    "asOf": "2026-12-08T14:15:23Z",
     "summary": {
-      "fr": "Semaine de la Fed : les contrats à terme américains remontent un peu grâce au rebond des titres de l'IA (Nvidia environ +2 % avant l'ouverture après une chute de 16 %). Le dollar se raffermit alors que les taux baissent en Europe et en Australie (pause de la RBA) et qu'une hausse de taux de la Fed mercredi est presque certaine; l'or monte et le bitcoin reste stable.",
-      "en": "Fed week: U.S. futures edge up as AI stocks rebound (Nvidia about +2% pre-market after a 16% slide). The dollar firms as yields fall in Europe and Australia (RBA pause) and a Fed hike on Wednesday is nearly certain; gold rises and bitcoin holds steady.",
+      "fr": "Début de la réunion de la Fed : les contrats américains montent un peu grâce au rebond des puces (Nvidia) après deux jours de vente sur l'IA, alors qu'une hausse de taux mercredi est presque certaine. Le pétrole rebondit sur les attaques de mines à Ormuz, le dollar se raffermit et l'euro souffre d'une production allemande décevante.",
+      "en": "Fed meeting kicks off: U.S. futures edge up on a chip rebound (Nvidia) after two days of AI selling, with a Wednesday hike nearly certain. Oil bounces on mine attacks near Hormuz, the dollar firms and the euro suffers from weak German output.",
       "src": [
         [
-          "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
-          "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
+          "Yahoo Finance : Wall Street en direct, les puces se reprennent",
+          "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
         ],
         [
-          "Investing.com : les obligations mondiales se redressent avant la Fed",
-          "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+          "Yahoo Finance (Reuters) : le pétrole et le risque à Ormuz",
+          "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
         ],
         [
-          "Investing.com : la RBA maintient son taux, l'aussie glisse",
-          "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
+          "FXStreet : l'euro glisse face à la livre, production allemande décevante",
+          "https://www.fxstreet.com/news/euro-slips-against-british-pound-as-german-industrial-output-disappoints-202612081316"
         ]
       ]
     },
     "items": {
       "xauusd": {
-        "move": "+0,5 %",
-        "fr": "L'or monte : les taux obligataires reculent ailleurs dans le monde (Bund allemand en baisse une 4e journée, pause de la RBA), ce qui aide un métal qui ne verse pas d'intérêt. La hausse de taux de la Fed attendue mercredi limite toutefois les gains.",
-        "en": "Gold rises: bond yields are falling outside the U.S. (German Bund down a fourth day, RBA pause), which helps a metal that pays no interest. The Fed hike expected Wednesday caps the gains.",
+        "move": "+0,3 %",
+        "fr": "L'or tient près de son sommet depuis la mi-novembre : la surprise des pertes d'emplois américaines en novembre et la baisse des taux en Europe et en Australie le soutiennent. La hausse de taux de la Fed, vue à environ 94 % pour mercredi, limite les gains parce qu'elle rend l'or (sans intérêt) moins attrayant.",
+        "en": "Gold holds near its highest since mid-November: November's surprise U.S. job losses and falling yields in Europe and Australia support it. The Fed hike, priced at about 94% for Wednesday, caps gains because it makes non-yielding gold less attractive.",
         "src": [
+          [
+            "Business Recorder (Reuters) : l'or stable avant la Fed",
+            "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
+          ],
           [
             "Investing.com : les obligations mondiales se redressent avant la Fed",
             "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
@@ -39993,25 +39997,29 @@
         ]
       },
       "nasdaq": {
-        "move": "légère hausse (contrats)",
-        "fr": "Les contrats du Nasdaq remontent un peu : les titres de l'IA rebondissent, Nvidia gagne environ 2 % avant l'ouverture après avoir perdu plus de 16 % en quatre séances (10-Q en retard). La prudence reste de mise avant la Fed mercredi.",
-        "en": "Nasdaq futures edge up: AI stocks bounce, with Nvidia up about 2% pre-market after losing more than 16% in four sessions (late 10-Q). Caution remains ahead of Wednesday's Fed.",
+        "move": "+0,4 % (contrats)",
+        "fr": "Les contrats du Nasdaq montent : les puces rebondissent après deux journées de vente liées aux craintes sur l'IA, Nvidia en tête après une chute de quatre séances. La Fed commence aujourd'hui sa réunion de deux jours, ce qui garde les gains modestes.",
+        "en": "Nasdaq futures rise: chip stocks bounce after two days of AI-driven selling, led by Nvidia after a four-session slide. The Fed starts its two-day meeting today, which keeps gains modest.",
         "src": [
+          [
+            "Yahoo Finance : Wall Street en direct, les puces se reprennent",
+            "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+          ],
           [
             "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
             "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
-          ],
-          [
-            "Investing.com : pourquoi Nvidia remonte aujourd'hui",
-            "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
           ]
         ]
       },
       "spx500": {
-        "move": "légère hausse (contrats)",
-        "fr": "Les contrats du S&P 500 avancent légèrement grâce au rebond des titres liés à l'IA après la vente de lundi, mais les investisseurs restent prudents avant la hausse de taux attendue de la Fed mercredi.",
-        "en": "S&P 500 futures edge higher on a rebound in AI-linked stocks after Monday's selloff, but investors stay cautious ahead of the Fed hike expected Wednesday.",
+        "move": "+0,2 % (contrats)",
+        "fr": "Les contrats du S&P 500 avancent grâce au rebond des semi-conducteurs, mais les investisseurs restent prudents : la Fed entame sa réunion et une hausse de taux d'au moins un quart de point est jugée acquise pour mercredi.",
+        "en": "S&P 500 futures gain on the chip rebound, but investors stay cautious: the Fed opens its meeting and a hike of at least a quarter point is seen as locked in for Wednesday.",
         "src": [
+          [
+            "Yahoo Finance : Wall Street en direct, les puces se reprennent",
+            "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+          ],
           [
             "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
             "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
@@ -40019,51 +40027,77 @@
         ]
       },
       "us30": {
-        "move": "légère hausse (contrats)",
-        "fr": "Les contrats du Dow suivent le mouvement en légère hausse, portés par la reprise des titres technos, en attendant la décision de la Fed mercredi.",
-        "en": "Dow futures follow with a small gain, helped by the tech recovery, while waiting for Wednesday's Fed decision.",
+        "move": "+0,1 % (contrats)",
+        "fr": "Les contrats du Dow bougent à peine : le Dow profite moins du rebond des puces, et tout le monde attend la hausse de taux de la Fed mercredi.",
+        "en": "Dow futures barely move: the Dow benefits less from the chip rebound, and everyone is waiting for Wednesday's Fed hike.",
         "src": [
           [
-            "Investing.com (Reuters) : contrats à terme en hausse, l'IA se reprend",
-            "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
-          ]
-        ]
-      },
-      "sox": {
-        "move": "rebond en préouv.",
-        "fr": "Les puces tentent un rebond : Nvidia remonte d'environ 2 % avant l'ouverture après sa dégringolade. Mais l'ambiance reste fragile : JPMorgan a coupé de 42 % sa cible pour la Bourse coréenne (Samsung, SK Hynix) à cause des craintes sur l'IA.",
-        "en": "Chips try to bounce: Nvidia gains about 2% pre-market after its slide. The mood stays fragile, though: JPMorgan cut its Korean stock-market target by 42% (Samsung, SK Hynix) on AI worries.",
-        "src": [
-          [
-            "Investing.com : pourquoi Nvidia remonte aujourd'hui",
-            "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
-          ],
-          [
-            "Investing.com : JPMorgan coupe sa cible pour le Kospi",
-            "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-koreas-kospi-target-by-42-on-ai-concerns-93CH-5072845"
+            "Yahoo Finance : Wall Street en direct, les puces se reprennent",
+            "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
           ]
         ]
       },
       "usd": {
         "move": "+0,2 %",
-        "fr": "Le dollar se raffermit : les taux baissent en Europe et en Australie (pause de la RBA) alors que le 10 ans américain reste près de 5 %, et le marché voit à environ 95 % une hausse de taux de la Fed mercredi.",
-        "en": "The dollar firms: yields are falling in Europe and Australia (RBA pause) while the U.S. 10-year holds near 5%, and markets see about a 95% chance of a Fed hike on Wednesday.",
+        "fr": "Le dollar se raffermit avant la Fed : une hausse de taux est vue à environ 94 % mercredi, alors que les taux baissent en Europe et en Australie (pause de la RBA), ce qui garde l'écart de taux en faveur du billet vert.",
+        "en": "The dollar firms ahead of the Fed: a hike is priced at about 94% for Wednesday while yields fall in Europe and Australia (RBA pause), keeping the rate gap in the greenback's favor.",
         "src": [
           [
             "Investing.com : les obligations mondiales se redressent avant la Fed",
             "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
           ],
           [
-            "Investing.com : la RBA maintient son taux, l'aussie glisse",
-            "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440"
+            "Business Recorder (Reuters) : l'or stable avant la Fed",
+            "https://www.brecorder.com/news/40452596/gold-holds-steady-as-markets-await-fed-decision"
+          ]
+        ]
+      },
+      "btcusd": {
+        "move": "+0,1 %",
+        "fr": "Le bitcoin reste presque stable vers 47 500 $ : les FNB bitcoin ont retrouvé des entrées lundi (214 M$), mais des sociétés ont dû vendre environ 1 100 BTC pour rembourser des prêts après la chute, et la prudence domine avant la Fed.",
+        "en": "Bitcoin stays roughly flat near $47,500: bitcoin ETFs saw inflows again Monday ($214M), but companies had to sell about 1,100 BTC to repay loans after the crash, and caution dominates ahead of the Fed.",
+        "src": [
+          [
+            "CoinDesk : des sociétés vendent 1 100 BTC pour rembourser des prêts",
+            "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+          ],
+          [
+            "CoinDesk : retour des entrées dans les FNB bitcoin",
+            "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options"
+          ]
+        ]
+      },
+      "usoil": {
+        "move": "+1,0 %",
+        "fr": "Le pétrole rebondit après quatre jours de baisse : des pétroliers ont sauté sur des mines navales dans le détroit d'Ormuz, et ce risque d'approvisionnement l'emporte maintenant sur les craintes de surplus (OPEP+ qui garde ses quotas, rabais de Saudi Aramco pour l'Asie).",
+        "en": "Oil rebounds after four days of losses: tankers hit naval mines in the Strait of Hormuz, and that supply risk now outweighs surplus worries (OPEC+ keeping quotas, Saudi Aramco discounts for Asia).",
+        "src": [
+          [
+            "Yahoo Finance (Reuters) : le pétrole et le risque à Ormuz",
+            "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+          ]
+        ]
+      },
+      "rut": {
+        "move": "+0,1 % (contrats)",
+        "fr": "Les petites capitalisations restent presque stables en préouverture : une hausse de taux de la Fed jugée acquise pour mercredi pèse sur ces entreprises plus endettées et sensibles au crédit.",
+        "en": "Small caps are nearly flat pre-market: a Fed hike seen as locked in for Wednesday weighs on these more indebted, credit-sensitive companies.",
+        "src": [
+          [
+            "Yahoo Finance : Wall Street en direct, les puces se reprennent",
+            "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
           ]
         ]
       },
       "eurusd": {
         "move": "−0,2 %",
-        "fr": "L'euro recule : le rendement du Bund allemand baisse pour une 4e séance, ce qui creuse l'écart avec les taux américains autour de 5 % avant la hausse attendue de la Fed.",
-        "en": "The euro slips: Germany's Bund yield falls for a fourth session, widening the gap with U.S. yields near 5% ahead of the expected Fed hike.",
+        "fr": "L'euro recule : la production industrielle allemande d'octobre a déçu (recul marqué, surtout dans l'auto), et les taux allemands baissent pour une 4e séance pendant que la Fed s'apprête à monter les siens.",
+        "en": "The euro slips: German October industrial output disappointed (a sharp drop, mostly autos), and German yields fall for a fourth session while the Fed is set to raise rates.",
         "src": [
+          [
+            "FXStreet : l'euro glisse face à la livre, production allemande décevante",
+            "https://www.fxstreet.com/news/euro-slips-against-british-pound-as-german-industrial-output-disappoints-202612081316"
+          ],
           [
             "Investing.com : les obligations mondiales se redressent avant la Fed",
             "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
@@ -40111,40 +40145,44 @@
           ]
         ]
       },
-      "btcusd": {
-        "move": "+0,3 %",
-        "fr": "Le bitcoin est presque stable vers 47 500 $ : des sociétés ont dû vendre ou céder environ 1 100 BTC pour rembourser des prêts après la chute jusqu'à 40 800 $, et les sorties des FNB bitcoin pèsent encore sur le moral.",
-        "en": "Bitcoin is roughly flat near $47,500: companies had to sell or hand over about 1,100 BTC to repay loans after the drop to $40,800, and bitcoin ETF outflows still weigh on sentiment.",
+      "sox": {
+        "move": "rebond en préouv.",
+        "fr": "Les puces se reprennent après deux jours à tirer les indices vers le bas sur les craintes liées à l'IA, Nvidia rebondissant après quatre séances de pertes. Le rebond reste fragile : Stifel a coupé d'un tiers sa cible sur Micron, et JPMorgan a réduit sa cible pour la Bourse coréenne (Samsung, SK Hynix).",
+        "en": "Chips recover after two days of dragging the indexes on AI worries, with Nvidia bouncing after four losing sessions. The rebound is fragile: Stifel cut its Micron target by a third, and JPMorgan lowered its Korean market target (Samsung, SK Hynix).",
         "src": [
           [
-            "CoinDesk : des sociétés vendent 1 100 BTC pour rembourser des prêts",
-            "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+            "Yahoo Finance : Wall Street en direct, les puces se reprennent",
+            "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
           ],
           [
-            "CNBC : la Deutsche Bank et l'« effet Clochette » du bitcoin",
-            "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html"
-          ]
-        ]
-      },
-      "eurgbp": {
-        "move": "−0,1 %",
-        "fr": "L'euro cède un peu face à la livre : la baisse continue des taux allemands (Bund en recul une 4e journée) rend l'euro moins payant.",
-        "en": "The euro gives up a little to sterling: the ongoing drop in German yields (Bund down a fourth day) makes the euro less rewarding.",
-        "src": [
-          [
-            "Investing.com : les obligations mondiales se redressent avant la Fed",
-            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+            "Investing.com : JPMorgan coupe sa cible pour le Kospi",
+            "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-koreas-kospi-target-by-42-on-ai-concerns-93CH-5072845"
           ]
         ]
       },
       "eurcad": {
         "move": "−0,2 %",
-        "fr": "L'euro recule face au huard : la baisse des taux allemands pour une 4e séance pèse sur l'euro.",
-        "en": "The euro slips against the loonie: a fourth straight drop in German yields weighs on the euro.",
+        "fr": "L'euro recule face au huard : la production allemande décevante pèse sur l'euro, et le rebond du pétrole aide un peu le dollar canadien.",
+        "en": "The euro slips against the loonie: weak German output weighs on the euro, and the oil rebound gives the Canadian dollar a little help.",
         "src": [
           [
-            "Investing.com : les obligations mondiales se redressent avant la Fed",
-            "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
+            "FXStreet : l'euro glisse face à la livre, production allemande décevante",
+            "https://www.fxstreet.com/news/euro-slips-against-british-pound-as-german-industrial-output-disappoints-202612081316"
+          ],
+          [
+            "Yahoo Finance (Reuters) : le pétrole et le risque à Ormuz",
+            "https://finance.yahoo.com/energy/articles/oil-extends-decline-surplus-concern-015705703.html"
+          ]
+        ]
+      },
+      "eurgbp": {
+        "move": "−0,2 %",
+        "fr": "L'euro cède face à la livre : la production industrielle allemande décevante et la baisse continue des taux allemands rendent l'euro moins attrayant.",
+        "en": "The euro gives ground to sterling: weak German industrial output and the continued drop in German yields make the euro less attractive.",
+        "src": [
+          [
+            "FXStreet : l'euro glisse face à la livre, production allemande décevante",
+            "https://www.fxstreet.com/news/euro-slips-against-british-pound-as-german-industrial-output-disappoints-202612081316"
           ]
         ]
       },
