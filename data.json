@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T22:36:11Z",
+ "updatedAt": "2026-12-09T22:46:55Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,6 +2366,21 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "16:55",
+   "source": "MarketWatch",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Adobe recule en Bourse : des prévisions faibles assombrissent le secteur des logiciels",
+   "title_en": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
+   "summary": "Le titre d'Adobe baisse après la publication de prévisions jugées faibles. Cela ajoute à la morosité du secteur des logiciels, qui compte dans le Nasdaq et le S&P 500.",
+   "summary_en": "Adobe shares fell after an outlook seen as weak. It adds to the gloom in the software sector, which matters for the Nasdaq and the S&P 500.",
+   "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
+  },
+  {
+   "date": "2026-12-09",
    "time": "16:46",
    "source": "CNBC",
    "impact": "high",
@@ -2375,8 +2390,8 @@
    ],
    "title": "Nvidia dépose enfin son rapport trimestriel 10-Q retardé",
    "title_en": "Nvidia files delayed 10-Q report",
-   "summary": "Nvidia a déposé son 10-Q, après avoir manqué l'échéance de la semaine dernière. L'entreprise avait jusqu'à 17 h 30 mercredi (heure de l'Est) pour le faire et avait déjà signalé des faiblesses importantes de ses contrôles internes. Le dépôt lève une incertitude qui pesait sur le Nasdaq et le S&P 500.",
-   "summary_en": "Nvidia has filed its 10-Q after missing last week's deadline. The company had until 5:30 p.m. ET Wednesday to do so and had already disclosed material weaknesses in its internal controls. The filing removes an uncertainty that had weighed on the Nasdaq and the S&P 500.",
+   "summary": "Nvidia a déposé son 10-Q, après avoir manqué l'échéance de la semaine dernière. L'entreprise avait jusqu'à 17 h 30 mercredi (heure de l'Est) pour le faire et avait déjà signalé des faiblesses importantes de ses contrôles internes. Le dépôt lève une incertitude qui pesait sur le Nasdaq et le S&P 500. Selon Investing.com, le salaire de base du PDG Jensen Huang est réduit à 1 $; MarketWatch rapporte que Nvidia met en garde contre la volatilité de son titre et des poursuites d'investisseurs.",
+   "summary_en": "Nvidia has filed its 10-Q after missing last week's deadline. The company had until 5:30 p.m. ET Wednesday to do so and had already disclosed material weaknesses in its internal controls. The filing removes an uncertainty that had weighed on the Nasdaq and the S&P 500. Investing.com reports CEO Jensen Huang's base salary was cut to $1; MarketWatch reports Nvidia warned of stock volatility and investor lawsuits.",
    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
   },
   {
@@ -2395,6 +2410,21 @@
    "summary": "Le rapport très surveillé sur l'inflation américaine (CPI) de novembre sera publié jeudi. Il arrive au lendemain de la hausse de la Fed, qui prévoit d'autres hausses en 2027. Le chiffre peut faire bouger le dollar, les taux, l'or et les indices.",
    "summary_en": "The closely watched US consumer inflation (CPI) report for November will be released Thursday. It comes a day after the Fed raised rates and projected more hikes in 2027. The number can move the dollar, yields, gold and stock indexes.",
    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:37",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "spx500",
+    "us30"
+   ],
+   "title": "La Chambre américaine approuve l'interdiction des voitures chinoises; le sort du projet au Sénat est incertain",
+   "title_en": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+   "summary": "La Chambre des représentants a approuvé un projet de loi interdisant les voitures chinoises. Son adoption au Sénat reste incertaine. Le dossier touche les relations commerciales entre Washington et Pékin.",
+   "summary_en": "The US House approved a bill banning Chinese cars. Its passage in the Senate remains uncertain. The issue bears on Washington-Beijing trade relations.",
+   "url": "https://www.investing.com/news/stock-market-news/us-house-approves-chinese-car-ban-bill-but-fate-is-uncertain-in-senate-5077557"
   },
   {
    "date": "2026-12-09",
@@ -2426,6 +2456,23 @@
    "summary": "Broadcom prévoit environ 38,7 milliards $ de revenus au premier trimestre, plus que les attentes. Selon son communiqué, les revenus du quatrième trimestre ont bondi de 97 % à 35,4 milliards $, dont 22,3 milliards pour les puces d'IA (+245 %). Le résultat compte pour le Nasdaq et tout le secteur des puces.",
    "summary_en": "Broadcom forecast first-quarter revenue of about $38.7 billion, above estimates. According to its release, fourth-quarter revenue jumped 97% to $35.4 billion, including $22.3 billion from AI chips (+245%). The results matter for the Nasdaq and the whole chip sector.",
    "url": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:28",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "xauusd",
+    "spx500",
+    "nasdaq"
+   ],
+   "title": "Warsh présente ses groupes de travail et des changements aux communications de la Fed",
+   "title_en": "Fed chair Warsh outlines task force plans and comm changes",
+   "summary": "Le président de la Fed, Kevin Warsh, a présenté ses plans de groupes de travail et des changements à la façon dont la Fed communique. Les communications de la Fed guident les attentes de taux, donc le dollar, l'or et les indices.",
+   "summary_en": "Fed chair Kevin Warsh outlined task force plans and changes to how the Fed communicates. Fed communications steer rate expectations, and so the dollar, gold and stock indexes.",
+   "url": "https://www.investing.com/news/stock-market-news/fed-chair-warsh-outlines-task-force-plans-and-comm-changes-93CH-5077505"
   },
   {
    "date": "2026-12-09",
@@ -2960,50 +3007,6 @@
    "title": "Décision du FOMC, ventes de maisons existantes et stocks de pétrole attendus mercredi",
    "title_en": "FOMC decision, existing home sales, and oil inventories due Wednesday",
    "url": "https://www.investing.com/news/stock-market-news/fomc-decision-existing-home-sales-and-oil-inventories-due-wednesday-93CH-5074434"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Broadcom et Adobe dévoilent leurs résultats mercredi, le même jour que la décision de la Fed. Les chiffres de Broadcom, gros joueur des puces d'IA, seront scrutés alors que le Nasdaq a été secoué par les craintes liées à l'IA.",
-   "summary_en": "Broadcom and Adobe report on Wednesday, the same day as the Fed decision. Results from Broadcom, a major AI chip player, will be closely watched after AI worries shook the Nasdaq.",
-   "time": "14:00",
-   "title": "Broadcom, Adobe, Chewy et d'autres publient leurs résultats mercredi",
-   "title_en": "Broadcom, Adobe, Chewy, and more set to report earnings Wednesday",
-   "url": "https://www.investing.com/news/stock-market-news/broadcom-adobe-chewy-and-more-set-to-report-earnings-wednesday-93CH-5074432"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le département de la Justice a porté des accusations contre trois personnes, dont un dirigeant chinois agissant pour Megaspeed, client de Nvidia, pour complot visant à détourner de la technologie Nvidia vers la Chine. L'affaire ajoute à la pression sur Nvidia et sur le dossier des exportations de puces d'IA, un facteur clé pour le Nasdaq.",
-   "summary_en": "The Justice Department charged three people, including a Chinese executive acting for Nvidia customer Megaspeed, with conspiring to divert Nvidia technology to China. The case adds pressure on Nvidia and on AI-chip export controls, a key driver for the Nasdaq.",
-   "time": "12:48",
-   "title": "Washington accuse un PDG chinois d'avoir collaboré avec Megaspeed pour détourner la technologie Nvidia vers la Chine",
-   "title_en": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-   "url": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274"
-  },
-  {
-   "assets": [
-    "btcusd"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Le département du Travail a finalisé mardi une règle qui permet d'inclure la crypto et d'autres « actifs alternatifs » (immobilier, infrastructures, matières premières, fonds spéculatifs) dans les comptes de retraite américains, ouvrant l'accès à près de 11 000 milliards $ d'actifs 401(k). L'annonce tombe alors que le bitcoin a reculé d'environ 25 % en sept jours et se négocie sous 46 000 $, contre 68 228 $ lors de la proposition en mars; la sénatrice Elizabeth Warren a critiqué la mesure.",
-   "summary_en": "The Labor Department on Tuesday finalized a rule letting U.S. retirement accounts include crypto and other 'alternative assets' (real estate, infrastructure, commodities, hedge funds), opening access to almost $11 trillion in 401(k) assets. It comes as bitcoin has dropped around 25% in seven days and trades below $46,000, versus $68,228 when the rule was proposed in March; Sen. Elizabeth Warren criticized the move.",
-   "time": "12:07",
-   "title": "Washington finalise la règle permettant la crypto dans les régimes de retraite 401(k), malgré la glissade du marché",
-   "title_en": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-   "url": "https://coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides"
   }
  ],
  "live": {
