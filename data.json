@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:42:39Z",
+  "updatedAt": "2026-12-09T13:42:00Z",
   "econ": {
     "values": {
       "adp": {
@@ -81,7 +81,7 @@
         "u": "2026-12-07T13:45:00Z"
       }
     },
-    "yield10y": "rising",
+    "yield10y": "falling",
     "seasonMonth": "2026-11"
   },
   "assets": {
@@ -92,8 +92,8 @@
       "cotLong": 79.22,
       "cotChange": -2.49,
       "uCot": "2026-12-07T13:45:00Z",
-      "crowdLong": 81,
-      "uCrowd": "2026-12-08T13:52:00Z"
+      "crowdLong": 79,
+      "uCrowd": "2026-12-09T13:42:00Z"
     },
     "nasdaq": {
       "season": "neutral",
@@ -102,8 +102,8 @@
       "cotLong": 55.8,
       "cotChange": 0.93,
       "uCot": "2026-12-07T13:45:00Z",
-      "crowdLong": 69,
-      "uCrowd": "2026-12-07T13:45:00Z"
+      "crowdLong": 68,
+      "uCrowd": "2026-12-09T13:42:00Z"
     },
     "spx500": {
       "season": "bull",
@@ -142,8 +142,8 @@
       "cotLong": 62.99,
       "cotChange": -1.6,
       "uCot": "2026-12-07T13:45:00Z",
-      "crowdLong": 89,
-      "uCrowd": "2026-12-07T13:45:00Z"
+      "crowdLong": 88,
+      "uCrowd": "2026-12-09T13:42:00Z"
     },
     "btcusd": {
       "season": "bull",
@@ -222,8 +222,8 @@
       "cotLong": 21.17,
       "cotChange": -1.47,
       "uCot": "2026-12-07T13:45:00Z",
-      "crowdLong": 73,
-      "uCrowd": "2026-12-07T19:45:00Z"
+      "crowdLong": 70,
+      "uCrowd": "2026-12-09T13:42:00Z"
     },
     "usdchf": {
       "season": "bull",
@@ -1561,6 +1561,73 @@
         "sent": -2,
         "macro": -9
       }
+    },
+    {
+      "date": "2026-12-09",
+      "xauusd": {
+        "sent": -1,
+        "macro": -5
+      },
+      "nasdaq": {
+        "sent": 1,
+        "macro": 6
+      },
+      "spx500": {
+        "sent": 0,
+        "macro": 9
+      },
+      "us30": {
+        "sent": 0,
+        "macro": 8
+      },
+      "usd": {
+        "sent": 3,
+        "macro": 5
+      },
+      "xagusd": {
+        "sent": -1,
+        "macro": -5
+      },
+      "btcusd": {
+        "sent": 1,
+        "macro": 7
+      },
+      "usoil": {
+        "sent": 1,
+        "macro": 9
+      },
+      "rut": {
+        "sent": -3,
+        "macro": 7
+      },
+      "eurusd": {
+        "sent": -1,
+        "macro": -5
+      },
+      "usdjpy": {
+        "sent": 1,
+        "macro": 5
+      },
+      "usdcad": {
+        "sent": 2,
+        "macro": 5
+      },
+      "gbpusd": {
+        "sent": -1,
+        "macro": -5
+      },
+      "audusd": {
+        "sent": -3,
+        "macro": -5
+      },
+      "usdchf": {
+        "sent": 1,
+        "macro": 5
+      },
+      "nzdusd": {
+        "sent": -2,
+        "macro": -5
+      }
     }
   ],
   "calendar": [
@@ -1957,7 +2024,7 @@
       "kind": "earn",
       "move": null,
       "name": "Résultats Adobe (ADBE)",
-      "note": "Après la clôture · Date à confirmer",
+      "note": "Après la clôture",
       "revA": null,
       "revF": 6.83,
       "time": "16:05"
