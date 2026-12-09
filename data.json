@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:20:28Z",
+ "updatedAt": "2026-12-09T19:42:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -2008,7 +2008,7 @@
    "id": null,
    "kind": "fed",
    "name": "Décision de taux de la Fed (FOMC)",
-   "note": "Voir la page Fed pour les probabilités",
+   "note": "Hausse de 25 pb, à 4,00 % – 4,25 % · vote 12-0",
    "time": "14:00"
   },
   {
@@ -2336,37 +2336,31 @@
   }
  ],
  "fed": {
-  "asOf": "2026-12-08",
-  "checkedAt": "2026-12-08T15:46:00Z",
+  "rate": "4,00 % – 4,25 %",
+  "last": {
+   "date": "2026-12-09",
+   "text": "Hausse de 25 pb, vote unanime 12-0; les projections montrent deux autres hausses en 2027"
+  },
+  "next": "2027-01-27",
+  "step": "25 pb",
+  "probs": {
+   "hike": 67,
+   "hold": 33,
+   "cut": 0
+  },
+  "asOf": "2026-12-09",
+  "checkedAt": "2026-12-09T19:42:00Z",
   "events": [
    {
-    "date": "2026-11-18",
-    "name": "Minutes de la réunion d’octobre"
+    "date": "2026-12-30",
+    "name": "Minutes de la réunion de décembre"
    },
    {
-    "date": "2026-12-09",
+    "date": "2027-01-27",
     "name": "Décision + conférence de presse"
    }
   ],
-  "last": {
-   "date": "2026-10-28",
-   "text": "Statu quo, vote 10-2 (2 membres voulaient une hausse)"
-  },
-  "next": "2026-12-09",
-  "prevDate": "2026-12-01",
-  "prevProbs": {
-   "cut": 0,
-   "hike": 95.9,
-   "hold": 4.1
-  },
-  "probs": {
-   "cut": 0,
-   "hike": 100,
-   "hold": 0
-  },
-  "rate": "3,75 % – 4,00 %",
   "source": "CME FedWatch",
-  "step": "25 pb",
   "via": "article"
  },
  "news": [
