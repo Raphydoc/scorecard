@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:42:00Z",
+ "updatedAt": "2026-12-09T19:48:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,6 +2366,50 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "14:42",
+   "source": "CoinDesk",
+   "impact": "med",
+   "assets": [
+    "btcusd",
+    "xauusd",
+    "usd"
+   ],
+   "title": "Le bitcoin repasse sous 50 000 $, l'or recule et le dollar grimpe après la Fed",
+   "title_en": "Bitcoin slips below $50,000, gold falls and the dollar climbs after the Fed",
+   "summary": "Le bitcoin est retombé sous 50 000 $ après la hausse de la Fed. Le dollar a gagné 0,4 % en quelques minutes, près d'un sommet de deux ans, et l'or a perdu 0,9 % à 3 761 $ l'once, car les projections montrent un débat entre deux et trois hausses en 2027, plus que prévu par le marché. En conférence de presse, Kevin Warsh a reconnu une légère amélioration de l'inflation sur six mois, sans crier victoire.",
+   "summary_en": "Bitcoin fell back below $50,000 after the Fed hike. The dollar rose 0.4% within minutes, nearing a two-year high, and gold fell 0.9% to $3,761 an ounce, as the projections show a debate between two and three hikes in 2027, more than markets expected. At his press conference, Kevin Warsh acknowledged a modest improvement in six-month inflation without declaring victory.",
+   "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "14:03",
+   "source": "Reuters via Investing.com",
+   "impact": "high",
+   "assets": [
+    "usd",
+    "spx500",
+    "nasdaq",
+    "us30",
+    "rut",
+    "xauusd",
+    "xagusd",
+    "btcusd",
+    "eurusd",
+    "usdjpy",
+    "usdcad",
+    "gbpusd",
+    "audusd",
+    "usdchf",
+    "nzdusd"
+   ],
+   "title": "La Fed hausse son taux à 4 %-4,25 % et prévoit plusieurs autres hausses en 2027",
+   "title_en": "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
+   "summary": "La Fed relève son taux de 25 points de base à 4,00 %-4,25 %, à l'unanimité. La projection médiane pour la fin de 2027 passe de 4,1 % à 4,6 %, soit environ deux autres hausses (8 des 18 participants en voient trois), et l'inflation PCE de base 2027 est révisée de 2,5 % à 2,7 %. Après l'annonce, le S&P 500 cédait environ 0,6 % et le Nasdaq 0,7 %; les chances d'une nouvelle hausse en janvier passent de 67 % à 75,9 %.",
+   "summary_en": "The Fed raised rates by 25 basis points to 4.00%-4.25% in a unanimous vote. The median projection for end-2027 moves from 4.1% to 4.6%, or roughly two more hikes (8 of 18 participants see three), and 2027 core PCE inflation is revised from 2.5% to 2.7%. After the announcement, the S&P 500 was down about 0.6% and the Nasdaq 0.7%; odds of another hike in January rose from 67% to 75.9%.",
+   "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
+  },
+  {
+   "date": "2026-12-09",
    "time": "12:18",
    "source": "Reuters via Investing.com",
    "impact": "med",
@@ -2393,21 +2437,6 @@
    "summary": "JPMorgan prévoit dépenser de 116 à 117 milliards de dollars en 2027, contre 114 milliards projetés par les analystes en octobre. L'action gagnait tout de même 0,7 %. Le titre fait partie du Dow et du S&P 500.",
    "summary_en": "JPMorgan plans to spend $116 billion to $117 billion in 2027, versus the $114 billion analysts projected in October. The stock still rose 0.7%. It is a member of the Dow and the S&P 500.",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "11:16",
-   "source": "CoinDesk",
-   "impact": "med",
-   "assets": [
-    "btcusd",
-    "usd"
-   ],
-   "title": "Le bitcoin repasse au-dessus de 50 000 $ avant la décision de la Fed",
-   "title_en": "Bitcoin climbs above $50,000 ahead of Fed rate hike",
-   "summary": "Le bitcoin s'échangeait autour de 50 887 $ en matinée, après avoir franchi 50 000 $ à l'ouverture de Wall Street; il a repris environ 25 % depuis son creux de panique de vendredi soir. Le marché attend une hausse de 25 points de base de la Fed cet après-midi, puis l'inflation (CPI) de novembre jeudi, prévue à 3,7 % sur un an.",
-   "summary_en": "Bitcoin traded around $50,887 mid-morning after reclaiming $50,000 as Wall Street opened; it has rallied about 25% from Friday evening's panic low. Markets expect a 25-basis-point Fed hike this afternoon, then November CPI on Thursday, forecast at 3.7% year over year.",
-   "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
   },
   {
    "date": "2026-12-09",
@@ -2517,35 +2546,6 @@
    "title": "L'USD/JPY teste la zone d'intervention au-dessus de 161,00 avant la Fed",
    "title_en": "USD/JPY tests intervention waters above 161.00 ahead of Fed decision",
    "url": "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
-  },
-  {
-   "assets": [
-    "usd",
-    "spx500",
-    "nasdaq",
-    "us30",
-    "rut",
-    "xauusd",
-    "xagusd",
-    "btcusd",
-    "eurusd",
-    "usdjpy",
-    "usdcad",
-    "gbpusd",
-    "audusd",
-    "usdchf",
-    "nzdusd",
-    "usoil"
-   ],
-   "date": "2026-12-09",
-   "impact": "high",
-   "source": "Investing.com (Reuters)",
-   "summary": "La Réserve fédérale devrait relever ses taux d'un quart de point mercredi; le communiqué et les projections sortent à 14 h (HNE), suivis de la conférence de presse du président Kevin Warsh à 14 h 30. Les investisseurs anticipent deux autres hausses d'un quart de point en 2027, alors que l'inflation dépasse de plus d'un point la cible de 2 % et que la croissance a atteint 4,3 % annualisée. Le ton du « dot plot » pourrait faire bouger le dollar, les taux, les actions et l'or.",
-   "summary_en": "The Federal Reserve is expected to raise rates by a quarter of a percentage point on Wednesday; the statement and projections are due at 2 p.m. EST, followed by Chair Kevin Warsh's press conference at 2:30. Investors anticipate two more quarter-point hikes in 2027, with inflation more than a percentage point above the 2% target and growth last clocked at a 4.3% annualized rate. The tone of the dot plot could move the dollar, yields, stocks and gold.",
-   "time": "06:05",
-   "title": "La Fed s'apprête à annoncer une hausse de taux et de nouvelles projections",
-   "title_en": "Fed poised to unveil rate hike, updated policymaker projections",
-   "url": "https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966"
   },
   {
    "assets": [
