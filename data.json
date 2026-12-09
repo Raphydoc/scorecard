@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:36:40Z",
+ "updatedAt": "2026-12-09T21:53:06Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,20 +2366,96 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "15:31",
-   "source": "Reuters via Investing.com",
+   "time": "16:46",
+   "source": "CNBC",
+   "impact": "high",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Nvidia dépose enfin son rapport trimestriel 10-Q retardé",
+   "title_en": "Nvidia files delayed 10-Q report",
+   "summary": "Nvidia a déposé son 10-Q, après avoir manqué l'échéance de la semaine dernière. L'entreprise avait jusqu'à 17 h 30 mercredi (heure de l'Est) pour le faire et avait déjà signalé des faiblesses importantes de ses contrôles internes. Le dépôt lève une incertitude qui pesait sur le Nasdaq et le S&P 500.",
+   "summary_en": "Nvidia has filed its 10-Q after missing last week's deadline. The company had until 5:30 p.m. ET Wednesday to do so and had already disclosed material weaknesses in its internal controls. The filing removes an uncertainty that had weighed on the Nasdaq and the S&P 500.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:38",
+   "source": "CNBC",
    "impact": "med",
    "assets": [
     "usd",
+    "xauusd",
+    "spx500",
+    "nasdaq"
+   ],
+   "title": "Le CPI américain de novembre sort jeudi, au lendemain de la hausse de la Fed",
+   "title_en": "November US CPI report due Thursday, a day after the Fed hike",
+   "summary": "Le rapport très surveillé sur l'inflation américaine (CPI) de novembre sera publié jeudi. Il arrive au lendemain de la hausse de la Fed, qui prévoit d'autres hausses en 2027. Le chiffre peut faire bouger le dollar, les taux, l'or et les indices.",
+   "summary_en": "The closely watched US consumer inflation (CPI) report for November will be released Thursday. It comes a day after the Fed raised rates and projected more hikes in 2027. The number can move the dollar, yields, gold and stock indexes.",
+   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:31",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
     "spx500",
     "nasdaq",
     "us30"
    ],
-   "title": "Après la Fed, les rendements américains reculent et Wall Street creuse ses pertes avant la clôture",
-   "title_en": "After the Fed, Treasury yields pull back and Wall Street extends losses into the close",
-   "summary": "Après la hausse de la Fed et la conférence de presse de Kevin Warsh, le S&P 500 et le Nasdaq perdaient chacun 1,2 % à l'approche de la clôture. Le rendement à 10 ans cédait 8 points de base à 4,93 % et celui à 2 ans 6 points à 4,77 %; l'écart entre les deux est à son plus faible en deux ans. L'indice du dollar était stable après avoir gagné jusqu'à 0,5 %.",
-   "summary_en": "After the Fed hike and Kevin Warsh's press conference, the S&P 500 and Nasdaq were each down 1.2% heading into the close. The 10-year yield fell 8 basis points to 4.93% and the 2-year fell 6 to 4.77%, leaving the curve at its flattest in two years. The dollar index was flat after rising as much as 0.5%.",
-   "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212"
+   "title": "Wall Street termine presque inchangée après la Fed : le Dow cède 0,01 %",
+   "title_en": "Wall Street ends little changed after the Fed; Dow down 0.01%",
+   "summary": "Les indices américains ont terminé en ordre dispersé : le Dow Jones a cédé 0,01 % et le S&P 500 a fini stable, selon CNBC. Le S&P 500 et le Nasdaq perdaient encore 1,2 % vers 15 h 30, après la hausse de la Fed et ses prévisions d'autres hausses en 2027.",
+   "summary_en": "US indexes closed mixed: the Dow slipped 0.01% and the S&P 500 ended flat, according to CNBC. The S&P 500 and Nasdaq were still down 1.2% around 3:30 p.m. ET after the Fed hike and its projections for more hikes in 2027.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-001-5077521"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:30",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Broadcom prévoit des revenus supérieurs aux attentes grâce à l'IA",
+   "title_en": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+   "summary": "Broadcom prévoit environ 38,7 milliards $ de revenus au premier trimestre, plus que les attentes. Selon son communiqué, les revenus du quatrième trimestre ont bondi de 97 % à 35,4 milliards $, dont 22,3 milliards pour les puces d'IA (+245 %). Le résultat compte pour le Nasdaq et tout le secteur des puces.",
+   "summary_en": "Broadcom forecast first-quarter revenue of about $38.7 billion, above estimates. According to its release, fourth-quarter revenue jumped 97% to $35.4 billion, including $22.3 billion from AI chips (+245%). The results matter for the Nasdaq and the whole chip sector.",
+   "url": "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "16:19",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Micron termine en hausse de plus de 11 % : son rachat d'actions de 35 milliards $ est débloqué",
+   "title_en": "Micron ends over 11% higher as $35 billion buyback authorization becomes available",
+   "summary": "L'action Micron a clôturé en hausse de plus de 11 %, son programme de rachat d'actions de 35 milliards $ devenant disponible après l'expiration d'une restriction liée au CHIPS Act. Le mouvement a soutenu le Nasdaq et les puces.",
+   "summary_en": "Micron shares closed more than 11% higher as its $35 billion buyback authorization became available after a CHIPS Act-related restriction expired. The move supported the Nasdaq and chip stocks.",
+   "url": "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "15:30",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usoil",
+    "usdcad"
+   ],
+   "title": "Le pétrole clôture en baisse de 1 $ après une forte hausse des stocks américains de brut",
+   "title_en": "Oil settles $1 lower on hefty US crude stock build",
+   "summary": "Le pétrole a terminé en baisse de 1 $ après une forte hausse des stocks américains. Selon l'EIA, le brut a augmenté de 2,4 millions de barils (1,3 million attendu dans un sondage Reuters), l'essence de 4,4 millions et les distillats de 5,9 millions.",
+   "summary_en": "Oil settled $1 lower after a hefty build in US stocks. EIA data showed crude up 2.4 million barrels (1.3 million expected in a Reuters poll), gasoline up 4.4 million and distillates up 5.9 million.",
+   "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
   },
   {
    "assets": [
@@ -2427,21 +2503,6 @@
   },
   {
    "assets": [
-    "usoil",
-    "usdcad"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Reuters via Investing.com",
-   "summary": "Vers 11 h 49, le WTI cédait 6 cents (0,07 %) à 82,23 $ et le Brent 63 cents (0,69 %) à 90,12 $. Selon l'EIA, les stocks de brut ont augmenté de 2,4 millions de barils (1,3 million attendu dans un sondage Reuters), l'essence de 4,4 millions et les distillats de 5,9 millions. Les attaques contre des navires dans le détroit d'Ormuz et les frappes houthies en Arabie saoudite limitent la baisse.",
-   "summary_en": "Around 11:49 a.m. ET, WTI was down 6 cents (0.07%) at $82.23 and Brent down 63 cents (0.69%) at $90.12. EIA data showed crude stocks up 2.4 million barrels (1.3 million expected in a Reuters poll), gasoline up 4.4 million and distillates up 5.9 million. Attacks on ships in the Strait of Hormuz and Houthi strikes in Saudi Arabia are limiting the decline.",
-   "time": "12:18",
-   "title": "Le pétrole recule légèrement après la hausse des stocks américains de brut et de carburants",
-   "title_en": "Oil edges lower as US crude and fuel inventories rise",
-   "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
-  },
-  {
-   "assets": [
     "us30",
     "spx500"
    ],
@@ -2454,21 +2515,6 @@
    "title": "JPMorgan prévoit des dépenses de 116 à 117 G$ en 2027, plus que prévu",
    "title_en": "JPMorgan sees 2027 expenses of $116B–$117B, above estimates",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "L'action Nvidia montait de plus de 2 % : selon Semafor, l'entreprise est en voie de déposer son rapport trimestriel retardé avant l'échéance de 17 h 30 (heure de l'Est). Nvidia a déjà signalé des faiblesses importantes de ses contrôles internes, et un analyste de Lynx Equity s'attend plutôt à un nouveau retard. L'issue compte pour le Nasdaq et le S&P 500.",
-   "summary_en": "Nvidia shares rose more than 2% after Semafor reported the company is on track to file its delayed quarterly report before the 5:30 p.m. ET deadline. Nvidia has already disclosed material weaknesses in its internal controls, and a Lynx Equity analyst instead expects the deadline to be missed. The outcome matters for the Nasdaq and the S&P 500.",
-   "time": "10:54",
-   "title": "Nvidia gagne 2 % : l'entreprise serait en voie de déposer son 10-Q à temps",
-   "title_en": "Nvidia stock rises 2% amid speculation company will meet 10-Q deadline",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
   },
   {
    "assets": [
@@ -2487,21 +2533,6 @@
    "title": "Wall Street hésite avant la Fed; Nvidia remonte",
    "title_en": "U.S. stocks seesaw as investors await Nvidia filing, Fed rate decision",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Yahoo Finance",
-   "summary": "L'action Micron montait de plus de 8 % après l'expiration d'une restriction sur ses rachats d'actions, liée à son financement du CHIPS Act. Stifel a pourtant abaissé son cours cible de 1 500 $ à 1 000 $, et le titre reste environ 40 % sous son sommet de juin. Le mouvement soutient le Nasdaq et les puces.",
-   "summary_en": "Micron shares rose more than 8% after a buyback restriction tied to its CHIPS Act funding expired. Stifel nevertheless cut its price target to $1,000 from $1,500, and the stock is still down roughly 40% from its June high. The move supports the Nasdaq and chip stocks.",
-   "time": "10:07",
-   "title": "Micron bondit de plus de 8 % : ses rachats d'actions ne sont plus restreints",
-   "title_en": "Micron jumps more than 8% as buyback restriction expires",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
    "assets": [
@@ -2973,36 +3004,6 @@
    "title": "Washington finalise la règle permettant la crypto dans les régimes de retraite 401(k), malgré la glissade du marché",
    "title_en": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
    "url": "https://coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides"
-  },
-  {
-   "assets": [
-    "btcusd",
-    "usd"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Le bitcoin, autour de 47 446 $, a perdu environ 43 % depuis septembre, alors que son rendement médian au T4 depuis 2010 est de +28 %; il faut remonter à 2018 pour un T4 aussi mauvais. À l'inverse, l'indice du dollar (DXY) a gagné plus de 3 % ce trimestre, porté par la hausse de taux attendue de la Fed. Les marchés anticipent presque entièrement une hausse de 25 points de base mercredi et en voient deux autres en 2027.",
-   "summary_en": "Bitcoin, around $47,446, has fallen about 43% since September, versus a median Q4 return of +28% since 2010; the last Q4 this bad was 2018. Meanwhile the dollar index (DXY) is up more than 3% this quarter on the expected Fed rate hike. Markets almost fully price a 25-basis-point hike on Wednesday and see two more increases in 2027.",
-   "time": "07:15",
-   "title": "Le bitcoin et le dollar rompent avec leur scénario habituel du quatrième trimestre",
-   "title_en": "Bitcoin and the dollar scrap their usual fourth-quarter playbooks",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Nvidia gagnait 2,4 % avant l'ouverture après avoir perdu plus de 16 % en quatre séances; Jensen Huang témoigne devant le Congrès le 10 décembre. Toll Brothers reculait de 9 % (BPA ajusté de 4,11 $ contre environ 4,85 $ attendu), Cogent Biosciences plongeait de 20 % après des exigences de sécurité de la FDA, et Tesla cédait 1,48 % après l'échec des pourparlers de fusion avec SpaceX.",
-   "summary_en": "Nvidia rose 2.4% premarket after losing more than 16% over four sessions; Jensen Huang testifies before Congress on Dec. 10. Toll Brothers fell 9% (adjusted EPS of $4.11 vs. about $4.85 expected), Cogent Biosciences plunged 20% after FDA safety requirements, and Tesla slipped 1.48% after merger talks with SpaceX collapsed.",
-   "time": "07:14",
-   "title": "Avant l'ouverture : Nvidia rebondit, Toll Brothers chute de 9 % et Cogent plonge de 20 %",
-   "title_en": "Premarket movers: Nvidia rebounds, Cogent plunges on FDA safety requirements",
-   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-nvidia-rebounds-cogent-plunges-on-fda-safety-requirements-5073374"
   }
  ],
  "live": {
