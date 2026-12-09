@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:42:47Z",
+ "updatedAt": "2026-12-09T16:26:06Z",
  "econ": {
   "values": {
    "adp": {
@@ -40222,245 +40222,321 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-09T15:15:00Z",
+  "asOf": "2026-12-09T16:26:06Z",
   "summary": {
-   "fr": "Jour de décisions de taux : la Banque du Canada a monté son taux à 2,75 % en jugeant sa politique désormais neutre, et la Fed devrait faire de même d'un quart de point à 14 h (HE) malgré les critiques de Donald Trump. Wall Street ouvre presque à plat, la techno se reprenant avec Nvidia avant son rapport en retard; le dollar reste ferme, le yen glisse au-dessus de 161, le bitcoin rebondit et le pétrole reste soutenu par les tensions autour d'Ormuz.",
-   "en": "Rate-decision day: the Bank of Canada raised its rate to 2.75% and now sees its stance as neutral, and the Fed is expected to hike a quarter point at 2 p.m. ET despite Donald Trump's criticism. Wall Street opened nearly flat, with tech recovering alongside Nvidia ahead of its late filing; the dollar stays firm, the yen slips past 161, bitcoin rebounds and oil stays supported by Hormuz tensions.",
+   "fr": "Tout le monde attend la Fed, qui devrait monter son taux d'un quart de point à 14 h et dévoiler ses prévisions pour 2027. Wall Street avance un peu grâce au rebond des puces, malgré le recul de Microsoft et Tesla, et le bitcoin repasse au-dessus de 50 000 $. Le dollar reste près de son sommet de 21 mois, et le huard faiblit un peu après la hausse de la Banque du Canada à 2,75 %.",
+   "en": "Everyone is waiting for the Fed, expected to hike a quarter point at 2 p.m. and unveil its 2027 projections. Wall Street edges up on a chip rebound despite drops in Microsoft and Tesla, and bitcoin is back above $50,000. The dollar stays near its 21-month high, and the loonie slips a little after the Bank of Canada's hike to 2.75%.",
    "src": [
     [
      "Yahoo Finance : marchés en direct, jour de la Fed",
      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
     ],
     [
-     "Bloomberg : la Banque du Canada monte à 2,75 %",
-     "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate"
+     "IUX : Wall Street monte grâce aux puces",
+     "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
     ],
     [
-     "CNBC : Trump réclame les taux les plus bas",
-     "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+     "Investing.com (Reuters) : la Banque du Canada à 2,75 %",
+     "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856"
     ]
    ]
   },
   "items": {
    "nasdaq": {
-    "fr": "Hier, le Nasdaq a fini en hausse grâce au rebond de Microsoft et Cisco. À l'ouverture ce matin, il a d'abord glissé, puis la techno se reprend un peu : Nvidia est repassée dans le vert malgré son rapport trimestriel en retard attendu ce soir, en attendant la hausse de taux de la Fed à 14 h.",
-    "en": "Yesterday the Nasdaq closed higher on a Microsoft and Cisco rebound. At this morning's open it first slipped, then tech is recovering a bit: Nvidia turned positive despite its delayed quarterly filing due tonight, ahead of the Fed's expected 2 p.m. rate hike.",
+    "move": "+0,4 %",
+    "fr": "Le Nasdaq avance un peu : les puces rebondissent (Nvidia, Micron) et Synopsys monte après de bonnes prévisions. Microsoft et Tesla, en baisse d'environ 2 %, freinent la hausse avant la décision de la Fed à 14 h.",
+    "en": "The Nasdaq edges up: chips are rebounding (Nvidia, Micron) and Synopsys climbs on strong guidance. Microsoft and Tesla, down about 2%, limit the gain ahead of the Fed's 2 p.m. decision.",
     "src": [
      [
-      "Investing.com : Wall Street termine en hausse (Dow +0,63 %)",
-      "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750"
+      "IUX : Wall Street monte grâce aux puces",
+      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
+     ],
+     [
+      "Upstox : les puces rebondissent, Micron bondit",
+      "https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-ahead-of-federal-policy-decision-chip-stocks-snap-loosing-streak-micron-jumps-8/article-204767/"
      ],
      [
       "Yahoo Finance : marchés en direct, jour de la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ]
-    ],
-    "move": "+0,9 %"
+    ]
    },
    "spx500": {
-    "fr": "Hier, le S&P 500 a terminé en hausse avec le rebond des géants de la techno. Ce matin, il ouvre presque inchangé : une hausse de taux de la Fed est quasi certaine et Donald Trump critique publiquement la banque centrale, tandis que Lululemon recule après avoir coupé ses prévisions.",
-    "en": "Yesterday the S&P 500 closed higher on the big-tech rebound. This morning it opened nearly flat: a Fed hike is near certain and Donald Trump is publicly criticizing the central bank, while Lululemon falls after cutting its outlook.",
+    "move": "+0,3 %",
+    "fr": "Le S&P 500 gagne un peu : le rebond des puces et des titres liés au bitcoin, comme Coinbase, compense le recul de Microsoft et Tesla. Les investisseurs restent prudents, car la Fed devrait monter ses taux à 14 h.",
+    "en": "The S&P 500 edges up: a rebound in chips and bitcoin-linked names like Coinbase offsets declines in Microsoft and Tesla. Investors stay cautious as the Fed is expected to hike at 2 p.m.",
     "src": [
      [
-      "Investing.com : Wall Street termine en hausse (Dow +0,63 %)",
-      "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750"
+      "IUX : Wall Street monte grâce aux puces",
+      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
      ],
      [
       "Yahoo Finance : marchés en direct, jour de la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     ],
+     [
+      "Reuters via Yahoo : les puces compensent les géants",
+      "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-down-105553688.html"
      ]
-    ],
-    "move": "+0,5 %"
+    ]
    },
    "us30": {
-    "fr": "Hier, le Dow a gagné 0,6 % grâce à IBM, Cisco et Microsoft. Ce matin, il ouvre en légère baisse avant la décision de la Fed, et Boeing, membre du Dow, s'apprête à envoyer des avis de mise à pied à cause des retards de production du 737.",
-    "en": "Yesterday the Dow gained 0.6% on IBM, Cisco and Microsoft. This morning it opened slightly lower ahead of the Fed decision, and Dow member Boeing is set to send layoff notices over 737 production delays.",
+    "move": "+0,3 %",
+    "fr": "Le Dow monte un peu avec le reste du marché avant la Fed. Le recul de Microsoft, qui en fait partie, limite la hausse : on s'inquiète de ses ventes d'IA en Chine et de nouvelles règles sur l'IA.",
+    "en": "The Dow edges up with the broader market ahead of the Fed. Dow member Microsoft's drop limits the gain, on worries over its AI sales to China and possible new AI rules.",
     "src": [
-     [
-      "Investing.com : Wall Street termine en hausse (Dow +0,63 %)",
-      "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750"
-     ],
      [
       "Yahoo Finance : marchés en direct, jour de la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ],
      [
-      "Investing.com : Boeing prépare des mises à pied (737)",
-      "https://www.investing.com/news/stock-market-news/boeing-prepares-to-issue-layoff-notices-amid-737-production-problems-5075561"
+      "IUX : Wall Street monte grâce aux puces",
+      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
+     ],
+     [
+      "MarketReader : Microsoft recule, les mines d'or montent",
+      "https://newsletter.marketreader.com/microsoft-slumps-on-ai-safety-push-synopsys-rallies-on-beat-and-raise-marketreader-minute/"
      ]
-    ],
-    "move": "+0,6 %"
+    ]
    },
    "sox": {
-    "fr": "Les puces ont reculé hier avec Nvidia, sous pression à cause de son rapport trimestriel en retard et des accusations de détournement de sa technologie vers la Chine. Ce matin, elles se reprennent (le FNB SOXX gagne environ 1 %) en attendant les résultats de Broadcom après la clôture.",
-    "en": "Chips fell yesterday with Nvidia, pressured by its late quarterly filing and charges over diverting its technology to China. This morning they are recovering (the SOXX ETF is up about 1%) ahead of Broadcom's results after the close.",
+    "move": "+1,6 %",
+    "fr": "Les puces rebondissent après plusieurs jours de baisse : les investisseurs rachètent à rabais. Micron bondit d'environ 8 % parce qu'elle pourrait relancer ses rachats d'actions, et Nvidia remonte avant le dépôt de son rapport en retard; Broadcom publie ce soir.",
+    "en": "Chips rebound after several down days as bargain hunters step in. Micron jumps about 8% on reports it could start buying back shares, and Nvidia recovers ahead of its late filing; Broadcom reports tonight.",
     "src": [
      [
-      "Yahoo Finance : marchés en direct, jour de la Fed",
-      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+      "Upstox : les puces rebondissent, Micron bondit",
+      "https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-ahead-of-federal-policy-decision-chip-stocks-snap-loosing-streak-micron-jumps-8/article-204767/"
      ],
      [
-      "Investing.com : Nvidia, la Fed — ce qui fait bouger les marchés",
-      "https://uk.investing.com/news/economy-news/nvidia-10q-filing-deadline-fed-decision-ahead--whats-moving-markets-5026618"
+      "IUX : Wall Street monte grâce aux puces",
+      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
      ]
-    ],
-    "move": "−0,7 %"
+    ]
+   },
+   "gdx": {
+    "move": "+0,9 %",
+    "fr": "Les mines d'or comme Agnico Eagle, Newmont et Barrick montaient avant l'ouverture, parce que l'or rebondit avant la décision de la Fed.",
+    "en": "Gold miners such as Agnico Eagle, Newmont and Barrick were rising before the open as gold rebounds ahead of the Fed decision.",
+    "src": [
+     [
+      "MarketReader : Microsoft recule, les mines d'or montent",
+      "https://newsletter.marketreader.com/microsoft-slumps-on-ai-safety-push-synopsys-rallies-on-beat-and-raise-marketreader-minute/"
+     ],
+     [
+      "IUX : les matériaux soutiennent Toronto",
+      "https://www.iux24.com/news/tsx-muted-at-open-ahead-of-central-bank-decisions-as-materials-sector-gains-20261209/"
+     ]
+    ]
    },
    "xauusd": {
-    "move": "+0,2 %",
-    "fr": "L'or avance un peu vers 3 805 $ : le rendement du 10 ans américain repasse sous 5 %, ce qui aide le métal, mais les acheteurs restent prudents avant la hausse de taux de la Fed et ses prévisions pour 2027.",
-    "en": "Gold edges up toward $3,805: the U.S. 10-year yield slips back below 5%, which helps the metal, but buyers stay cautious ahead of the Fed's hike and its 2027 projections.",
+    "move": "+0,6 %",
+    "fr": "L'or rebondit vers 3 800 $ : le marché de l'emploi américain faiblit et la Chine a acheté de l'or pour un 25e mois de suite. Les taux élevés et l'attente de la Fed freinent la hausse.",
+    "en": "Gold rebounds toward $3,800: the U.S. job market is softening and China bought gold for a 25th straight month. High yields and the wait for the Fed cap the gain.",
     "src": [
      [
-      "Investing.com : l'or stable avant la Fed et les taux de 2027",
-      "https://uk.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5026195"
-     ],
-     [
-      "Investing.com : Nvidia, la Fed — ce qui fait bouger les marchés",
-      "https://uk.investing.com/news/economy-news/nvidia-10q-filing-deadline-fed-decision-ahead--whats-moving-markets-5026618"
+      "Kitco : l'or rebondit vers 3 800 $, l'argent grimpe",
+      "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
      ]
     ]
    },
    "xagusd": {
-    "move": "+0,1 %",
-    "fr": "L'argent est presque stable vers 45,4 $ : comme l'or, il attend la décision de la Fed et le ton de Kevin Warsh sur les hausses de taux de 2027.",
-    "en": "Silver is nearly flat near $45.4: like gold, it awaits the Fed decision and Kevin Warsh's tone on 2027 rate hikes.",
+    "move": "+1,4 %",
+    "fr": "L'argent suit l'or et monte plus vite, vers 45,60 $ : les investisseurs se placent avant la Fed, après des chiffres d'emploi faibles qui font douter du besoin de monter encore les taux.",
+    "en": "Silver follows gold and rises faster, near $45.60: investors position ahead of the Fed after weak jobs numbers raised doubts about the need for more hikes.",
     "src": [
      [
-      "Investing.com : l'or stable avant la Fed et les taux de 2027",
-      "https://uk.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5026195"
+      "Kitco : l'or rebondit vers 3 800 $, l'argent grimpe",
+      "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco"
      ]
     ]
    },
    "usd": {
     "move": "+0,0 %",
-    "fr": "Le dollar reste ferme près de 105 et d'un sommet de 21 mois : la Fed devrait monter son taux d'un quart de point à 4,00–4,25 % cet après-midi, et les cambistes attendent ses prévisions pour 2027.",
-    "en": "The dollar stays firm near 105 and a 21-month high: the Fed is expected to lift rates a quarter point to 4.00-4.25% this afternoon, and traders await its 2027 projections.",
+    "fr": "Le dollar fait du surplace près de son sommet de 21 mois : la hausse de la Fed est déjà prévue à environ 95 %, et tout le monde attend ses prévisions de taux pour 2027.",
+    "en": "The dollar is flat near its 21-month high: a Fed hike is already about 95% priced in, and everyone awaits its 2027 rate projections.",
     "src": [
      [
-      "FXStreet : l'indice du dollar grimpe vers 105 avant la Fed",
-      "https://www.fxstreet.com/news/us-dollar-index-price-forecast-rises-to-near-10500-ahead-of-fed-policy-decision-202612090803"
+      "Reuters via Yahoo : le dollar ferme avant la Fed",
+      "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
      ],
      [
-      "Investing.com (Reuters) : la RBNZ monte à 3 %, le kiwi bondit",
-      "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
+      "FXStreet : l'indice du dollar près de 105 avant la Fed",
+      "https://www.fxstreet.com/news/us-dollar-index-price-forecast-rises-to-near-10500-ahead-of-fed-policy-decision-202612090803"
      ]
     ]
    },
    "eurusd": {
     "move": "+0,0 %",
-    "fr": "L'euro fait du surplace vers 1,087 $ : la hausse de la Fed est déjà prévue, et les marchés écoutent Lagarde, Lane et Elderson aujourd'hui, une hausse de la BCE étant encore attendue le 17 décembre.",
-    "en": "The euro is flat near $1.087: the Fed hike is already priced, and markets listen to Lagarde, Lane and Elderson today, with an ECB hike still expected on December 17.",
+    "fr": "L'euro bouge à peine avant la Fed. La production industrielle allemande a chuté de 2,8 % en octobre, ce qui l'empêche de monter, mais une hausse de la Banque centrale européenne est encore attendue la semaine prochaine.",
+    "en": "The euro barely moves ahead of the Fed. German industrial output fell 2.8% in October, which holds it back, but a European Central Bank hike is still expected next week.",
     "src": [
      [
-      "Investing.com : l'Europe fait du surplace avant la Fed et la BCE",
-      "https://uk.investing.com/news/stock-market-news/european-shares-tread-water-ahead-of-fed-dotplot-and-ecbs-comments-5026523"
+      "FXStreet : l'euro tient avant la Fed",
+      "https://fxstreet.com/news/euro-holds-firm-as-traders-brace-for-fed-interest-rate-decision-202612091425"
      ],
      [
-      "FXStreet : l'indice du dollar grimpe vers 105 avant la Fed",
-      "https://www.fxstreet.com/news/us-dollar-index-price-forecast-rises-to-near-10500-ahead-of-fed-policy-decision-202612090803"
+      "TradingPedia : l'euro glisse face à la livre",
+      "https://www.tradingpedia.com/2026/12/09/euro-slips-vs-pound-as-weak-german-output-clouds-ecb/"
+     ]
+    ]
+   },
+   "eurgbp": {
+    "move": "−0,0 %",
+    "fr": "L'euro recule légèrement face à la livre : la production allemande a été très faible, alors que les marchés voient plus de 85 % de chances d'une hausse de la Banque d'Angleterre ce mois-ci.",
+    "en": "The euro slips slightly against the pound: German output was very weak, while markets see more than an 85% chance of a Bank of England hike this month.",
+    "src": [
+     [
+      "TradingPedia : l'euro glisse face à la livre",
+      "https://www.tradingpedia.com/2026/12/09/euro-slips-vs-pound-as-weak-german-output-clouds-ecb/"
+     ]
+    ]
+   },
+   "gbpusd": {
+    "move": "+0,1 %",
+    "fr": "La livre vise un quatrième gain de suite : les marchés voient environ 87 % de chances d'une hausse de la Banque d'Angleterre en décembre, et UBS s'est rangée à cet avis cette semaine.",
+    "en": "Sterling heads for a fourth straight gain: markets see about an 87% chance of a Bank of England hike in December, and UBS moved to that view this week.",
+    "src": [
+     [
+      "PiQ : la livre vise un 4e gain de suite",
+      "https://piqmarkets.com/story/sterling-heads-for-fourth-straight-gain-against-dollar-before-fed-call"
+     ],
+     [
+      "TradingPedia : l'euro glisse face à la livre",
+      "https://www.tradingpedia.com/2026/12/09/euro-slips-vs-pound-as-weak-german-output-clouds-ecb/"
      ]
     ]
    },
    "usdjpy": {
     "move": "+0,3 %",
-    "fr": "Le yen faiblit encore et le dollar passe au-dessus de 161 yens, une zone où Tokyo pourrait intervenir. La hausse de la Fed creuse l'écart de taux, et la Bourse de Tokyo a perdu plus de 1 %.",
-    "en": "The yen weakens again and the dollar tops 161 yen, a zone where Tokyo could intervene. The Fed hike widens the rate gap, and Tokyo stocks lost over 1%.",
+    "fr": "Le yen faiblit et le dollar dépasse 161 yens : la hausse attendue de la Fed garde les taux américains bien plus payants que ceux du Japon. Le risque que Tokyo intervienne pour soutenir le yen augmente.",
+    "en": "The yen weakens and the dollar tops 161 yen: the expected Fed hike keeps U.S. rates far more rewarding than Japan's. The risk of Tokyo stepping in to support the yen is rising.",
     "src": [
      [
-      "FXStreet : l'USD/JPY teste la zone d'intervention au-dessus de 161",
-      "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
+      "Bloomberg : le yen faiblit avant la Fed",
+      "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk"
      ],
      [
-      "Investing.com : le Nikkei 225 recule de 1,07 %",
-      "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
+      "FXStreet : l'USD/JPY teste la zone d'intervention",
+      "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
      ]
     ]
    },
    "eurjpy": {
     "move": "+0,3 %",
-    "fr": "L'euro monte face au yen, qui faiblit partout : le dollar-yen teste 161 et l'écart de taux avec le Japon reste énorme.",
-    "en": "The euro rises against the yen, which is weak across the board: USD/JPY is testing 161 and the rate gap with Japan remains huge.",
+    "fr": "L'euro monte surtout parce que le yen faiblit partout avant la Fed; la crainte d'une intervention de Tokyo limite le mouvement.",
+    "en": "The euro rises mainly because the yen is weak across the board ahead of the Fed; fear of Tokyo intervention limits the move.",
     "src": [
      [
-      "FXStreet : l'USD/JPY teste la zone d'intervention au-dessus de 161",
+      "Bloomberg : le yen faiblit avant la Fed",
+      "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk"
+     ],
+     [
+      "FXStreet : l'USD/JPY teste la zone d'intervention",
       "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
      ]
     ]
    },
    "usdcad": {
-    "fr": "Le huard bouge peu, près de 1,425 $ CA pour un dollar US : la Banque du Canada a monté son taux à 2,75 % comme prévu, mais elle juge maintenant sa politique « neutre », ce qui laisse croire que les hausses tirent à leur fin. La Fed annonce son taux cet après-midi.",
-    "en": "The loonie is little changed near C$1.425 per U.S. dollar: the Bank of Canada raised its rate to 2.75% as expected, but now sees its stance as neutral, hinting hikes may be ending. The Fed announces its rate this afternoon.",
+    "move": "+0,1 %",
+    "fr": "Le huard recule un peu : la Banque du Canada a monté son taux à 2,75 % comme prévu, mais elle ne parle plus d'autres hausses à venir. Ça le rend moins attrayant pendant que la Fed continue de monter.",
+    "en": "The loonie slips a little: the Bank of Canada raised its rate to 2.75% as expected but no longer mentions further hikes. That makes it less attractive while the Fed keeps hiking.",
     "src": [
      [
-      "Bloomberg : la Banque du Canada monte à 2,75 %",
-      "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate"
+      "Investing.com (Reuters) : la Banque du Canada à 2,75 %",
+      "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856"
      ],
      [
-      "CBC : la Banque du Canada relève son taux à 2,75 %",
-      "https://www.cbc.ca/news/business/livestory/interest-rates-announcement-benchmark-bank-tiff-macklem-9.7453822"
+      "FXStreet : le huard faiblit après la Banque du Canada",
+      "https://fxstreet.com/news/canadian-dollar-weakens-as-boc-drops-guidance-on-further-rate-hikes-202612091549"
      ]
-    ],
-    "move": "+0,0 %"
+    ]
    },
-   "gbpusd": {
+   "eurcad": {
     "move": "+0,1 %",
-    "fr": "La livre gagne un peu face au dollar : Nomura prévoit maintenant trois hausses de taux de la Banque d'Angleterre, ce qui rend la livre plus attrayante.",
-    "en": "Sterling edges up against the dollar: Nomura now expects three Bank of England rate hikes, making the pound more attractive.",
+    "fr": "L'euro gagne un peu sur le huard : la Banque du Canada a monté son taux à 2,75 %, mais a retiré son allusion à d'autres hausses, ce qui nuit au dollar canadien.",
+    "en": "The euro gains a bit on the loonie: the Bank of Canada raised its rate to 2.75% but dropped its hint of further hikes, which hurts the Canadian dollar.",
     "src": [
      [
-      "Investing.com : Nomura prévoit trois hausses de la Banque d'Angleterre",
-      "https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505"
+      "Investing.com (Reuters) : la Banque du Canada à 2,75 %",
+      "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856"
+     ],
+     [
+      "FXStreet : le huard faiblit après la Banque du Canada",
+      "https://fxstreet.com/news/canadian-dollar-weakens-as-boc-drops-guidance-on-further-rate-hikes-202612091549"
+     ]
+    ]
+   },
+   "audusd": {
+    "move": "+0,1 %",
+    "fr": "L'aussie reprend un peu de terrain après quatre baisses de suite : la banque centrale d'Australie a laissé son taux à 4,85 % hier. Il reste sous 0,66 $ avant la Fed.",
+    "en": "The Aussie recovers a little after four straight losses: Australia's central bank left its rate at 4.85% yesterday. It stays below $0.66 ahead of the Fed.",
+    "src": [
+     [
+      "Reuters via Yahoo : le dollar ferme avant la Fed",
+      "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+     ],
+     [
+      "FXStreet : l'aussie plafonne sous 0,6600",
+      "https://www.fxstreet.com/news/australian-dollar-remains-capped-below-06600-ahead-of-the-fed-202612090851"
      ]
     ]
    },
    "nzdusd": {
     "move": "+0,1 %",
-    "fr": "Le kiwi monte : la Banque de réserve de Nouvelle-Zélande a haussé son taux à 3 %, ce qui rend le dollar néo-zélandais plus payant à détenir.",
-    "en": "The kiwi rises: the Reserve Bank of New Zealand raised its rate to 3%, making the New Zealand dollar more rewarding to hold.",
+    "fr": "Le kiwi monte : la banque centrale de Nouvelle-Zélande a haussé son taux à 3 % et laisse entendre que d'autres hausses pourraient suivre. Il a toutefois rendu une partie de son gain.",
+    "en": "The kiwi rises: New Zealand's central bank raised its rate to 3% and signaled more hikes may follow. It has given back part of its gain, though.",
     "src": [
      [
-      "Investing.com (Reuters) : la RBNZ monte à 3 %, le kiwi bondit",
-      "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
+      "Reuters via Yahoo : le dollar ferme avant la Fed",
+      "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+     ]
+    ]
+   },
+   "usdchf": {
+    "move": "−0,1 %",
+    "fr": "Le dollar bouge peu face au franc : les marchés attendent la Fed aujourd'hui et la Banque nationale suisse demain, qui devrait garder son taux à 0 %.",
+    "en": "The dollar is little changed against the franc: markets await the Fed today and the Swiss National Bank tomorrow, which is expected to hold at 0%.",
+    "src": [
+     [
+      "FXStreet : le franc suisse stable avant la Fed",
+      "https://www.fxstreet.com/news/swiss-franc-holds-steady-against-us-dollar-as-traders-await-fed-rate-decision-202612090530"
      ]
     ]
    },
    "usoil": {
-    "fr": "Le pétrole monte un peu, au-dessus de 82 $ : les attaques contre des navires au Moyen-Orient, une frappe des Houthis sur une tour à Riyad et des sanctions américaines plus dures contre le pétrole iranien ravivent les craintes d'approvisionnement autour d'Ormuz.",
-    "en": "Oil edges up above $82: attacks on ships in the Middle East, a Houthi strike on a Riyadh tower and tougher U.S. sanctions on Iranian oil revive supply fears around Hormuz.",
+    "move": "+0,9 %",
+    "fr": "Le pétrole monte autour de 83 $ : les attaques de pétroliers et les tensions près d'Ormuz font craindre pour l'approvisionnement. La hausse des stocks américains (2,4 millions de barils de brut) a provoqué de l'hésitation vers 10 h 45.",
+    "en": "Oil rises to around $83: tanker attacks and tensions near Hormuz raise supply fears. Growing U.S. stockpiles (2.4 million barrels of crude) caused some wobble around 10:45 a.m.",
     "src": [
      [
-      "CNBC : frappe des Houthis à Riyad, sanctions sur le pétrole iranien",
-      "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+      "FinScans : stocks américains en hausse de 2,4 M de barils",
+      "https://finscans.com/news/2026/12/09/us-crude-inventories-rise-24-million-barrels-as-market-eyes"
      ],
      [
-      "Yahoo Finance : marchés en direct, jour de la Fed",
-      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-     ]
-    ],
-    "move": "+0,2 %"
-   },
-   "btcusd": {
-    "move": "+2,1 %",
-    "fr": "Le bitcoin rebondit au-dessus de 48 000 $ après être tombé près de 40 000 $ la semaine dernière : des acheteurs reviennent, et plusieurs analystes jugent qu'une hausse de taux de la Fed serait une erreur, ce qui laisse espérer un virage plus tard.",
-    "en": "Bitcoin rebounds above $48,000 after falling near $40,000 last week: buyers return, and several analysts call a Fed hike a mistake, raising hopes of a later reversal.",
-    "src": [
+      "Business Upturn : le Brent hésite après l'EIA",
+      "https://businessupturn.com/usa/money/us-markets/brent-crude-futures-turn-lower-after-eia-reports-larger-us-crude-inventory-build/"
+     ],
      [
-      "CoinDesk : le bitcoin dépasse 48 000 $",
-      "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+      "CNBC : les risques maritimes soutiennent le pétrole",
+      "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
      ]
     ]
    },
-   "eurcad": {
-    "fr": "L'euro est presque stable face au huard : la hausse de la Banque du Canada à 2,75 % était attendue et son ton « neutre » n'a pas donné d'élan au dollar canadien.",
-    "en": "The euro is nearly flat against the loonie: the Bank of Canada's hike to 2.75% was expected and its 'neutral' tone gave the Canadian dollar no boost.",
+   "btcusd": {
+    "move": "+6,0 %",
+    "fr": "Le bitcoin repasse au-dessus de 50 000 $ : l'argent revient dans les FNB de bitcoin (418 M$ US d'entrées nettes hier) et la peur d'un piratage par les ordinateurs quantiques se calme. La hausse de la Fed est déjà largement prévue.",
+    "en": "Bitcoin is back above $50,000: money is returning to bitcoin ETFs ($418M net inflows yesterday) and fears of quantum-computer hacking are easing. The Fed hike is already largely expected.",
     "src": [
      [
-      "Bloomberg : la Banque du Canada monte à 2,75 %",
-      "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate"
+      "CoinDesk : le bitcoin dépasse 50 000 $ avant la Fed",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "IBTimes : les FNB alimentent le rebond",
+      "https://www.ibtimes.com.au/bitcoin-nears-50000-etf-inflows-fuel-recovery-1880147"
      ]
-    ],
-    "move": "+0,1 %"
+    ]
    }
   }
  }
