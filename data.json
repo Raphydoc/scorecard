@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:21:16Z",
+ "updatedAt": "2026-12-09T18:42:54Z",
  "econ": {
   "values": {
    "adp": {
@@ -2387,6 +2387,21 @@
   },
   {
    "date": "2026-12-09",
+   "time": "11:25",
+   "source": "Yahoo Finance",
+   "impact": "med",
+   "assets": [
+    "us30",
+    "spx500"
+   ],
+   "title": "JPMorgan prévoit des dépenses de 116 à 117 G$ en 2027, plus que prévu",
+   "title_en": "JPMorgan sees 2027 expenses of $116B–$117B, above estimates",
+   "summary": "JPMorgan prévoit dépenser de 116 à 117 milliards de dollars en 2027, contre 114 milliards projetés par les analystes en octobre. L'action gagnait tout de même 0,7 %. Le titre fait partie du Dow et du S&P 500.",
+   "summary_en": "JPMorgan plans to spend $116 billion to $117 billion in 2027, versus the $114 billion analysts projected in October. The stock still rose 0.7%. It is a member of the Dow and the S&P 500.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "date": "2026-12-09",
    "time": "11:16",
    "source": "CoinDesk",
    "impact": "med",
@@ -2432,6 +2447,21 @@
    "summary": "Après une ouverture en baisse, le S&P 500 est stable à 7 257, le Nasdaq à 24 032 et le Dow à 50 746 vers 10 h 35. Les contrats à terme donnent environ 95 % de chances à une hausse de 25 points de base de la Fed (à 4 %-4,25 %); l'attention se porte sur les projections de taux et la conférence de presse de Kevin Warsh. Nvidia gagnait plus de 2 % avant l'ouverture, malgré l'échéance de son rapport trimestriel 10-Q, et Broadcom publie ses résultats plus tard aujourd'hui.",
    "summary_en": "After a lower open, the S&P 500 is flat at 7,257, the Nasdaq at 24,032 and the Dow at 50,746 around 10:35 ET. Futures price in roughly a 95% chance of a 25-basis-point Fed hike (to 4%-4.25%), with the focus on rate projections and Kevin Warsh's press conference. Nvidia rose more than 2% premarket despite its 10-Q filing deadline, and Broadcom reports later today.",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "10:07",
+   "source": "Yahoo Finance",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Micron bondit de plus de 8 % : ses rachats d'actions ne sont plus restreints",
+   "title_en": "Micron jumps more than 8% as buyback restriction expires",
+   "summary": "L'action Micron montait de plus de 8 % après l'expiration d'une restriction sur ses rachats d'actions, liée à son financement du CHIPS Act. Stifel a pourtant abaissé son cours cible de 1 500 $ à 1 000 $, et le titre reste environ 40 % sous son sommet de juin. Le mouvement soutient le Nasdaq et les puces.",
+   "summary_en": "Micron shares rose more than 8% after a buyback restriction tied to its CHIPS Act funding expired. Stifel nevertheless cut its price target to $1,000 from $1,500, and the stock is still down roughly 40% from its June high. The move supports the Nasdaq and chip stocks.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
    "date": "2026-12-09",
@@ -2978,40 +3008,6 @@
    "title": "Le bitcoin stable vers 47 900 $ : retour des entrées dans les FNB, mais la peur persiste dans les options avant la Fed",
    "title_en": "Bitcoin holds steady as ETF inflows return and options show lingering fear",
    "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
-  },
-  {
-   "assets": [
-    "gbpusd",
-    "eurusd",
-    "usd"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "La livre est quasi inchangée à 1,3005 $ et l'euro recule de 0,16 % à 1,0854 $, les opérateurs reconstruisant des positions acheteuses sur le dollar avant la Fed. ING juge une hausse de 25 points de base entièrement anticipée et voit l'EUR/USD vers 1,090 plus tard ce mois-ci si la Fed ne surprend pas. Au Royaume-Uni, la croissance des ventes au détail BRC a ralenti à 0,6 % en novembre, contre 1,5 % en octobre.",
-   "summary_en": "Sterling was little changed at $1.3005 and the euro fell 0.16% to $1.0854 as traders rebuilt dollar longs ahead of the Fed. ING sees a 25bp hike as fully priced and EUR/USD near 1.090 later this month absent a hawkish surprise. UK BRC retail sales growth slowed to 0.6% in November from 1.5% in October.",
-   "time": "06:20",
-   "title": "La livre stable à 1,3005 $ alors que le dollar se prépare à la Fed",
-   "title_en": "Sterling today: Pound steady as dollar braces for Fed decision",
-   "url": "https://investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145"
-  },
-  {
-   "assets": [
-    "usd",
-    "eurusd",
-    "audusd",
-    "usdjpy",
-    "xauusd"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le rendement du Bund allemand à 10 ans recule à 3,212 % (4e baisse d'affilée) et celui de l'Australie à 10 ans à 4,784 %, après le maintien du taux de la RBA à 4,85 %. Le 10 ans américain reste autour de 5,00 %, alors que les contrats à terme donnent environ 95 % de chances d'une hausse de 25 points de base de la Fed (à 4 %–4,25 %) mercredi à 14 h. Des taux en repli hors États-Unis influencent l'EUR/USD, l'AUD/USD et l'USD/JPY à l'approche de la décision.",
-   "summary_en": "Germany's 10-year Bund yield fell to 3.212% (fourth straight decline) and Australia's 10-year to 4.784% after the RBA held its cash rate at 4.85%. The U.S. 10-year held around 5.00%, with futures pricing about a 95% chance of a 25-basis-point Fed hike to 4%–4.25% on Wednesday at 2 p.m. ET. Falling yields outside the U.S. weigh on EUR/USD, AUD/USD and USD/JPY ahead of the decision.",
-   "time": "04:54",
-   "title": "Les obligations mondiales se redressent avec la pause de la RBA et la nervosité techno, avant la Fed",
-   "title_en": "Global bonds rally as RBA pause and tech jitters fuel bids ahead of Fed",
-   "url": "https://ph.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-2741040"
   }
  ],
  "live": {
