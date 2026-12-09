@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:09:14Z",
+ "updatedAt": "2026-12-09T17:20:13Z",
  "econ": {
   "values": {
    "adp": {
@@ -40189,18 +40189,18 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-09T16:26:06Z",
+  "asOf": "2026-12-09T17:20:13Z",
   "summary": {
-   "fr": "Tout le monde attend la Fed, qui devrait monter son taux d'un quart de point à 14 h et dévoiler ses prévisions pour 2027. Wall Street avance un peu grâce au rebond des puces, malgré le recul de Microsoft et Tesla, et le bitcoin repasse au-dessus de 50 000 $. Le dollar reste près de son sommet de 21 mois, et le huard faiblit un peu après la hausse de la Banque du Canada à 2,75 %.",
-   "en": "Everyone is waiting for the Fed, expected to hike a quarter point at 2 p.m. and unveil its 2027 projections. Wall Street edges up on a chip rebound despite drops in Microsoft and Tesla, and bitcoin is back above $50,000. The dollar stays near its 21-month high, and the loonie slips a little after the Bank of Canada's hike to 2.75%.",
+   "fr": "Tout le monde attend la Fed, qui devrait monter son taux d'un quart de point à 14 h et dévoiler ses prévisions pour 2027. Wall Street fait presque du surplace : les puces, menées par Micron, et les petites entreprises montent, mais les géants comme Microsoft freinent. Le bitcoin repasse au-dessus de 50 000 $ et le dollar reste près de son sommet de 21 mois.",
+   "en": "Everyone is waiting for the Fed, expected to hike a quarter point at 2 p.m. and unveil its 2027 projections. Wall Street is nearly flat: chips, led by Micron, and small companies rise, but giants like Microsoft hold it back. Bitcoin is back above $50,000 and the dollar stays near its 21-month high.",
    "src": [
     [
      "Yahoo Finance : marchés en direct, jour de la Fed",
      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
     ],
     [
-     "IUX : Wall Street monte grâce aux puces",
-     "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
+     "Reuters via GV Wire : les puces compensent les géants",
+     "https://gvwire.com/2026/12/09/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited/"
     ],
     [
      "Investing.com (Reuters) : la Banque du Canada à 2,75 %",
@@ -40210,74 +40210,66 @@
   },
   "items": {
    "nasdaq": {
-    "move": "+0,4 %",
-    "fr": "Le Nasdaq avance un peu : les puces rebondissent (Nvidia, Micron) et Synopsys monte après de bonnes prévisions. Microsoft et Tesla, en baisse d'environ 2 %, freinent la hausse avant la décision de la Fed à 14 h.",
-    "en": "The Nasdaq edges up: chips are rebounding (Nvidia, Micron) and Synopsys climbs on strong guidance. Microsoft and Tesla, down about 2%, limit the gain ahead of the Fed's 2 p.m. decision.",
+    "move": "+0,2 %",
+    "fr": "Le Nasdaq avance un peu grâce aux puces : Micron bondit parce qu'elle a de nouveau le droit de racheter ses actions. Microsoft et Tesla, en baisse d'environ 2 % ce matin, freinent la hausse avant la Fed à 14 h.",
+    "en": "The Nasdaq edges up thanks to chips: Micron jumps because it is allowed to buy back its shares again. Microsoft and Tesla, down about 2% this morning, limit the gain ahead of the Fed at 2 p.m.",
     "src": [
-     [
-      "IUX : Wall Street monte grâce aux puces",
-      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
-     ],
-     [
-      "Upstox : les puces rebondissent, Micron bondit",
-      "https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-ahead-of-federal-policy-decision-chip-stocks-snap-loosing-streak-micron-jumps-8/article-204767/"
-     ],
      [
       "Yahoo Finance : marchés en direct, jour de la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     ],
+     [
+      "Reuters via GV Wire : les puces compensent les géants",
+      "https://gvwire.com/2026/12/09/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited/"
      ]
     ]
    },
    "spx500": {
-    "move": "+0,3 %",
-    "fr": "Le S&P 500 gagne un peu : le rebond des puces et des titres liés au bitcoin, comme Coinbase, compense le recul de Microsoft et Tesla. Les investisseurs restent prudents, car la Fed devrait monter ses taux à 14 h.",
-    "en": "The S&P 500 edges up: a rebound in chips and bitcoin-linked names like Coinbase offsets declines in Microsoft and Tesla. Investors stay cautious as the Fed is expected to hike at 2 p.m.",
+    "move": "+0,0 %",
+    "fr": "Le S&P 500 fait du surplace : la hausse des puces et des titres liés au bitcoin est annulée par la faiblesse de géants comme Microsoft et Tesla. Les investisseurs attendent la Fed à 14 h.",
+    "en": "The S&P 500 is flat: gains in chips and bitcoin-linked stocks are offset by weakness in giants such as Microsoft and Tesla. Investors are waiting for the Fed at 2 p.m.",
     "src": [
-     [
-      "IUX : Wall Street monte grâce aux puces",
-      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
-     ],
      [
       "Yahoo Finance : marchés en direct, jour de la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ],
      [
-      "Reuters via Yahoo : les puces compensent les géants",
-      "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-down-105553688.html"
+      "Reuters via GV Wire : les puces compensent les géants",
+      "https://gvwire.com/2026/12/09/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited/"
      ]
     ]
    },
    "us30": {
-    "move": "+0,3 %",
-    "fr": "Le Dow monte un peu avec le reste du marché avant la Fed. Le recul de Microsoft, qui en fait partie, limite la hausse : on s'inquiète de ses ventes d'IA en Chine et de nouvelles règles sur l'IA.",
-    "en": "The Dow edges up with the broader market ahead of the Fed. Dow member Microsoft's drop limits the gain, on worries over its AI sales to China and possible new AI rules.",
+    "move": "−0,1 %",
+    "fr": "Le Dow a effacé son petit gain du matin. Le recul de Microsoft lui nuit, même si JPMorgan monte, et personne n'ose trop bouger avant la décision de la Fed à 14 h.",
+    "en": "The Dow has erased its small morning gain. Microsoft's drop hurts even as JPMorgan rises, and few dare to move much before the Fed's 2 p.m. decision.",
     "src": [
      [
       "Yahoo Finance : marchés en direct, jour de la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ],
      [
-      "IUX : Wall Street monte grâce aux puces",
-      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
-     ],
-     [
-      "MarketReader : Microsoft recule, les mines d'or montent",
-      "https://newsletter.marketreader.com/microsoft-slumps-on-ai-safety-push-synopsys-rallies-on-beat-and-raise-marketreader-minute/"
+      "Reuters via GV Wire : les puces compensent les géants",
+      "https://gvwire.com/2026/12/09/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited/"
      ]
     ]
    },
    "sox": {
-    "move": "+1,6 %",
-    "fr": "Les puces rebondissent après plusieurs jours de baisse : les investisseurs rachètent à rabais. Micron bondit d'environ 8 % parce qu'elle pourrait relancer ses rachats d'actions, et Nvidia remonte avant le dépôt de son rapport en retard; Broadcom publie ce soir.",
-    "en": "Chips rebound after several down days as bargain hunters step in. Micron jumps about 8% on reports it could start buying back shares, and Nvidia recovers ahead of its late filing; Broadcom reports tonight.",
+    "move": "+2,6 %",
+    "fr": "Les puces rebondissent (mouvement mesuré avec le FNB SOXX). Micron bondit de plus de 8 % : l'interdiction de racheter ses actions, liée à l'aide du CHIPS Act, vient d'expirer. Broadcom publie ses résultats ce soir.",
+    "en": "Chips rebound (move measured with the SOXX ETF). Micron jumps more than 8% as a ban on buying back its shares, tied to CHIPS Act aid, just expired. Broadcom reports tonight.",
     "src": [
      [
-      "Upstox : les puces rebondissent, Micron bondit",
-      "https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-ahead-of-federal-policy-decision-chip-stocks-snap-loosing-streak-micron-jumps-8/article-204767/"
+      "Yahoo Finance : marchés en direct, jour de la Fed",
+      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ],
      [
-      "IUX : Wall Street monte grâce aux puces",
-      "https://www.iux24.com/news/wall-street-edges-higher-as-chip-gains-offset-megacap-weakness-ahead-of-fed-decision-20261209/"
+      "Finexus : petites entreprises et technos en tête",
+      "https://api.finexus.net/api/news/earnings/135503/html"
+     ],
+     [
+      "Reuters via GV Wire : les puces compensent les géants",
+      "https://gvwire.com/2026/12/09/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited/"
      ]
     ]
    },
@@ -40473,35 +40465,50 @@
    },
    "usoil": {
     "move": "+0,9 %",
-    "fr": "Le pétrole monte autour de 83 $ : les attaques de pétroliers et les tensions près d'Ormuz font craindre pour l'approvisionnement. La hausse des stocks américains (2,4 millions de barils de brut) a provoqué de l'hésitation vers 10 h 45.",
-    "en": "Oil rises to around $83: tanker attacks and tensions near Hormuz raise supply fears. Growing U.S. stockpiles (2.4 million barrels of crude) caused some wobble around 10:45 a.m.",
+    "fr": "Le pétrole tient autour de 83 $ : les attaques de navires près d'Ormuz et de nouvelles sanctions américaines contre le pétrole iranien font craindre pour l'approvisionnement. La hausse des stocks américains (2,4 millions de barils) freine le mouvement.",
+    "en": "Oil holds around $83: ship attacks near Hormuz and new U.S. sanctions on Iranian oil raise supply fears. Growing U.S. stockpiles (2.4 million barrels) limit the move.",
     "src": [
+     [
+      "Business Recorder (Reuters) : les risques à Ormuz soutiennent le pétrole",
+      "https://www.brecorder.com/news/40452762/oil-climbs-on-hormuz-shipping-risks"
+     ],
+     [
+      "FinScans : nouvelles sanctions contre l'Iran",
+      "https://finscans.com/news/2026/12/09/us-tightens-iran-sanctions-as-wti-crude-rallies-117-to-8325"
+     ],
      [
       "FinScans : stocks américains en hausse de 2,4 M de barils",
       "https://finscans.com/news/2026/12/09/us-crude-inventories-rise-24-million-barrels-as-market-eyes"
-     ],
-     [
-      "Business Upturn : le Brent hésite après l'EIA",
-      "https://businessupturn.com/usa/money/us-markets/brent-crude-futures-turn-lower-after-eia-reports-larger-us-crude-inventory-build/"
-     ],
-     [
-      "CNBC : les risques maritimes soutiennent le pétrole",
-      "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
      ]
     ]
    },
    "btcusd": {
-    "move": "+6,0 %",
-    "fr": "Le bitcoin repasse au-dessus de 50 000 $ : l'argent revient dans les FNB de bitcoin (418 M$ US d'entrées nettes hier) et la peur d'un piratage par les ordinateurs quantiques se calme. La hausse de la Fed est déjà largement prévue.",
-    "en": "Bitcoin is back above $50,000: money is returning to bitcoin ETFs ($418M net inflows yesterday) and fears of quantum-computer hacking are easing. The Fed hike is already largely expected.",
+    "move": "+7,0 %",
+    "fr": "Le bitcoin repasse au-dessus de 50 000 $ : les FNB ont attiré environ 632 M$ US en deux jours, et environ 320 M$ de paris à la baisse ont été liquidés, ce qui accélère la montée. La peur d'un bris du cryptage par l'IA se calme.",
+    "en": "Bitcoin is back above $50,000: ETFs drew about $632M in two days, and some $320M in bearish bets were liquidated, speeding up the climb. Fears of AI breaking encryption are easing.",
     "src": [
      [
-      "CoinDesk : le bitcoin dépasse 50 000 $ avant la Fed",
-      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+      "Yahoo Finance : le bitcoin repasse 50 000 $",
+      "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html"
      ],
      [
-      "IBTimes : les FNB alimentent le rebond",
-      "https://www.ibtimes.com.au/bitcoin-nears-50000-etf-inflows-fuel-recovery-1880147"
+      "CoinDesk : le bitcoin en direct avant la Fed",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ]
+    ]
+   },
+   "rut": {
+    "move": "+0,6 %",
+    "fr": "Les petites entreprises font mieux que les grandes : les taux à 10 ans reculent un peu, sous 5 %, ce qui les aide, car elles sont plus sensibles au coût des emprunts.",
+    "en": "Small companies beat large ones: the 10-year yield eases below 5%, which helps because they are more sensitive to borrowing costs.",
+    "src": [
+     [
+      "Finexus : petites entreprises et technos en tête",
+      "https://api.finexus.net/api/news/earnings/135503/html"
+     ],
+     [
+      "Yahoo Finance : marchés en direct, jour de la Fed",
+      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ]
     ]
    }
