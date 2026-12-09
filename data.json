@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T22:19:03Z",
+ "updatedAt": "2026-12-09T22:20:20Z",
  "econ": {
   "values": {
    "adp": {
@@ -40196,10 +40196,10 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-09T21:20:37Z",
+  "asOf": "2026-12-09T22:20:20Z",
   "summary": {
-   "fr": "La Fed a monté son taux à 4 %-4,25 % et prévoit environ deux autres hausses en 2027 : les actions, l'or et le bitcoin ont d'abord chuté. Tout s'est renversé quand Kevin Warsh a dit que l'inflation n'empire pas : Wall Street finit stable, l'or et les puces bondissent. À surveiller : Broadcom ce soir et l'inflation américaine demain matin.",
-   "en": "The Fed raised its rate to 4%-4.25% and projects about two more hikes in 2027: stocks, gold and bitcoin first fell. It all reversed when Kevin Warsh said inflation isn't getting worse: Wall Street ended flat while gold and chips jumped. Watch for Broadcom tonight and U.S. inflation tomorrow morning.",
+   "fr": "La Fed a monté son taux à 4 %-4,25 % et prévoit environ deux autres hausses en 2027 : les marchés ont d'abord chuté. Tout s'est renversé quand Kevin Warsh a dit que l'inflation n'empire pas : Wall Street finit stable, l'or et les puces bondissent. Après la clôture, Broadcom monte grâce à de bons résultats; l'inflation américaine sort demain matin.",
+   "en": "The Fed raised its rate to 4%-4.25% and projects about two more hikes in 2027: markets first fell. It all reversed when Kevin Warsh said inflation isn't getting worse: Wall Street ended flat while gold and chips jumped. After the close, Broadcom rises on strong results; U.S. inflation data comes tomorrow morning.",
    "src": [
     [
      "Investing.com : Wall Street finit stable après la Fed",
@@ -40210,16 +40210,16 @@
      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     ],
     [
-     "TheStreet Pro : la remontée de fin de séance",
-     "https://pro.thestreet.com/stock-market-today/2026-12-09#update-wp:37501"
+     "Yahoo Finance : Broadcom monte après ses résultats",
+     "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
     ]
    ]
   },
   "items": {
    "nasdaq": {
     "move": "+0,6 %",
-    "fr": "Le Nasdaq a effacé sa chute d'après la Fed : Kevin Warsh a dit que l'inflation ne s'aggrave pas, et les taux des obligations ont baissé. Micron et Nvidia aident, Microsoft et Tesla nuisent.",
-    "en": "The Nasdaq erased its post-Fed drop: Kevin Warsh said inflation isn't getting worse, and bond yields fell. Micron and Nvidia help; Microsoft and Tesla hurt.",
+    "fr": "Le Nasdaq a effacé sa chute d'après la Fed : Kevin Warsh a dit que l'inflation ne s'aggrave pas, et les taux des obligations ont baissé. Micron et Nvidia ont aidé; après la clôture, Broadcom monte grâce à ses prévisions en IA.",
+    "en": "The Nasdaq erased its post-Fed drop: Kevin Warsh said inflation isn't getting worse, and bond yields fell. Micron and Nvidia helped; after the close, Broadcom rises on its AI outlook.",
     "src": [
      [
       "Investing.com : Wall Street finit stable après la Fed",
@@ -40228,6 +40228,10 @@
      [
       "CoinDesk : le revirement après la Fed et Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "Yahoo Finance : Broadcom monte après ses résultats",
+      "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
      ]
     ]
    },
@@ -40263,8 +40267,8 @@
    },
    "sox": {
     "move": "+3,3 %",
-    "fr": "Les puces bondissent : Micron gagne environ 11 %, car une restriction sur ses rachats d'actions, liée au CHIPS Act, est expirée. Nvidia et AMD montent aussi, avant les résultats de Broadcom ce soir.",
-    "en": "Chips jump: Micron gains about 11% as a buyback restriction tied to the CHIPS Act expired. Nvidia and AMD also rise, ahead of Broadcom's results tonight.",
+    "fr": "Les puces ont bondi : Micron a gagné environ 11 %, car une restriction sur ses rachats d'actions, liée au CHIPS Act, est expirée. Après la clôture, Broadcom monte de près de 3 % : ses ventes de puces d'IA ont plus que triplé.",
+    "en": "Chips jumped: Micron gained about 11% as a buyback restriction tied to the CHIPS Act expired. After the close, Broadcom rises nearly 3%: its AI chip sales more than tripled.",
     "src": [
      [
       "Investing.com : Wall Street finit stable après la Fed",
@@ -40273,6 +40277,10 @@
      [
       "Yahoo Finance : la séance du 9 décembre",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     ],
+     [
+      "Yahoo Finance : Broadcom monte après ses résultats",
+      "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
      ]
     ]
    },
@@ -40284,14 +40292,22 @@
      [
       "CoinDesk : le revirement après la Fed et Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "IUX24 : l'or à un sommet de trois semaines",
+      "https://www.iux24.com/news/gold-hits-three-week-high-as-fed-chairman-warsh-comments-lower-yields-20261209/"
      ]
     ]
    },
    "xauusd": {
-    "move": "+2,0 %",
-    "fr": "L'or a chuté d'environ 1 % à l'annonce de la Fed, puis il a rebondi : Kevin Warsh a dit que l'inflation n'empire pas. Le dollar et les taux des obligations ont alors reculé, ce qui aide l'or.",
-    "en": "Gold fell about 1% on the Fed announcement, then bounced: Kevin Warsh said inflation isn't getting worse. The dollar and bond yields then eased, which helps gold.",
+    "move": "+1,6 %",
+    "fr": "L'or a chuté d'environ 1 % à l'annonce de la Fed, puis il a touché un sommet de trois semaines : Kevin Warsh a dit que l'inflation n'empire pas. Les taux des obligations ont baissé, ce qui aide l'or.",
+    "en": "Gold fell about 1% on the Fed announcement, then hit a three-week high: Kevin Warsh said inflation isn't getting worse. Bond yields fell, which helps gold.",
     "src": [
+     [
+      "IUX24 : l'or à un sommet de trois semaines",
+      "https://www.iux24.com/news/gold-hits-three-week-high-as-fed-chairman-warsh-comments-lower-yields-20261209/"
+     ],
      [
       "CoinDesk : le revirement après la Fed et Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
@@ -40303,13 +40319,17 @@
     ]
    },
    "xagusd": {
-    "move": "+4,5 %",
+    "move": "+4,0 %",
     "fr": "L'argent suit l'or, en plus fort : il a bondi quand le dollar et les taux des obligations ont reculé pendant le discours de Kevin Warsh.",
     "en": "Silver follows gold, only more strongly: it jumped as the dollar and bond yields eased while Kevin Warsh spoke.",
     "src": [
      [
       "CoinDesk : le revirement après la Fed et Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "IUX24 : l'or à un sommet de trois semaines",
+      "https://www.iux24.com/news/gold-hits-three-week-high-as-fed-chairman-warsh-comments-lower-yields-20261209/"
      ]
     ]
    },
@@ -40464,13 +40484,13 @@
     ]
    },
    "usoil": {
-    "move": "−0,0 %",
-    "fr": "Le pétrole finit presque inchangé : les stocks américains de brut ont monté de 2,4 millions de barils, plus que prévu, mais les attaques près d'Ormuz et en Arabie saoudite soutiennent le prix.",
-    "en": "Oil ends almost unchanged: U.S. crude stockpiles rose 2.4 million barrels, more than expected, but attacks near Hormuz and in Saudi Arabia support the price.",
+    "move": "+0,1 %",
+    "fr": "Le pétrole bouge peu : les stocks américains de brut et de diesel ont monté, ce qui pèse sur le prix. Les attaques de pétroliers près d'Ormuz l'empêchent de baisser davantage.",
+    "en": "Oil barely moves: U.S. crude and diesel stockpiles rose, which weighs on the price. Tanker attacks near Hormuz keep it from falling further.",
     "src": [
      [
-      "Reuters via Yahoo : le pétrole recule un peu",
-      "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
+      "Rigzone : le pétrole se stabilise",
+      "https://rigzone.com/news/wire/oil_steadies_in_light_trading-09-dec-2026-185277-article"
      ],
      [
       "FinScans : stocks de brut en hausse de 2,4 millions",
@@ -40479,7 +40499,7 @@
     ]
    },
    "btcusd": {
-    "move": "+6,2 %",
+    "move": "+6,0 %",
     "fr": "Le bitcoin poursuit son rebond après sa forte chute de la semaine dernière. Il a glissé sous 50 000 $ après la Fed, puis il est remonté au-dessus avec les actions en fin de séance.",
     "en": "Bitcoin extends its rebound after last week's steep drop. It slid below $50,000 after the Fed, then climbed back above it with stocks late in the session.",
     "src": [
@@ -40490,6 +40510,17 @@
      [
       "Cointelegraph : le rebond du bitcoin continue",
       "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision"
+     ]
+    ]
+   },
+   "rut": {
+    "move": "+0,7 %",
+    "fr": "Les petites entreprises ont remonté après leur baisse d'hier. Elles ont faibli à la hausse de la Fed, qui rend les emprunts plus chers, puis ont repris avec le reste du marché avant la clôture.",
+    "en": "Small companies recovered from yesterday's drop. They weakened on the Fed hike, which makes borrowing costlier, then bounced with the rest of the market before the close.",
+    "src": [
+     [
+      "Ad-hoc-news : le Russell 2000 finit en hausse de 0,68 %",
+      "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-68-prozent-higher-at-2-734-85-after-fed-hike/70661405"
      ]
     ]
    }
