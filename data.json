@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:45:00Z",
+ "updatedAt": "2026-12-09T15:42:47Z",
  "econ": {
   "values": {
    "adp": {
@@ -2372,57 +2372,83 @@
  "news": [
   {
    "date": "2026-12-09",
-   "time": "08:30",
-   "source": "Investing.com (Reuters)",
+   "time": "10:36",
+   "source": "Investing.com",
    "impact": "med",
    "assets": [
-    "spx500",
     "nasdaq",
+    "spx500",
     "us30",
-    "rut"
+    "rut",
+    "usd"
    ],
-   "title": "Les contrats à terme américains reculent légèrement après la reprise; la Fed au centre de l'attention",
-   "title_en": "US stock futures edge down after recovery; Fed in focus",
-   "summary": "Les contrats à terme sur les indices américains glissent légèrement avant l'ouverture, après la remontée de Wall Street la veille. Les investisseurs attendent la décision de la Fed de cet après-midi, qui pèse sur le S&P 500, le Nasdaq, le Dow et le Russell 2000. (Article non lisible pour l'instant : résumé tiré du titre.)",
-   "summary_en": "US index futures edge lower before the open after Wall Street's rebound the previous session. Investors await this afternoon's Fed decision, a key driver for the S&P 500, Nasdaq, Dow and Russell 2000. (Article not readable at this time: summary based on the headline.)",
-   "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954"
+   "title": "Wall Street hésite avant la Fed; Nvidia remonte",
+   "title_en": "U.S. stocks seesaw as investors await Nvidia filing, Fed rate decision",
+   "summary": "Après une ouverture en baisse, le S&P 500 est stable à 7 257, le Nasdaq à 24 032 et le Dow à 50 746 vers 10 h 35. Les contrats à terme donnent environ 95 % de chances à une hausse de 25 points de base de la Fed (à 4 %-4,25 %); l'attention se porte sur les projections de taux et la conférence de presse de Kevin Warsh. Nvidia gagnait plus de 2 % avant l'ouverture, malgré l'échéance de son rapport trimestriel 10-Q, et Broadcom publie ses résultats plus tard aujourd'hui.",
+   "summary_en": "After a lower open, the S&P 500 is flat at 7,257, the Nasdaq at 24,032 and the Dow at 50,746 around 10:35 ET. Futures price in roughly a 95% chance of a 25-basis-point Fed hike (to 4%-4.25%), with the focus on rate projections and Kevin Warsh's press conference. Nvidia rose more than 2% premarket despite its 10-Q filing deadline, and Broadcom reports later today.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
   },
   {
    "date": "2026-12-09",
-   "time": "06:43",
-   "source": "FXStreet",
+   "time": "09:59",
+   "source": "Reuters via Investing.com",
+   "impact": "high",
+   "assets": [
+    "usdcad"
+   ],
+   "title": "La Banque du Canada hausse son taux à 2,75 % et se dit bien placée face aux risques",
+   "title_en": "Bank of Canada hikes rates to 2.75%, says it is well placed to manage risks",
+   "summary": "La Banque du Canada relève son taux directeur de 25 points de base à 2,75 %, une deuxième hausse de suite, conforme aux attentes. L'inflation était de 3,1 % en octobre et la croissance de 2,4 % sur les trois premiers trimestres. Tiff Macklem a retiré l'allusion d'octobre à d'autres hausses possibles, et le dollar canadien a reculé de 0,1 % après la décision.",
+   "summary_en": "The Bank of Canada raised its policy rate by 25 basis points to 2.75%, a second straight hike that matched expectations. Inflation was 3.1% in October and growth averaged 2.4% over the first three quarters. Tiff Macklem dropped October's language about possible further hikes, and the Canadian dollar slipped 0.1% after the decision.",
+   "url": "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "09:31",
+   "source": "Investing.com",
    "impact": "med",
+   "assets": [
+    "usoil",
+    "usdcad"
+   ],
+   "title": "Le pétrole se stabilise entre les attaques de pétroliers et la crainte d'une offre excédentaire",
+   "title_en": "Oil steadies as traders weigh tanker attacks against supply glut concerns",
+   "summary": "Vers 9 h 18, le WTI gagnait 0,6 % à 82,80 $ et le Brent 0,2 % à 90,92 $, soutenus par les attaques de navires près du détroit d'Ormuz. Les stocks américains freinent la hausse : selon l'API, le brut a augmenté de 2,23 millions de barils la semaine dernière, contre 1,5 million attendu. L'EIA prévoit un Brent à 85 $ en moyenne en 2027, contre 96 $ estimés cette année.",
+   "summary_en": "Around 9:18 ET, WTI was up 0.6% at $82.80 and Brent up 0.2% at $90.92, supported by attacks on vessels near the Strait of Hormuz. U.S. inventories are capping gains: API data showed crude rising 2.23 million barrels last week versus 1.5 million expected. The EIA sees Brent averaging $85 in 2027, down from an estimated $96 this year.",
+   "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212"
+  },
+  {
    "assets": [
     "usdjpy",
     "usd"
    ],
-   "title": "L'USD/JPY teste la zone d'intervention au-dessus de 161,00 avant la Fed",
-   "title_en": "USD/JPY tests intervention waters above 161.00 ahead of Fed decision",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "Le dollar-yen se négocie au-dessus de 161,00, un niveau que le marché associe à un risque d'intervention des autorités japonaises, à quelques heures de la décision de la Fed. Un dépassement durable pourrait raviver la menace d'un achat de yens par Tokyo.",
    "summary_en": "USD/JPY is trading above 161.00, a level markets associate with the risk of Japanese intervention, hours before the Fed decision. A sustained break higher could revive the threat of yen-buying by Tokyo.",
+   "time": "06:43",
+   "title": "L'USD/JPY teste la zone d'intervention au-dessus de 161,00 avant la Fed",
+   "title_en": "USD/JPY tests intervention waters above 161.00 ahead of Fed decision",
    "url": "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
   },
   {
-   "date": "2026-12-09",
-   "time": "06:14",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "xauusd",
     "xagusd",
     "usd"
    ],
-   "title": "L'or gagne du terrain avant la décision de la Fed; les perspectives pour 2027 au centre de l'attention",
-   "title_en": "Gold gains ground ahead of Fed rate decision, 2027 outlook in focus",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'or progresse mercredi matin avant la décision de taux de la Fed, les marchés se concentrant sur les signaux de la banque centrale pour 2027. La trajectoire des taux et du dollar demeure le principal moteur du métal jaune et de l'argent. (Article non lisible pour l'instant : résumé tiré du titre.)",
    "summary_en": "Gold edges higher Wednesday morning ahead of the Fed's rate decision, with markets focused on the central bank's 2027 signals. The path of rates and the dollar remains the main driver for gold and silver. (Article not readable at this time: summary based on the headline.)",
+   "time": "06:14",
+   "title": "L'or gagne du terrain avant la décision de la Fed; les perspectives pour 2027 au centre de l'attention",
+   "title_en": "Gold gains ground ahead of Fed rate decision, 2027 outlook in focus",
    "url": "https://www.fxstreet.com/news/gold-gains-ground-ahead-of-fed-rate-decision-2027-outlook-in-focus-202612091114"
   },
   {
-   "date": "2026-12-09",
-   "time": "06:05",
-   "source": "Investing.com (Reuters)",
-   "impact": "high",
    "assets": [
     "usd",
     "spx500",
@@ -2441,32 +2467,32 @@
     "nzdusd",
     "usoil"
    ],
-   "title": "La Fed s'apprête à annoncer une hausse de taux et de nouvelles projections",
-   "title_en": "Fed poised to unveil rate hike, updated policymaker projections",
+   "date": "2026-12-09",
+   "impact": "high",
+   "source": "Investing.com (Reuters)",
    "summary": "La Réserve fédérale devrait relever ses taux d'un quart de point mercredi; le communiqué et les projections sortent à 14 h (HNE), suivis de la conférence de presse du président Kevin Warsh à 14 h 30. Les investisseurs anticipent deux autres hausses d'un quart de point en 2027, alors que l'inflation dépasse de plus d'un point la cible de 2 % et que la croissance a atteint 4,3 % annualisée. Le ton du « dot plot » pourrait faire bouger le dollar, les taux, les actions et l'or.",
    "summary_en": "The Federal Reserve is expected to raise rates by a quarter of a percentage point on Wednesday; the statement and projections are due at 2 p.m. EST, followed by Chair Kevin Warsh's press conference at 2:30. Investors anticipate two more quarter-point hikes in 2027, with inflation more than a percentage point above the 2% target and growth last clocked at a 4.3% annualized rate. The tone of the dot plot could move the dollar, yields, stocks and gold.",
+   "time": "06:05",
+   "title": "La Fed s'apprête à annoncer une hausse de taux et de nouvelles projections",
+   "title_en": "Fed poised to unveil rate hike, updated policymaker projections",
    "url": "https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966"
   },
   {
-   "date": "2026-12-09",
-   "time": "05:19",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd",
     "usd"
    ],
-   "title": "Le bitcoin repasse au-dessus de 48 000 $; des analystes jugent qu'une hausse de taux de la Fed serait une grave erreur",
-   "title_en": "Buoyant bitcoin tops $48,000 as analysts call Fed rate increase a big mistake",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Le bitcoin remonte au-dessus de 48 000 $ après une semaine où il est passé d'environ 60 000 $ vers 40 000 $, son plus bas en plus de deux ans. La Fed devrait relever son taux de 25 points de base à 4,00 %–4,25 % à 14 h (HE), et les marchés anticipent deux autres hausses en 2027; Ole Hansen (Saxo) et Mark Zandi (Moody's) estiment qu'un resserrement serait une erreur.",
    "summary_en": "Bitcoin climbed back above $48,000 after a week in which it slid from about $60,000 toward $40,000, its lowest in more than two years. The Fed is expected to raise rates by 25 basis points to 4.00%-4.25% at 2 p.m. ET, with two more hikes priced for 2027; Saxo's Ole Hansen and Moody's Mark Zandi call tightening a mistake.",
+   "time": "05:19",
+   "title": "Le bitcoin repasse au-dessus de 48 000 $; des analystes jugent qu'une hausse de taux de la Fed serait une grave erreur",
+   "title_en": "Buoyant bitcoin tops $48,000 as analysts call Fed rate increase a big mistake",
    "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
   },
   {
-   "date": "2026-12-09",
-   "time": "04:04",
-   "source": "Investing.com",
-   "impact": "high",
    "assets": [
     "nasdaq",
     "spx500",
@@ -2475,186 +2501,170 @@
     "usoil",
     "usd"
    ],
-   "title": "Échéance du 10-Q de Nvidia et décision de la Fed : ce qui fait bouger les marchés",
-   "title_en": "Nvidia 10-Q filing deadline; Fed decision ahead - what's moving markets",
+   "date": "2026-12-09",
+   "impact": "high",
+   "source": "Investing.com",
    "summary": "Vers 3 h (HE), les contrats sur le Nasdaq 100 cédaient 241 points (0,9 %), ceux du S&P 500 35 points (0,5 %) et ceux du Dow 203 points (0,4 %), tandis que le rendement du 10 ans américain passait sous 5 % et que le bitcoin gagnait 0,6 % à 48 081,5 $ après neuf semaines de baisse. Nvidia doit déposer son 10-Q d'ici la fin de mercredi, et une hausse d'un quart de point de la Fed est largement attendue, suivie de la conférence de presse de Kevin Warsh et de nouvelles projections. Le pétrole se stabilise après des attaques contre des navires au Moyen-Orient qui ravivent les craintes autour du détroit d'Ormuz.",
    "summary_en": "Around 3 a.m. ET, Nasdaq 100 futures were down 241 points (0.9%), S&P 500 futures 35 points (0.5%) and Dow futures 203 points (0.4%), while the 10-year Treasury yield slipped below 5% and bitcoin rose 0.6% to $48,081.5 after nine straight weekly declines. Nvidia must file its 10-Q by the end of Wednesday, and a quarter-point Fed hike is widely expected, followed by Kevin Warsh's press conference and new projections. Oil steadied after attacks on vessels in the Middle East revived concerns over the Strait of Hormuz.",
+   "time": "04:04",
+   "title": "Échéance du 10-Q de Nvidia et décision de la Fed : ce qui fait bouger les marchés",
+   "title_en": "Nvidia 10-Q filing deadline; Fed decision ahead - what's moving markets",
    "url": "https://uk.investing.com/news/economy-news/nvidia-10q-filing-deadline-fed-decision-ahead--whats-moving-markets-5026618"
   },
   {
-   "date": "2026-12-09",
-   "time": "03:58",
-   "source": "Investing.com (Reuters)",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Le Tribunal de l'UE rejette la contestation de Meta contre l'interdiction de la publicité ciblée",
-   "title_en": "EU court dismisses Meta challenge against EU ban on targeted advertising",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com (Reuters)",
    "summary": "Le Tribunal de l'Union européenne a donné raison au Comité européen de la protection des données (EDPB), jugeant que la personnalisation des annonces de Meta n'était ni nécessaire au contrat ni justifiée par son intérêt légitime (affaire T-8/24). Meta se dit déçue, étudie un appel et précise que l'affaire vise ses bases juridiques d'avant novembre 2023. Un enjeu réglementaire pour un poids lourd du Nasdaq et du S&P 500.",
    "summary_en": "The EU General Court sided with the European Data Protection Board, ruling that Meta's ad personalisation was neither contractually necessary nor justified by legitimate interest (case T-8/24). Meta said it is disappointed, is reviewing appeal options, and noted the case concerns its pre-November 2023 legal bases. A regulatory issue for a Nasdaq and S&P 500 heavyweight.",
+   "time": "03:58",
+   "title": "Le Tribunal de l'UE rejette la contestation de Meta contre l'interdiction de la publicité ciblée",
+   "title_en": "EU court dismisses Meta challenge against EU ban on targeted advertising",
    "url": "https://www.investing.com/news/stock-market-news/eu-court-dismisses-meta-challenge-against-eu-ban-on-targeted-advertising-5075632"
   },
   {
-   "date": "2026-12-09",
-   "time": "03:06",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "eurusd",
     "gbpusd",
     "usd",
     "spx500"
    ],
-   "title": "Les Bourses européennes font du surplace avant le « dot plot » de la Fed et les discours de la BCE",
-   "title_en": "European shares tread water ahead of Fed dot-plot and ECB's comments",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le STOXX 600 est à peu près stable après avoir clôturé lundi à un creux de plus d'une semaine; le DAX gagne 0,5 % et le FTSE 100, le CAC 40 et l'IBEX 35 avancent de 0,3 %. Une hausse de 25 points de base de la Fed est largement attendue aujourd'hui, et les investisseurs surveilleront les projections de taux pour 2027 et la conférence de Kevin Warsh. Lagarde, Lane et Elderson s'expriment aujourd'hui; les marchés anticipent encore une hausse d'un quart de point de la BCE le 17 décembre.",
    "summary_en": "The STOXX 600 was roughly flat after closing at an over one-week low on Monday; the DAX rose 0.5% while the FTSE 100, CAC 40 and IBEX 35 each gained 0.3%. A 25-basis-point Fed hike is widely expected today, with investors focused on the 2027 dot plot and Chair Kevin Warsh's press conference. Lagarde, Lane and Elderson speak today; money markets still expect a quarter-point ECB hike on December 17.",
+   "time": "03:06",
+   "title": "Les Bourses européennes font du surplace avant le « dot plot » de la Fed et les discours de la BCE",
+   "title_en": "European shares tread water ahead of Fed dot-plot and ECB's comments",
    "url": "https://uk.investing.com/news/stock-market-news/european-shares-tread-water-ahead-of-fed-dotplot-and-ecbs-comments-5026523"
   },
   {
-   "date": "2026-12-09",
-   "time": "03:05",
-   "source": "Investing.com (Reuters)",
-   "impact": "med",
    "assets": [
     "us30",
     "spx500"
    ],
-   "title": "Boeing s'apprête à envoyer des avis de mise à pied sur fond de problèmes de production du 737",
-   "title_en": "Boeing prepares to issue layoff notices amid 737 production problems",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com (Reuters)",
    "summary": "Boeing prévoyait remettre aujourd'hui des avis de mise à pied visant 5 % des emplois de sa division d'avions commerciaux, soit environ 2 500 postes, par licenciements et attrition. La cadence du 737 a été en moyenne de 43 appareils par mois sur trois mois, alors que l'objectif est de 47 au début de 2027 puis 52 au second semestre. Des analystes craignent que ces coupes nuisent à la montée en cadence, un enjeu pour le titre, composante du Dow Jones.",
    "summary_en": "Boeing planned to hand out layoff notices today targeting 5% of jobs in its commercial airplanes unit, about 2,500 positions, through layoffs and attrition. The 737 line averaged 43 jets a month over three months, versus targets of 47 in early 2027 and 52 in the second half. Analysts worry the cuts could undercut the production ramp, a key issue for the Dow component.",
+   "time": "03:05",
+   "title": "Boeing s'apprête à envoyer des avis de mise à pied sur fond de problèmes de production du 737",
+   "title_en": "Boeing prepares to issue layoff notices amid 737 production problems",
    "url": "https://www.investing.com/news/stock-market-news/boeing-prepares-to-issue-layoff-notices-amid-737-production-problems-5075561"
   },
   {
-   "date": "2026-12-09",
-   "time": "03:03",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "usd",
     "eurusd",
     "usdjpy"
    ],
-   "title": "L'indice du dollar (DXY) grimpe près de 105,00 avant la décision de la Fed",
-   "title_en": "US Dollar Index Price Forecast: Rises to near 105.00 ahead of Fed policy decision",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'indice du dollar américain progresse vers 105,00 en matinée européenne, alors que les cambistes se positionnent avant la décision de politique monétaire de la Fed de cet après-midi. Un dollar ferme pèse sur l'euro et les autres grandes devises.",
    "summary_en": "The US Dollar Index edged up toward 105.00 in European trading as FX traders position ahead of the Fed's policy decision this afternoon. A firm dollar weighs on the euro and other major currencies.",
+   "time": "03:03",
+   "title": "L'indice du dollar (DXY) grimpe près de 105,00 avant la décision de la Fed",
+   "title_en": "US Dollar Index Price Forecast: Rises to near 105.00 ahead of Fed policy decision",
    "url": "https://www.fxstreet.com/news/us-dollar-index-price-forecast-rises-to-near-10500-ahead-of-fed-policy-decision-202612090803"
   },
   {
-   "date": "2026-12-09",
-   "time": "02:24",
-   "source": "Investing.com (Reuters)",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Spotify supprime 5 % de ses emplois",
-   "title_en": "Spotify cuts 5% of its jobs",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com (Reuters)",
    "summary": "Spotify a annoncé mercredi qu'il réduit son effectif de 5 %, soit environ 400 employés, dans le cadre d'une réorganisation plus large. La nouvelle s'ajoute aux compressions dans les technos, un secteur qui pèse lourd dans le Nasdaq et le S&P 500.",
    "summary_en": "Spotify said on Wednesday it is cutting 5% of its workforce, around 400 employees, as part of a broader reorganization. The move adds to tech-sector job cuts, a sector that weighs heavily in the Nasdaq and S&P 500.",
+   "time": "02:24",
+   "title": "Spotify supprime 5 % de ses emplois",
+   "title_en": "Spotify cuts 5% of its jobs",
    "url": "https://www.investing.com/news/stock-market-news/spotify-cuts-5-of-its-jobs-5075513"
   },
   {
-   "date": "2026-12-09",
-   "time": "02:05",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usdjpy",
     "nasdaq"
    ],
-   "title": "Tokyo clôture en baisse : le Nikkei 225 recule de 1,07 %",
-   "title_en": "Japan stocks lower at close of trade; Nikkei 225 down 1.07%",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "La Bourse de Tokyo a terminé la séance de mercredi en baisse, le Nikkei 225 cédant 1,07 %. Ce repli en Asie, à l'approche de la décision de la Fed, donne le ton à l'ouverture européenne et aux contrats à terme américains.",
    "summary_en": "Tokyo stocks ended Wednesday's session lower, with the Nikkei 225 down 1.07%. The Asian pullback ahead of the Fed decision sets the tone for the European open and U.S. futures.",
+   "time": "02:05",
+   "title": "Tokyo clôture en baisse : le Nikkei 225 recule de 1,07 %",
+   "title_en": "Japan stocks lower at close of trade; Nikkei 225 down 1.07%",
    "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
   },
   {
-   "date": "2026-12-09",
-   "time": "01:30",
-   "source": "Investing.com",
-   "impact": "high",
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "us30"
-   ],
-   "title": "Les contrats à terme américains reculent, le Nasdaq perd 1 % avant la hausse de taux de la Fed et le 10-Q de Nvidia",
-   "title_en": "U.S. futures fall, Nasdaq down 1% with Fed rate hike, Nvidia filing in focus",
-   "summary": "Vers 1 h (HE), les contrats sur le Nasdaq 100 cédaient 1,04 % à 26 435, ceux du S&P 500 0,55 % à 7 221,50 et ceux du Dow 0,41 % à 50 573. Les marchés s'attendent largement à une hausse de 25 points de base de la Fed mercredi, la deuxième de l'année, et surveillent les propos de Kevin Warsh. Nvidia doit déposer son 10-Q retardé, après avoir signalé des faiblesses importantes de contrôle financier liées à une enquête du conseil sur Jensen Huang.",
-   "summary_en": "Around 1 a.m. ET, Nasdaq 100 futures fell 1.04% to 26,435, S&P 500 futures 0.55% to 7,221.50 and Dow futures 0.41% to 50,573. Markets broadly expect a 25 bp Fed hike on Wednesday, the second this year, and are watching Kevin Warsh's remarks. Nvidia faces a deadline for its delayed 10-Q after flagging material weaknesses in financial reporting tied to a board probe of Jensen Huang.",
-   "url": "https://uk.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5026143"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "01:24",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "usoil",
     "usd"
    ],
-   "title": "Une frappe des Houthis sur une tour de Riyad fait 13 blessés; Washington durcit ses sanctions pétrolières contre l'Iran",
-   "title_en": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "Une nouvelle frappe revendiquée par les Houthis, soutenus par l'Iran, a touché une tour de Riyad et fait 13 blessés, tandis que les États-Unis renforcent leurs sanctions sur le pétrole iranien. Cette escalade au Moyen-Orient ravive le risque sur l'offre de brut, un facteur de soutien pour le pétrole WTI.",
    "summary_en": "A new strike claimed by Iran-backed Houthis hit a tower in Riyadh, injuring 13, as the U.S. doubles down on sanctions on Iranian oil. The Middle East escalation revives crude supply risk, a supportive factor for WTI oil.",
+   "time": "01:24",
+   "title": "Une frappe des Houthis sur une tour de Riyad fait 13 blessés; Washington durcit ses sanctions pétrolières contre l'Iran",
+   "title_en": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
   },
   {
-   "date": "2026-12-09",
-   "time": "00:24",
-   "source": "Investing.com (Reuters)",
-   "impact": "med",
    "assets": [
     "usdjpy"
    ],
-   "title": "Le Japon proteste contre les exigences américaines de financer des réacteurs nucléaires et des projets miniers (FT)",
-   "title_en": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com (Reuters)",
    "summary": "Selon le Financial Times, repris par Reuters, Tokyo a protesté contre des demandes de Washington visant à ce que le Japon finance des réacteurs nucléaires et des projets de minéraux. Cette friction commerciale entre les deux alliés est à surveiller pour le yen (USD/JPY), à quelques heures de la décision de la Fed.",
    "summary_en": "According to the Financial Times, as reported by Reuters, Tokyo has protested Washington's demands that Japan fund nuclear reactors and mineral projects. The trade friction between the two allies is worth watching for the yen (USD/JPY), hours ahead of the Fed decision.",
+   "time": "00:24",
+   "title": "Le Japon proteste contre les exigences américaines de financer des réacteurs nucléaires et des projets miniers (FT)",
+   "title_en": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
    "url": "https://www.investing.com/news/commodities-news/japan-protests-usdemands-to-fund-nuclear-reactors-mineral-projects-ft-reports-5075402"
   },
   {
-   "date": "2026-12-08",
-   "time": "22:30",
-   "source": "Investing.com (Reuters)",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "La Chambre américaine étudiera un projet de loi de défense avec de nouvelles restrictions sur les puces vers la Chine",
-   "title_en": "US House set to consider defense bill with new China chip restrictions",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "Investing.com (Reuters)",
    "summary": "Le texte de plus de 4 000 pages, qui pourrait être voté dès cette semaine, resserre l'accès de la Chine aux puces d'IA : contrôle du Congrès sur les exportations, traçage des puces et MATCH Act, qui interdirait selon un ex-responsable l'exportation des puces Blackwell de Nvidia vers la Chine pendant 18 mois. Il inscrit aussi dans la loi l'interdiction des véhicules chinois aux États-Unis jusqu'en 2042 au moins, une pression de plus sur Nvidia et les semi-conducteurs du Nasdaq.",
    "summary_en": "The 4,000-plus-page text, which could be voted on as soon as this week, tightens China's access to AI chips: congressional power over exports, chip tracking and the MATCH Act, which a former official says would ban exports of Nvidia's Blackwell chips to China for 18 months. It also codifies a ban on Chinese vehicles in the US until at least 2042, adding pressure on Nvidia and Nasdaq chip stocks.",
+   "time": "22:30",
+   "title": "La Chambre américaine étudiera un projet de loi de défense avec de nouvelles restrictions sur les puces vers la Chine",
+   "title_en": "US House set to consider defense bill with new China chip restrictions",
    "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309"
   },
   {
-   "date": "2026-12-08",
-   "time": "22:15",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "usd",
     "spx500",
     "xauusd"
    ],
-   "title": "Trump exige les taux les plus bas « de tous les pays » avant la décision de la Fed",
-   "title_en": "Trump demands lowest rates 'of any Country' ahead of Fed policy verdict",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "À quelques heures de l'annonce de la Fed mercredi, le président Trump réclame publiquement que les États-Unis aient les taux d'intérêt les plus bas de tous les pays. Cette pression politique sur la banque centrale s'ajoute aux courriels d'une conseillère de la Maison-Blanche aux membres du conseil, et peut peser sur le dollar et les attentes de taux.",
    "summary_en": "Hours before Wednesday's Fed announcement, President Trump publicly demanded that the US have the lowest interest rates of any country. The political pressure on the central bank adds to a White House aide's emails to board members and may weigh on the dollar and rate expectations.",
+   "time": "22:15",
+   "title": "Trump exige les taux les plus bas « de tous les pays » avant la décision de la Fed",
+   "title_en": "Trump demands lowest rates 'of any Country' ahead of Fed policy verdict",
    "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
   },
   {
-   "date": "2026-12-08",
-   "time": "21:29",
-   "source": "Investing.com (Reuters)",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500",
@@ -2665,17 +2675,17 @@
     "btcusd",
     "eurusd"
    ],
-   "title": "L'Asie recule sur les pertes des technos; Nvidia et la Fed pèsent",
-   "title_en": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "Investing.com (Reuters)",
    "summary": "Le Nikkei et le Kospi perdent 1 % et l'indice MSCI Asie-Pacifique hors Japon recule de 0,7 %; Tokyo Electron chute de plus de 7 % et Samsung et SK Hynix cèdent 2 %. Le dollar reste près d'un sommet de 21 mois, l'euro est à 1,0857 $ et le yen à 160,9 par dollar, tandis que l'or est stable à 3 754 $, le WTI à 82,3 $ et le bitcoin à 47 447 $. Une hausse de 25 points de base est largement attendue mercredi au FOMC; les marchés surveilleront le graphique à points et le ton de Kevin Warsh, ainsi que le dépôt retardé de Nvidia.",
    "summary_en": "The Nikkei and Kospi fell 1% and MSCI's Asia-Pacific ex-Japan index lost 0.7%; Tokyo Electron dropped more than 7% while Samsung and SK Hynix shed 2%. The dollar held near a 21-month peak, the euro was at $1.0857 and the yen at 160.9 per dollar, while gold was flat at $3,754, WTI at $82.3 and bitcoin at $47,447. A 25-basis-point hike is widely expected at Wednesday's FOMC; markets will watch the dot plot and Kevin Warsh's tone, as well as Nvidia's delayed filing.",
+   "time": "21:29",
+   "title": "L'Asie recule sur les pertes des technos; Nvidia et la Fed pèsent",
+   "title_en": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
    "url": "https://www.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-5075249"
   },
   {
-   "date": "2026-12-08",
-   "time": "20:40",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "nzdusd",
     "usd",
@@ -2683,55 +2693,59 @@
     "usdjpy",
     "btcusd"
    ],
-   "title": "La RBNZ relève son taux à 3 % et le kiwi bondit; le dollar reste près d'un sommet de 21 mois avant la Fed",
-   "title_en": "RBNZ hikes to 3% and kiwi jumps; dollar stays near 21-month high ahead of the Fed",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "La Banque de réserve de Nouvelle-Zélande a relevé son taux directeur de 25 points de base à 3 % et juge d'autres hausses probables; le NZD/USD gagne 0,5 % à 0,5445, un sommet d'une semaine. L'indice du dollar avance de 0,1 % à 104,77, l'euro est stable vers 1,0860 $ et le yen à 160,85 par dollar, tandis que le bitcoin se maintient à 47 442 $. Une hausse de 25 points de base de la Fed est presque entièrement anticipée; les marchés guetteront le graphique à points et le ton de Kevin Warsh, puis l'inflation de novembre jeudi.",
    "summary_en": "The Reserve Bank of New Zealand raised its cash rate by 25 basis points to 3% and said further increases are likely; NZD/USD rose 0.5% to a one-week high of 0.5445. The dollar index rose 0.1% to 104.77, the euro was steady near $1.0860 and the yen at 160.85 per dollar, while bitcoin held at $47,442. A 25bp Fed hike is almost fully priced; markets will watch the dot plot and Kevin Warsh's tone, then November inflation data on Thursday.",
+   "time": "20:40",
+   "title": "La RBNZ relève son taux à 3 % et le kiwi bondit; le dollar reste près d'un sommet de 21 mois avant la Fed",
+   "title_en": "RBNZ hikes to 3% and kiwi jumps; dollar stays near 21-month high ahead of the Fed",
    "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
   },
   {
-   "date": "2026-12-08",
-   "time": "20:40",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "xauusd",
     "xagusd",
     "usd"
    ],
-   "title": "L'or stable en attendant la Fed; les marchés évaluent les perspectives de taux pour 2027",
-   "title_en": "Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'or au comptant reculait de 0,1 % à 3 755,73 $ l'once et les contrats à terme de 0,5 % à 3 779,57 $, tandis que l'argent perdait 1,1 % à 44,61 $ et que l'indice du dollar était quasi inchangé à 104,76. Les marchés anticipent entièrement une hausse de 25 points de base cette semaine et d'autres en 2027, mais des signes de faiblesse de l'emploi pourraient tempérer ces attentes; l'IPC de novembre est attendu jeudi.",
    "summary_en": "Spot gold slipped 0.1% to $3,755.73 an ounce and U.S. gold futures fell 0.5% to $3,779.57, while silver lost 1.1% to $44.61 and the dollar index was little changed at 104.76. Markets fully price a 25-basis-point hike this week and more in 2027, though signs of labor-market weakness could temper those expectations; November CPI is due Thursday.",
+   "time": "20:40",
+   "title": "L'or stable en attendant la Fed; les marchés évaluent les perspectives de taux pour 2027",
+   "title_en": "Gold prices steady as traders await Fed decision, assess 2027 rate outlook",
    "url": "https://uk.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5026195"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:34",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "GameStop a liquidé tous ses bitcoins au T3, pour 328,7 M$",
-   "title_en": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "GameStop a vendu 3 858 bitcoins pour 328,7 M$ et en a livré 863,6 autres pour régler des options d'achat; elle n'en détenait plus aucun au 31 octobre, selon son formulaire 10-Q. Le prix implicite d'environ 85 200 $ par bitcoin est bien sous les quelque 107 000 $ de mai 2025, quand elle avait annoncé sa stratégie de trésorerie en bitcoin. Un autre signe que des entreprises délestent leurs réserves de bitcoin dans le repli actuel.",
    "summary_en": "GameStop sold 3,858 bitcoins for $328.7 million and delivered another 863.6 to settle call options, holding none as of Oct. 31, according to its 10-Q filing. The implied price of about $85,200 per bitcoin is well below the roughly $107,000 level of May 2025, when it announced its bitcoin treasury strategy. Another sign of corporate holders shedding bitcoin during the current pullback.",
+   "time": "18:34",
+   "title": "GameStop a liquidé tous ses bitcoins au T3, pour 328,7 M$",
+   "title_en": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
    "url": "https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039"
   },
   {
-   "date": "2026-12-08",
-   "time": "18:23",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Samsung achète Modexus Solutions pour 14,5 G$ comptant afin de miser sur le refroidissement de l'IA",
-   "title_en": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Samsung Electronics acquiert Modexus Solutions (ex-Modine) à 267,35 $ l'action, soit environ 14,5 G$ en numéraire, la plus grosse acquisition à l'étranger d'une entreprise sud-coréenne. L'action Modexus a bondi de 22 % après la clôture, après un rallye de plus de 40 % cette semaine. L'entente, attendue à la mi-2027 sous réserve des approbations (dont le CFIUS), confirme l'appétit pour les infrastructures de centres de données liées à l'IA.",
    "summary_en": "Samsung Electronics is buying Modexus Solutions (formerly Modine) for $267.35 a share, about $14.5 billion in cash, the largest overseas acquisition ever by a South Korean company. Modexus shares jumped 22% after hours following a rally of more than 40% this week. The deal, expected to close in mid-2027 pending approvals including CFIUS, underscores demand for AI data-center infrastructure.",
+   "time": "18:23",
+   "title": "Samsung achète Modexus Solutions pour 14,5 G$ comptant afin de miser sur le refroidissement de l'IA",
+   "title_en": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
    "url": "https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025"
   },
   {
@@ -2782,18 +2796,18 @@
    "url": "https://www.investing.com/news/commodities-news/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh-5072308"
   },
   {
-   "date": "2026-12-08",
-   "time": "16:17",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "La cote de crédit de Nvidia pourrait être la prochaine victime du scandale Jensen Huang",
-   "title_en": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "date": "2026-12-08",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "CNBC rapporte que la cote de crédit de Nvidia pourrait être abaissée dans la foulée du scandale entourant Jensen Huang. L'article n'a pas pu être lu en entier; ce résumé s'en tient au titre. Une décote toucherait le poids lourd du Nasdaq et du S&P 500, déjà sous pression avant la décision de la Fed.",
    "summary_en": "CNBC reports that Nvidia's credit rating could be cut in the wake of the Jensen Huang scandal. The full article could not be read; this summary is limited to the headline. A downgrade would hit a heavyweight of the Nasdaq and S&P 500, already under pressure ahead of the Fed decision.",
+   "time": "16:17",
+   "title": "La cote de crédit de Nvidia pourrait être la prochaine victime du scandale Jensen Huang",
+   "title_en": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
    "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
   },
   {
@@ -2998,21 +3012,6 @@
    "title": "Nvidia rebondit de 2,4 % avant l'ouverture après une chute de plus de 16 % en quatre séances",
    "title_en": "Why is NVIDIA stock climbing today?",
    "url": "https://za.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-4616398"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Selon Investing.com, un actionnaire de Nvidia a intenté une poursuite contre le conseil d'administration, lui reprochant les dommages causés par la réembauche de Jensen Huang. La nouvelle s'ajoute à la crise de gouvernance qui pèse sur le titre et sur les indices technos (Nasdaq, S&P 500) avant la décision de la Fed.",
-   "summary_en": "According to Investing.com, a Nvidia shareholder has sued the board over damage caused by rehiring Jensen Huang. It adds to the governance crisis weighing on the stock and on tech-heavy indexes (Nasdaq, S&P 500) ahead of the Fed decision.",
-   "time": "04:36",
-   "title": "Un investisseur de Nvidia poursuit le conseil d'administration pour les dommages causés par la réembauche de Huang",
-   "title_en": "Nvidia investor sues board for damage caused by rehiring Huang",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang-5071700"
   }
  ],
  "live": {
