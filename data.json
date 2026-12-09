@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:20:37Z",
+ "updatedAt": "2026-12-09T21:36:40Z",
  "econ": {
   "values": {
    "adp": {
@@ -2018,14 +2018,14 @@
     "spx500": 1
    },
    "date": "2026-12-09",
-   "epsA": null,
+   "epsA": 6.38,
    "epsF": 6.33,
    "id": null,
    "kind": "earn",
-   "move": null,
+   "move": -6.7,
    "name": "Résultats Adobe (ADBE)",
    "note": "Après la clôture",
-   "revA": null,
+   "revA": 6.87,
    "revF": 6.83,
    "time": "16:05"
   },
@@ -2036,15 +2036,15 @@
     "spx500": 1
    },
    "date": "2026-12-09",
-   "epsA": null,
-   "epsF": 3.45,
+   "epsA": 3.91,
+   "epsF": 3.83,
    "id": null,
    "kind": "earn",
    "move": null,
    "name": "Résultats Broadcom (AVGO)",
    "note": "Après la clôture",
-   "revA": null,
-   "revF": 34.9,
+   "revA": 35.44,
+   "revF": 34.89,
    "time": "16:05"
   },
   {
@@ -2276,19 +2276,19 @@
    "time": "16:05"
   },
   {
-   "date": "2026-12-17",
-   "time": "18:30",
-   "id": null,
-   "kind": "intl",
-   "cc": "JP",
-   "name": "Japon · Inflation nationale (CPI) YoY (novembre)",
-   "unit": "%",
-   "prev": 2.3,
-   "f": null,
    "a": null,
    "assets": {
     "usdjpy": 1
-   }
+   },
+   "cc": "JP",
+   "date": "2026-12-17",
+   "f": null,
+   "id": null,
+   "kind": "intl",
+   "name": "Japon · Inflation nationale (CPI) YoY (novembre)",
+   "prev": 2.3,
+   "time": "18:30",
+   "unit": "%"
   },
   {
    "a": null,
