@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:48:00Z",
+ "updatedAt": "2026-12-09T20:21:08Z",
  "econ": {
   "values": {
    "adp": {
@@ -40179,38 +40179,34 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-09T19:20:28Z",
+  "asOf": "2026-12-09T20:21:08Z",
   "summary": {
-   "fr": "La Fed a monté son taux d'un quart de point, à 4 %-4,25 %, à l'unanimité, et prévoit environ deux autres hausses en 2027. Wall Street recule, l'or glisse et le bitcoin repasse sous 50 000 $. Les petites entreprises résistent mieux.",
-   "en": "The Fed raised its rate a quarter point to 4%-4.25%, unanimously, and projects about two more hikes in 2027. Wall Street falls, gold slides and bitcoin drops back below $50,000. Small companies hold up better.",
+   "fr": "La Fed a monté son taux à 4 %-4,25 % et prévoit environ deux autres hausses en 2027. Wall Street, l'or et le bitcoin ont d'abord reculé et le dollar a bondi, mais ces mouvements se sont en partie effacés pendant le discours de Kevin Warsh. Prochain rendez-vous : l'inflation américaine, demain matin.",
+   "en": "The Fed raised its rate to 4%-4.25% and projects about two more hikes in 2027. Wall Street, gold and bitcoin first fell and the dollar jumped, but those moves partly faded as Kevin Warsh spoke. Next up: U.S. inflation, tomorrow morning.",
    "src": [
     [
-     "CoinDesk : la Fed hausse, le bitcoin repasse sous 50 000 $",
+     "CoinDesk : réaction des marchés à la Fed et à Warsh",
      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     ],
     [
-     "Yahoo Finance : la Bourse glisse après la Fed",
-     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+     "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
     ],
     [
-     "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-     "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+     "The Company Chronicle : l'or recule après la Fed",
+     "https://thecompanychronicle.com/story/gold-drops-after-fed-dot-plot-4-6-percent-2027-december-9-2026"
     ]
    ]
   },
   "items": {
    "nasdaq": {
-    "move": "−0,7 %",
-    "fr": "Le Nasdaq recule après la Fed, qui prévoit environ deux autres hausses en 2027 : des taux plus hauts nuisent aux technos. Microsoft perd près de 4 %, mais Micron et Nvidia limitent la baisse.",
-    "en": "The Nasdaq falls after the Fed projected about two more hikes in 2027: higher rates hurt tech. Microsoft drops almost 4%, but Micron and Nvidia limit the loss.",
+    "move": "−0,2 %",
+    "fr": "Le Nasdaq a effacé une bonne partie de sa baisse pendant le discours du patron de la Fed, Kevin Warsh : les taux des obligations ont reculé, ce qui aide les technos. Micron monte, mais Microsoft pèse.",
+    "en": "The Nasdaq erased much of its drop as Fed Chair Kevin Warsh spoke: bond yields fell, which helps tech. Micron is up, but Microsoft weighs.",
     "src": [
      [
-      "CoinDesk : la Fed hausse, le bitcoin repasse sous 50 000 $",
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-     ],
-     [
-      "TECHi : la Fed et les titres de puces",
-      "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/"
      ],
      [
       "Yahoo Finance : la Bourse glisse après la Fed",
@@ -40219,31 +40215,31 @@
     ]
    },
    "spx500": {
-    "move": "−0,7 %",
-    "fr": "Le S&P 500 glisse après la Fed : elle a monté son taux à 4 %-4,25 % et prévoit environ deux autres hausses en 2027. Microsoft (près de −4 %) pesait déjà sur l'indice.",
-    "en": "The S&P 500 slips after the Fed raised its rate to 4%-4.25% and projected about two more hikes in 2027. Microsoft (down almost 4%) was already weighing on the index.",
+    "move": "−0,4 %",
+    "fr": "Le S&P 500 recule parce que la Fed a monté son taux à 4 %-4,25 % et prévoit environ deux autres hausses en 2027. Il perdait 1 % vers 14 h 30, puis la baisse a diminué. Microsoft et Tesla nuisent.",
+    "en": "The S&P 500 is down because the Fed raised its rate to 4%-4.25% and projects about two more hikes in 2027. It was off 1% around 2:30 p.m., then the drop eased. Microsoft and Tesla hurt.",
     "src": [
      [
-      "CoinDesk : la Fed hausse, le bitcoin repasse sous 50 000 $",
+      "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+      "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
+     ],
+     [
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
      ],
      [
       "Yahoo Finance : la Bourse glisse après la Fed",
       "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-     ],
-     [
-      "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-      "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
      ]
     ]
    },
    "us30": {
-    "move": "−0,4 %",
-    "fr": "Le Dow a perdu environ 200 points après la Fed, qui a monté son taux d'un quart de point et prévoit deux autres hausses en 2027. La chute de Microsoft nuit aussi.",
-    "en": "The Dow lost about 200 points after the Fed hiked a quarter point and projected two more hikes in 2027. Microsoft's drop also hurts.",
+    "move": "−0,6 %",
+    "fr": "Le Dow a perdu environ 300 points après la Fed, qui prévoit deux autres hausses en 2027. Le recul de Microsoft nuit aussi.",
+    "en": "The Dow lost about 300 points after the Fed projected two more hikes in 2027. Microsoft's drop also hurts.",
     "src": [
      [
-      "CNBC : le Dow perd 200 points après la Fed",
+      "CNBC : le Dow perd 300 points après la Fed",
       "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
      ],
      [
@@ -40253,88 +40249,92 @@
     ]
    },
    "sox": {
-    "move": "+2,1 %",
-    "fr": "Juste avant la Fed, les puces montaient nettement : Micron gagne environ 10 %, car une restriction sur ses rachats d'actions, liée à l'aide du CHIPS Act, est expirée. Nvidia gagne environ 1,5 %; Broadcom publie ce soir.",
-    "en": "Just before the Fed, chips were up sharply: Micron gains about 10% as a buyback restriction tied to CHIPS Act aid expired. Nvidia is up about 1.5%; Broadcom reports tonight.",
+    "move": "+1,7 %",
+    "fr": "Les puces résistent : Micron gagne environ 10 %, car une restriction sur ses rachats d'actions, liée au CHIPS Act, est expirée. Nvidia rebondit aussi après cinq baisses de suite. (Variation notée avant la Fed.)",
+    "en": "Chips hold up: Micron gains about 10% as a buyback restriction tied to the CHIPS Act expired. Nvidia also rebounds after five straight losses. (Move noted before the Fed.)",
     "src": [
      [
-      "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-      "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+      "Oninvest : les puces montent avec Micron",
+      "https://en.oninvest.com/article/semiconductor-stocks-are-rising-on-the-back-of-news-about-micron-and-expectations-for-nvidia-s-earnings-report"
      ],
      [
-      "TECHi : la Fed et les titres de puces",
-      "https://www.techi.com/fed-raises-rates-4-25-nvidia-ai-chip-stocks-december-9/"
+      "Yahoo Finance : la Bourse glisse après la Fed",
+      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
      ]
     ]
    },
    "gdx": {
-    "move": "+0,9 %",
-    "fr": "Les mines d'or comme Agnico Eagle, Newmont et Barrick montaient avec l'or avant la décision de la Fed. Mais l'or glisse depuis, ce qui pourrait leur nuire.",
-    "en": "Gold miners such as Agnico Eagle, Newmont and Barrick were rising with gold before the Fed decision. But gold has slid since, which could hurt them.",
+    "move": "−1,2 %",
+    "fr": "Les mines d'or sont passées du vert au rouge juste après la Fed : l'or a chuté quand elle a annoncé d'autres hausses pour 2027, ce qui réduit leurs revenus attendus.",
+    "en": "Gold miners went from green to red right after the Fed: gold dropped when it signalled more hikes for 2027, which lowers their expected revenue.",
     "src": [
      [
-      "MarketReader : Microsoft recule, les mines d'or montent",
-      "https://newsletter.marketreader.com/microsoft-slumps-on-ai-safety-push-synopsys-rallies-on-beat-and-raise-marketreader-minute/"
-     ],
-     [
-      "FXStreet : l'or glisse après la Fed",
-      "https://fxstreet.com/news/gold-price-slides-as-fed-signals-50-bps-more-tightening-in-2027-202612091914"
+      "The Company Chronicle : l'or recule après la Fed",
+      "https://thecompanychronicle.com/story/gold-drops-after-fed-dot-plot-4-6-percent-2027-december-9-2026"
      ]
     ]
    },
    "xauusd": {
-    "move": "+0,8 %",
-    "fr": "L'or montait vers 3 786 $ juste avant la Fed, aidé par le recul des taux américains. Il glisse depuis 14 h : la Fed prévoit encore un demi-point de hausses en 2027, ce qui nuit à l'or, qui ne paie pas d'intérêt.",
-    "en": "Gold was up near $3,786 just before the Fed, helped by lower U.S. yields. It has slid since 2 p.m.: the Fed projects another half point of hikes in 2027, which hurts gold because it pays no interest.",
+    "move": "+0,3 %",
+    "fr": "L'or a chuté sous 3 750 $ après la Fed, qui prévoit deux autres hausses en 2027 : l'or ne paie pas d'intérêt. Il a ensuite remonté un peu, avec le dollar et les taux des obligations qui reculaient.",
+    "en": "Gold fell below $3,750 after the Fed projected two more hikes in 2027, as gold pays no interest. It then recovered a little as the dollar and bond yields eased.",
     "src": [
      [
-      "FXStreet : l'or glisse après la Fed",
-      "https://fxstreet.com/news/gold-price-slides-as-fed-signals-50-bps-more-tightening-in-2027-202612091914"
+      "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+      "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
      ],
      [
-      "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-      "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "Trading Economics : cours des devises",
+      "https://tradingeconomics.com/switzerland/currency"
      ]
     ]
    },
    "xagusd": {
-    "move": "+1,6 %",
-    "fr": "L'argent suivait l'or à la hausse juste avant la Fed, à environ 45,79 $, mais il avait déjà reperdu une partie de son gain du matin.",
-    "en": "Silver was rising with gold just before the Fed, at about $45.79, but had already given back part of its morning gain.",
+    "move": "+0,6 %",
+    "fr": "L'argent a perdu presque tout son gain du jour après la Fed, tombant près de 45 $, puis s'est un peu repris avec l'or.",
+    "en": "Silver lost nearly all its daily gain after the Fed, falling to about $45, then recovered a little with gold.",
     "src": [
      [
-      "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-      "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+      "The Company Chronicle : l'or recule après la Fed",
+      "https://thecompanychronicle.com/story/gold-drops-after-fed-dot-plot-4-6-percent-2027-december-9-2026"
      ],
      [
-      "Business Upturn : l'argent bondit de près de 3 %",
-      "https://businessupturn.com/usa/money/us-markets/silver-price-jumps-nearly-3-to-46-51-per-ounce-as-precious-metals-rally-ahead-of-fed-decision/"
+      "Trading Economics : cours des devises",
+      "https://tradingeconomics.com/switzerland/currency"
      ]
     ]
    },
    "usd": {
-    "move": "+0,0 %",
-    "fr": "Le dollar faisait du surplace près de son sommet de 21 mois avant la Fed. Elle a monté son taux à 4 %-4,25 %, comme prévu, et voit environ deux autres hausses en 2027.",
-    "en": "The dollar was flat near its 21-month high before the Fed. The Fed raised its rate to 4%-4.25%, as expected, and sees about two more hikes in 2027.",
+    "move": "−0,1 %",
+    "fr": "Le dollar a bondi quand la Fed a annoncé environ deux autres hausses en 2027, puis il a reperdu son gain : Kevin Warsh a dit que l'inflation ne s'est pas aggravée, et les taux des obligations ont baissé.",
+    "en": "The dollar jumped when the Fed signalled about two more hikes in 2027, then gave back its gain: Kevin Warsh said inflation has not worsened, and bond yields fell.",
     "src": [
      [
-      "Reuters via Yahoo : le dollar ferme avant la Fed",
-      "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
      ],
      [
-      "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-      "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+      "Trading Economics : cours des devises",
+      "https://tradingeconomics.com/switzerland/currency"
      ]
     ]
    },
    "eurusd": {
     "move": "+0,1 %",
-    "fr": "Avant la Fed, l'euro montait un peu : des investisseurs réduisaient leurs paris sur le dollar, et une hausse de la Banque centrale européenne est attendue le 17 décembre.",
-    "en": "Before the Fed, the euro was up slightly: investors were trimming dollar bets, and a European Central Bank hike is expected on December 17.",
+    "fr": "L'euro est tombé vers 1,0830 $ après la Fed, puis il est remonté quand le dollar a reperdu son gain. Une hausse de la Banque centrale européenne attendue le 17 décembre le soutient.",
+    "en": "The euro fell to about $1.0830 after the Fed, then climbed back as the dollar gave up its gain. An expected European Central Bank hike on December 17 supports it.",
     "src": [
      [
-      "FinScans : l'euro monte avant la Fed",
-      "https://finscans.com/news/2026/12/09/eurusd-rallies-to-10883-as-traders-trim-usd-positions-ahead"
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+      "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
      ],
      [
       "FXStreet : l'euro tient avant la Fed",
@@ -40354,47 +40354,47 @@
     ]
    },
    "gbpusd": {
-    "move": "+0,3 %",
-    "fr": "Avant la Fed, la livre a dépassé 1,3050 $ : les marchés voient environ 87 % de chances d'une hausse de la Banque d'Angleterre en décembre.",
-    "en": "Before the Fed, sterling topped $1.3050: markets see about an 87% chance of a Bank of England hike in December.",
+    "move": "+0,2 %",
+    "fr": "La livre est passée sous 1,30 $ après la Fed, puis elle a remonté quand le dollar a reperdu son gain. Les marchés voient toujours une hausse probable de la Banque d'Angleterre en décembre.",
+    "en": "Sterling dipped below $1.30 after the Fed, then recovered as the dollar gave up its gain. Markets still see a Bank of England hike as likely in December.",
     "src": [
      [
-      "FXStreet : la livre dépasse 1,3050",
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+      "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
+     ],
+     [
+      "FXStreet : la livre avant la Fed",
       "https://fxstreet.com/news/british-pound-tops-13050-before-feds-crucial-2027-rate-signals-202612091522"
-     ],
-     [
-      "PiQ : la livre vise un 4e gain de suite",
-      "https://piqmarkets.com/story/sterling-heads-for-fourth-straight-gain-against-dollar-before-fed-call"
-     ],
-     [
-      "TradingPedia : l'euro glisse face à la livre",
-      "https://www.tradingpedia.com/2026/12/09/euro-slips-vs-pound-as-weak-german-output-clouds-ecb/"
      ]
     ]
    },
    "usdjpy": {
-    "move": "+0,3 %",
-    "fr": "Le yen était faible avant la Fed et le dollar dépassait 161 yens, car les taux américains sont bien plus payants que ceux du Japon. La Fed vient de monter le sien encore; le risque d'une intervention de Tokyo demeure.",
-    "en": "The yen was weak before the Fed and the dollar topped 161 yen, as U.S. rates are far more rewarding than Japan's. The Fed has now hiked again; the risk of Tokyo intervention remains.",
+    "move": "+0,2 %",
+    "fr": "Le dollar a touché environ 161,60 yens après la Fed, qui prévoit d'autres hausses : les taux américains sont bien plus payants que ceux du Japon. Il a reculé ensuite; la crainte d'une intervention de Tokyo demeure.",
+    "en": "The dollar hit about 161.60 yen after the Fed projected more hikes: U.S. rates pay far more than Japan's. It has eased since; fear of Tokyo intervention remains.",
     "src": [
+     [
+      "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+      "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
+     ],
+     [
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
      [
       "Bloomberg : le yen faiblit avant la Fed",
       "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk"
-     ],
-     [
-      "FXStreet : l'USD/JPY teste la zone d'intervention",
-      "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
-     ],
-     [
-      "Crypto Briefing : la Fed prévoit deux hausses en 2027",
-      "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
      ]
     ]
    },
    "eurjpy": {
-    "move": "+0,4 %",
-    "fr": "Avant la Fed, l'euro montait surtout parce que le yen était faible partout; la crainte d'une intervention de Tokyo limitait le mouvement.",
-    "en": "Before the Fed, the euro was rising mainly because the yen was weak across the board; fear of Tokyo intervention limited the move.",
+    "move": "+0,3 %",
+    "fr": "L'euro monte surtout parce que le yen est faible : les taux au Japon restent très bas par rapport aux autres. La crainte d'une intervention de Tokyo limite le mouvement.",
+    "en": "The euro is up mainly because the yen is weak: Japanese rates remain very low compared with others. Fear of Tokyo intervention limits the move.",
     "src": [
      [
       "Bloomberg : le yen faiblit avant la Fed",
@@ -40407,7 +40407,7 @@
     ]
    },
    "usdcad": {
-    "move": "+0,3 %",
+    "move": "+0,6 %",
     "fr": "Le huard recule, à environ 1,43 $ CA pour 1 $ US : la Banque du Canada a monté son taux à 2,75 % mais ne parle plus d'autres hausses. La Fed, elle, en prévoit encore environ deux en 2027.",
     "en": "The loonie falls to about C$1.43 per U.S. dollar: the Bank of Canada raised its rate to 2.75% but no longer mentions further hikes. The Fed still projects about two in 2027.",
     "src": [
@@ -40426,7 +40426,7 @@
     ]
    },
    "eurcad": {
-    "move": "+0,4 %",
+    "move": "+0,7 %",
     "fr": "L'euro gagne du terrain surtout parce que le huard faiblit : la Banque du Canada a monté son taux à 2,75 %, mais a retiré son allusion à d'autres hausses.",
     "en": "The euro gains mainly because the loonie weakens: the Bank of Canada raised its rate to 2.75% but dropped its hint of further hikes.",
     "src": [
@@ -40441,22 +40441,22 @@
     ]
    },
    "audusd": {
-    "move": "+0,4 %",
-    "fr": "L'aussie reprenait un peu de terrain avant la Fed, après quatre baisses de suite : la banque centrale d'Australie a laissé son taux à 4,85 % hier.",
-    "en": "The Aussie was recovering a little before the Fed, after four straight losses: Australia's central bank left its rate at 4.85% yesterday.",
+    "move": "+0,2 %",
+    "fr": "L'aussie est tombé près de son creux de l'année après la Fed, puis il a remonté quand le dollar a reperdu son gain. La banque centrale d'Australie a laissé son taux à 4,85 % hier.",
+    "en": "The Aussie fell near its low for the year after the Fed, then recovered as the dollar gave up its gain. Australia's central bank left its rate at 4.85% yesterday.",
     "src": [
      [
-      "Reuters via Yahoo : le dollar ferme avant la Fed",
-      "https://finance.yahoo.com/markets/currencies/articles/dollar-21-month-peak-fed-052642363.html"
+      "FXStreet via TMGM : l'aussie sous pression après la Fed",
+      "https://www.tmgm.com/en/analysis/market-news/article/australian-dollar-under-pressure-after-us-federal-reserve-expected-hike-202612091933"
      ],
      [
-      "FXStreet : l'aussie plafonne sous 0,6600",
-      "https://www.fxstreet.com/news/australian-dollar-remains-capped-below-06600-ahead-of-the-fed-202612090851"
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
      ]
     ]
    },
    "nzdusd": {
-    "move": "+0,4 %",
+    "move": "+0,3 %",
     "fr": "Le kiwi monte : la banque centrale de Nouvelle-Zélande a haussé son taux à 3 % et ses prévisions laissent entrevoir d'autres hausses.",
     "en": "The kiwi rises: New Zealand's central bank raised its rate to 3% and its projections point to more hikes.",
     "src": [
@@ -40471,43 +40471,43 @@
     ]
    },
    "usoil": {
-    "move": "+0,1 %",
-    "fr": "Le pétrole fait du surplace : les stocks américains de brut ont monté de 2,4 millions de barils, plus que prévu, ce qui efface le gain du matin. Les attaques près d'Ormuz et en Arabie saoudite l'empêchent de tomber.",
-    "en": "Oil is flat: U.S. crude stockpiles rose 2.4 million barrels, more than expected, erasing the morning gain. Attacks near Hormuz and in Saudi Arabia keep it from falling.",
+    "move": "−0,2 %",
+    "fr": "Le pétrole recule un peu : les stocks américains de brut ont monté de 2,4 millions de barils, plus que prévu. Les attaques près d'Ormuz et en Arabie saoudite l'empêchent de tomber davantage.",
+    "en": "Oil slips a little: U.S. crude stockpiles rose 2.4 million barrels, more than expected. Attacks near Hormuz and in Saudi Arabia keep it from falling further.",
     "src": [
      [
       "Reuters via Yahoo : le pétrole recule un peu",
       "https://finance.yahoo.com/energy/articles/oil-edges-lower-us-crude-013458232.html"
      ],
      [
-      "JournalArta : le marché à midi",
-      "https://journalarta.com/en/2026/12/10/stock-market-today-sp-500-slips-0-19-at-midday-as-micron-jumps-and-software-stocks-sag-before-the-fed/"
+      "FinScans : stocks de brut en hausse de 2,4 millions",
+      "https://finscans.com/news/2026/12/09/us-crude-inventories-rise-24-million-barrels-as-market-eyes"
+     ],
+     [
+      "Swissinfo (Bloomberg) : les actions baissent après la Fed",
+      "https://www.swissinfo.ch/eng/stocks-fall-as-fed-hikes-and-signals-more-to-come:-markets-wrap/92509541"
      ]
     ]
    },
    "btcusd": {
-    "move": "+5 %",
-    "fr": "Le bitcoin est repassé sous 50 000 $ après la Fed, qui prévoit d'autres hausses en 2027. Il garde une bonne partie de son gain : des paris à la baisse ont été liquidés et les FNB ont attiré environ 632 M$ en deux jours.",
-    "en": "Bitcoin fell back below $50,000 after the Fed projected more hikes in 2027. It keeps much of its gain: bearish bets were liquidated and ETFs drew about $632M in two days.",
+    "move": "+5,6 %",
+    "fr": "Le bitcoin a glissé sous 50 000 $ après la Fed, puis il est revenu autour de ce niveau pendant que le dollar reculait. Il garde l'essentiel de son rebond; plus de 470 M$ de paris crypto ont été liquidés en 24 heures.",
+    "en": "Bitcoin slid below $50,000 after the Fed, then came back around that level as the dollar eased. It keeps most of its rebound; more than $470M in crypto bets were liquidated in 24 hours.",
     "src": [
      [
-      "CoinDesk : la Fed hausse, le bitcoin repasse sous 50 000 $",
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
       "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
      ],
      [
-      "Cointelegraph : le bitcoin reprend 50 000 $",
-      "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision"
-     ],
-     [
-      "Bitcoin Foundation : 632 M$ d'entrées dans les FNB",
-      "https://bitcoinfoundation.org/news/bitcoin/bitcoin-reclaims-50k-with-632m-in-etf-inflows-behind-the-rebound/"
+      "Bitcoin.com : le bitcoin glisse après la Fed",
+      "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
      ]
     ]
    },
    "rut": {
     "move": "+0,4 %",
-    "fr": "Les petites entreprises tiennent mieux que les grandes : le taux à 10 ans est redescendu sous 5 %, ce qui allège leurs emprunts. La Fed, qui annonce d'autres hausses, pourrait freiner cet élan.",
-    "en": "Small companies hold up better than large ones: the 10-year yield has slipped below 5%, easing their borrowing costs. The Fed, signalling more hikes, could slow that momentum.",
+    "fr": "Les petites entreprises tenaient mieux que les grandes avant la Fed : le taux à 10 ans est redescendu sous 5 %, ce qui allège leurs emprunts. Les autres hausses annoncées pour 2027 pourraient freiner cet élan.",
+    "en": "Small companies were holding up better than large ones before the Fed: the 10-year yield slipped below 5%, easing their borrowing costs. The further hikes signalled for 2027 could slow that.",
     "src": [
      [
       "Yahoo Finance : la Bourse glisse après la Fed",
@@ -40516,6 +40516,21 @@
      [
       "Crypto Briefing : la Fed prévoit deux hausses en 2027",
       "https://cryptobriefing.com/fed-rate-hike-inflation-outlook/"
+     ]
+    ]
+   },
+   "usdchf": {
+    "move": "−0,0 %",
+    "fr": "Le dollar fait du surplace face au franc suisse, près d'un sommet de 20 mois : son bond après la Fed s'est effacé.",
+    "en": "The dollar is flat against the Swiss franc, near a 20-month high: its jump after the Fed has faded.",
+    "src": [
+     [
+      "CoinDesk : réaction des marchés à la Fed et à Warsh",
+      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     ],
+     [
+      "Trading Economics : cours des devises",
+      "https://tradingeconomics.com/switzerland/currency"
      ]
     ]
    }
