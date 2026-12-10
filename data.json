@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:48:00Z",
+ "updatedAt": "2026-12-10T20:20:12Z",
  "econ": {
   "values": {
    "adp": {
@@ -40275,18 +40275,18 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-10T19:20:37Z",
+  "asOf": "2026-12-10T20:20:12Z",
   "summary": {
-   "fr": "Wall Street plonge : le S&P 500 perd environ 2,5 %, sa pire journée depuis le 20 novembre, et le Dow a perdu jusqu'à 1 400 points. Les ennuis de Nvidia, les doutes sur le financement de l'IA et la crainte d'une autre hausse de la Fed en janvier font vendre presque tout. Le dollar sert de refuge, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
-   "en": "Wall Street is plunging: the S&P 500 is down about 2.5%, on track for its worst day since November 20, and the Dow fell as much as 1,400 points. Nvidia's troubles, doubts about AI financing and fear of another Fed hike in January are driving broad selling. The dollar is the safe haven, at a 21-month high, while gold and bitcoin fall.",
+   "fr": "Wall Street plonge : vers 15 h, le S&P 500 perdait 2,6 % et le Dow plus de 1 400 points. Les ennuis de Nvidia, les doutes sur le financement de l'IA et la crainte d'une autre hausse de la Fed en janvier (80 % de chances selon les marchés) font vendre presque tout. Le dollar sert de refuge, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
+   "en": "Wall Street is plunging: around 3 p.m. ET the S&P 500 was down 2.6% and the Dow more than 1,400 points. Nvidia's troubles, doubts about AI financing and fear of another Fed hike in January (80% odds, according to markets) are driving broad selling. The dollar is the safe haven, at a 21-month high, while gold and bitcoin fall.",
    "src": [
     [
-     "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
-     "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+     "Yahoo Finance : le Dow perd 1 400 points",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     ],
     [
-     "FinanceFeeds : pourquoi le Dow perd 1 200 points",
-     "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+     "Fox Business : l'IA et la Fed font plonger le Dow",
+     "https://www.foxbusiness.com/markets/stocks-12-10-2026"
     ],
     [
      "FXStreet : l'euro plonge vers 1,08",
@@ -40297,42 +40297,46 @@
   "items": {
    "nasdaq": {
     "move": "−2,7 %",
-    "fr": "Nvidia perd environ 5 % : son rapport financier, déposé en retard, révèle des enquêtes du gouvernement. Nscale a aussi suspendu un centre de données prévu pour Anthropic, faute de financement bouclé, ce qui inquiète tout le secteur de l'IA.",
-    "en": "Nvidia is down about 5%: its late financial filing revealed government investigations. Nscale also paused a data center meant for Anthropic because financing isn't locked in, worrying the whole AI sector.",
+    "fr": "Nvidia perd près de 5 % : son rapport financier, déposé en retard, révèle des enquêtes du gouvernement. Nscale a aussi suspendu un centre de données prévu pour Anthropic, le temps de trouver du financement, ce qui inquiète tout le secteur de l'IA.",
+    "en": "Nvidia is down nearly 5%: its late financial filing revealed government investigations. Nscale also paused a data center meant for Anthropic while it secures financing, worrying the whole AI sector.",
     "src": [
+     [
+      "Yahoo Finance : le Dow perd 1 400 points",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     ],
      [
       "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
       "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
-     ],
-     [
-      "FinanceFeeds : pourquoi le Dow perd 1 200 points",
-      "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
      ]
     ]
    },
    "spx500": {
-    "move": "−2,5 %",
-    "fr": "Le S&P 500 perd plus de 1 500 milliards $ et vit sa pire journée depuis le 20 novembre : à peine une vingtaine de titres montent. La Fed a haussé son taux hier et en prévoit d'autres, pendant que Nvidia entraîne l'IA vers le bas.",
-    "en": "The S&P 500 has lost over $1.5 trillion and is on track for its worst day since November 20, with only about 20 stocks rising. The Fed hiked yesterday and projects more, while Nvidia drags AI stocks lower.",
+    "move": "−2,6 %",
+    "fr": "Le S&P 500 efface plus de 1 500 milliards $ et très peu de titres montent. La Fed a haussé son taux hier, et les marchés voient maintenant 80 % de chances d'une autre hausse en janvier, pendant que Nvidia entraîne l'IA vers le bas.",
+    "en": "The S&P 500 has erased over $1.5 trillion and very few stocks are rising. The Fed hiked yesterday and markets now see 80% odds of another hike in January, while Nvidia drags AI stocks lower.",
     "src": [
+     [
+      "Yahoo Finance : le Dow perd 1 400 points",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     ],
+     [
+      "Fox Business : l'IA et la Fed font plonger le Dow",
+      "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+     ],
      [
       "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
       "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
-     ],
-     [
-      "FinanceFeeds : pourquoi le Dow perd 1 200 points",
-      "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
      ]
     ]
    },
    "us30": {
-    "move": "−2,7 %",
-    "fr": "Le Dow a perdu jusqu'à 1 400 points et reste sous 50 000. Caterpillar, qui devait fournir le centre de données que Nscale a mis sur pause, chute d'environ 6 %, et la crainte de taux plus hauts fait reculer les banques.",
-    "en": "The Dow fell as much as 1,400 points and is still below 50,000. Caterpillar, a supplier to the data center Nscale paused, drops about 6%, and fear of higher rates is hitting banks.",
+    "move": "−2,8 %",
+    "fr": "Le Dow perd plus de 1 400 points et reste sous 50 000. Caterpillar, qui devait fournir le centre de données que Nscale a mis sur pause, chute d'environ 6 %, et la crainte de taux plus hauts fait reculer les banques.",
+    "en": "The Dow is down more than 1,400 points and below 50,000. Caterpillar, a supplier to the data center Nscale paused, drops about 6%, and fear of higher rates is hitting banks.",
     "src": [
      [
-      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
-      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+      "Yahoo Finance : le Dow perd 1 400 points",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
      ],
      [
       "The Private Banker : Nscale et la Fed pèsent sur Caterpillar et les banques",
@@ -40342,31 +40346,31 @@
    },
    "sox": {
     "move": "−3,6 %",
-    "fr": "Les puces reculent de plus en plus : Nvidia et AMD perdent environ 5 %, entre les enquêtes visant Nvidia et les doutes sur le financement des centres de données d'IA. Broadcom monte encore grâce à ses ventes de puces d'IA.",
-    "en": "Chips keep sliding: Nvidia and AMD lose about 5% amid investigations into Nvidia and doubts about AI data center financing. Broadcom is still up on its AI chip sales.",
+    "fr": "Nvidia et AMD perdent environ 5 %, entre les enquêtes visant Nvidia et les doutes sur le financement des centres de données d'IA. Broadcom résiste : elle prévoit maintenant 125 milliards $ de ventes de puces d'IA en 2027, au lieu de 115.",
+    "en": "Nvidia and AMD lose about 5% amid investigations into Nvidia and doubts about AI data center financing. Broadcom holds up: it now expects $125 billion in 2027 AI chip sales, up from $115 billion.",
     "src": [
      [
       "Chip Dispatch : l'IA et les taux frappent les puces",
       "https://chipdispatch.com/articles/dow-falls-over-1-000-points-as-ai-buildout-and-rate-fears-hit-chip-stocks"
      ],
      [
-      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
-      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+      "Fox Business : l'IA et la Fed font plonger le Dow",
+      "https://www.foxbusiness.com/markets/stocks-12-10-2026"
      ]
     ]
    },
    "xauusd": {
-    "move": "−1,4 %",
-    "fr": "L'or tombe vers 3 750 $ : l'inflation tenace et les deux hausses prévues par la Fed en 2027 nuisent à un métal qui ne verse pas d'intérêt. Le dollar, au plus haut depuis 21 mois, pèse aussi.",
-    "en": "Gold falls to about $3,750: sticky inflation and the Fed's two projected 2027 hikes hurt a metal that pays no interest. The dollar, at a 21-month high, weighs too.",
+    "move": "−2,1 %",
+    "fr": "L'or tombe vers 3 720 $ : le dollar, au plus haut depuis 21 mois, le rend plus cher pour les acheteurs étrangers. La Fed prévoit aussi deux autres hausses en 2027, ce qui nuit à un métal qui ne verse pas d'intérêt.",
+    "en": "Gold falls to about $3,720: the dollar, at a 21-month high, makes it pricier for foreign buyers. The Fed also projects two more hikes in 2027, which hurts a metal that pays no interest.",
     "src": [
+     [
+      "FXStreet : l'or plonge, le dollar grimpe",
+      "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852"
+     ],
      [
       "FXStreet : inflation tenace et Fed ferme",
       "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
-     ],
-     [
-      "USAGOLD : les prévisions de la Fed pèsent sur l'or",
-      "https://usagold.com/daily-precious-metals-market-report-december-10-2026"
      ]
     ]
    },
@@ -40424,9 +40428,13 @@
    },
    "usdjpy": {
     "move": "+0,3 %",
-    "fr": "Le dollar monte face au yen : la Fed est à 4 %-4,25 % et prévoit d'autres hausses, alors que le Japon avance lentement. La crainte que Tokyo intervienne limite le gain.",
-    "en": "The dollar rises against the yen: the Fed is at 4%-4.25% with more hikes projected, while Japan moves slowly. Fear that Tokyo will step in limits the gain.",
+    "fr": "Le dollar monte face au yen : la Fed est à 4 %-4,25 % et prévoit d'autres hausses. Le Japon devrait hausser son taux à 1,5 % la semaine prochaine et menace d'intervenir, ce qui limite le gain.",
+    "en": "The dollar rises against the yen: the Fed is at 4%-4.25% with more hikes projected. Japan is expected to hike to 1.5% next week and is threatening to step in, which limits the gain.",
     "src": [
+     [
+      "FinScans : le dollar à 161,48 yens",
+      "https://finscans.com/news/2026/12/10/usdjpy-hits-16148-as-us-inflation-data-fuels-further-fed"
+     ],
      [
       "TMGM : le yen faiblit après l'inflation",
       "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-weakens-as-us-cpi-data-validates-feds-restrictive-policy-stance-202612101448"
@@ -40542,13 +40550,13 @@
     ]
    },
    "usoil": {
-    "move": "−0,2 %",
-    "fr": "Le pétrole est presque stable : les attaques de pétroliers au Moyen-Orient soutiennent le prix. Mais les stocks américains montent, le dollar est fort et on s'attend à un surplus mondial.",
-    "en": "Oil is nearly flat: tanker attacks in the Middle East support the price. But U.S. inventories are rising, the dollar is strong and a global surplus is expected.",
+    "move": "−0,4 %",
+    "fr": "Le pétrole recule un peu : les stocks américains montent, le dollar est fort et l'Agence internationale de l'énergie prévoit un surplus. Les attaques de pétroliers au Moyen-Orient limitent la baisse.",
+    "en": "Oil slips a bit: U.S. inventories are rising, the dollar is strong and the International Energy Agency expects a surplus. Tanker attacks in the Middle East limit the drop.",
     "src": [
      [
-      "Reuters (NewsBreak) : le pétrole monte à peine",
-      "https://www.newsbreak.com/reuters-555486/5059397855501-oil-little-changed-as-growth-in-supply-caps-prices"
+      "Reuters (Investing.com) : surplus et dollar fort",
+      "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
      ],
      [
       "Reuters (Business Recorder) : attaques contre surplus",
@@ -40557,7 +40565,7 @@
     ]
    },
    "btcusd": {
-    "move": "−5,8 %",
+    "move": "−6,0 %",
     "fr": "Le bitcoin efface son bond d'hier vers 51 000 $ et retombe autour de 47 500 $ : la Fed prévoit d'autres hausses et l'inflation reste tenace. La chute des bourses refroidit aussi le goût du risque.",
     "en": "Bitcoin erases yesterday's jump toward $51,000 and is back near $47,500: the Fed projects more hikes and inflation stays stubborn. Falling stocks also cool risk appetite.",
     "src": [
@@ -40572,13 +40580,13 @@
     ]
    },
    "rut": {
-    "move": "−2,3 %",
+    "move": "−2,6 %",
     "fr": "Les petites entreprises, qui dépendent plus des emprunts, souffrent de la crainte d'une autre hausse de la Fed en janvier. Les banques sont aussi vendues : leur indice a perdu plus de 20 % depuis août.",
     "en": "Small caps, which rely more on borrowing, are hurt by fear of another Fed hike in January. Banks are being sold too: their index is down more than 20% since August.",
     "src": [
      [
-      "Ad hoc news : le Russell 2000 recule de 2 %",
-      "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-falls-1-97-prozent-as-cpi-keeps-rate-hike-bets-alive/70663794"
+      "Yahoo Finance : le Dow perd 1 400 points",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
      ],
      [
       "The Private Banker : Nscale et la Fed pèsent sur Caterpillar et les banques",
