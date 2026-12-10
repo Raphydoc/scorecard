@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T20:41:26Z",
+ "updatedAt": "2026-12-10T20:48:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -2452,7 +2452,22 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "14:36",
+   "time": "15:00",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "xagusd",
+    "usd"
+   ],
+   "title": "L'argent chute de près de 7 % à environ 43,89 $",
+   "title_en": "Silver sinks nearly 7% to about $43.89",
+   "summary": "L'argent se négocie à environ 43,89 $ l'once, en baisse de plus de 3 $ depuis son sommet de 47,18 $. La force du dollar et l'attente d'autres hausses de la Fed en 2027 pèsent sur le métal. FXStreet situe les prochains soutiens à 43,50 $, 42,24 $, puis 40 $.",
+   "summary_en": "Silver trades at about $43.89 an ounce, down more than $3 from its $47.18 peak. A strong dollar and expectations of more Fed hikes in 2027 are weighing on the metal. FXStreet sees the next supports at $43.50, $42.24, then $40.",
+   "url": "https://www.fxstreet.com/news/silver-price-forecast-bearish-engulfing-threatens-4000-support-202612102000"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "14:55",
    "source": "Yahoo Finance",
    "impact": "high",
    "assets": [
@@ -2464,11 +2479,42 @@
     "eurusd",
     "btcusd"
    ],
-   "title": "Wall Street creuse ses pertes : le Dow perd plus de 1 300 points, le S&P 500 2,4 %",
-   "title_en": "Wall Street extends losses: Dow down more than 1,300 points, S&P 500 off 2.4%",
-   "summary": "Vers 14 h 36, le Dow perdait 2,6 % à environ 49 407, le S&P 500 2,4 %, le Nasdaq 2,5 % et le Russell 2000 2,7 %; le VIX bondit de 25 % à près de 26. La Fed, qui prévoit d'autres hausses en 2027, et les craintes liées à l'IA pèsent : Nvidia recule de 4,7 %. Vers 13 h 24, le S&P 500 avait perdu plus de 1 000 milliards $ de valeur.",
-   "summary_en": "Around 2:36 p.m. ET, the Dow was down 2.6% at about 49,407, the S&P 500 2.4%, the Nasdaq 2.5% and the Russell 2000 2.7%; the VIX jumped 25% to nearly 26. The Fed, which sees more hikes in 2027, and AI worries are weighing: Nvidia is down 4.7%. By 1:24 p.m., the S&P 500 had shed more than $1 trillion in value.",
+   "title": "Wall Street plonge : le Dow perd plus de 1 400 points, le S&P 500 2,6 %",
+   "title_en": "Wall Street tumbles: Dow down more than 1,400 points, S&P 500 off 2.6%",
+   "summary": "Vers 14 h 55, le Dow perdait 2,8 % à environ 49 294, le S&P 500 2,6 % à 7 066, le Nasdaq 2,7 % et le Russell 2000 2,6 %; le VIX dépassait 25. La Fed, qui prévoit d'autres hausses en 2027, et les craintes liées à l'IA pèsent. Nvidia, Apple et Alphabet mènent une chute qui a effacé plus de 1 000 milliards $ du S&P 500.",
+   "summary_en": "Around 2:55 p.m. ET, the Dow was down 2.8% at about 49,294, the S&P 500 2.6% at 7,066, the Nasdaq 2.7% and the Russell 2000 2.6%; the VIX was above 25. The Fed, which sees more hikes in 2027, and AI worries are weighing. Nvidia, Apple and Alphabet are leading a drop that erased more than $1 trillion from the S&P 500.",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "14:41",
+   "source": "CoinDesk",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "us30",
+    "spx500",
+    "nasdaq"
+   ],
+   "title": "Trump accuse la Fed d'avoir fait chuter la Bourse de 1 500 points",
+   "title_en": "Trump blames the Fed for driving stocks down 1,500 points",
+   "summary": "Sur Truth Social, le président Trump écrit que la Fed « vient de faire chuter la Bourse de 1 500 points ». La Fed a relevé son taux mercredi à 4 %–4,25 %, à l'unanimité, et sa projection médiane suppose deux autres hausses. Cette pression politique touche un enjeu sensible pour le dollar et les taux : l'indépendance de la Fed.",
+   "summary_en": "On Truth Social, President Trump wrote that the Fed \"just drove down the Stock Market 1500 points.\" The Fed unanimously raised rates Wednesday to 4%–4.25%, and its median projection implies two more hikes. The political pressure touches a sensitive issue for the dollar and yields: Fed independence.",
+   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+  },
+  {
+   "assets": [
+    "btcusd"
+   ],
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "CoinDesk",
+   "summary": "Le bitcoin recule à environ 47 400 $, après avoir brièvement dépassé 50 000 $ mercredi. Il suit la chute des actions et subit la hausse du dollar, dont l'indice a atteint 105,36. Il est environ 62 % sous son sommet d'octobre 2025, même si les FNB au comptant ont attiré environ 803 millions $ en trois jours.",
+   "summary_en": "Bitcoin is down at about $47,400 after briefly topping $50,000 on Wednesday. It is following stocks lower and facing a stronger dollar, whose index reached 105.36. It sits about 62% below its October 2025 peak, even though spot ETFs drew about $803 million over three days.",
+   "time": "14:12",
+   "title": "Le bitcoin perd 4,5 % à environ 47 400 $, entraîné par la chute des actions",
+   "title_en": "Bitcoin falls 4.5% to about $47,400 as stocks plunge",
+   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
   },
   {
    "date": "2026-12-10",
@@ -2532,18 +2578,19 @@
    "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
   },
   {
-   "assets": [
-    "btcusd"
-   ],
    "date": "2026-12-10",
+   "time": "12:06",
+   "source": "FXStreet",
    "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Le bitcoin s'échange autour de 47 700 $, après avoir brièvement dépassé 50 000 $ mercredi. La hausse du dollar, dont l'indice atteint 105,36, pèse en général sur les actifs risqués. Les FNB bitcoin au comptant ont toutefois attiré environ 803 millions $ en trois jours.",
-   "summary_en": "Bitcoin trades around $47,700 after briefly topping $50,000 on Wednesday. The stronger dollar, with its index at 105.36, typically weighs on risk assets. Spot bitcoin ETFs have nevertheless drawn about $803 million over three days.",
-   "time": "10:47",
-   "title": "Le bitcoin retombe sous 48 000 $ après la Fed et le CPI",
-   "title_en": "Bitcoin falls back below $48,000 after the Fed and CPI",
-   "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+   "assets": [
+    "eurusd",
+    "usd"
+   ],
+   "title": "L'euro glisse de 0,8 % à environ 1,083 $, près d'un creux depuis avril 2025",
+   "title_en": "Euro slides 0.8% to about 1.083, near its lowest since April 2025",
+   "summary": "L'EUR/USD perd 0,80 % à environ 1,083. La chute de Wall Street pousse les investisseurs vers le dollar, dont l'indice dépasse 105,30, un sommet de 21 mois. L'inflation de base américaine, passée de 2,6 % à 2,9 %, renforce l'attente d'autres hausses de la Fed.",
+   "summary_en": "EUR/USD is down 0.80% at about 1.083. Wall Street's slide is driving investors into the dollar, whose index tops 105.30, a 21-month high. US core inflation, up from 2.6% to 2.9%, reinforces expectations of more Fed hikes.",
+   "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
   },
   {
    "assets": [
@@ -3032,54 +3079,6 @@
    "title": "Adobe recule en Bourse : des prévisions faibles assombrissent le secteur des logiciels",
    "title_en": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
    "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
-  },
-  {
-   "assets": [
-    "spx500",
-    "us30"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "La Chambre des représentants a approuvé un projet de loi interdisant les voitures chinoises. Son adoption au Sénat reste incertaine. Le dossier touche les relations commerciales entre Washington et Pékin.",
-   "summary_en": "The US House approved a bill banning Chinese cars. Its passage in the Senate remains uncertain. The issue bears on Washington-Beijing trade relations.",
-   "time": "16:37",
-   "title": "La Chambre américaine approuve l'interdiction des voitures chinoises; le sort du projet au Sénat est incertain",
-   "title_en": "US House approves Chinese car ban bill but fate is uncertain in Senate",
-   "url": "https://www.investing.com/news/stock-market-news/us-house-approves-chinese-car-ban-bill-but-fate-is-uncertain-in-senate-5077557"
-  },
-  {
-   "assets": [
-    "spx500",
-    "nasdaq",
-    "us30"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Les indices américains ont terminé en ordre dispersé : le Dow Jones a cédé 0,01 % et le S&P 500 a fini stable, selon CNBC. Le S&P 500 et le Nasdaq perdaient encore 1,2 % vers 15 h 30, après la hausse de la Fed et ses prévisions d'autres hausses en 2027.",
-   "summary_en": "US indexes closed mixed: the Dow slipped 0.01% and the S&P 500 ended flat, according to CNBC. The S&P 500 and Nasdaq were still down 1.2% around 3:30 p.m. ET after the Fed hike and its projections for more hikes in 2027.",
-   "time": "16:31",
-   "title": "Wall Street termine presque inchangée après la Fed : le Dow cède 0,01 %",
-   "title_en": "Wall Street ends little changed after the Fed; Dow down 0.01%",
-   "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-001-5077521"
-  },
-  {
-   "assets": [
-    "usd",
-    "xauusd",
-    "spx500",
-    "nasdaq"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le président de la Fed, Kevin Warsh, a présenté ses plans de groupes de travail et des changements à la façon dont la Fed communique. Les communications de la Fed guident les attentes de taux, donc le dollar, l'or et les indices.",
-   "summary_en": "Fed chair Kevin Warsh outlined task force plans and changes to how the Fed communicates. Fed communications steer rate expectations, and so the dollar, gold and stock indexes.",
-   "time": "16:28",
-   "title": "Warsh présente ses groupes de travail et des changements aux communications de la Fed",
-   "title_en": "Fed chair Warsh outlines task force plans and comm changes",
-   "url": "https://www.investing.com/news/stock-market-news/fed-chair-warsh-outlines-task-force-plans-and-comm-changes-93CH-5077505"
   }
  ],
  "live": {
