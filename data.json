@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T18:48:15Z",
+ "updatedAt": "2026-12-10T19:20:37Z",
  "econ": {
   "values": {
    "adp": {
@@ -40273,18 +40273,18 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-10T18:20:21Z",
+  "asOf": "2026-12-10T19:20:37Z",
   "summary": {
-   "fr": "Wall Street chute fort : le Dow perd environ 1 200 points, sous 50 000, et le S&P 500 recule de 2 %. Les doutes sur le financement de l'IA, les ennuis de Nvidia et la crainte d'une autre hausse de la Fed en janvier font vendre. Les gens se réfugient dans le dollar, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
-   "en": "Wall Street is falling hard: the Dow is down about 1,200 points, below 50,000, and the S&P 500 is off 2%. Doubts about AI financing, Nvidia's troubles and fear of another Fed hike in January are driving the selling. People are seeking safety in the dollar, at a 21-month high, while gold and bitcoin drop.",
+   "fr": "Wall Street plonge : le S&P 500 perd environ 2,5 %, sa pire journée depuis le 20 novembre, et le Dow a perdu jusqu'à 1 400 points. Les ennuis de Nvidia, les doutes sur le financement de l'IA et la crainte d'une autre hausse de la Fed en janvier font vendre presque tout. Le dollar sert de refuge, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
+   "en": "Wall Street is plunging: the S&P 500 is down about 2.5%, on track for its worst day since November 20, and the Dow fell as much as 1,400 points. Nvidia's troubles, doubts about AI financing and fear of another Fed hike in January are driving broad selling. The dollar is the safe haven, at a 21-month high, while gold and bitcoin fall.",
    "src": [
+    [
+     "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
+     "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+    ],
     [
      "FinanceFeeds : pourquoi le Dow perd 1 200 points",
      "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
-    ],
-    [
-     "Korea Times : le S&P 500 chute de 2 %",
-     "https://www.koreatimes.co.kr/world/20261211/the-sp-500-tumbles-2-dow-drops-1200-points-in-near-wipeout-on-wall-street"
     ],
     [
      "FXStreet : l'euro plonge vers 1,08",
@@ -40294,73 +40294,69 @@
   },
   "items": {
    "nasdaq": {
-    "move": "−2,0 %",
-    "fr": "Nvidia perd environ 4 % : son rapport financier retardé révèle une demande de documents d'un grand jury. Nscale a aussi suspendu un centre de données de 45 milliards $ faute de financement, ce qui inquiète tout le secteur de l'IA.",
-    "en": "Nvidia is down about 4%: its delayed filing revealed a grand jury subpoena. Nscale also paused a $45 billion data center over financing, worrying the whole AI sector.",
+    "move": "−2,7 %",
+    "fr": "Nvidia perd environ 5 % : son rapport financier, déposé en retard, révèle des enquêtes du gouvernement. Nscale a aussi suspendu un centre de données prévu pour Anthropic, faute de financement bouclé, ce qui inquiète tout le secteur de l'IA.",
+    "en": "Nvidia is down about 5%: its late financial filing revealed government investigations. Nscale also paused a data center meant for Anthropic because financing isn't locked in, worrying the whole AI sector.",
     "src": [
+     [
+      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
+      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+     ],
      [
       "FinanceFeeds : pourquoi le Dow perd 1 200 points",
       "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
-     ],
-     [
-      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
-      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
      ]
     ]
    },
    "spx500": {
-    "move": "−2,1 %",
-    "fr": "Près de 97 % des titres du S&P 500 baissent : le marché voit 80 % de chances d'une autre hausse de la Fed en janvier. Les doutes sur le financement de l'IA font aussi vendre les technos et leurs fournisseurs.",
-    "en": "Nearly 97% of S&P 500 stocks are down: markets see an 80% chance of another Fed hike in January. Doubts about AI financing are also hitting tech and its suppliers.",
+    "move": "−2,5 %",
+    "fr": "Le S&P 500 perd plus de 1 500 milliards $ et vit sa pire journée depuis le 20 novembre : à peine une vingtaine de titres montent. La Fed a haussé son taux hier et en prévoit d'autres, pendant que Nvidia entraîne l'IA vers le bas.",
+    "en": "The S&P 500 has lost over $1.5 trillion and is on track for its worst day since November 20, with only about 20 stocks rising. The Fed hiked yesterday and projects more, while Nvidia drags AI stocks lower.",
     "src": [
+     [
+      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
+      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+     ],
      [
       "FinanceFeeds : pourquoi le Dow perd 1 200 points",
       "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
-     ],
-     [
-      "Korea Times : le S&P 500 chute de 2 %",
-      "https://www.koreatimes.co.kr/world/20261211/the-sp-500-tumbles-2-dow-drops-1200-points-in-near-wipeout-on-wall-street"
      ]
     ]
    },
    "us30": {
-    "move": "−2,4 %",
-    "fr": "Le Dow perd environ 1 200 points et passe sous 50 000 : Caterpillar chute de 6 %, car les investisseurs vendent les fournisseurs des centres de données d'IA. La crainte de taux plus hauts et la baisse de Nvidia font le reste.",
-    "en": "The Dow is down about 1,200 points, below 50,000: Caterpillar drops 6% as investors sell suppliers to AI data centers. Fear of higher rates and Nvidia's fall do the rest.",
+    "move": "−2,7 %",
+    "fr": "Le Dow a perdu jusqu'à 1 400 points et reste sous 50 000. Caterpillar, qui devait fournir le centre de données que Nscale a mis sur pause, chute d'environ 6 %, et la crainte de taux plus hauts fait reculer les banques.",
+    "en": "The Dow fell as much as 1,400 points and is still below 50,000. Caterpillar, a supplier to the data center Nscale paused, drops about 6%, and fear of higher rates is hitting banks.",
     "src": [
      [
-      "FinanceFeeds : pourquoi le Dow perd 1 200 points",
-      "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
+      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
      ],
      [
-      "Korea Times : le S&P 500 chute de 2 %",
-      "https://www.koreatimes.co.kr/world/20261211/the-sp-500-tumbles-2-dow-drops-1200-points-in-near-wipeout-on-wall-street"
+      "The Private Banker : Nscale et la Fed pèsent sur Caterpillar et les banques",
+      "https://leprivatebanker.com/2026/12/10/us-stocks-extend-rout-as-dow-sheds-more-than-1000-points-with-nscale-pause-and-fed-hike-path-weighing-on-caterpillar-and-banks/"
      ]
     ]
    },
    "sox": {
-    "move": "−1,6 %",
-    "fr": "Les puces reculent : Nvidia perd environ 4 % après son avertissement sur le financement des centres de données, et AMD et Intel baissent aussi. Broadcom a résisté en matinée grâce à ses prévisions de ventes de puces d'IA.",
-    "en": "Chips fall: Nvidia loses about 4% after its warning on data center financing, and AMD and Intel are down too. Broadcom held up this morning on its AI chip sales forecast.",
+    "move": "−3,6 %",
+    "fr": "Les puces reculent de plus en plus : Nvidia et AMD perdent environ 5 %, entre les enquêtes visant Nvidia et les doutes sur le financement des centres de données d'IA. Broadcom monte encore grâce à ses ventes de puces d'IA.",
+    "en": "Chips keep sliding: Nvidia and AMD lose about 5% amid investigations into Nvidia and doubts about AI data center financing. Broadcom is still up on its AI chip sales.",
     "src": [
      [
-      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
-      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
+      "Chip Dispatch : l'IA et les taux frappent les puces",
+      "https://chipdispatch.com/articles/dow-falls-over-1-000-points-as-ai-buildout-and-rate-fears-hit-chip-stocks"
      ],
      [
-      "Yahoo Finance : la bourse en direct",
-      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-     ],
-     [
-      "Company Chronicle : le Dow passe sous 50 000",
-      "https://thecompanychronicle.com/story/dow-drops-below-50000-selloff-december-10-2026"
+      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
+      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
      ]
     ]
    },
    "xauusd": {
-    "move": "−2,2 %",
-    "fr": "L'or au comptant tombe vers 3 750 $ : l'inflation tenace et les deux hausses prévues par la Fed en 2027 nuisent à un métal qui ne verse pas d'intérêt. Le dollar, au plus haut depuis 21 mois, pèse aussi.",
-    "en": "Spot gold falls to about $3,750: sticky inflation and the Fed's two projected 2027 hikes hurt a metal that pays no interest. The dollar, at a 21-month high, weighs too.",
+    "move": "−1,4 %",
+    "fr": "L'or tombe vers 3 750 $ : l'inflation tenace et les deux hausses prévues par la Fed en 2027 nuisent à un métal qui ne verse pas d'intérêt. Le dollar, au plus haut depuis 21 mois, pèse aussi.",
+    "en": "Gold falls to about $3,750: sticky inflation and the Fed's two projected 2027 hikes hurt a metal that pays no interest. The dollar, at a 21-month high, weighs too.",
     "src": [
      [
       "FXStreet : inflation tenace et Fed ferme",
@@ -40373,9 +40369,9 @@
     ]
    },
    "xagusd": {
-    "move": "−5,1 %",
-    "fr": "L'argent au comptant tombe sous 45 $, plus vite que l'or : les hausses prévues par la Fed nuisent aux métaux, et la vente touche presque tout en même temps.",
-    "en": "Spot silver drops below $45, faster than gold: the Fed's projected hikes hurt metals, and the selling is hitting almost everything at once.",
+    "move": "−2,6 %",
+    "fr": "L'argent tombe sous 45 $, plus vite que l'or : les hausses prévues par la Fed nuisent aux métaux, et la vente touche presque tout en même temps.",
+    "en": "Silver drops below $45, faster than gold: the Fed's projected hikes hurt metals, and the selling is hitting almost everything at once.",
     "src": [
      [
       "FXStreet : inflation tenace et Fed ferme",
@@ -40415,8 +40411,8 @@
    },
    "gbpusd": {
     "move": "−0,9 %",
-    "fr": "La livre tombe vers 1,294 $, près de son plus bas depuis avril 2025 : les bourses chutent et les gens se réfugient dans le dollar. La Fed prévoit aussi d'autres hausses de taux.",
-    "en": "Sterling falls to about $1.294, near its lowest since April 2025: stocks are dropping and people are seeking safety in the dollar. The Fed also projects more hikes.",
+    "fr": "La livre tombe vers 1,293 $, près de son plus bas depuis avril 2025 : les bourses chutent et les gens se réfugient dans le dollar. La Fed prévoit aussi d'autres hausses de taux.",
+    "en": "Sterling falls to about $1.293, near its lowest since April 2025: stocks are dropping and people are seeking safety in the dollar. The Fed also projects more hikes.",
     "src": [
      [
       "FXStreet : la livre chute, le dollar monte",
@@ -40437,8 +40433,8 @@
    },
    "usdcad": {
     "move": "+0,7 %",
-    "fr": "Le dollar tient autour de 1,43 $ CA : la Banque du Canada ne parle plus d'autres hausses, alors que la Fed en prévoit encore. Ça laisse le huard faible.",
-    "en": "The dollar holds near C$1.43: the Bank of Canada no longer mentions more hikes, while the Fed still projects some. That leaves the loonie weak.",
+    "fr": "Le dollar tient autour de 1,44 $ CA : la Banque du Canada ne parle plus d'autres hausses, alors que la Fed en prévoit encore. Ça laisse le huard faible.",
+    "en": "The dollar holds near C$1.44: the Bank of Canada no longer mentions more hikes, while the Fed still projects some. That leaves the loonie weak.",
     "src": [
      [
       "FXStreet : le huard reste vulnérable (BBH)",
@@ -40451,7 +40447,7 @@
     ]
    },
    "usdchf": {
-    "move": "+1,2 %",
+    "move": "+1,3 %",
     "fr": "Le franc suisse chute : la Banque nationale suisse a laissé son taux à 0 % et dit pouvoir encore intervenir sur le marché des devises. L'écart avec la Fed (4 %-4,25 %) pousse le dollar près d'un sommet de 20 mois.",
     "en": "The Swiss franc drops: the Swiss National Bank left its rate at 0% and says it can still act in currency markets. The gap with the Fed (4%-4.25%) pushes the dollar near a 20-month high.",
     "src": [
@@ -40466,7 +40462,7 @@
     ]
    },
    "audusd": {
-    "move": "−1,2 %",
+    "move": "−1,3 %",
     "fr": "L'aussie tombe à son plus bas depuis novembre 2025 : la chute des bourses fait fuir les monnaies plus risquées. La Fed prévoit d'autres hausses, alors que l'Australie garde son taux à 4,85 %.",
     "en": "The Aussie hits its lowest since November 2025: falling stocks drive people out of riskier currencies. The Fed projects more hikes, while Australia holds at 4.85%.",
     "src": [
@@ -40518,8 +40514,8 @@
     ]
    },
    "eurgbp": {
-    "move": "0,0 %",
-    "fr": "L'euro et la livre font du surplace l'un face à l'autre : les deux perdent environ 0,9 % face au dollar, recherché comme refuge pendant la chute des bourses.",
+    "move": "−0,1 %",
+    "fr": "L'euro et la livre font presque du surplace l'un face à l'autre : les deux perdent environ 0,9 % face au dollar, recherché comme refuge pendant la chute des bourses.",
     "en": "The euro and the pound are flat against each other: both lose about 0.9% to the dollar, sought as a safe haven while stocks fall.",
     "src": [
      [
@@ -40529,7 +40525,7 @@
     ]
    },
    "eurjpy": {
-    "move": "−0,6 %",
+    "move": "−0,7 %",
     "fr": "L'euro recule un peu face au yen : Tokyo dit se coordonner de près avec Washington sur les devises, ce qui rend prudents ceux qui vendent le yen. L'inflation allemande plus faible nuit aussi à l'euro.",
     "en": "The euro slips against the yen: Tokyo says it is coordinating closely with Washington on currencies, making yen sellers cautious. Softer German inflation also hurts the euro.",
     "src": [
@@ -40544,51 +40540,63 @@
     ]
    },
    "usoil": {
-    "move": "+0,1 %",
-    "fr": "Le pétrole est presque stable : les attaques de pétroliers au Moyen-Orient poussent le prix, et des navires évitent le port de Fujaïrah. Mais les stocks américains montent et on s'attend à un surplus mondial.",
-    "en": "Oil is nearly flat: tanker attacks in the Middle East support the price, with ships avoiding the port of Fujairah. But U.S. inventories are rising and a global surplus is expected.",
+    "move": "−0,2 %",
+    "fr": "Le pétrole est presque stable : les attaques de pétroliers au Moyen-Orient soutiennent le prix. Mais les stocks américains montent, le dollar est fort et on s'attend à un surplus mondial.",
+    "en": "Oil is nearly flat: tanker attacks in the Middle East support the price. But U.S. inventories are rising, the dollar is strong and a global surplus is expected.",
     "src": [
      [
       "Reuters (NewsBreak) : le pétrole monte à peine",
       "https://www.newsbreak.com/reuters-555486/5059397855501-oil-little-changed-as-growth-in-supply-caps-prices"
+     ],
+     [
+      "Reuters (Business Recorder) : attaques contre surplus",
+      "https://www.brecorder.com/news/40452961/oil-rises-as-tanker-attack-worries-offset-supply-pressure"
      ]
     ]
    },
    "btcusd": {
-    "move": "−5,6 %",
-    "fr": "Le bitcoin efface son bond d'hier au-dessus de 50 000 $ et tombe sous 48 000 $ : la Fed prévoit deux autres hausses de taux et l'inflation reste tenace. La chute des bourses refroidit aussi le goût du risque.",
-    "en": "Bitcoin erases yesterday's jump above $50,000 and drops below $48,000: the Fed projects two more hikes and inflation stays stubborn. Falling stocks also cool risk appetite.",
+    "move": "−5,8 %",
+    "fr": "Le bitcoin efface son bond d'hier vers 51 000 $ et retombe autour de 47 500 $ : la Fed prévoit d'autres hausses et l'inflation reste tenace. La chute des bourses refroidit aussi le goût du risque.",
+    "en": "Bitcoin erases yesterday's jump toward $51,000 and is back near $47,500: the Fed projects more hikes and inflation stays stubborn. Falling stocks also cool risk appetite.",
     "src": [
+     [
+      "Cointelegraph : le bitcoin revient à 47 000 $",
+      "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets"
+     ],
      [
       "Yahoo Finance : le bitcoin sous 48 000 $",
       "https://finance.yahoo.com/markets/article/bitcoin-falls-below-48000-as-hawkish-fed-persistent-inflation-trims-recent-rally-151941088.html"
-     ],
-     [
-      "Benzinga : la crypto recule",
-      "https://www.benzinga.com/trading-ideas/movers/26/12/64047164/bitmine-stock-falls-as-crypto-sell-off-weighs-on-ethereum-holdings"
      ]
     ]
    },
    "rut": {
-    "move": "−2,0 %",
-    "fr": "Les petites entreprises perdent environ 2 % : elles dépendent plus des emprunts, et le marché s'attend à une autre hausse de la Fed en janvier. Les craintes sur l'IA font aussi vendre un peu partout.",
-    "en": "Small caps lose about 2%: they rely more on borrowing, and markets expect another Fed hike in January. AI worries are also driving broad selling.",
+    "move": "−2,3 %",
+    "fr": "Les petites entreprises, qui dépendent plus des emprunts, souffrent de la crainte d'une autre hausse de la Fed en janvier. Les banques sont aussi vendues : leur indice a perdu plus de 20 % depuis août.",
+    "en": "Small caps, which rely more on borrowing, are hurt by fear of another Fed hike in January. Banks are being sold too: their index is down more than 20% since August.",
     "src": [
      [
       "Ad hoc news : le Russell 2000 recule de 2 %",
       "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-falls-1-97-prozent-as-cpi-keeps-rate-hike-bets-alive/70663794"
      ],
      [
-      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
-      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
+      "The Private Banker : Nscale et la Fed pèsent sur Caterpillar et les banques",
+      "https://leprivatebanker.com/2026/12/10/us-stocks-extend-rout-as-dow-sheds-more-than-1000-points-with-nscale-pause-and-fed-hike-path-weighing-on-caterpillar-and-banks/"
+     ],
+     [
+      "Bloomberg : les grandes banques près d'un marché baissier",
+      "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
      ]
     ]
    },
    "gdx": {
-    "move": "−5,0 %",
-    "fr": "Les minières d'or chutent plus que l'or lui-même : Newmont et Agnico Eagle perdent environ 4 %. La Fed prévoit des taux encore plus hauts en 2027 et le dollar monte, ce qui fait baisser l'or.",
-    "en": "Gold miners fall more than gold itself: Newmont and Agnico Eagle lose about 4%. The Fed projects even higher rates in 2027 and the dollar is up, pushing gold down.",
+    "move": "−6,0 %",
+    "fr": "Les minières d'or chutent bien plus que l'or : Agnico Eagle perd environ 6 % et Barrick 5 %. Il n'y a pas de mauvaise nouvelle chez elles : les investisseurs vendent de tout, et l'or baisse à cause de la Fed et du dollar fort.",
+    "en": "Gold miners fall much more than gold: Agnico Eagle loses about 6% and Barrick 5%. There's no bad company news: investors are selling everything, and gold is down on the Fed and a strong dollar.",
     "src": [
+     [
+      "Yahoo Finance : les minières d'or glissent avec le marché",
+      "https://finance.yahoo.com/markets/stocks/articles/wheaton-precious-metals-sinks-5-170040939.html"
+     ],
      [
       "Mugglehead : l'or et les minières reculent",
       "https://mugglehead.com/us-consumer-prices-november-2026-gold-fed-hike/"
@@ -40596,7 +40604,7 @@
     ]
    },
    "euraud": {
-    "move": "+0,3 %",
+    "move": "+0,4 %",
     "fr": "L'euro monte face à l'aussie : la chute des bourses nuit davantage à la monnaie australienne, jugée plus risquée. Standard Chartered croit aussi que l'Australie baissera son taux plutôt que de le hausser.",
     "en": "The euro gains on the Aussie: falling stocks hurt Australia's currency more, as it is seen as riskier. Standard Chartered also thinks Australia's next rate move is more likely a cut.",
     "src": [
@@ -40611,7 +40619,7 @@
     ]
    },
    "gbpaud": {
-    "move": "+0,3 %",
+    "move": "+0,5 %",
     "fr": "La livre monte face à l'aussie : quand les bourses chutent, les gens vendent d'abord les monnaies plus risquées comme celle de l'Australie. La Banque d'Angleterre pourrait aussi hausser son taux le 17 décembre.",
     "en": "The pound gains on the Aussie: when stocks fall, people first sell riskier currencies like Australia's. The Bank of England may also hike on December 17.",
     "src": [
