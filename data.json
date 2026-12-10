@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T22:14:05Z",
+ "updatedAt": "2026-12-10T22:14:11Z",
  "econ": {
   "values": {
    "adp": {
@@ -40350,18 +40350,18 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-10T21:25:11Z",
+  "asOf": "2026-12-10T22:14:11Z",
   "summary": {
-   "fr": "Grosse chute à Wall Street : peu avant la clôture, le Dow perdait environ 1 500 points et le S&P 500 2,8 %. Les doutes sur le financement de l'IA, les ennuis de Nvidia et la crainte d'autres hausses de la Fed font vendre presque tout. Le dollar sert de refuge, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
-   "en": "Wall Street sank: shortly before the close, the Dow was down about 1,500 points and the S&P 500 2.8%. Doubts about AI financing, Nvidia's troubles and fear of more Fed hikes are driving broad selling. The dollar is the safe haven, at a 21-month high, while gold and bitcoin fall.",
+   "fr": "Grosse chute à Wall Street : à la clôture, le Dow perd 3,1 %, le S&P 500 2,9 % et le Nasdaq 3 %. Les doutes sur le financement de l'IA, les ennuis de Nvidia et la crainte d'autres hausses de la Fed font vendre presque tout, au point que Trump blâme la Fed. Le dollar sert de refuge, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
+   "en": "Wall Street sank: at the close, the Dow lost 3.1%, the S&P 500 2.9% and the Nasdaq 3%. Doubts about AI financing, Nvidia's troubles and fear of more Fed hikes drove broad selling, to the point that Trump blamed the Fed. The dollar is the safe haven, at a 21-month high, while gold and bitcoin fall.",
    "src": [
     [
-     "Yahoo Finance : le Dow perd 1 500 points",
-     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "AP : Wall Street termine en forte baisse",
+     "https://www.wptf.com/2026/12/10/19866/"
     ],
     [
-     "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
-     "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+     "CoinDesk : Trump blâme la Fed",
+     "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
     ],
     [
      "FXStreet : l'euro plonge vers 1,08",
@@ -40371,10 +40371,14 @@
   },
   "items": {
    "nasdaq": {
-    "move": "−2,7 %",
-    "fr": "Nvidia perd environ 5 % : elle prévient que ses partenaires peinent à trouver l'argent, les terrains et l'électricité pour leurs centres de données. Nscale a d'ailleurs suspendu un grand projet, ce qui inquiète tout le secteur de l'IA.",
-    "en": "Nvidia loses about 5%: it warned that partners are struggling to find the money, land and power for data centers. Nscale paused a major project, worrying the whole AI sector.",
+    "move": "−3,0 %",
+    "fr": "Le Nasdaq finit en baisse d'environ 3 % : Nvidia perd 5 % après avoir prévenu que ses partenaires peinent à trouver l'argent, les terrains et l'électricité pour leurs centres de données. La pause d'un grand projet de Nscale inquiète tout le secteur de l'IA.",
+    "en": "The Nasdaq closed down about 3%: Nvidia lost 5% after warning that partners are struggling to find the money, land and power for their data centers. The pause of a large Nscale project worries the whole AI sector.",
     "src": [
+     [
+      "AP : Wall Street termine en forte baisse",
+      "https://www.wptf.com/2026/12/10/19866/"
+     ],
      [
       "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
       "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
@@ -40386,10 +40390,14 @@
     ]
    },
    "spx500": {
-    "move": "−2,8 %",
-    "fr": "Très peu de titres montent : la Fed a haussé son taux hier et les marchés croient davantage à une autre hausse en janvier. Les doutes sur le financement de l'IA et des ventes de fin d'année pour les impôts s'ajoutent.",
-    "en": "Very few stocks are rising: the Fed hiked yesterday and markets are betting more on another hike in January. Doubts about AI financing and year-end tax selling add to the drop.",
+    "move": "−2,9 %",
+    "fr": "Le S&P 500 finit en baisse de 2,9 % et 94 % de ses titres reculent : la Fed a haussé son taux hier et on craint une autre hausse en janvier. Les doutes sur le financement de l'IA s'ajoutent; l'indice est maintenant près de 10 % sous son record.",
+    "en": "The S&P 500 closed down 2.9% with 94% of its stocks lower: the Fed hiked yesterday and markets fear another hike in January. Doubts over AI financing add to it; the index now sits nearly 10% below its record.",
     "src": [
+     [
+      "AP : Wall Street termine en forte baisse",
+      "https://www.wptf.com/2026/12/10/19866/"
+     ],
      [
       "Yahoo Finance : le Dow perd 1 500 points",
       "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
@@ -40397,29 +40405,25 @@
      [
       "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
       "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-     ],
-     [
-      "Yahoo Finance : 1 500 milliards $ effacés à Wall Street",
-      "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
      ]
     ]
    },
    "us30": {
-    "move": "−3,0 %",
-    "fr": "Le Dow perd environ 1 500 points, sa pire journée depuis début novembre. Caterpillar, qui fournit les centres de données de Nscale, chute après la pause d'un projet, et la crainte de taux plus hauts pèse sur presque tous les titres.",
-    "en": "The Dow loses about 1,500 points, its worst day since early November. Caterpillar, a supplier to Nscale's data centers, drops after a project was paused, and fear of higher rates weighs on nearly every stock.",
+    "move": "−3,1 %",
+    "fr": "Le Dow finit en baisse de 3,1 %, sa pire journée depuis début novembre. Caterpillar, fournisseur des centres de données de Nscale, chute après la pause d'un projet, et la crainte de taux plus hauts pèse partout; Trump accuse même la Fed d'avoir fait perdre 1 500 points à la Bourse.",
+    "en": "The Dow closed down 3.1%, its worst day since early November. Caterpillar, a supplier to Nscale's data centers, fell after a project was paused, and fear of higher rates weighs everywhere; Trump even blamed the Fed for knocking 1,500 points off the market.",
     "src": [
+     [
+      "AP : Wall Street termine en forte baisse",
+      "https://www.wptf.com/2026/12/10/19866/"
+     ],
+     [
+      "CoinDesk : Trump blâme la Fed",
+      "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+     ],
      [
       "CNBC : pire journée du Dow depuis début novembre",
       "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
-     ],
-     [
-      "Yahoo Finance : le Dow perd 1 500 points",
-      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-     ],
-     [
-      "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
-      "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
      ]
     ]
    },
@@ -40653,8 +40657,8 @@
       "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets"
      ],
      [
-      "Yahoo Finance : le bitcoin sous 48 000 $",
-      "https://finance.yahoo.com/markets/article/bitcoin-falls-below-48000-as-hawkish-fed-persistent-inflation-trims-recent-rally-151941088.html"
+      "CoinDesk : le bitcoin glisse sous 48 000 $",
+      "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
      ]
     ]
    },
