@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T12:47:44Z",
+ "updatedAt": "2026-12-10T13:43:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -9,10 +9,10 @@
     "u": "2026-12-02T13:55:00Z"
    },
    "claims": {
-    "a": 181,
-    "f": 195,
-    "d": "2026-12-03",
-    "u": "2026-12-03T13:52:00Z"
+    "a": 193,
+    "f": 191,
+    "d": "2026-12-10",
+    "u": "2026-12-10T13:43:00Z"
    },
    "conf": {
     "a": 103.3,
@@ -21,11 +21,10 @@
     "u": "2026-11-24T15:50:00Z"
    },
    "cpi": {
-    "a": 0.4,
-    "d": "2026-11-10",
-    "f": 0.3,
-    "label": "CPI MoM (octobre)",
-    "note": "Pas de YoY ce mois-ci (shutdown de 2025)"
+    "a": 3.7,
+    "f": 3.7,
+    "d": "2026-12-10",
+    "u": "2026-12-10T13:43:00Z"
    },
    "gdp": {
     "a": 4.3,
@@ -92,8 +91,8 @@
    "cotLong": 79.22,
    "cotChange": -2.49,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 79,
-   "uCrowd": "2026-12-09T13:42:00Z"
+   "crowdLong": 78,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "nasdaq": {
    "season": "neutral",
@@ -121,8 +120,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 58.33,
    "cotChange": -10.46,
-   "crowdLong": 59,
-   "uCrowd": "2026-12-08T15:46:00Z",
+   "crowdLong": 61,
+   "uCrowd": "2026-12-10T13:43:00Z",
    "uCot": "2026-12-07T13:45:00Z"
   },
   "usd": {
@@ -132,8 +131,8 @@
    "cotLong": 61.5,
    "cotChange": 0.07,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 35,
-   "uCrowd": "2026-12-08T13:52:00Z"
+   "crowdLong": 37,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "xagusd": {
    "season": "bear",
@@ -152,8 +151,8 @@
    "cotLong": 56.03,
    "cotChange": 0.59,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 80,
-   "uCrowd": "2026-12-09T15:45:00Z"
+   "crowdLong": 79,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "usoil": {
    "season": "bull",
@@ -162,8 +161,8 @@
    "cotLong": 52.17,
    "cotChange": 0.06,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 63,
-   "uCrowd": "2026-12-08T15:46:00Z"
+   "crowdLong": 62,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "rut": {
    "season": "bear",
@@ -172,8 +171,8 @@
    "cotLong": 46.21,
    "cotChange": -4.43,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 61,
-   "uCrowd": "2026-12-07T15:48:00Z"
+   "crowdLong": 62,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "eurusd": {
    "season": "bear",
@@ -182,8 +181,8 @@
    "cotLong": 41.65,
    "cotChange": 2.08,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 65,
-   "uCrowd": "2026-12-08T13:52:00Z"
+   "crowdLong": 63,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "usdjpy": {
    "season": "bear",
@@ -192,8 +191,8 @@
    "cotLong": 37.77,
    "cotChange": 5.0,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 33,
-   "uCrowd": "2026-12-08T13:52:00Z"
+   "crowdLong": 34,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "usdcad": {
    "season": "neutral",
@@ -202,8 +201,8 @@
    "cotLong": 65.78,
    "cotChange": 9.01,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 42,
-   "uCrowd": "2026-12-09T20:45:00Z"
+   "crowdLong": 44,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -212,8 +211,8 @@
    "cotLong": 39.27,
    "cotChange": 0.08,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 67,
-   "uCrowd": "2026-12-08T20:44:00Z"
+   "crowdLong": 65,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "audusd": {
    "season": "neutral",
@@ -232,8 +231,8 @@
    "cotLong": 57.04,
    "cotChange": 4.4,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 75,
-   "uCrowd": "2026-12-08T15:46:00Z"
+   "crowdLong": 70,
+   "uCrowd": "2026-12-10T13:43:00Z"
   },
   "nzdusd": {
    "season": "bear",
@@ -242,8 +241,8 @@
    "cotLong": 18.94,
    "cotChange": 0.0,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 75,
-   "uCrowd": "2026-12-08T15:46:00Z"
+   "crowdLong": 72,
+   "uCrowd": "2026-12-10T13:43:00Z"
   }
  },
  "history": [
@@ -1628,6 +1627,73 @@
     "sent": -2,
     "macro": -5
    }
+  },
+  {
+   "date": "2026-12-10",
+   "xauusd": {
+    "sent": -1,
+    "macro": -1
+   },
+   "nasdaq": {
+    "sent": 1,
+    "macro": 6
+   },
+   "spx500": {
+    "sent": 0,
+    "macro": 9
+   },
+   "us30": {
+    "sent": -1,
+    "macro": 8
+   },
+   "usd": {
+    "sent": 3,
+    "macro": 1
+   },
+   "xagusd": {
+    "sent": -1,
+    "macro": -1
+   },
+   "btcusd": {
+    "sent": 1,
+    "macro": 6
+   },
+   "usoil": {
+    "sent": 1,
+    "macro": 8
+   },
+   "rut": {
+    "sent": -3,
+    "macro": 7
+   },
+   "eurusd": {
+    "sent": -1,
+    "macro": -1
+   },
+   "usdjpy": {
+    "sent": 1,
+    "macro": 1
+   },
+   "usdcad": {
+    "sent": 2,
+    "macro": 1
+   },
+   "gbpusd": {
+    "sent": -1,
+    "macro": -1
+   },
+   "audusd": {
+    "sent": -3,
+    "macro": -1
+   },
+   "usdchf": {
+    "sent": 1,
+    "macro": 1
+   },
+   "nzdusd": {
+    "sent": -2,
+    "macro": -1
+   }
   }
  ],
  "calendar": [
@@ -2048,7 +2114,7 @@
    "time": "16:05"
   },
   {
-   "a": null,
+   "a": -0.1,
    "date": "2026-12-10",
    "f": -0.1,
    "id": null,
@@ -2058,7 +2124,7 @@
    "unit": "%"
   },
   {
-   "a": null,
+   "a": 3.7,
    "date": "2026-12-10",
    "f": 3.7,
    "id": "cpi",
@@ -2068,7 +2134,7 @@
    "time": "08:30"
   },
   {
-   "a": null,
+   "a": 0.2,
    "date": "2026-12-10",
    "f": 0.2,
    "id": null,
@@ -2079,9 +2145,9 @@
    "unit": "%"
   },
   {
-   "a": null,
+   "a": 193,
    "date": "2026-12-10",
-   "f": 193,
+   "f": 191,
    "id": "claims",
    "name": "Demandes de chômage hebdo",
    "prev": 181,
@@ -2095,15 +2161,15 @@
    },
    "date": "2026-12-10",
    "epsA": null,
-   "epsF": 4.9,
+   "epsF": 4.94,
    "id": null,
    "kind": "earn",
    "move": null,
    "name": "Résultats Costco (COST)",
-   "note": "Après la clôture · Date à confirmer",
+   "note": "Après la clôture",
    "revA": null,
-   "revF": 74.5,
-   "time": "16:05"
+   "revF": 74.52,
+   "time": "16:15"
   },
   {
    "a": null,
@@ -2133,7 +2199,7 @@
    "kind": "earn",
    "move": null,
    "name": "Résultats Oracle (ORCL)",
-   "note": "Après la clôture · Date à confirmer",
+   "note": "Après la clôture",
    "revA": null,
    "revF": 21.3,
    "time": "16:05"
@@ -2159,7 +2225,7 @@
    "f": null,
    "id": null,
    "name": "PPI MoM (novembre)",
-   "prev": null,
+   "prev": 0.3,
    "time": "08:30",
    "unit": "%"
   },
@@ -2170,7 +2236,7 @@
    "id": null,
    "name": "PPI de base MoM (novembre)",
    "note": "Sans énergie ni nourriture",
-   "prev": null,
+   "prev": 0.3,
    "time": "08:30",
    "unit": "%"
   },
@@ -2188,6 +2254,20 @@
    "prev": 3.6,
    "time": "02:00",
    "unit": "%"
+  },
+  {
+   "a": null,
+   "assets": {
+    "eurusd": 1
+   },
+   "cc": "EU",
+   "date": "2026-12-16",
+   "f": null,
+   "id": null,
+   "kind": "intl",
+   "name": "Zone euro · PMI composite flash (décembre)",
+   "prev": 51.7,
+   "time": "04:00"
   },
   {
    "a": null,
@@ -2236,7 +2316,7 @@
    "f": null,
    "id": "claims",
    "name": "Demandes de chômage hebdo",
-   "prev": null,
+   "prev": 193,
    "time": "08:30"
   },
   {
@@ -2344,12 +2424,12 @@
   "next": "2027-01-27",
   "step": "25 pb",
   "probs": {
-   "hike": 70.5,
-   "hold": 29.5,
+   "hike": 75,
+   "hold": 25,
    "cut": 0
   },
-  "asOf": "2026-12-09",
-  "checkedAt": "2026-12-09T20:45:00Z",
+  "asOf": "2026-12-10",
+  "checkedAt": "2026-12-10T13:43:00Z",
   "events": [
    {
     "date": "2026-12-30",
@@ -2361,7 +2441,13 @@
    }
   ],
   "source": "CME FedWatch",
-  "via": "article"
+  "via": "article",
+  "prevProbs": {
+   "hike": 70.5,
+   "hold": 29.5,
+   "cut": 0
+  },
+  "prevDate": "2026-12-09"
  },
  "news": [
   {
