@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T12:20:18Z",
+ "updatedAt": "2026-12-10T12:47:44Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,18 +2366,64 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "06:23",
+   "time": "07:34",
    "source": "Investing.com",
    "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Avant l'ouverture : Birkenstock et Oxford Industries plongent, les titres « neocloud » reculent",
+   "title_en": "Premarket movers: Birkenstock, Oxford Industries sink; neocloud stocks slide",
+   "summary": "Birkenstock et Oxford Industries chutent avant l'ouverture à New York. Les titres « neocloud » (infonuagique d'IA) reculent aussi, ce qui touche le secteur techno du Nasdaq.",
+   "summary_en": "Birkenstock and Oxford Industries are sinking premarket in New York. Neocloud (AI cloud) stocks are also sliding, which touches the Nasdaq's tech sector.",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:32",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "xauusd",
+    "usd"
+   ],
+   "title": "L'or recule : la Fed annonce d'autres hausses et le marché attend le CPI",
+   "title_en": "Gold slips as Fed signals further rate hikes, investors await CPI data",
+   "summary": "L'or recule ce matin alors que la Fed signale d'autres hausses de taux. Les investisseurs attendent maintenant les chiffres américains de l'inflation (CPI).",
+   "summary_en": "Gold is slipping this morning as the Fed signals further rate hikes. Investors are now waiting for U.S. inflation (CPI) data.",
+   "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "07:12",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usdcad",
+    "usd",
+    "usoil"
+   ],
+   "title": "Le dollar canadien perd 0,5 % : la Banque du Canada laisse entrevoir une pause",
+   "title_en": "Canadian dollar weakens as BoC signals pause",
+   "summary": "Le dollar américain vaut environ 1,4325 $ CA, après un sommet à 1,43535, un creux du huard depuis le 24 novembre. La Banque du Canada a monté son taux à 2,75 %, mais juge sa politique bien placée contre l'inflation, ce que le marché lit comme une pause possible en janvier. Le recul du pétrole (WTI à 81,67 $) et l'indice dollar en hausse à 104,60 pèsent aussi.",
+   "summary_en": "USD/CAD is near 1.4325 after touching 1.43535, the loonie's weakest since Nov. 24. The Bank of Canada raised its rate to 2.75% but said policy is well positioned on inflation, which markets read as a possible January pause. Lower oil (WTI at $81.67) and a dollar index up at 104.60 also feature.",
+   "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062"
+  },
+  {
    "assets": [
     "nasdaq",
     "spx500",
     "us30"
    ],
-   "title": "Les contrats à terme américains reculent : Nscale ravive les craintes sur le financement de l'IA",
-   "title_en": "U.S. futures dip as Nscale data center pause fuels AI funding worries",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les contrats à terme reculent alors que la pause du centre de données de Nscale ravive les craintes sur le financement de l'IA. À 3 h 10, le Nasdaq 100 perdait 1,1 %, le S&P 500 et le Dow 0,7 %. Le marché attend le CPI de novembre à 8 h 30.",
    "summary_en": "Futures are lower as Nscale's data center pause fuels worries about AI funding. At 3:10 ET, Nasdaq 100 futures were down 1.1%, S&P 500 and Dow futures 0.7%. Markets await November CPI at 8:30 ET.",
+   "time": "06:23",
+   "title": "Les contrats à terme américains reculent : Nscale ravive les craintes sur le financement de l'IA",
+   "title_en": "U.S. futures dip as Nscale data center pause fuels AI funding worries",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
   },
   {
@@ -2386,57 +2432,72 @@
    "source": "Reuters via Investing.com",
    "impact": "med",
    "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Nvidia : Jensen Huang rencontre aujourd'hui à huis clos le comité du renseignement de la Chambre",
+   "title_en": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+   "summary": "Le PDG de Nvidia est attendu jeudi devant le comité du renseignement de la Chambre, en séance classifiée. Les autorités américaines et singapouriennes enquêtent sur Megaspeed, un ancien client clé, pour une possible contrebande de puces vers la Chine. Le dossier pèse sur les règles d'exportation et sur un gros titre du Nasdaq.",
+   "summary_en": "Nvidia's CEO faces the House Intelligence Committee Thursday in a classified session. U.S. and Singaporean authorities are investigating Megaspeed, a former key customer, over possible chip smuggling to China. The matter bears on export rules and on a Nasdaq heavyweight.",
+   "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785"
+  },
+  {
+   "assets": [
     "us30",
     "spx500"
    ],
-   "title": "Les banques de Wall Street en voie d'obtenir un allègement de capital de la Fed",
-   "title_en": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Les grandes banques de Wall Street devraient obtenir un allègement de leurs exigences de capital, alors que la Fed finalise sa refonte des règles. Le dossier touche directement les titres bancaires du Dow et du S&P 500.",
    "summary_en": "Large Wall Street banks are set to win capital relief as the Fed finalizes its overhaul of the rules. The matter directly affects bank stocks in the Dow and S&P 500.",
+   "time": "06:13",
+   "title": "Les banques de Wall Street en voie d'obtenir un allègement de capital de la Fed",
+   "title_en": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
    "url": "https://www.investing.com/news/stock-market-news/wall-street-banks-set-to-win-capital-relief-as-fed-finalizes-overhaul-5078810"
   },
   {
-   "date": "2026-12-10",
-   "time": "05:49",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nzdusd",
     "audusd",
     "usd"
    ],
-   "title": "Citi : la hausse de la RBNZ à 3 % change la donne pour le NZD/AUD, mais le NZD/USD reste faible",
-   "title_en": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Après la hausse de la RBNZ à 3 % mercredi, Citi note que l'écart de taux avec l'Australie se resserre, ce qui aide le dollar néo-zélandais face à l'australien. La banque prévoit toutefois un dollar US ferme jusqu'à la fin du premier trimestre de 2027, donc un NZD/USD encore faible à court terme.",
    "summary_en": "After the RBNZ's hike to 3% on Wednesday, Citi says the rate gap with Australia is narrowing, helping the kiwi against the Aussie. It still expects a firm U.S. dollar through Q1 2027, pointing to further near-term NZD/USD weakness.",
+   "time": "05:49",
+   "title": "Citi : la hausse de la RBNZ à 3 % change la donne pour le NZD/AUD, mais le NZD/USD reste faible",
+   "title_en": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
    "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735"
   },
   {
-   "date": "2026-12-10",
-   "time": "05:42",
-   "source": "MarketWatch",
-   "impact": "med",
    "assets": [
     "xauusd"
    ],
-   "title": "L'or a perdu un tiers depuis son record; Morgan Stanley et le World Gold Council voient un rebond possible",
-   "title_en": "Gold has plunged a third from its record high; Morgan Stanley and the World Gold Council still see rebound potential",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "MarketWatch",
    "summary": "L'or a chuté d'un tiers depuis son sommet historique. Morgan Stanley et le World Gold Council voient malgré tout un potentiel de rebond.",
    "summary_en": "Gold has fallen a third from its record high. Morgan Stanley and the World Gold Council nonetheless still see potential for a rebound.",
+   "time": "05:42",
+   "title": "L'or a perdu un tiers depuis son record; Morgan Stanley et le World Gold Council voient un rebond possible",
+   "title_en": "Gold has plunged a third from its record high; Morgan Stanley and the World Gold Council still see rebound potential",
    "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
   },
   {
-   "date": "2026-12-10",
-   "time": "05:35",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "eurusd"
    ],
-   "title": "BofA : la BCE pourrait resserrer la liquidité en euros en relevant les réserves obligatoires",
-   "title_en": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Bank of America avertit que la BCE pourrait resserrer la liquidité en euros en haussant les réserves obligatoires imposées aux banques. Une liquidité plus serrée peut influencer les taux à court terme et l'euro.",
    "summary_en": "Bank of America warns the ECB may tighten euro liquidity by raising banks' reserve requirements. Tighter liquidity can affect short-term rates and the euro.",
+   "time": "05:35",
+   "title": "BofA : la BCE pourrait resserrer la liquidité en euros en relevant les réserves obligatoires",
+   "title_en": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
    "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713"
   },
   {
@@ -2742,37 +2803,6 @@
   },
   {
    "assets": [
-    "usdcad",
-    "usoil"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "FXStreet",
-   "summary": "L'USD/CAD se tient près de 1,4300 en Asie, après avoir reculé d'un sommet de plus de deux semaines. La Banque du Canada a monté son taux pour une deuxième réunion de suite, mais s'éloigne d'un resserrement agressif, alors que la Fed prévoit d'autres hausses en 2027. La faiblesse du pétrole pèse aussi sur le huard.",
-   "summary_en": "USD/CAD holds near 1.4300 in Asia after pulling back from a more than two-week high. The Bank of Canada hiked for a second straight meeting but is shifting away from aggressive tightening, while the Fed projects more hikes in 2027. Weak oil prices also weigh on the loonie.",
-   "time": "21:02",
-   "title": "Le dollar canadien reste fragile : USD/CAD près de 1,4300",
-   "title_en": "Canadian dollar vulnerable: USD/CAD near 1.4300",
-   "url": "https://www.fxstreet.com/news/canadian-dollar-seems-vulnerable-vs-usd-amid-boc-fed-divergence-and-weak-oil-prices-202612100202"
-  },
-  {
-   "assets": [
-    "xauusd",
-    "xagusd",
-    "usd"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "L'or au comptant cédait 1,1 % à 3 790,39 $ l'once à 20 h 19 (heure de l'Est), après avoir pris environ 2 % mercredi; l'argent perdait 2,7 % à 45,73 $. L'indice du dollar était presque stable à 104,61. La projection médiane de la Fed prévoit encore 50 points de base de hausses en 2027; le prochain catalyseur est le CPI américain de jeudi.",
-   "summary_en": "Spot gold was down 1.1% at $3,790.39 an ounce at 20:19 ET after rising about 2% on Wednesday; silver fell 2.7% to $45.73. The dollar index was little changed at 104.61. The Fed's median projection shows another 50 basis points of hikes in 2027; Thursday's US CPI is the next catalyst.",
-   "time": "20:29",
-   "title": "L'or au comptant recule de 1,1 % avant le CPI; l'argent perd 2,7 %",
-   "title_en": "Spot gold slips 1.1% ahead of CPI; silver down 2.7%",
-   "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
-  },
-  {
-   "assets": [
     "nasdaq",
     "spx500",
     "us30"
@@ -2957,49 +2987,6 @@
    "title": "Bitcoin : sous 50 000 $ après la Fed, puis retour juste au-dessus",
    "title_en": "Bitcoin dips below $50,000 after the Fed, then recovers just above it",
    "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-  },
-  {
-   "assets": [
-    "usd",
-    "spx500",
-    "nasdaq",
-    "us30",
-    "rut",
-    "xauusd",
-    "xagusd",
-    "btcusd",
-    "eurusd",
-    "usdjpy",
-    "usdcad",
-    "gbpusd",
-    "audusd",
-    "usdchf",
-    "nzdusd"
-   ],
-   "date": "2026-12-09",
-   "impact": "high",
-   "source": "Reuters via Investing.com",
-   "summary": "La Fed relève son taux de 25 points de base à 4,00 %-4,25 %, à l'unanimité. La projection médiane pour la fin de 2027 passe de 4,1 % à 4,6 %, soit environ deux autres hausses (8 des 18 participants en voient trois), et l'inflation PCE de base 2027 est révisée de 2,5 % à 2,7 %. Après l'annonce, le S&P 500 cédait environ 0,6 % et le Nasdaq 0,7 %; les chances d'une nouvelle hausse en janvier passent de 67 % à 75,9 %.",
-   "summary_en": "The Fed raised rates by 25 basis points to 4.00%-4.25% in a unanimous vote. The median projection for end-2027 moves from 4.1% to 4.6%, or roughly two more hikes (8 of 18 participants see three), and 2027 core PCE inflation is revised from 2.5% to 2.7%. After the announcement, the S&P 500 was down about 0.6% and the Nasdaq 0.7%; odds of another hike in January rose from 67% to 75.9%.",
-   "time": "14:03",
-   "title": "La Fed hausse son taux à 4 %-4,25 % et prévoit plusieurs autres hausses en 2027",
-   "title_en": "Fed raises rates by quarter percentage point, sees multiple hikes in 2027",
-   "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
-  },
-  {
-   "assets": [
-    "us30",
-    "spx500"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Yahoo Finance",
-   "summary": "JPMorgan prévoit dépenser de 116 à 117 milliards de dollars en 2027, contre 114 milliards projetés par les analystes en octobre. L'action gagnait tout de même 0,7 %. Le titre fait partie du Dow et du S&P 500.",
-   "summary_en": "JPMorgan plans to spend $116 billion to $117 billion in 2027, versus the $114 billion analysts projected in October. The stock still rose 0.7%. It is a member of the Dow and the S&P 500.",
-   "time": "11:25",
-   "title": "JPMorgan prévoit des dépenses de 116 à 117 G$ en 2027, plus que prévu",
-   "title_en": "JPMorgan sees 2027 expenses of $116B–$117B, above estimates",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   }
  ],
  "live": {
