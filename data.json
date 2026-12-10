@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T00:47:54Z",
+ "updatedAt": "2026-12-10T01:47:30Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,6 +2366,55 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "20:29",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "xauusd",
+    "xagusd",
+    "usd"
+   ],
+   "title": "L'or au comptant recule de 1,1 % avant le CPI; l'argent perd 2,7 %",
+   "title_en": "Spot gold slips 1.1% ahead of CPI; silver down 2.7%",
+   "summary": "L'or au comptant cédait 1,1 % à 3 790,39 $ l'once à 20 h 19 (heure de l'Est), après avoir pris environ 2 % mercredi; l'argent perdait 2,7 % à 45,73 $. L'indice du dollar était presque stable à 104,61. La projection médiane de la Fed prévoit encore 50 points de base de hausses en 2027; le prochain catalyseur est le CPI américain de jeudi.",
+   "summary_en": "Spot gold was down 1.1% at $3,790.39 an ounce at 20:19 ET after rising about 2% on Wednesday; silver fell 2.7% to $45.73. The dollar index was little changed at 104.61. The Fed's median projection shows another 50 basis points of hikes in 2027; Thursday's US CPI is the next catalyst.",
+   "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:26",
+   "source": "Reuters via Yahoo Finance",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500",
+    "usd",
+    "usdjpy",
+    "btcusd"
+   ],
+   "title": "L'Asie rebondit après la Fed et le 10-Q de Nvidia : Nikkei +1,8 %, KOSPI jusqu'à +3,5 %",
+   "title_en": "Asia rebounds after the Fed and Nvidia's 10-Q: Nikkei +1.8%, KOSPI up as much as 3.5%",
+   "summary": "Le Nikkei gagne 1,8 %, Taïwan 2,4 % et l'indice MSCI Asie-Pacifique hors Japon 1 %; les contrats à terme S&P 500 cèdent 0,1 %. Le dollar-yen est à 161,15, le yen à son plus faible depuis l'intervention présumée d'il y a quatre mois, et le taux américain 10 ans monte à 4,961 %. Le Sénat n'a pas fait avancer son projet de financement : les fonds fédéraux expirent après minuit vendredi.",
+   "summary_en": "The Nikkei is up 1.8%, Taiwan 2.4% and MSCI Asia-Pacific ex-Japan 1%; S&P 500 futures slip 0.1%. Dollar/yen is at 161.15, the yen's weakest since suspected intervention four months ago, and the US 10-year yield rose to 4.961%. The Senate failed to advance its funding package: federal funding expires after midnight Friday.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:00",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usoil",
+    "usdcad"
+   ],
+   "title": "Le pétrole est stable en Asie : le WTI à 82,17 $",
+   "title_en": "Oil steady in Asia: WTI at $82.17",
+   "summary": "Le WTI de janvier gagnait 0,2 % à 82,17 $ le baril à 19 h 47 (heure de l'Est), après une baisse de 0,3 % mercredi; le Brent a clôturé à 89,70 $, son plus bas en plus de deux semaines. L'EIA voit les stocks mondiaux augmenter de plus de 1,2 million de barils par jour au T4 et le Brent à 85 $ en moyenne en 2027. Les attaques de navires près du détroit d'Ormuz entretiennent les craintes sur l'offre.",
+   "summary_en": "January WTI was up 0.2% at $82.17 a barrel at 19:47 ET after falling 0.3% Wednesday; Brent closed at $89.70, its lowest in more than two weeks. The EIA sees global inventories building by more than 1.2 million barrels per day in Q4 and Brent averaging $85 in 2027. Attacks on vessels near the Strait of Hormuz keep supply worries alive.",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925"
+  },
+  {
+   "date": "2026-12-09",
    "time": "19:10",
    "source": "Investing.com",
    "impact": "med",
@@ -2959,53 +3008,6 @@
    "title": "Samsung achète Modexus Solutions pour 14,5 G$ comptant afin de miser sur le refroidissement de l'IA",
    "title_en": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
    "url": "https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025"
-  },
-  {
-   "assets": [
-    "us30",
-    "spx500",
-    "nasdaq",
-    "usdjpy",
-    "usoil"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Les indices américains ont clôturé en hausse mardi : Dow +0,63 %, S&P 500 +0,48 % et Nasdaq +0,84 %, portés par IBM (+6,76 %), Cisco (+5,76 %) et Microsoft (+3,99 %). Le VIX a reculé de 6,15 % à 21,83, même si les titres en baisse étaient plus nombreux que ceux en hausse. Le USD/JPY a gagné 0,26 % à 160,77 et l'or (février) est resté stable à 3 781,67 $ à la veille de la décision de la Fed.",
-   "summary_en": "U.S. indexes closed higher Tuesday: Dow +0.63%, S&P 500 +0.48% and Nasdaq +0.84%, led by IBM (+6.76%), Cisco (+5.76%) and Microsoft (+3.99%). The VIX fell 6.15% to 21.83, although decliners outnumbered advancers. USD/JPY rose 0.26% to 160.77 and February gold was flat at $3,781.67 on the eve of the Fed decision.",
-   "time": "16:30",
-   "title": "Wall Street termine en hausse avant la Fed : Dow +0,63 %, Nasdaq +0,84 %",
-   "title_en": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63%",
-   "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750"
-  },
-  {
-   "assets": [
-    "nasdaq"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Lululemon abaisse sa prévision de chiffre d'affaires pour l'année et annonce qu'elle quittera le marché des chaussures, première décision majeure de son nouveau PDG. Le titre figure parmi les plus actifs après la clôture, un signal de prudence sur la consommation discrétionnaire.",
-   "summary_en": "Lululemon lowered its annual revenue forecast and said it will exit the footwear business, the new CEO's first major move. The stock is among notable after-hours movers, a cautious signal for consumer discretionary spending.",
-   "time": "16:24",
-   "title": "Lululemon réduit sa prévision de revenus annuels et abandonne les chaussures",
-   "title_en": "Lululemon cuts annual revenue forecast, to exit footwear business",
-   "url": "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693"
-  },
-  {
-   "assets": [
-    "usoil",
-    "usdcad"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le pétrole a rebondi mardi après des attaques contre des pétroliers qui ravivent les craintes pour l'approvisionnement au Moyen-Orient. En clôture, selon Investing.com, le WTI (janvier) gagnait 0,88 % à 82,31 $ et le Brent (février) 0,98 % à 90,77 $. Un brut plus ferme soutient le dollar canadien.",
-   "summary_en": "Oil rebounded Tuesday after tanker attacks revived Middle East supply concerns. At the close, per Investing.com, January WTI was up 0.88% at $82.31 and February Brent up 0.98% at $90.77. Firmer crude supports the Canadian dollar.",
-   "time": "16:23",
-   "title": "Le pétrole remonte, les attaques de pétroliers ravivant les craintes sur l'offre au Moyen-Orient",
-   "title_en": "Oil prices rise as tanker attacks revive Middle East supply concerns",
-   "url": "https://www.investing.com/news/commodities-news/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh-5072308"
   }
  ],
  "live": {
