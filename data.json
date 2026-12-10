@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T06:42:48Z",
+ "updatedAt": "2026-12-10T07:12:06Z",
  "econ": {
   "values": {
    "adp": {
@@ -36860,48 +36860,48 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-09T22:19:03Z",
+  "asOf": "2026-12-10T07:12:06Z",
   "bankcalls": [
    {
     "bank": "ING",
     "cat": "fx",
-    "market": "USD/CAD",
-    "market_en": "USD/CAD",
+    "date": "2026-12-09",
     "dir": "short",
-    "target": "1,4000, seuil pas franchi avant une bonne partie de 2027",
-    "target_en": "1.4000, not broken until well into 2027",
     "horizon": "2027",
     "horizon_en": "2027",
-    "date": "2026-12-09",
+    "market": "USD/CAD",
+    "market_en": "USD/CAD",
     "src": "FXStreet (via TMGM)",
+    "target": "1,4000, seuil pas franchi avant une bonne partie de 2027",
+    "target_en": "1.4000, not broken until well into 2027",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/14000-experts-weigh-usd-cad-downside-potential-as-boc-and-fed-tighten-202612091349"
    },
    {
     "bank": "Wells Fargo",
     "cat": "cmd",
-    "market": "XAU/USD",
-    "market_en": "XAU/USD",
+    "date": "2026-12-08",
     "dir": "long",
-    "target": "4 300 à 4 500 $ d’ici fin 2027 (abaissé)",
-    "target_en": "$4,300–$4,500 by end-2027 (lowered)",
     "horizon": "fin 2027",
     "horizon_en": "end-2027",
-    "date": "2026-12-08",
+    "market": "XAU/USD",
+    "market_en": "XAU/USD",
     "src": "IndexBox",
+    "target": "4 300 à 4 500 $ d’ici fin 2027 (abaissé)",
+    "target_en": "$4,300–$4,500 by end-2027 (lowered)",
     "url": "https://www.indexbox.io/blog/wells-fargo-2027-outlook-gold-as-a-supply-chain-chokepoint-with-20-upside/"
    },
    {
     "bank": "Rabobank",
     "cat": "fx",
-    "market": "EUR/CHF",
-    "market_en": "EUR/CHF",
+    "date": "2026-12-07",
     "dir": "range",
-    "target": "0,92 d’ici 1 à 3 mois (0,93 dans 6 mois)",
-    "target_en": "0.92 in 1–3 months (0.93 in 6 months)",
     "horizon": "6 mois",
     "horizon_en": "6 months",
-    "date": "2026-12-07",
+    "market": "EUR/CHF",
+    "market_en": "EUR/CHF",
     "src": "FXStreet (via TMGM)",
+    "target": "0,92 d’ici 1 à 3 mois (0,93 dans 6 mois)",
+    "target_en": "0.92 in 1–3 months (0.93 in 6 months)",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217"
    },
    {
@@ -38187,34 +38187,70 @@
   ],
   "recaps": [
    {
-    "date": "2026-12-09",
-    "session": "ny",
-    "title": "New York : la Fed monte à 4,00-4,25 % et annonce deux autres hausses, mais le S&P 500 efface une chute de 1,1 % et l’or bondit",
-    "title_en": "New York: the Fed hikes to 4.00–4.25% and signals two more, but the S&P 500 erases a 1.1% drop and gold jumps",
-    "body": "La Fed a relevé son taux de 25 points de base à 4,00-4,25 %, à l’unanimité (12-0), et sa projection médiane pour 2027 passe de 4,1 % à 4,6 %, soit deux autres hausses (CoinDesk, Kitco). La première réaction a été brutale : le S&P 500 perdait jusqu’à environ 1,1 % vers 15 h 30 HE, l’or tombait vers 3 720 $ et l’indice du dollar touchait 105,25. Tout s’est inversé pendant et après la conférence de Kevin Warsh : le S&P 500 a fini à 7 258,07 (+0,01 %), le dollar a rendu ses gains et l’or a atteint un sommet de trois semaines. Les taux ont reculé, le 10 ans américain finissant près de 4,96 % (TheStreet).",
-    "body_en": "The Fed raised its rate 25 basis points to 4.00–4.25% in a unanimous 12-0 vote, and its median 2027 projection rose from 4.1% to 4.6%, implying two more hikes (CoinDesk, Kitco). The first reaction was sharp: the S&P 500 was down as much as about 1.1% around 3:30 p.m. ET, gold fell toward $3,720 and the dollar index hit 105.25. It all reversed during and after Kevin Warsh’s press conference: the S&P 500 closed at 7,258.07 (+0.01%), the dollar gave back its gains and gold reached a three-week high. Yields fell, with the U.S. 10-year finishing near 4.96% (TheStreet).",
+    "date": "2026-12-10",
+    "session": "tok",
+    "title": "Tokyo : les puces mènent un rebond asiatique après la Fed, mais l’or recule de son sommet de trois semaines et les contrats à terme américains cèdent du terrain",
+    "title_en": "Tokyo: chipmakers lead an Asian rebound after the Fed, but gold retreats from a three-week high and U.S. futures lose ground",
+    "body": "Les bourses d’Asie ont rebondi après la hausse attendue de la Fed à 4,00-4,25 % : le Kospi a pris jusqu’à 3,5 %, aidé par le dépôt du rapport trimestriel retardé de Nvidia et par les prévisions de Broadcom (Reuters). L’élan s’est toutefois essoufflé : vers 1 h 20 HE, le Nikkei ne gagnait plus que 0,9 % et les contrats à terme sur le Nasdaq 100 perdaient 1,2 % (FXStreet), alors que Nscale a suspendu un chantier de centre de données (CoinDesk). L’or a effacé une bonne partie de son bond d’après-Fed et le bitcoin est repassé sous 49 000 $. L’attention se tourne vers l’inflation américaine (IPC) de novembre, attendue à 3,7 % sur un an à 8 h 30 HE (CoinDesk).",
+    "body_en": "Asian markets rebounded after the Fed’s expected hike to 4.00–4.25%: the Kospi rose as much as 3.5%, helped by Nvidia’s delayed quarterly filing and Broadcom’s forecast (Reuters). Momentum faded, however: by about 1:20 a.m. ET the Nikkei’s gain had narrowed to 0.9% and Nasdaq 100 futures were down 1.2% (FXStreet), as Nscale paused work on a data center (CoinDesk). Gold erased much of its post-Fed jump and bitcoin slipped back below $49,000. Attention turns to U.S. November inflation (CPI), expected at 3.7% year over year at 8:30 a.m. ET (CoinDesk).",
     "sections": {
      "indices": {
-      "fr": "Clôture : S&P 500 +0,01 % (7 258,07), Nasdaq +0,16 % (24 063,38), Dow −0,01 % (50 735,17), Russell 2000 +0,68 % (2 734,86). Micron a bondi d’environ 11 % et Nvidia de 2,3 %, alors que Microsoft a perdu près de 4 % (Vista Global, données de clôture).",
-      "en": "Close: S&P 500 +0.01% (7,258.07), Nasdaq +0.16% (24,063.38), Dow −0.01% (50,735.17), Russell 2000 +0.68% (2,734.86). Micron jumped about 11% and Nvidia 2.3%, while Microsoft lost nearly 4% (Vista Global, closing data)."
+      "fr": "Vers 1 h 20 HE : Nikkei +0,9 %, Kospi +2,1 %, Shanghai +0,7 %, Hang Seng et ASX 200 +0,1 %; les contrats à terme sur le S&P 500 reculaient de 0,7 % et ceux du Nasdaq 100 de 1,2 % (FXStreet).",
+      "en": "Around 1:20 a.m. ET: Nikkei +0.9%, Kospi +2.1%, Shanghai +0.7%, Hang Seng and ASX 200 +0.1%; S&P 500 futures were down 0.7% and Nasdaq 100 futures 1.2% (FXStreet)."
      },
      "metals": {
-      "fr": "Après un creux vers 3 720 $ suivant la décision (Kitco), l’or au comptant est remonté à 3 834,65 $ en fin d’après-midi, +2,1 % sur la journée et un sommet de trois semaines; l’argent gagnait 4,3 % à 47 $ (IUX).",
-      "en": "After dropping toward $3,720 following the decision (Kitco), spot gold rebounded to $3,834.65 by late afternoon, up 2.1% on the day and a three-week high; silver was up 4.3% at $47 (IUX)."
+      "fr": "L’or au comptant perdait 1,9 % à 3 763,08 $ vers 20 h 55 HE, après avoir touché mercredi son plus haut depuis le 18 novembre, et l’argent 4,3 % à 45,01 $ (Reuters); l’or revenait ensuite vers 3 774 $ (FXStreet).",
+      "en": "Spot gold was down 1.9% at $3,763.08 around 8:55 p.m. ET, after touching its highest since November 18 on Wednesday, and silver was down 4.3% at $45.01 (Reuters); gold later recovered to about $3,774 (FXStreet)."
      },
      "forex": {
-      "fr": "Le DXY est passé de 104,73 à 105,25 juste après l’annonce, puis est revenu vers 104,73 pendant la conférence (The Fly). L’USD/JPY a touché 161,46, un sommet depuis juillet, et l’euro 1,0846 $ dans la réaction initiale (Reuters); l’USD/CAD a culminé à 1,4349 avant de revenir vers 1,4305 (FinScans).",
-      "en": "The DXY went from 104.73 to 105.25 right after the announcement, then returned to about 104.73 during the press conference (The Fly). USD/JPY hit 161.46, its highest since July, and the euro $1.0846 in the initial reaction (Reuters); USD/CAD peaked at 1.4349 before easing to about 1.4305 (FinScans)."
+      "fr": "Le dollar s’est raffermi légèrement, l’indice à 104,60, l’USD/JPY à 161,10 (zone à risque d’intervention) et l’euro à 1,0882 $; les contrats à terme donnent 75 % de chances d’une autre hausse de la Fed fin janvier (Reuters).",
+      "en": "The dollar firmed slightly, with the index at 104.60, USD/JPY at 161.10 (in the intervention danger zone) and the euro at $1.0882; futures imply a 75% chance of another Fed hike in late January (Reuters)."
      },
      "crypto": {
-      "fr": "Le bitcoin est tombé sous 50 000 $ après la Fed, puis a repassé tout juste au-dessus de ce seuil à la clôture des bourses, vers 50 280 $, soit environ 6 % de plus que la veille (CoinDesk, Vista Global).",
-      "en": "Bitcoin fell below $50,000 after the Fed, then recovered to just above that mark by the stock market close, near $50,280, about 6% higher than the day before (CoinDesk, Vista Global)."
+      "fr": "Le bitcoin est retombé à environ 48 973 $, près de 3 % de moins qu’à minuit UTC, après avoir approché 51 000 $ mercredi (CoinDesk); l’ether cédait 2 % vers 1 469 $ (Reuters).",
+      "en": "Bitcoin fell back to about $48,973, down nearly 3% since midnight UTC, after approaching $51,000 on Wednesday (CoinDesk); ether lost 2% to around $1,469 (Reuters)."
      },
      "energy": {
-      "fr": "Le WTI de janvier a clôturé à 82,01 $ (−0,3 %) et le Brent de février à 89,70 $ (−1,2 %) : la hausse de 5,9 millions de barils des stocks de distillats, la plus forte depuis janvier 2025, a pesé plus lourd que les attaques de pétroliers près d’Ormuz (Rigzone).",
-      "en": "January WTI settled at $82.01 (−0.3%) and February Brent at $89.70 (−1.2%): a 5.9-million-barrel jump in distillate stocks, the largest since January 2025, outweighed tanker attacks near Hormuz (Rigzone)."
+      "fr": "En début de séance, le Brent cédait 0,17 % à 89,55 $ et le WTI 0,33 % à 81,74 $ : les stocks américains de brut ont augmenté de 2,4 millions de barils, plus que les 1,3 million prévus, et le dollar plus ferme a pesé (Reuters).",
+      "en": "In early trade, Brent slipped 0.17% to $89.55 and WTI 0.33% to $81.74: U.S. crude stocks rose 2.4 million barrels, more than the 1.3 million expected, and a firmer dollar weighed (Reuters)."
      }
     },
+    "sources": [
+     "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html",
+     "https://www.fxstreet.com/analysis/fading-the-nvda-bounce-as-investors-assess-fed-decision-202612100651",
+     "https://www.marketscreener.com/news/gold-slips-from-3-week-high-as-markets-assess-fed-decision-ce7850dbdc8bf627",
+     "https://www.aol.com/articles/dollar-firms-feds-hawkish-hike-030124000.html",
+     "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
+     "https://www.asiaone.com/money/oil-drifts-down-supply-outlook-stronger-dollar"
+    ]
+   },
+   {
+    "body": "La Fed a relevé son taux de 25 points de base à 4,00-4,25 %, à l’unanimité (12-0), et sa projection médiane pour 2027 passe de 4,1 % à 4,6 %, soit deux autres hausses (CoinDesk, Kitco). La première réaction a été brutale : le S&P 500 perdait jusqu’à environ 1,1 % vers 15 h 30 HE, l’or tombait vers 3 720 $ et l’indice du dollar touchait 105,25. Tout s’est inversé pendant et après la conférence de Kevin Warsh : le S&P 500 a fini à 7 258,07 (+0,01 %), le dollar a rendu ses gains et l’or a atteint un sommet de trois semaines. Les taux ont reculé, le 10 ans américain finissant près de 4,96 % (TheStreet).",
+    "body_en": "The Fed raised its rate 25 basis points to 4.00–4.25% in a unanimous 12-0 vote, and its median 2027 projection rose from 4.1% to 4.6%, implying two more hikes (CoinDesk, Kitco). The first reaction was sharp: the S&P 500 was down as much as about 1.1% around 3:30 p.m. ET, gold fell toward $3,720 and the dollar index hit 105.25. It all reversed during and after Kevin Warsh’s press conference: the S&P 500 closed at 7,258.07 (+0.01%), the dollar gave back its gains and gold reached a three-week high. Yields fell, with the U.S. 10-year finishing near 4.96% (TheStreet).",
+    "date": "2026-12-09",
+    "sections": {
+     "crypto": {
+      "en": "Bitcoin fell below $50,000 after the Fed, then recovered to just above that mark by the stock market close, near $50,280, about 6% higher than the day before (CoinDesk, Vista Global).",
+      "fr": "Le bitcoin est tombé sous 50 000 $ après la Fed, puis a repassé tout juste au-dessus de ce seuil à la clôture des bourses, vers 50 280 $, soit environ 6 % de plus que la veille (CoinDesk, Vista Global)."
+     },
+     "energy": {
+      "en": "January WTI settled at $82.01 (−0.3%) and February Brent at $89.70 (−1.2%): a 5.9-million-barrel jump in distillate stocks, the largest since January 2025, outweighed tanker attacks near Hormuz (Rigzone).",
+      "fr": "Le WTI de janvier a clôturé à 82,01 $ (−0,3 %) et le Brent de février à 89,70 $ (−1,2 %) : la hausse de 5,9 millions de barils des stocks de distillats, la plus forte depuis janvier 2025, a pesé plus lourd que les attaques de pétroliers près d’Ormuz (Rigzone)."
+     },
+     "forex": {
+      "en": "The DXY went from 104.73 to 105.25 right after the announcement, then returned to about 104.73 during the press conference (The Fly). USD/JPY hit 161.46, its highest since July, and the euro $1.0846 in the initial reaction (Reuters); USD/CAD peaked at 1.4349 before easing to about 1.4305 (FinScans).",
+      "fr": "Le DXY est passé de 104,73 à 105,25 juste après l’annonce, puis est revenu vers 104,73 pendant la conférence (The Fly). L’USD/JPY a touché 161,46, un sommet depuis juillet, et l’euro 1,0846 $ dans la réaction initiale (Reuters); l’USD/CAD a culminé à 1,4349 avant de revenir vers 1,4305 (FinScans)."
+     },
+     "indices": {
+      "en": "Close: S&P 500 +0.01% (7,258.07), Nasdaq +0.16% (24,063.38), Dow −0.01% (50,735.17), Russell 2000 +0.68% (2,734.86). Micron jumped about 11% and Nvidia 2.3%, while Microsoft lost nearly 4% (Vista Global, closing data).",
+      "fr": "Clôture : S&P 500 +0,01 % (7 258,07), Nasdaq +0,16 % (24 063,38), Dow −0,01 % (50 735,17), Russell 2000 +0,68 % (2 734,86). Micron a bondi d’environ 11 % et Nvidia de 2,3 %, alors que Microsoft a perdu près de 4 % (Vista Global, données de clôture)."
+     },
+     "metals": {
+      "en": "After dropping toward $3,720 following the decision (Kitco), spot gold rebounded to $3,834.65 by late afternoon, up 2.1% on the day and a three-week high; silver was up 4.3% at $47 (IUX).",
+      "fr": "Après un creux vers 3 720 $ suivant la décision (Kitco), l’or au comptant est remonté à 3 834,65 $ en fin d’après-midi, +2,1 % sur la journée et un sommet de trois semaines; l’argent gagnait 4,3 % à 47 $ (IUX)."
+     }
+    },
+    "session": "ny",
     "sources": [
      "https://pro.thestreet.com/stock-market-today/2026-12-09",
      "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
@@ -38225,37 +38261,37 @@
      "https://live.euronext.com/en/financial-news/us-dollar-jumps-after-fed-delivers-hawkish-rate-hike",
      "https://finscans.com/news/2026/12/09/usdcad-trades-at-14305-as-fed-hikes-rates-and-boc-signals",
      "https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article"
-    ]
+    ],
+    "title": "New York : la Fed monte à 4,00-4,25 % et annonce deux autres hausses, mais le S&P 500 efface une chute de 1,1 % et l’or bondit",
+    "title_en": "New York: the Fed hikes to 4.00–4.25% and signals two more, but the S&P 500 erases a 1.1% drop and gold jumps"
    },
    {
-    "date": "2026-12-09",
-    "session": "lon",
-    "title": "Londres : Melrose bondit et Nexans plonge dans une Europe en hausse; la Banque du Canada passe à 2,75 %, le bitcoin franchit 50 000 $",
-    "title_en": "London: Melrose soars and Nexans plunges as Europe gains; the Bank of Canada goes to 2.75%, bitcoin tops $50,000",
     "body": "Les bourses européennes ont monté avant la Fed : le STOXX 600 gagnait 0,42 % à 655,97 points vers 9 h 41 GMT, porté par la défense (+1,5 %) et les banques (+0,8 %), alors que Nexans chutait d’environ 20 % après l’achat de ViaKable pour 4,4 G$ US (Reuters). La Banque du Canada a relevé son taux de 25 points de base à 2,75 %, comme prévu, mais a retiré sa mention de hausses additionnelles, et le dollar canadien a cédé 0,1 % (Reuters). Le bitcoin a repassé 50 000 $ pour la première fois en une semaine environ, pendant que l’or remontait vers 3 800 $ l’once (Yahoo Finance, Kitco). Aux États-Unis, les ventes de maisons existantes sont tombées à 3,49 millions en novembre, leur plus bas niveau depuis juillet 2010, à quelques heures d’une décision où CME FedWatch évalue à environ 95 % une hausse de 25 points de base.",
     "body_en": "European stocks rose ahead of the Fed: the STOXX 600 was up 0.42% at 655.97 points around 09:41 GMT, led by defence (+1.5%) and banks (+0.8%), while Nexans sank about 20% after agreeing to buy ViaKable for US$4.4 billion (Reuters). The Bank of Canada raised its rate 25 basis points to 2.75%, as expected, but dropped its reference to further hikes, and the Canadian dollar slipped 0.1% (Reuters). Bitcoin climbed back above $50,000 for the first time in about a week, while gold recovered toward $3,800 an ounce (Yahoo Finance, Kitco). In the U.S., existing home sales fell to a 3.49 million pace in November, the lowest since July 2010, hours before a decision where CME FedWatch puts a 25-basis-point hike at about 95%.",
+    "date": "2026-12-09",
     "sections": {
-     "indices": {
-      "fr": "En matinée, Melrose gagnait 23 % (offre de 8,79 G£ d’Advent et Bain), TUI 9 % et Commerzbank 2,2 %, tandis qu’ASML cédait 2,6 %; le FTSE 100 avançait de 0,36 % à 10 990,84 vers 10 h 55 GMT, près de son record (Reuters). À New York, vers 11 h 35 HE, le S&P 500 était stable à 7 259 et le Nasdaq gagnait 0,20 % (Yahoo Finance).",
-      "en": "In the morning, Melrose gained 23% (£8.79 billion bid from Advent and Bain), TUI 9% and Commerzbank 2.2%, while ASML lost 2.6%; the FTSE 100 was up 0.36% at 10,990.84 around 10:55 GMT, near its record (Reuters). In New York, around 11:35 a.m. ET, the S&P 500 was flat at 7,259 and the Nasdaq up 0.20% (Yahoo Finance)."
-     },
-     "metals": {
-      "fr": "L’or au comptant gagnait 0,5 % à 3 777,01 $ à 6 h 41 HE, avec un dollar en pause (Reuters); à 8 h 48 HE, il valait environ 3 780 $ et l’argent 45,59 $, en hausse de 1,4 % (Kitco).",
-      "en": "Spot gold was up 0.5% at $3,777.01 at 6:41 a.m. ET as the dollar paused (Reuters); at 8:48 a.m. ET it was near $3,780 and silver at $45.59, up 1.4% (Kitco)."
-     },
-     "forex": {
-      "fr": "En matinée européenne, l’euro était stable à 1,0863 $, l’indice du dollar à 104,77 et l’USD/JPY à 161,20, au-delà du seuil de 160 associé à un risque d’intervention (Reuters). Macklem juge le taux de 2,75 % au milieu de la zone neutre; le marché escompte des hausses en avril et en octobre 2027 (Reuters).",
-      "en": "In European morning trade, the euro was flat at $1.0863, the dollar index at 104.77 and USD/JPY at 161.20, past the 160 level associated with intervention risk (Reuters). Macklem says 2.75% is in the middle of the neutral zone; markets price hikes in April and October 2027 (Reuters)."
-     },
      "crypto": {
-      "fr": "Le bitcoin valait environ 50 680 $ vers 11 h 35 HE (Yahoo Finance), soit environ 25 % au-dessus de son creux de vendredi soir, malgré un nouvel article de Google sur le risque quantique (CoinDesk).",
-      "en": "Bitcoin was near $50,680 around 11:35 a.m. ET (Yahoo Finance), about 25% above Friday evening’s low, despite a new Google paper on quantum risk (CoinDesk)."
+      "en": "Bitcoin was near $50,680 around 11:35 a.m. ET (Yahoo Finance), about 25% above Friday evening’s low, despite a new Google paper on quantum risk (CoinDesk).",
+      "fr": "Le bitcoin valait environ 50 680 $ vers 11 h 35 HE (Yahoo Finance), soit environ 25 % au-dessus de son creux de vendredi soir, malgré un nouvel article de Google sur le risque quantique (CoinDesk)."
      },
      "energy": {
-      "fr": "Le WTI de janvier gagnait 0,18 % à 82,44 $ vers 11 h 35 HE (Yahoo Finance); les risques de transport dans le détroit d’Ormuz ont été freinés par une hausse des stocks de brut de 2,36 millions de barils, contre 1,5 million attendu (EIA, via Investing.com).",
-      "en": "January WTI was up 0.18% at $82.44 around 11:35 a.m. ET (Yahoo Finance); shipping risks in the Strait of Hormuz were tempered by a 2.36-million-barrel rise in crude stocks, versus 1.5 million expected (EIA, via Investing.com)."
+      "en": "January WTI was up 0.18% at $82.44 around 11:35 a.m. ET (Yahoo Finance); shipping risks in the Strait of Hormuz were tempered by a 2.36-million-barrel rise in crude stocks, versus 1.5 million expected (EIA, via Investing.com).",
+      "fr": "Le WTI de janvier gagnait 0,18 % à 82,44 $ vers 11 h 35 HE (Yahoo Finance); les risques de transport dans le détroit d’Ormuz ont été freinés par une hausse des stocks de brut de 2,36 millions de barils, contre 1,5 million attendu (EIA, via Investing.com)."
+     },
+     "forex": {
+      "en": "In European morning trade, the euro was flat at $1.0863, the dollar index at 104.77 and USD/JPY at 161.20, past the 160 level associated with intervention risk (Reuters). Macklem says 2.75% is in the middle of the neutral zone; markets price hikes in April and October 2027 (Reuters).",
+      "fr": "En matinée européenne, l’euro était stable à 1,0863 $, l’indice du dollar à 104,77 et l’USD/JPY à 161,20, au-delà du seuil de 160 associé à un risque d’intervention (Reuters). Macklem juge le taux de 2,75 % au milieu de la zone neutre; le marché escompte des hausses en avril et en octobre 2027 (Reuters)."
+     },
+     "indices": {
+      "en": "In the morning, Melrose gained 23% (£8.79 billion bid from Advent and Bain), TUI 9% and Commerzbank 2.2%, while ASML lost 2.6%; the FTSE 100 was up 0.36% at 10,990.84 around 10:55 GMT, near its record (Reuters). In New York, around 11:35 a.m. ET, the S&P 500 was flat at 7,259 and the Nasdaq up 0.20% (Yahoo Finance).",
+      "fr": "En matinée, Melrose gagnait 23 % (offre de 8,79 G£ d’Advent et Bain), TUI 9 % et Commerzbank 2,2 %, tandis qu’ASML cédait 2,6 %; le FTSE 100 avançait de 0,36 % à 10 990,84 vers 10 h 55 GMT, près de son record (Reuters). À New York, vers 11 h 35 HE, le S&P 500 était stable à 7 259 et le Nasdaq gagnait 0,20 % (Yahoo Finance)."
+     },
+     "metals": {
+      "en": "Spot gold was up 0.5% at $3,777.01 at 6:41 a.m. ET as the dollar paused (Reuters); at 8:48 a.m. ET it was near $3,780 and silver at $45.59, up 1.4% (Kitco).",
+      "fr": "L’or au comptant gagnait 0,5 % à 3 777,01 $ à 6 h 41 HE, avec un dollar en pause (Reuters); à 8 h 48 HE, il valait environ 3 780 $ et l’argent 45,59 $, en hausse de 1,4 % (Kitco)."
      }
     },
+    "session": "lon",
     "sources": [
      "https://wkzo.com/2026/12/09/european-shares-open-higher-on-strength-in-defence-banks-fed-in-focus/",
      "https://live.euronext.com/en/financial-news/ftse-100-nears-record-high-melrose-surges-takeover-interest",
@@ -38265,44 +38301,46 @@
      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
      "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
      "https://www.investing.com/news/economic-indicators/crude-oil-inventories-rise-more-than-expected-impacting-prices-93CH-5076918"
-    ]
+    ],
+    "title": "Londres : Melrose bondit et Nexans plonge dans une Europe en hausse; la Banque du Canada passe à 2,75 %, le bitcoin franchit 50 000 $",
+    "title_en": "London: Melrose soars and Nexans plunges as Europe gains; the Bank of Canada goes to 2.75%, bitcoin tops $50,000"
    },
    {
-    "date": "2026-12-09",
-    "session": "tok",
-    "title": "Tokyo : les puces font reculer le Nikkei d’environ 1 %; la RBNZ relève son taux à 3 % à quelques heures de la Fed",
-    "title_en": "Tokyo: chip stocks drag the Nikkei down about 1%; the RBNZ lifts its rate to 3% hours before the Fed",
     "body": "Les bourses d’Asie ont reculé malgré le rebond de Wall Street, plombées par les semi-conducteurs : le Nikkei perdait 1,1 % à 59 313,58 points et le Kospi 1 % à 5 273,30, Tokyo Electron chutant de plus de 7 % (AP, Reuters). La Banque de réserve de Nouvelle-Zélande a relevé son taux directeur de 25 points de base à 3,0 % et prévenu que d’autres hausses seront probablement nécessaires, ce qui a fait monter le kiwi de 0,3 % à 0,5430 $ US (Reuters). Le dollar est resté près d’un sommet de 21 mois, à 160,9 yens, avant la décision de la Fed à 19 h GMT, où CME FedWatch évalue à 95 % une hausse de 25 points de base (Reuters). En Chine, l’inflation a ralenti à 0,6 % sur un an en novembre, contre 0,7 % en octobre (AP).",
     "body_en": "Asian markets fell despite Wall Street’s rebound, weighed down by semiconductors: the Nikkei was down 1.1% at 59,313.58 and the Kospi 1% at 5,273.30, with Tokyo Electron sliding more than 7% (AP, Reuters). The Reserve Bank of New Zealand raised its cash rate 25 basis points to 3.0% and warned further increases are likely to be required, lifting the kiwi 0.3% to US$0.5430 (Reuters). The dollar held near a 21-month high at 160.9 yen ahead of the Fed decision at 1900 GMT, where CME FedWatch puts a 25-basis-point hike at 95% (Reuters). In China, inflation slowed to 0.6% year on year in November from 0.7% in October (AP).",
+    "date": "2026-12-09",
     "sections": {
-     "indices": {
-      "fr": "Repli généralisé en Asie : Hang Seng −0,8 %, Shanghai −0,5 %, Taïwan −1,4 % (AP); au Japon, les éditeurs de jeux (Nexon +5,5 %, Nintendo +4,6 %) ont limité la baisse, et les contrats à terme américains reculaient (Reuters, AP).",
-      "en": "Broad retreat in Asia: Hang Seng −0.8%, Shanghai −0.5%, Taiwan −1.4% (AP); in Japan, game makers (Nexon +5.5%, Nintendo +4.6%) limited the decline, and U.S. futures slipped (Reuters, AP)."
-     },
-     "metals": {
-      "fr": "L’or au comptant est resté stable vers 3 754 $ l’once, alors que l’argent cédait 1,1 % à 44,57 $ (Reuters).",
-      "en": "Spot gold held flat around $3,754 an ounce, while silver lost 1.1% to $44.57 (Reuters)."
-     },
-     "forex": {
-      "fr": "L’USD/JPY s’est maintenu vers 160,9, près de son sommet de quatre mois de 161,475, l’euro était à 1,0857 $ et le rendement du T-note de 10 ans à 5,02 % (Reuters, AP).",
-      "en": "USD/JPY held around 160.9, near its four-month peak of 161.475, the euro was at $1.0857 and the 10-year Treasury yield at 5.02% (Reuters, AP)."
-     },
      "crypto": {
-      "fr": "Le bitcoin s’échangeait à 47 447 $ et l’ether à 1 428 $ en attendant la Fed (Reuters).",
-      "en": "Bitcoin traded at $47,447 and ether at $1,428 ahead of the Fed (Reuters)."
+      "en": "Bitcoin traded at $47,447 and ether at $1,428 ahead of the Fed (Reuters).",
+      "fr": "Le bitcoin s’échangeait à 47 447 $ et l’ether à 1 428 $ en attendant la Fed (Reuters)."
      },
      "energy": {
-      "fr": "Le Brent gagnait 0,1 % à 90,80 $ après une hausse de 1 % mardi, et le WTI était stable à 82,33 $ (AP, Reuters).",
-      "en": "Brent rose 0.1% to $90.80 after a 1% gain on Tuesday, and WTI was flat at $82.33 (AP, Reuters)."
+      "en": "Brent rose 0.1% to $90.80 after a 1% gain on Tuesday, and WTI was flat at $82.33 (AP, Reuters).",
+      "fr": "Le Brent gagnait 0,1 % à 90,80 $ après une hausse de 1 % mardi, et le WTI était stable à 82,33 $ (AP, Reuters)."
+     },
+     "forex": {
+      "en": "USD/JPY held around 160.9, near its four-month peak of 161.475, the euro was at $1.0857 and the 10-year Treasury yield at 5.02% (Reuters, AP).",
+      "fr": "L’USD/JPY s’est maintenu vers 160,9, près de son sommet de quatre mois de 161,475, l’euro était à 1,0857 $ et le rendement du T-note de 10 ans à 5,02 % (Reuters, AP)."
+     },
+     "indices": {
+      "en": "Broad retreat in Asia: Hang Seng −0.8%, Shanghai −0.5%, Taiwan −1.4% (AP); in Japan, game makers (Nexon +5.5%, Nintendo +4.6%) limited the decline, and U.S. futures slipped (Reuters, AP).",
+      "fr": "Repli généralisé en Asie : Hang Seng −0,8 %, Shanghai −0,5 %, Taïwan −1,4 % (AP); au Japon, les éditeurs de jeux (Nexon +5,5 %, Nintendo +4,6 %) ont limité la baisse, et les contrats à terme américains reculaient (Reuters, AP)."
+     },
+     "metals": {
+      "en": "Spot gold held flat around $3,754 an ounce, while silver lost 1.1% to $44.57 (Reuters).",
+      "fr": "L’or au comptant est resté stable vers 3 754 $ l’once, alors que l’argent cédait 1,1 % à 44,57 $ (Reuters)."
      }
     },
+    "session": "tok",
     "sources": [
      "https://au.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-4822462",
      "https://www.boston25news.com/news/business/asian-stocks-fall/EGSHZEWFZ46FPI6E4CBXCGY3NQ/",
      "https://www.brecorder.com/news/40452783/new-zealand-central-bank-raises-cash-rate-flags-steeper-hiking-path",
      "https://brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
      "https://www.brecorder.com/news/40452792/japans-nikkei-falls-as-chip-related-shares-slump-game-makers-limit-losses"
-    ]
+    ],
+    "title": "Tokyo : les puces font reculer le Nikkei d’environ 1 %; la RBNZ relève son taux à 3 % à quelques heures de la Fed",
+    "title_en": "Tokyo: chip stocks drag the Nikkei down about 1%; the RBNZ lifts its rate to 3% hours before the Fed"
    },
    {
     "body": "Wall Street a rebondi après la chute de lundi : le Dow a gagné 0,63 % à 50 738,80, le S&P 500 0,48 % à 7 257,08 et le Nasdaq 0,84 % à 24 026,11, portés par le logiciel (Microsoft environ +4 %), alors que le Russell 2000 a cédé 0,32 % (Yahoo Finance). Une hausse de 25 points de base de la Fed mercredi est presque entièrement anticipée (CME FedWatch), et le dollar est resté près d’un sommet de 21 mois, l’USD/JPY vers 160,6 (Reuters). Côté données, le déficit commercial d’octobre a grimpé à 120,3 G$, un sommet de 19 mois, et la productivité du T3 a été révisée à 4,9 %. Le pétrole a remonté après que des mines ont touché des pétroliers dans le détroit d’Ormuz, tandis que l’or est resté stable vers 3 781 $ et le bitcoin vers 47 400 $.",
@@ -39525,78 +39563,78 @@
    {
     "bank": "ING",
     "date": "2026-12-09",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "ING : l’USD/CAD ne devrait pas repasser sous 1,4000 avant une bonne partie de 2027",
-    "title_en": "ING: USD/CAD unlikely to fall back below 1.4000 until well into 2027",
     "summary": "ING juge que les écarts de taux limitent la baisse de l’USD/CAD au T1 2027; un recul plus marqué est attendu à partir du T2, même si la Banque du Canada ne livre qu’une hausse de plus en 2027.",
     "summary_en": "ING says rate differentials limit USD/CAD downside in Q1 2027; it sees a more significant decline from Q2, even if the Bank of Canada delivers only one more hike in 2027.",
+    "title": "ING : l’USD/CAD ne devrait pas repasser sous 1,4000 avant une bonne partie de 2027",
+    "title_en": "ING: USD/CAD unlikely to fall back below 1.4000 until well into 2027",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/14000-experts-weigh-usd-cad-downside-potential-as-boc-and-fed-tighten-202612091349"
    },
    {
     "bank": "MUFG",
     "date": "2026-12-09",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "MUFG : les risques sur l’USD/CAD penchent vers la hausse",
-    "title_en": "MUFG: risks for USD/CAD are tilted to the upside",
     "summary": "MUFG s’attend à trois autres hausses de la Fed comme de la Banque du Canada, ce qui limite la divergence; le portrait changerait si la Fed décevait les attentes d’une hausse dès janvier.",
     "summary_en": "MUFG expects three more hikes from both the Fed and the Bank of Canada, limiting divergence; the view would change if the Fed disappoints expectations for a hike as soon as January.",
+    "title": "MUFG : les risques sur l’USD/CAD penchent vers la hausse",
+    "title_en": "MUFG: risks for USD/CAD are tilted to the upside",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/14000-experts-weigh-usd-cad-downside-potential-as-boc-and-fed-tighten-202612091349"
    },
    {
     "bank": "Commerzbank",
     "date": "2026-12-09",
-    "topic": "TAUX",
-    "topic_en": "RATES",
-    "title": "Commerzbank voit la Banque du Canada à 3,25 % en fin de cycle",
-    "title_en": "Commerzbank sees the Bank of Canada at 3.25% at the end of the cycle",
     "summary": "La banque prévoit deux autres hausses canadiennes après décembre, alors que la Fed pourrait conclure son resserrement dès mars, une divergence favorable au huard.",
     "summary_en": "The bank expects two more Canadian hikes after December, while the Fed may finish tightening as early as March, a divergence that could support the loonie.",
+    "title": "Commerzbank voit la Banque du Canada à 3,25 % en fin de cycle",
+    "title_en": "Commerzbank sees the Bank of Canada at 3.25% at the end of the cycle",
+    "topic": "TAUX",
+    "topic_en": "RATES",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/14000-experts-weigh-usd-cad-downside-potential-as-boc-and-fed-tighten-202612091349"
    },
    {
     "bank": "TD Securities",
     "date": "2026-12-09",
-    "topic": "OR",
-    "topic_en": "GOLD",
-    "title": "TD Securities : pas d’achats des fonds systématiques sur l’or sous 4 000 $",
-    "title_en": "TD Securities: no CTA gold buying below $4,000",
     "summary": "Avant la Fed, TD estimait que les fonds suiveurs de tendance ne deviendraient pas acheteurs d’or sous 4 000 $ l’once, et qu’une seule hausse projetée en 2027 aurait aidé les métaux (la Fed en a projeté deux).",
     "summary_en": "Ahead of the Fed, TD said trend-following funds would not turn gold buyers below $4,000 an ounce, and that a single projected 2027 hike would have helped metals (the Fed projected two).",
+    "title": "TD Securities : pas d’achats des fonds systématiques sur l’or sous 4 000 $",
+    "title_en": "TD Securities: no CTA gold buying below $4,000",
+    "topic": "OR",
+    "topic_en": "GOLD",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/gold-fed-communication-shapes-cta-risk-td-securities-202612091412"
    },
    {
     "bank": "HSBC",
     "date": "2026-12-09",
-    "topic": "TAUX",
-    "topic_en": "RATES",
-    "title": "HSBC : la dernière hausse de la BCE repoussée à mars 2027",
-    "title_en": "HSBC: final ECB hike pushed back to March 2027",
     "summary": "HSBC juge la trajectoire de la BCE plus incertaine après décembre. Les 73 économistes sondés par Reuters prévoient tous une hausse à 2,75 % le 17 décembre.",
     "summary_en": "HSBC sees the ECB path as more uncertain after December. All 73 economists polled by Reuters expect a hike to 2.75% on December 17.",
+    "title": "HSBC : la dernière hausse de la BCE repoussée à mars 2027",
+    "title_en": "HSBC: final ECB hike pushed back to March 2027",
+    "topic": "TAUX",
+    "topic_en": "RATES",
     "url": "https://kelo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
    },
    {
     "bank": "Wells Fargo",
     "date": "2026-12-08",
-    "topic": "OR",
-    "topic_en": "GOLD",
-    "title": "Wells Fargo vise 4 300 à 4 500 $ pour l’or à la fin de 2027",
-    "title_en": "Wells Fargo targets $4,300–$4,500 gold by end-2027",
     "summary": "Malgré une cible récemment abaissée, l’or est l’idée préférée de la banque dans ses perspectives 2027; les métaux de base passent à neutre.",
     "summary_en": "Despite a recently lowered target, gold is the bank’s favourite idea in its 2027 outlook; base metals are cut to neutral.",
+    "title": "Wells Fargo vise 4 300 à 4 500 $ pour l’or à la fin de 2027",
+    "title_en": "Wells Fargo targets $4,300–$4,500 gold by end-2027",
+    "topic": "OR",
+    "topic_en": "GOLD",
     "url": "https://www.indexbox.io/blog/wells-fargo-2027-outlook-gold-as-a-supply-chain-chokepoint-with-20-upside/"
    },
    {
     "bank": "OCBC",
     "date": "2026-12-08",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "OCBC : le dollar reste soutenu, mais son potentiel de hausse est limité",
-    "title_en": "OCBC: the dollar stays supported but with limited upside",
     "summary": "Avec le resserrement de la Fed déjà intégré aux prix, OCBC juge que la barre monte pour une autre jambe haussière durable; il faudrait un emploi et des salaires plus vigoureux.",
     "summary_en": "With further Fed tightening already priced in, OCBC says the bar for another sustained leg higher is rising; it would take stronger jobs and wage data.",
+    "title": "OCBC : le dollar reste soutenu, mais son potentiel de hausse est limité",
+    "title_en": "OCBC: the dollar stays supported but with limited upside",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/experts-agree-the-fed-might-halt-the-us-dollar-rally-202612081221"
    },
    {
@@ -39624,23 +39662,23 @@
    {
     "bank": "Morgan Stanley",
     "date": "2026-12-07",
-    "topic": "ACTIONS",
-    "topic_en": "EQUITIES",
-    "title": "Morgan Stanley : la réunion de la Fed, dernier obstacle avant une fin d’année forte",
-    "title_en": "Morgan Stanley: the Fed meeting is the last hurdle before a strong year-end",
     "summary": "L’équipe de Michael Wilson juge que les actions ont probablement touché un creux important et redevient optimiste sur les semi-conducteurs pour la première fois depuis juin.",
     "summary_en": "Michael Wilson’s team says stocks likely made an important low and is bullish on semiconductors for the first time since June.",
+    "title": "Morgan Stanley : la réunion de la Fed, dernier obstacle avant une fin d’année forte",
+    "title_en": "Morgan Stanley: the Fed meeting is the last hurdle before a strong year-end",
+    "topic": "ACTIONS",
+    "topic_en": "EQUITIES",
     "url": "https://ca.finance.yahoo.com/news/morgan-stanley-wilson-sees-fed-093011606.html"
    },
    {
     "bank": "Rabobank",
     "date": "2026-12-07",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "Rabobank voit l’EUR/CHF vers 0,92 d’ici un à trois mois",
-    "title_en": "Rabobank sees EUR/CHF near 0.92 in one to three months",
     "summary": "Le franc est la troisième pire devise du G10 depuis le début de la guerre en Iran; Rabobank voit l’EUR/CHF vers 0,92, puis 0,93 à six mois, avec une BNS à 0 %.",
     "summary_en": "The franc is the third-worst G10 currency since the Iran war began; Rabobank sees EUR/CHF near 0.92, then 0.93 in six months, with the SNB at 0%.",
+    "title": "Rabobank voit l’EUR/CHF vers 0,92 d’ici un à trois mois",
+    "title_en": "Rabobank sees EUR/CHF near 0.92 in one to three months",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-safe-haven-lags-peers-as-snb-stays-cautious-rabobank-202612071217"
    },
    {
