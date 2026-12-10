@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T10:47:37Z",
+ "updatedAt": "2026-12-10T11:47:20Z",
  "econ": {
   "values": {
    "adp": {
@@ -2365,6 +2365,81 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "06:23",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500",
+    "us30"
+   ],
+   "title": "Les contrats à terme américains reculent : Nscale ravive les craintes sur le financement de l'IA",
+   "title_en": "U.S. futures dip as Nscale data center pause fuels AI funding worries",
+   "summary": "Les contrats à terme reculent alors que la pause du centre de données de Nscale ravive les craintes sur le financement de l'IA. À 3 h 10, le Nasdaq 100 perdait 1,1 %, le S&P 500 et le Dow 0,7 %. Le marché attend le CPI de novembre à 8 h 30.",
+   "summary_en": "Futures are lower as Nscale's data center pause fuels worries about AI funding. At 3:10 ET, Nasdaq 100 futures were down 1.1%, S&P 500 and Dow futures 0.7%. Markets await November CPI at 8:30 ET.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "06:13",
+   "source": "Reuters via Investing.com",
+   "impact": "med",
+   "assets": [
+    "us30",
+    "spx500"
+   ],
+   "title": "Les banques de Wall Street en voie d'obtenir un allègement de capital de la Fed",
+   "title_en": "Wall Street banks set to win capital relief as Fed finalizes overhaul",
+   "summary": "Les grandes banques de Wall Street devraient obtenir un allègement de leurs exigences de capital, alors que la Fed finalise sa refonte des règles. Le dossier touche directement les titres bancaires du Dow et du S&P 500.",
+   "summary_en": "Large Wall Street banks are set to win capital relief as the Fed finalizes its overhaul of the rules. The matter directly affects bank stocks in the Dow and S&P 500.",
+   "url": "https://www.investing.com/news/stock-market-news/wall-street-banks-set-to-win-capital-relief-as-fed-finalizes-overhaul-5078810"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "05:49",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nzdusd",
+    "audusd",
+    "usd"
+   ],
+   "title": "Citi : la hausse de la RBNZ à 3 % change la donne pour le NZD/AUD, mais le NZD/USD reste faible",
+   "title_en": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+   "summary": "Après la hausse de la RBNZ à 3 % mercredi, Citi note que l'écart de taux avec l'Australie se resserre, ce qui aide le dollar néo-zélandais face à l'australien. La banque prévoit toutefois un dollar US ferme jusqu'à la fin du premier trimestre de 2027, donc un NZD/USD encore faible à court terme.",
+   "summary_en": "After the RBNZ's hike to 3% on Wednesday, Citi says the rate gap with Australia is narrowing, helping the kiwi against the Aussie. It still expects a firm U.S. dollar through Q1 2027, pointing to further near-term NZD/USD weakness.",
+   "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "05:42",
+   "source": "MarketWatch",
+   "impact": "med",
+   "assets": [
+    "xauusd"
+   ],
+   "title": "L'or a perdu un tiers depuis son record; Morgan Stanley et le World Gold Council voient un rebond possible",
+   "title_en": "Gold has plunged a third from its record high; Morgan Stanley and the World Gold Council still see rebound potential",
+   "summary": "L'or a chuté d'un tiers depuis son sommet historique. Morgan Stanley et le World Gold Council voient malgré tout un potentiel de rebond.",
+   "summary_en": "Gold has fallen a third from its record high. Morgan Stanley and the World Gold Council nonetheless still see potential for a rebound.",
+   "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "05:35",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "eurusd"
+   ],
+   "title": "BofA : la BCE pourrait resserrer la liquidité en euros en relevant les réserves obligatoires",
+   "title_en": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+   "summary": "Bank of America avertit que la BCE pourrait resserrer la liquidité en euros en haussant les réserves obligatoires imposées aux banques. Une liquidité plus serrée peut influencer les taux à court terme et l'euro.",
+   "summary_en": "Bank of America warns the ECB may tighten euro liquidity by raising banks' reserve requirements. Tighter liquidity can affect short-term rates and the euro.",
+   "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713"
+  },
+  {
    "assets": [
     "usd",
     "xauusd",
@@ -2384,20 +2459,20 @@
    "url": "https://www.fxstreet.com/analysis/us-november-cpi-rates-coming-up-202612101024"
   },
   {
-   "date": "2026-12-10",
-   "time": "05:09",
-   "source": "MarketWatch",
-   "impact": "med",
    "assets": [
     "usd",
     "xauusd",
     "spx500",
     "nasdaq"
    ],
-   "title": "Fed : une, deux ou trois autres hausses? Les économistes de Wall Street sont divisés",
-   "title_en": "One more rate hike, two or three? Wall Street economists split after Warsh's Fed press conference",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "MarketWatch",
    "summary": "Après la conférence de presse de Kevin Warsh, les économistes de Wall Street ne s'entendent pas sur le nombre de hausses de taux à venir : une, deux ou trois. Le rythme de la Fed influence directement le dollar, l'or et les indices.",
    "summary_en": "After Kevin Warsh's press conference, Wall Street economists disagree on how many more rate hikes are coming: one, two or three. The Fed's pace directly affects the dollar, gold and stock indexes.",
+   "time": "05:09",
+   "title": "Fed : une, deux ou trois autres hausses? Les économistes de Wall Street sont divisés",
+   "title_en": "One more rate hike, two or three? Wall Street economists split after Warsh's Fed press conference",
    "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6"
   },
   {
@@ -2463,22 +2538,6 @@
    "title": "Obligations : les taux mondiaux restent près de creux de plusieurs mois malgré la Fed",
    "title_en": "Global yields cling near multi-month lows as haven flows defy Fed hike",
    "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "04:06",
-   "source": "Investing.com",
-   "impact": "med",
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "us30"
-   ],
-   "title": "Les contrats à terme américains reculent : Nasdaq 100 -1,1 % avant le CPI",
-   "title_en": "U.S. futures fall ahead of CPI: Nasdaq 100 down 1.1%",
-   "summary": "À 3 h 10, les contrats à terme sur le Nasdaq 100 perdaient 1,1 %, ceux du S&P 500 et du Dow 0,7 %, ce qui efface le gain de la veille en soirée. Kevin Warsh dit ne pas être « particulièrement concentré » sur la Bourse, et la Fed prévoit deux autres hausses en 2027. Le marché attend le CPI de novembre.",
-   "summary_en": "At 3:10 ET, Nasdaq 100 futures were down 1.1% and S&P 500 and Dow futures 0.7%, erasing the previous evening's gain. Kevin Warsh said he is not \"terribly focused\" on equity markets, and the Fed projects two more hikes in 2027. Markets await November CPI.",
-   "url": "https://ca.investing.com/news/economy-news/nvidia-flags-material-fines-warsh-comments-cpi-ahead--whats-moving-markets-5006141"
   },
   {
    "assets": [
@@ -2941,70 +3000,6 @@
    "title": "JPMorgan prévoit des dépenses de 116 à 117 G$ en 2027, plus que prévu",
    "title_en": "JPMorgan sees 2027 expenses of $116B–$117B, above estimates",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "us30",
-    "rut",
-    "usd"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Après une ouverture en baisse, le S&P 500 est stable à 7 257, le Nasdaq à 24 032 et le Dow à 50 746 vers 10 h 35. Les contrats à terme donnent environ 95 % de chances à une hausse de 25 points de base de la Fed (à 4 %-4,25 %); l'attention se porte sur les projections de taux et la conférence de presse de Kevin Warsh. Nvidia gagnait plus de 2 % avant l'ouverture, malgré l'échéance de son rapport trimestriel 10-Q, et Broadcom publie ses résultats plus tard aujourd'hui.",
-   "summary_en": "After a lower open, the S&P 500 is flat at 7,257, the Nasdaq at 24,032 and the Dow at 50,746 around 10:35 ET. Futures price in roughly a 95% chance of a 25-basis-point Fed hike (to 4%-4.25%), with the focus on rate projections and Kevin Warsh's press conference. Nvidia rose more than 2% premarket despite its 10-Q filing deadline, and Broadcom reports later today.",
-   "time": "10:36",
-   "title": "Wall Street hésite avant la Fed; Nvidia remonte",
-   "title_en": "U.S. stocks seesaw as investors await Nvidia filing, Fed rate decision",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
-  },
-  {
-   "assets": [
-    "usd",
-    "spx500",
-    "rut",
-    "us30"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Reuters via Investing.com",
-   "summary": "Les ventes de maisons existantes ont reculé de 6,2 % en novembre, à un rythme annualisé de 3,49 millions, contre 3,65 millions attendus; c'est le plus bas niveau depuis juillet 2010. La hausse des taux hypothécaires (7,40 % à la mi-octobre) freine les acheteurs, alors que la Fed s'apprête à relever encore son taux.",
-   "summary_en": "Existing home sales fell 6.2% in November to a 3.49 million annualized pace, versus 3.65 million expected, the lowest since July 2010. Higher mortgage rates (7.40% in mid-October) are sidelining buyers just as the Fed prepares to hike again.",
-   "time": "10:00",
-   "title": "Les ventes de maisons existantes aux États-Unis tombent à leur plus bas depuis 2010",
-   "title_en": "US existing home sales drop to nearly 16-1/2-year low in November",
-   "url": "https://www.investing.com/news/economy-news/us-existing-home-sales-drop-to-nearly-1612year-low-in-november-5076878"
-  },
-  {
-   "assets": [
-    "usdcad"
-   ],
-   "date": "2026-12-09",
-   "impact": "high",
-   "source": "Reuters via Investing.com",
-   "summary": "La Banque du Canada relève son taux directeur de 25 points de base à 2,75 %, une deuxième hausse de suite, conforme aux attentes. L'inflation était de 3,1 % en octobre et la croissance de 2,4 % sur les trois premiers trimestres. Tiff Macklem a retiré l'allusion d'octobre à d'autres hausses possibles, et le dollar canadien a reculé de 0,1 % après la décision.",
-   "summary_en": "The Bank of Canada raised its policy rate by 25 basis points to 2.75%, a second straight hike that matched expectations. Inflation was 3.1% in October and growth averaged 2.4% over the first three quarters. Tiff Macklem dropped October's language about possible further hikes, and the Canadian dollar slipped 0.1% after the decision.",
-   "time": "09:59",
-   "title": "La Banque du Canada hausse son taux à 2,75 % et se dit bien placée face aux risques",
-   "title_en": "Bank of Canada hikes rates to 2.75%, says it is well placed to manage risks",
-   "url": "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Reuters via Yahoo",
-   "summary": "ASML prévient que le MATCH Act, intégré mardi au projet de loi de défense américain, aurait des « conséquences imprévues ». Le texte pourrait restreindre ses machines DUV, encore exportables vers la Chine, qui représente environ 20 % de ses ventes. Les Pays-Bas s'y opposent; le dossier pèse sur tout le secteur des puces.",
-   "summary_en": "ASML warns that the MATCH Act, added Tuesday to the US defense bill, would have \"unintended consequences\". It could restrict its DUV machines, still legal to export to China, which accounts for about 20% of its sales. The Netherlands opposes the bill; the issue matters for the whole chip sector.",
-   "time": "08:22",
-   "title": "ASML met en garde contre un projet de loi américain qui pourrait freiner ses ventes en Chine",
-   "title_en": "ASML warns on US bill that could curb its China sales",
-   "url": "https://www.yahoo.com/news/articles/asml-warns-us-bill-could-132018772.html"
   }
  ],
  "live": {
