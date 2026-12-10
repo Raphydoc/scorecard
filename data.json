@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T01:47:30Z",
+ "updatedAt": "2026-12-10T02:47:10Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,6 +2366,22 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "21:22",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "audusd",
+    "nzdusd",
+    "usd"
+   ],
+   "title": "Les dollars australien et néo-zélandais reculent après la Fed",
+   "title_en": "Australian and New Zealand dollars slip after the Fed",
+   "summary": "L'AUD/USD glisse près de 0,6580 et le NZD/USD près de 0,5430 en Asie, le dollar américain étant soutenu par la hausse de la Fed. La RBA a maintenu son taux à 4,85 %, tandis que la RBNZ a monté le sien à 3 % et juge d'autres hausses probables. Le CPI américain est attendu jeudi.",
+   "summary_en": "AUD/USD slipped to near 0.6580 and NZD/USD to near 0.5430 in Asia, with the US dollar supported by the Fed hike. The RBA held its rate at 4.85%, while the RBNZ raised its own to 3% and sees further hikes as likely. US CPI is due Thursday.",
+   "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222"
+  },
+  {
+   "date": "2026-12-09",
    "time": "20:29",
    "source": "Investing.com",
    "impact": "med",
@@ -2397,6 +2413,36 @@
    "summary": "Le Nikkei gagne 1,8 %, Taïwan 2,4 % et l'indice MSCI Asie-Pacifique hors Japon 1 %; les contrats à terme S&P 500 cèdent 0,1 %. Le dollar-yen est à 161,15, le yen à son plus faible depuis l'intervention présumée d'il y a quatre mois, et le taux américain 10 ans monte à 4,961 %. Le Sénat n'a pas fait avancer son projet de financement : les fonds fédéraux expirent après minuit vendredi.",
    "summary_en": "The Nikkei is up 1.8%, Taiwan 2.4% and MSCI Asia-Pacific ex-Japan 1%; S&P 500 futures slip 0.1%. Dollar/yen is at 161.15, the yen's weakest since suspected intervention four months ago, and the US 10-year yield rose to 4.961%. The Senate failed to advance its funding package: federal funding expires after midnight Friday.",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:23",
+   "source": "Reuters via Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Nscale suspendra temporairement les travaux de son campus d'IA en Virginie-Occidentale",
+   "title_en": "Nscale to temporarily pause work at West Virginia AI campus",
+   "summary": "Nscale, soutenue par Nvidia, ralentit par étapes la construction de son campus Monarch, faute d'un financement complet; la reprise est prévue après la clôture du financement, attendue au T1 2027. Anthropic avait conclu en août une entente de 45 G$ pour y louer de la puissance de calcul. La nouvelle illustre la prudence des investisseurs envers les projets d'IA financés par la dette.",
+   "summary_en": "Nvidia-backed Nscale is ramping down construction of its Monarch campus in stages because full financing is not secured; work should resume after financing closes, expected in Q1 2027. Anthropic agreed in August to a $45 billion deal to rent computing power there. It highlights investor scrutiny of debt-financed AI projects.",
+   "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "20:03",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "usdjpy",
+    "usd"
+   ],
+   "title": "Le yen se raffermit : les 70 économistes sondés par Reuters prévoient une hausse de la BoJ en décembre",
+   "title_en": "Yen firms as all 70 economists in Reuters poll expect December BoJ hike",
+   "summary": "L'USD/JPY recule vers 161,10 après deux jours de gains. Les 70 économistes sondés par Reuters prévoient que la Banque du Japon portera son taux à 1,5 % à sa réunion des 17 et 18 décembre, et 47 sur 65 voient 1,75 % d'ici la fin mars. Les craintes d'intervention soutiennent aussi le yen.",
+   "summary_en": "USD/JPY eased to about 161.10 after two days of gains. All 70 economists polled by Reuters expect the Bank of Japan to raise its rate to 1.5% at its December 17-18 meeting, and 47 of 65 see 1.75% by end-March. Intervention fears are also supporting the yen.",
+   "url": "https://www.fxstreet.com/news/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103"
   },
   {
    "date": "2026-12-09",
@@ -2961,53 +3007,6 @@
    "title": "L'Asie recule sur les pertes des technos; Nvidia et la Fed pèsent",
    "title_en": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
    "url": "https://www.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-5075249"
-  },
-  {
-   "assets": [
-    "nzdusd",
-    "usd",
-    "eurusd",
-    "usdjpy",
-    "btcusd"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Reuters via Investing.com",
-   "summary": "La Banque de réserve de Nouvelle-Zélande a relevé son taux directeur de 25 points de base à 3 % et juge d'autres hausses probables; le NZD/USD gagne 0,5 % à 0,5445, un sommet d'une semaine. L'indice du dollar avance de 0,1 % à 104,77, l'euro est stable vers 1,0860 $ et le yen à 160,85 par dollar, tandis que le bitcoin se maintient à 47 442 $. Une hausse de 25 points de base de la Fed est presque entièrement anticipée; les marchés guetteront le graphique à points et le ton de Kevin Warsh, puis l'inflation de novembre jeudi.",
-   "summary_en": "The Reserve Bank of New Zealand raised its cash rate by 25 basis points to 3% and said further increases are likely; NZD/USD rose 0.5% to a one-week high of 0.5445. The dollar index rose 0.1% to 104.77, the euro was steady near $1.0860 and the yen at 160.85 per dollar, while bitcoin held at $47,442. A 25bp Fed hike is almost fully priced; markets will watch the dot plot and Kevin Warsh's tone, then November inflation data on Thursday.",
-   "time": "20:40",
-   "title": "La RBNZ relève son taux à 3 % et le kiwi bondit; le dollar reste près d'un sommet de 21 mois avant la Fed",
-   "title_en": "RBNZ hikes to 3% and kiwi jumps; dollar stays near 21-month high ahead of the Fed",
-   "url": "https://www.investing.com/news/economy-news/dollar-near-21month-high-ahead-of-fed-decision-kiwi-jumps-after-rbnz-hike-5075190"
-  },
-  {
-   "assets": [
-    "btcusd"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "GameStop a vendu 3 858 bitcoins pour 328,7 M$ et en a livré 863,6 autres pour régler des options d'achat; elle n'en détenait plus aucun au 31 octobre, selon son formulaire 10-Q. Le prix implicite d'environ 85 200 $ par bitcoin est bien sous les quelque 107 000 $ de mai 2025, quand elle avait annoncé sa stratégie de trésorerie en bitcoin. Un autre signe que des entreprises délestent leurs réserves de bitcoin dans le repli actuel.",
-   "summary_en": "GameStop sold 3,858 bitcoins for $328.7 million and delivered another 863.6 to settle call options, holding none as of Oct. 31, according to its 10-Q filing. The implied price of about $85,200 per bitcoin is well below the roughly $107,000 level of May 2025, when it announced its bitcoin treasury strategy. Another sign of corporate holders shedding bitcoin during the current pullback.",
-   "time": "18:34",
-   "title": "GameStop a liquidé tous ses bitcoins au T3, pour 328,7 M$",
-   "title_en": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
-   "url": "https://www.investing.com/news/stock-market-news/gamestop-exits-bitcoin-position-with-3287-mln-sale-in-q3-5075039"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-08",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Samsung Electronics acquiert Modexus Solutions (ex-Modine) à 267,35 $ l'action, soit environ 14,5 G$ en numéraire, la plus grosse acquisition à l'étranger d'une entreprise sud-coréenne. L'action Modexus a bondi de 22 % après la clôture, après un rallye de plus de 40 % cette semaine. L'entente, attendue à la mi-2027 sous réserve des approbations (dont le CFIUS), confirme l'appétit pour les infrastructures de centres de données liées à l'IA.",
-   "summary_en": "Samsung Electronics is buying Modexus Solutions (formerly Modine) for $267.35 a share, about $14.5 billion in cash, the largest overseas acquisition ever by a South Korean company. Modexus shares jumped 22% after hours following a rally of more than 40% this week. The deal, expected to close in mid-2027 pending approvals including CFIUS, underscores demand for AI data-center infrastructure.",
-   "time": "18:23",
-   "title": "Samsung achète Modexus Solutions pour 14,5 G$ comptant afin de miser sur le refroidissement de l'IA",
-   "title_en": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
-   "url": "https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025"
   }
  ],
  "live": {
