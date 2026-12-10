@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T03:42:33Z",
+ "updatedAt": "2026-12-10T04:42:30Z",
  "econ": {
   "values": {
    "adp": {
@@ -2366,6 +2366,54 @@
  "news": [
   {
    "date": "2026-12-09",
+   "time": "23:18",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "eurusd",
+    "usd"
+   ],
+   "title": "L'euro glisse sous 1,0900 $ après la Fed",
+   "title_en": "Euro slips below 1.0900 after the Fed",
+   "summary": "L'EUR/USD recule vers 1,0880, le dollar étant soutenu par la hausse unanime de la Fed et la perspective d'au moins 50 points de base de plus en 2027. Le CPI américain de jeudi est attendu à 3,7 % sur un an (2,9 % pour l'inflation de base). Les marchés s'attendent à ce que la BCE porte son taux de dépôt à 2,75 % la semaine prochaine.",
+   "summary_en": "EUR/USD eased toward 1.0880 as the dollar drew support from the Fed's unanimous hike and the prospect of at least 50 basis points more in 2027. Thursday's US CPI is forecast at 3.7% year over year (2.9% core). Markets expect the ECB to raise its deposit rate to 2.75% next week.",
+   "url": "https://www.fxstreet.com/news/eur-usd-price-forecast-declines-below-10900-bearish-vibe-remains-intact-below-100-day-sma-202612100418"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "23:05",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usdjpy",
+    "usd",
+    "audusd",
+    "nzdusd",
+    "usdchf"
+   ],
+   "title": "Le yen reste près de la zone d'intervention; la BNS se prononce jeudi",
+   "title_en": "Yen hovers near intervention zone; SNB decision due Thursday",
+   "summary": "L'USD/JPY est à 161,05 après un sommet de 161,68 mercredi, et l'indice dollar gagne 0,1 % à 104,65. L'AUD/USD cède 0,1 % à 0,6595 et le NZD/USD 0,09 % à 0,5431. Les marchés évaluent à 75 % la probabilité d'une autre hausse de la Fed en janvier; la Banque nationale suisse devrait laisser son taux à 0 % jeudi.",
+   "summary_en": "USD/JPY is at 161.05 after hitting 161.68 on Wednesday, and the dollar index is up 0.1% at 104.65. AUD/USD is down 0.1% at 0.6595 and NZD/USD down 0.09% at 0.5431. Markets price a 75% chance of another Fed hike in January; the Swiss National Bank is expected to hold at 0% on Thursday.",
+   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "22:51",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "L'Asie monte grâce aux technos : KOSPI +2,2 %, Nikkei +0,9 %",
+   "title_en": "Asia rises on tech rebound: KOSPI +2.2%, Nikkei +0.9%",
+   "summary": "Le KOSPI gagne 2,2 %, Taïwan 1 % et le Nikkei 0,9 %, un gain réduit par rapport au début de séance; SoftBank bondit de près de 6 %. Les contrats à terme américains reculent légèrement après la pause de Nscale, ce qui garde l'attention sur le financement de l'IA.",
+   "summary_en": "The KOSPI is up 2.2%, Taiwan 1% and the Nikkei 0.9%, trimming its early gain; SoftBank jumped nearly 6%. US futures edged lower after Nscale's construction pause, keeping the focus on AI financing.",
+   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099"
+  },
+  {
+   "date": "2026-12-09",
    "time": "22:13",
    "source": "FXStreet",
    "impact": "med",
@@ -2378,6 +2426,22 @@
    "summary": "Le GBP/USD baisse légèrement autour de 1,3033 en Asie, tandis que l'indice dollar (DXY) gagne 0,1 % à environ 104,70. Le CPI américain de novembre sort jeudi à 8 h 30 (heure de l'Est), avec un consensus de 3,7 %, inchangé. Le PIB mensuel britannique d'octobre suit vendredi, attendu à 0,1 % après 0,2 %.",
    "summary_en": "GBP/USD is slightly lower around 1.3033 in Asia, while the dollar index (DXY) is up 0.1% at about 104.70. November US CPI is due Thursday at 8:30 a.m. ET, with consensus at 3.7%, unchanged. UK monthly GDP for October follows Friday, expected at 0.1% after 0.2%.",
    "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-20-day-ema-to-act-as-key-barrier-202612100313"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "21:23",
+   "source": "CoinDesk",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "btcusd",
+    "spx500"
+   ],
+   "title": "Nscale suspend son centre de données d'IA : le bitcoin glisse à 48 900 $, le Nasdaq 100 à terme recule",
+   "title_en": "Nscale pauses AI data center: bitcoin slips to $48,900, Nasdaq 100 futures fall",
+   "summary": "Nscale, soutenue par Nvidia, suspend temporairement les travaux de son centre de Virginie-Occidentale, lié à un contrat de 45 milliards $ avec Anthropic, en attendant un financement prévu au premier trimestre de 2027. À l'annonce, les contrats à terme Nasdaq 100 ont perdu 1,5 % et le bitcoin plus de 2 %, à 48 900 $.",
+   "summary_en": "Nvidia-backed Nscale is temporarily pausing work on its West Virginia data center, tied to a $45 billion Anthropic contract, pending financing expected in the first quarter of 2027. On the news, Nasdaq 100 futures fell 1.5% and bitcoin more than 2% to $48,900.",
+   "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
   },
   {
    "date": "2026-12-09",
@@ -2440,39 +2504,6 @@
    "summary": "L'or au comptant cédait 1,1 % à 3 790,39 $ l'once à 20 h 19 (heure de l'Est), après avoir pris environ 2 % mercredi; l'argent perdait 2,7 % à 45,73 $. L'indice du dollar était presque stable à 104,61. La projection médiane de la Fed prévoit encore 50 points de base de hausses en 2027; le prochain catalyseur est le CPI américain de jeudi.",
    "summary_en": "Spot gold was down 1.1% at $3,790.39 an ounce at 20:19 ET after rising about 2% on Wednesday; silver fell 2.7% to $45.73. The dollar index was little changed at 104.61. The Fed's median projection shows another 50 basis points of hikes in 2027; Thursday's US CPI is the next catalyst.",
    "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:26",
-   "source": "Reuters via Yahoo Finance",
-   "impact": "med",
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "usd",
-    "usdjpy",
-    "btcusd"
-   ],
-   "title": "L'Asie rebondit après la Fed et le 10-Q de Nvidia : Nikkei +1,8 %, KOSPI jusqu'à +3,5 %",
-   "title_en": "Asia rebounds after the Fed and Nvidia's 10-Q: Nikkei +1.8%, KOSPI up as much as 3.5%",
-   "summary": "Le Nikkei gagne 1,8 %, Taïwan 2,4 % et l'indice MSCI Asie-Pacifique hors Japon 1 %; les contrats à terme S&P 500 cèdent 0,1 %. Le dollar-yen est à 161,15, le yen à son plus faible depuis l'intervention présumée d'il y a quatre mois, et le taux américain 10 ans monte à 4,961 %. Le Sénat n'a pas fait avancer son projet de financement : les fonds fédéraux expirent après minuit vendredi.",
-   "summary_en": "The Nikkei is up 1.8%, Taiwan 2.4% and MSCI Asia-Pacific ex-Japan 1%; S&P 500 futures slip 0.1%. Dollar/yen is at 161.15, the yen's weakest since suspected intervention four months ago, and the US 10-year yield rose to 4.961%. The Senate failed to advance its funding package: federal funding expires after midnight Friday.",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-markets-stage-relief-rally-012629538.html"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "20:23",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "title": "Nscale suspendra temporairement les travaux de son campus d'IA en Virginie-Occidentale",
-   "title_en": "Nscale to temporarily pause work at West Virginia AI campus",
-   "summary": "Nscale, soutenue par Nvidia, ralentit par étapes la construction de son campus Monarch, faute d'un financement complet; la reprise est prévue après la clôture du financement, attendue au T1 2027. Anthropic avait conclu en août une entente de 45 G$ pour y louer de la puissance de calcul. La nouvelle illustre la prudence des investisseurs envers les projets d'IA financés par la dette.",
-   "summary_en": "Nvidia-backed Nscale is ramping down construction of its Monarch campus in stages because full financing is not secured; work should resume after financing closes, expected in Q1 2027. Anthropic agreed in August to a $45 billion deal to rent computing power there. It highlights investor scrutiny of debt-financed AI projects.",
-   "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
   },
   {
    "date": "2026-12-09",
@@ -2971,35 +3002,6 @@
    "title": "Tokyo clôture en baisse : le Nikkei 225 recule de 1,07 %",
    "title_en": "Japan stocks lower at close of trade; Nikkei 225 down 1.07%",
    "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
-  },
-  {
-   "assets": [
-    "usoil",
-    "usd"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "CNBC",
-   "summary": "Une nouvelle frappe revendiquée par les Houthis, soutenus par l'Iran, a touché une tour de Riyad et fait 13 blessés, tandis que les États-Unis renforcent leurs sanctions sur le pétrole iranien. Cette escalade au Moyen-Orient ravive le risque sur l'offre de brut, un facteur de soutien pour le pétrole WTI.",
-   "summary_en": "A new strike claimed by Iran-backed Houthis hit a tower in Riyadh, injuring 13, as the U.S. doubles down on sanctions on Iranian oil. The Middle East escalation revives crude supply risk, a supportive factor for WTI oil.",
-   "time": "01:24",
-   "title": "Une frappe des Houthis sur une tour de Riyad fait 13 blessés; Washington durcit ses sanctions pétrolières contre l'Iran",
-   "title_en": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-   "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
-  },
-  {
-   "assets": [
-    "usdjpy"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com (Reuters)",
-   "summary": "Selon le Financial Times, repris par Reuters, Tokyo a protesté contre des demandes de Washington visant à ce que le Japon finance des réacteurs nucléaires et des projets de minéraux. Cette friction commerciale entre les deux alliés est à surveiller pour le yen (USD/JPY), à quelques heures de la décision de la Fed.",
-   "summary_en": "According to the Financial Times, as reported by Reuters, Tokyo has protested Washington's demands that Japan fund nuclear reactors and mineral projects. The trade friction between the two allies is worth watching for the yen (USD/JPY), hours ahead of the Fed decision.",
-   "time": "00:24",
-   "title": "Le Japon proteste contre les exigences américaines de financer des réacteurs nucléaires et des projets miniers (FT)",
-   "title_en": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports",
-   "url": "https://www.investing.com/news/commodities-news/japan-protests-usdemands-to-fund-nuclear-reactors-mineral-projects-ft-reports-5075402"
   }
  ],
  "live": {
