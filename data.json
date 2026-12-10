@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T21:47:59Z",
+ "updatedAt": "2026-12-10T22:14:05Z",
  "econ": {
   "values": {
    "adp": {
@@ -36941,8 +36941,50 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-10T17:17:16Z",
+  "asOf": "2026-12-10T22:13:56Z",
   "bankcalls": [
+   {
+    "bank": "ING",
+    "cat": "fx",
+    "market": "DXY",
+    "market_en": "DXY",
+    "dir": "range",
+    "target": "104,50 – 105,00 (consolidation en décembre)",
+    "target_en": "104.50 – 105.00 (December consolidation)",
+    "horizon": "décembre 2026",
+    "horizon_en": "December 2026",
+    "date": "2026-12-10",
+    "src": "FXStreet",
+    "url": "https://www.fxstreet.com/news/us-dollar-hawkish-fed-underpins-bullish-outlook-ing-202612100820"
+   },
+   {
+    "bank": "Barclays",
+    "cat": "cmd",
+    "market": "Brent",
+    "market_en": "Brent",
+    "dir": "range",
+    "target": "88 $ en moyenne en 2027 (relevé de 85 $)",
+    "target_en": "$88 average in 2027 (raised from $85)",
+    "horizon": "2027",
+    "horizon_en": "2027",
+    "date": "2026-12-10",
+    "src": "Reuters",
+    "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
+   },
+   {
+    "bank": "Barclays",
+    "cat": "cmd",
+    "market": "WTI",
+    "market_en": "WTI",
+    "dir": "range",
+    "target": "82 $ en moyenne en 2027",
+    "target_en": "$82 average in 2027",
+    "horizon": "2027",
+    "horizon_en": "2027",
+    "date": "2026-12-10",
+    "src": "Reuters",
+    "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
+   },
    {
     "bank": "ING",
     "cat": "fx",
@@ -36970,6 +37012,20 @@
     "target": "4 300 à 4 500 $ d’ici fin 2027 (abaissé)",
     "target_en": "$4,300–$4,500 by end-2027 (lowered)",
     "url": "https://www.indexbox.io/blog/wells-fargo-2027-outlook-gold-as-a-supply-chain-chokepoint-with-20-upside/"
+   },
+   {
+    "bank": "Morgan Stanley",
+    "cat": "cmd",
+    "market": "Brent",
+    "market_en": "Brent",
+    "dir": "short",
+    "target": "75 $ au T4 2027 (95 $ au T1, abaissé de 100 $)",
+    "target_en": "$75 in Q4 2027 ($95 in Q1, cut from $100)",
+    "horizon": "T4 2027",
+    "horizon_en": "Q4 2027",
+    "date": "2026-12-08",
+    "src": "Bloomberg (via Invezz)",
+    "url": "https://invezz.com/news/2026/12/09/oil-price-forecast-morgan-stanley-cuts-brent-95-75-2027/"
    },
    {
     "bank": "Rabobank",
@@ -37222,20 +37278,6 @@
     "target": "98,98 au T4 2027 (104,62 au T1 2027)",
     "target_en": "98.98 in Q4 2027 (104.62 in Q1 2027)",
     "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/"
-   },
-   {
-    "bank": "ING",
-    "cat": "fx",
-    "date": "2026-11-30",
-    "dir": "range",
-    "horizon": "semaine du 30 novembre",
-    "horizon_en": "week of November 30",
-    "market": "DXY",
-    "market_en": "DXY",
-    "src": "FXStreet",
-    "target": "104,00 – 104,60 cette semaine",
-    "target_en": "104.00–104.60 this week",
-    "url": "https://www.fxstreet.com/news/10460-us-dollar-extends-rally-as-markets-price-in-further-fed-tightening-202611301658"
    },
    {
     "bank": "Scotiabank",
@@ -38182,8 +38224,8 @@
     "cc": "US",
     "ccy": "USD",
     "cut": 0,
-    "hike": 70.5,
-    "hold": 29.5,
+    "hike": 80,
+    "hold": 20,
     "next": "2027-01-27",
     "rate": "4,00 – 4,25",
     "src": "CME FedWatch"
@@ -38228,9 +38270,9 @@
     "cut": null,
     "hike": null,
     "hold": null,
-    "next": "2026-12-10",
+    "next": "2027-03-18",
     "rate": "0,00",
-    "src": "BNS"
+    "src": "BNS (statu quo du 10 déc.)"
    },
    {
     "cb": "BoC",
@@ -38267,6 +38309,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2026-12-10",
+    "session": "ny",
+    "title": "New York : le Dow plonge de 1 587 points (−3,1 %) et le S&P 500 de 2,9 % sous l’effet d’une inflation tenace et d’une Fed restrictive; le dollar signe son plus fort bond de 2026",
+    "title_en": "New York: the Dow plunges 1,587 points (−3.1%) and the S&P 500 2.9% on sticky inflation and a hawkish Fed; the dollar posts its biggest jump of 2026",
+    "body": "Wall Street a subi sa pire séance en des mois : le S&P 500 a clôturé à 7 046,57 (−2,9 %), à 9,9 % sous son sommet, le Dow à 49 148,59 (−3,1 %) et le Nasdaq à 23 334,34 (−3,0 %) (AP). L’inflation de novembre est restée à 3,7 % sur un an, avec une inflation de base remontée à 2,9 %, au lendemain d’une hausse de la Fed qui prévoit encore deux hausses en 2027; les demandes de chômage sont montées à 193 000 (FXStreet). Les titres liés à l’IA et à l’immobilier ont mené la baisse, alors que le rendement à 10 ans a touché 4,99 % avant de revenir à 4,92 % (AP). Le dollar a profité des paris sur la Fed et de la recherche de sécurité, ce qui a fait chuter l’or (Bloomberg, FXStreet).",
+    "body_en": "Wall Street had its worst session in months: the S&P 500 closed at 7,046.57 (−2.9%), 9.9% below its record, the Dow at 49,148.59 (−3.1%) and the Nasdaq at 23,334.34 (−3.0%) (AP). November inflation held at 3.7% year over year, with core inflation up to 2.9%, a day after a Fed hike that still projects two more hikes in 2027; jobless claims rose to 193,000 (FXStreet). AI-related and housing stocks led the decline, while the 10-year yield touched 4.99% before easing to 4.92% (AP). The dollar benefited from Fed bets and safe-haven demand, which sent gold sharply lower (Bloomberg, FXStreet).",
+    "sections": {
+     "indices": {
+      "fr": "Le Russell 2000 a perdu 3,0 % à 2 653,03; Ciena a chuté de 13,1 % après un bénéfice décevant et Nvidia de 5 %, alors que Broadcom a gagné 2,5 % grâce à ses puces d’IA; Lennar (−3,3 %) et Builders FirstSource (−5,9 %) ont reculé sur la crainte de taux hypothécaires élevés (AP).",
+      "en": "The Russell 2000 lost 3.0% to 2,653.03; Ciena fell 13.1% after a disappointing profit and Nvidia 5%, while Broadcom gained 2.5% on its AI chips; Lennar (−3.3%) and Builders FirstSource (−5.9%) fell on fears of elevated mortgage rates (AP)."
+     },
+     "metals": {
+      "fr": "L’or est tombé à 3 719 $ en après-midi, en baisse de plus de 3,4 % sur la journée, pénalisé par le dollar fort et la perspective de nouvelles hausses de taux (FXStreet).",
+      "en": "Gold fell to $3,719 in the afternoon, down more than 3.4% on the day, hurt by the strong dollar and the prospect of further rate hikes (FXStreet)."
+     },
+     "forex": {
+      "fr": "L’indice Bloomberg du dollar a gagné 0,9 % pour clôturer à son plus haut depuis avril, le plus fort bond de l’année; le DXY atteignait 105,46 (+0,83 %), l’euro est tombé à son plus bas depuis mars 2025 et le yen à 161,72 par dollar (−0,4 %), son plus faible depuis la fin juillet (Bloomberg, FXStreet).",
+      "en": "The Bloomberg dollar index gained 0.9% to close at its highest since April, its biggest jump of the year; the DXY reached 105.46 (+0.83%), the euro fell to its weakest since March 2025 and the yen to 161.72 per dollar (−0.4%), its weakest since late July (Bloomberg, FXStreet)."
+     },
+     "crypto": {
+      "fr": "Le bitcoin est retombé sous 48 000 $ après avoir dépassé 50 000 $ la veille (AP).",
+      "en": "Bitcoin fell back below $48,000 after topping $50,000 the day before (AP)."
+     },
+     "energy": {
+      "fr": "Le Brent a résisté à la débandade et a clôturé à 90,18 $ le baril, en hausse de 0,5 % (AP).",
+      "en": "Brent held up amid the rout and settled at $90.18 a barrel, up 0.5% (AP)."
+     }
+    },
+    "sources": [
+     "https://www.947qdr.com/2026/12/10/19866/",
+     "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
+     "https://www.swissinfo.ch/eng/dollar-posts-biggest-jump-of-2026-on-fed-rate-bets,-haven-demand/92522728",
+     "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852"
+    ]
+   },
    {
     "date": "2026-12-10",
     "session": "lon",
@@ -39611,6 +39689,83 @@
   "research": [
    {
     "bank": "ING",
+    "date": "2026-12-10",
+    "topic": "FX",
+    "topic_en": "FX",
+    "title": "ING : la Fed restrictive soutient le dollar, mais le DXY devrait se consolider entre 104,50 et 105,00",
+    "title_en": "ING: a hawkish Fed supports the dollar, but the DXY should consolidate between 104.50 and 105.00",
+    "summary": "Chris Turner juge le contexte macro favorable au dollar, mais la saisonnalité de décembre pourrait l’affaiblir un peu; risque de baisse vers 103,70-104,00 si l’inflation déçoit ou si les actions corrigent.",
+    "summary_en": "Chris Turner sees a dollar-positive macro backdrop, but December seasonality could weaken it slightly; downside risk to 103.70-104.00 if inflation undershoots or equities correct.",
+    "url": "https://www.fxstreet.com/news/us-dollar-hawkish-fed-underpins-bullish-outlook-ing-202612100820"
+   },
+   {
+    "bank": "Commerzbank",
+    "date": "2026-12-10",
+    "topic": "TAUX",
+    "topic_en": "RATES",
+    "title": "Commerzbank : le marché sous-estime le risque de nouvelles hausses de la Fed",
+    "title_en": "Commerzbank: markets underestimate the risk of further Fed hikes",
+    "summary": "Ses économistes prévoient une autre hausse en mars, avec un risque de hausses supplémentaires; le dollar aurait besoin d’une réévaluation plus restrictive pour progresser face à l’euro.",
+    "summary_en": "Its economists expect another hike in March, with upside risk of more; the dollar would need a more hawkish repricing to gain against the euro.",
+    "url": "https://www.fxstreet.com/news/us-dollar-fed-risk-underpriced-commerzbank-202612100647"
+   },
+   {
+    "bank": "MUFG",
+    "date": "2026-12-10",
+    "topic": "FX",
+    "topic_en": "FX",
+    "title": "MUFG : les hausses de la Fed en 2027 probablement concentrées en janvier et en mars",
+    "title_en": "MUFG: the Fed’s 2027 hikes are likely front-loaded into January and March",
+    "summary": "Le DXY a touché 105,25 après la Fed avant de revenir vers 104,60; l’écart 2-10 ans s’est réduit à 16 pb, un pas vers l’inversion qui signale souvent un ralentissement.",
+    "summary_en": "The DXY hit 105.25 after the Fed before slipping toward 104.60; the 2s10s spread narrowed to 16 bp, a step toward inversion that often signals slowing growth.",
+    "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-10-december-2026"
+   },
+   {
+    "bank": "Morgan Stanley",
+    "date": "2026-12-10",
+    "topic": "TAUX",
+    "topic_en": "RATES",
+    "title": "Morgan Stanley prévoit trois hausses de la Fed en 2027, jusqu’à 4,75-5,00 %",
+    "title_en": "Morgan Stanley expects three Fed hikes in 2027, to 4.75-5.00%",
+    "summary": "Selon un tableau de Reuters, la banque voit des hausses en janvier, mars et avril; BofA, JPMorgan, Deutsche Bank, UBS et Barclays en prévoient deux (4,50-4,75 %).",
+    "summary_en": "According to a Reuters factbox, the bank sees hikes in January, March and April; BofA, JPMorgan, Deutsche Bank, UBS and Barclays expect two (4.50-4.75%).",
+    "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747"
+   },
+   {
+    "bank": "Citi",
+    "date": "2026-12-10",
+    "topic": "TAUX",
+    "topic_en": "RATES",
+    "title": "Citi voit une hausse de la Fed en janvier, puis trois baisses jusqu’à 3,50-3,75 % fin 2027",
+    "title_en": "Citi sees a Fed hike in January, then three cuts to 3.50-3.75% by end-2027",
+    "summary": "Citi se démarque dans le tableau de Reuters avec des baisses en juin, septembre et novembre; Goldman Sachs prévoit une hausse en mars puis une baisse en novembre.",
+    "summary_en": "Citi stands out in the Reuters factbox with cuts in June, September and November; Goldman Sachs expects a hike in March then a cut in November.",
+    "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747"
+   },
+   {
+    "bank": "Barclays",
+    "date": "2026-12-10",
+    "topic": "PÉTROLE",
+    "topic_en": "OIL",
+    "title": "Barclays relève sa prévision 2027 pour le Brent à 88 $",
+    "title_en": "Barclays raises its 2027 Brent forecast to $88",
+    "summary": "La banque relève le Brent de 85 $ à 88 $ et voit le WTI à 82 $ en 2027, citant des stocks en baisse et un marché plus serré que prévu; risques orientés à la hausse (Reuters).",
+    "summary_en": "The bank raises Brent from $85 to $88 and sees WTI at $82 in 2027, citing falling inventories and a tighter-than-expected market; risks skewed to the upside (Reuters).",
+    "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
+   },
+   {
+    "bank": "Morgan Stanley",
+    "date": "2026-12-08",
+    "topic": "PÉTROLE",
+    "topic_en": "OIL",
+    "title": "Morgan Stanley abaisse le Brent du T1 2027 à 95 $ et le voit à 75 $ au T4",
+    "title_en": "Morgan Stanley cuts Q1 2027 Brent to $95 and sees $75 by Q4",
+    "summary": "La banque anticipe un surplus mondial d’environ 2,8 millions de barils par jour en 2027, mais garde une prime de risque liée au Moyen-Orient à court terme (Bloomberg).",
+    "summary_en": "The bank expects a global surplus of about 2.8 million barrels a day in 2027, but keeps a Middle East risk premium near term (Bloomberg).",
+    "url": "https://invezz.com/news/2026/12/09/oil-price-forecast-morgan-stanley-cuts-brent-95-75-2027/"
+   },
+   {
+    "bank": "ING",
     "date": "2026-12-09",
     "summary": "ING juge que les écarts de taux limitent la baisse de l’USD/CAD au T1 2027; un recul plus marqué est attendu à partir du T2, même si la Banque du Canada ne livre qu’une hausse de plus en 2027.",
     "summary_en": "ING says rate differentials limit USD/CAD downside in Q1 2027; it sees a more significant decline from Q2, even if the Bank of Canada delivers only one more hike in 2027.",
@@ -40191,83 +40346,6 @@
     "topic": "FX",
     "topic_en": "FX",
     "url": "https://en.bloomingbit.io/feed/news/124503"
-   },
-   {
-    "bank": "Morgan Stanley",
-    "date": "2026-11-16",
-    "summary": "Les perspectives 2027 de Morgan Stanley placent l’or à 5 250 $ l’once à la fin de 2027, avec un S&P 500 à 8 700 et une croissance des bénéfices d’environ 14 % (MarketScreener).",
-    "summary_en": "Morgan Stanley’s 2027 outlook puts gold at $5,250 an ounce by end-2027, alongside an S&P 500 at 8,700 and earnings growth of about 14% (MarketScreener).",
-    "title": "Morgan Stanley vise 5 250 $ pour l’or à la fin de 2027",
-    "title_en": "Morgan Stanley targets $5,250 for gold at end-2027",
-    "topic": "OR",
-    "topic_en": "GOLD",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-and-morgan-stanley-reveal-their-bets-for-2027-ce785eddd98bf027"
-   },
-   {
-    "bank": "Morgan Stanley",
-    "date": "2026-11-16",
-    "summary": "Contrairement à Goldman, qui voit le dollar s’affaiblir graduellement en 2027, Morgan Stanley prévoit un dollar fort, avec le DXY à 105 et l’EUR/USD à 1,08 (horizon non précisé dans l’article).",
-    "summary_en": "Unlike Goldman, which sees the dollar weakening gradually in 2027, Morgan Stanley expects a strong dollar, with the DXY at 105 and EUR/USD at 1.08 (horizon not specified in the article).",
-    "title": "Morgan Stanley s’attend à un dollar qui reste fort : DXY à 105, EUR/USD à 1,08",
-    "title_en": "Morgan Stanley expects the dollar to stay strong: DXY at 105, EUR/USD at 1.08",
-    "topic": "FX",
-    "topic_en": "FX",
-    "url": "https://www.marketscreener.com/news/goldman-sachs-and-morgan-stanley-reveal-their-bets-for-2027-ce785eddd98bf027"
-   },
-   {
-    "bank": "Morgan Stanley",
-    "date": "2026-11-16",
-    "summary": "L’équipe de Michael Wilson fonde sa cible sur 19 fois un BPA prévisionnel de 458 $ et juge la récente correction, proche de sa zone de soutien de 7 100 à 7 300, comme un point d’entrée intéressant; les industrielles sont son secteur préféré. Le principal risque cité est une politique monétaire plus restrictive que prévu.",
-    "summary_en": "Michael Wilson’s team bases the target on 19 times forward EPS of $458 and sees the recent correction, near its 7,100–7,300 support zone, as an attractive entry point; industrials are its top sector pick. The main risk cited is tighter-than-expected monetary policy.",
-    "title": "Morgan Stanley relève sa cible sur 12 mois du S&P 500 à 8 700",
-    "title_en": "Morgan Stanley raises its 12-month S&P 500 target to 8,700",
-    "topic": "ACTIONS",
-    "topic_en": "EQUITIES",
-    "url": "https://www.investing.com/news/stock-market-news/barclays-joins-morgan-stanley-in-seeing-sp-500-at-8700-by-end2027-5029238"
-   },
-   {
-    "bank": "Barclays",
-    "date": "2026-11-16",
-    "summary": "Venu Krishna abaisse légèrement sa cible de fin 2027 (de 8 800 à 8 700) mais relève son BPA 2027 à 434 $ et garde 7 950 pour fin 2026; il estime que les acheteurs de la vente liée à l’IA seront récompensés, tout en voyant la hausse des taux de la Fed limiter les valorisations.",
-    "summary_en": "Venu Krishna trims his end-2027 target slightly (from 8,800 to 8,700) but raises 2027 EPS to $434 and keeps 7,950 for end-2026; he expects buyers of the AI-driven sell-off to be rewarded, while Fed hikes limit valuation gains.",
-    "title": "Barclays vise 8 700 pour le S&P 500 à la fin de 2027",
-    "title_en": "Barclays targets 8,700 for the S&P 500 at end-2027",
-    "topic": "ACTIONS",
-    "topic_en": "EQUITIES",
-    "url": "https://www.investing.com/news/stock-market-news/barclays-joins-morgan-stanley-in-seeing-sp-500-at-8700-by-end2027-5029238"
-   },
-   {
-    "bank": "JPMorgan",
-    "date": "2026-11-16",
-    "summary": "JPMorgan note que la croissance des bénéfices des sept géants de la techno est passée sous celle du reste du S&P 500 pour la première fois depuis 2022, ce qui appuie selon la banque son scénario d’un leadership boursier plus large.",
-    "summary_en": "JPMorgan notes that earnings growth for the seven tech giants fell below that of the rest of the S&P 500 for the first time since 2022, which the bank says supports its call for broader market leadership.",
-    "title": "JPMorgan : la croissance des bénéfices des « 7 magnifiques » passe sous celle du reste du S&P 500",
-    "title_en": "JPMorgan: Mag-7 earnings growth falls below the rest of the S&P 500",
-    "topic": "ACTIONS",
-    "topic_en": "EQUITIES",
-    "url": "https://www.investing.com/news/stock-market-news/dow-jones-nasdaq-sp-500-weekly-preview-nvidia-earnings-anthropic-ipo-on-deck-5029447"
-   },
-   {
-    "bank": "Goldman Sachs",
-    "date": "2026-11-15",
-    "summary": "Goldman prévoit un Brent moyen de 88 $ et un WTI moyen de 78 $ en 2027, puis 78 $ et 70 $ à la fin de l’année, avec un surplus d’environ 2 millions de barils par jour. La banque signale toutefois un risque de hausse à court terme si les attaques contre le transport maritime s’intensifient.",
-    "summary_en": "Goldman forecasts Brent averaging $88 and WTI $78 in 2027, then $78 and $70 at year-end, with a surplus of about 2 million barrels per day. The bank flags near-term upside risk if attacks on shipping intensify.",
-    "title": "Goldman voit le Brent à 78 $ à la fin de 2027, avec un surplus important",
-    "title_en": "Goldman sees Brent at $78 by end-2027 amid a sizeable surplus",
-    "topic": "PÉTROLE",
-    "topic_en": "OIL",
-    "url": "https://boereport.com/2026/11/15/goldman-sees-brent-easing-to-78-a-barrel-by-end-2027-as-markets-adapt/"
-   },
-   {
-    "bank": "MUFG",
-    "date": "2026-11-13",
-    "summary": "Après le bond des rendements américains sur l’IPC, MUFG juge que le dollar peut poursuivre sa hausse, le marché intégrant davantage trois hausses de la Fed (décembre, janvier, mars). Pour l’USD/JPY, revenu au-dessus de 160, la banque voit une intervention possible entre 160 et le sommet de 164 de cette année.",
-    "summary_en": "After the jump in U.S. yields on CPI, MUFG says the dollar can extend its rally as markets price more of three Fed hikes (December, January, March). For USD/JPY, back above 160, the bank sees possible intervention between 160 and this year’s 164 high.",
-    "title": "MUFG : le dollar peut encore monter, risque d’intervention sur le yen entre 160 et 164",
-    "title_en": "MUFG: the dollar can climb further, yen intervention risk between 160 and 164",
-    "topic": "FX",
-    "topic_en": "FX",
-    "url": "https://www.mufgresearch.com/fx/fx-weekly-13-november-2026/"
    }
   ]
  },
