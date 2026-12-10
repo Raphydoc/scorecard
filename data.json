@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T09:47:24Z",
+ "updatedAt": "2026-12-10T10:47:37Z",
  "econ": {
   "values": {
    "adp": {
@@ -2365,41 +2365,88 @@
  },
  "news": [
   {
+   "assets": [
+    "usd",
+    "xauusd",
+    "nasdaq",
+    "spx500",
+    "eurusd",
+    "usdjpy"
+   ],
    "date": "2026-12-10",
-   "time": "04:17",
-   "source": "Investing.com",
+   "impact": "high",
+   "source": "FXStreet",
+   "summary": "Le consensus est de 3,7 % sur un an (inchangé) et de -0,1 % sur un mois; l'inflation de base est attendue à 2,9 % sur un an, contre 2,6 % en octobre, selon Investing.com. IronFX note qu'une inflation plus forte pourrait pousser la Fed à agir et soutenir le dollar, alors qu'un ralentissement pourrait le faire reculer. Les demandes hebdomadaires de chômage sortent aussi aujourd'hui.",
+   "summary_en": "Consensus is 3.7% year over year (unchanged) and -0.1% on the month; core inflation is expected at 2.9% year over year versus 2.6% in October, per Investing.com. IronFX notes that faster inflation could push the Fed to act and support the dollar, while a slowdown could weigh on it. Weekly jobless claims are also due today.",
+   "time": "05:24",
+   "title": "Le CPI américain de novembre sort ce matin à 8 h 30, au lendemain de la Fed",
+   "title_en": "November US CPI due this morning at 8:30 ET, a day after the Fed",
+   "url": "https://www.fxstreet.com/analysis/us-november-cpi-rates-coming-up-202612101024"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "05:09",
+   "source": "MarketWatch",
    "impact": "med",
+   "assets": [
+    "usd",
+    "xauusd",
+    "spx500",
+    "nasdaq"
+   ],
+   "title": "Fed : une, deux ou trois autres hausses? Les économistes de Wall Street sont divisés",
+   "title_en": "One more rate hike, two or three? Wall Street economists split after Warsh's Fed press conference",
+   "summary": "Après la conférence de presse de Kevin Warsh, les économistes de Wall Street ne s'entendent pas sur le nombre de hausses de taux à venir : une, deux ou trois. Le rythme de la Fed influence directement le dollar, l'or et les indices.",
+   "summary_en": "After Kevin Warsh's press conference, Wall Street economists disagree on how many more rate hikes are coming: one, two or three. The Fed's pace directly affects the dollar, gold and stock indexes.",
+   "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6"
+  },
+  {
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Broadcom monte de 1,5 % avant l'ouverture après des résultats records grâce à l'IA",
-   "title_en": "Broadcom rises 1.5% premarket after record results driven by AI",
+   "date": "2026-12-10",
+   "impact": "high",
+   "source": "Investing.com",
+   "summary": "Nvidia est à peu près stable avant l'ouverture jeudi, après un gain de 2,28 % mercredi. Son 10-Q évoque des amendes potentiellement importantes liées à des livraisons à Taïwan, des faiblesses de contrôle interne sans correction des résultats passés, et le salaire du PDG Jensen Huang passe à 1 $. Huang doit témoigner à huis clos devant des élus jeudi.",
+   "summary_en": "Nvidia is roughly flat premarket Thursday after rising 2.28% Wednesday. Its 10-Q warns of potentially material fines tied to Taiwan deliveries and of internal control weaknesses, with no misstatement of past results, and CEO Jensen Huang's salary is cut to $1. Huang is expected to testify behind closed doors to lawmakers Thursday.",
+   "time": "04:46",
+   "title": "Nvidia : le 10-Q retardé évoque des amendes « importantes »; le titre stagne avant l'ouverture",
+   "title_en": "Nvidia shares muted after delayed 10-Q warns of \"material\" fines",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+  },
+  {
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les revenus du quatrième trimestre ont bondi de 97 % à 35,4 milliards $, dont 22,3 milliards pour les puces d'IA (+245 %); le premier trimestre est attendu à environ 38,7 milliards $. Broadcom relève sa prévision de revenus d'IA pour 2027 à 125 milliards $, contre 115 milliards. Malgré cette hausse, les grands indices américains reculent avant l'ouverture, en attendant le CPI.",
    "summary_en": "Fourth-quarter revenue jumped 97% to $35.4 billion, including $22.3 billion from AI chips (+245%); first-quarter revenue is forecast at about $38.7 billion. Broadcom raised its 2027 AI revenue guidance to $125 billion from $115 billion. Despite the gain, major US indexes are lower premarket ahead of CPI.",
+   "time": "04:17",
+   "title": "Broadcom monte de 1,5 % avant l'ouverture après des résultats records grâce à l'IA",
+   "title_en": "Broadcom rises 1.5% premarket after record results driven by AI",
    "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-climbing-today-93CH-5078514"
   },
   {
-   "date": "2026-12-10",
-   "time": "04:16",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "usoil",
     "xauusd",
     "eurusd"
    ],
-   "title": "Ukraine : Rubio dit Zelensky « ingrat » envers Trump et se montre pessimiste sur les pourparlers",
-   "title_en": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "Le secrétaire d'État américain Marco Rubio juge le président ukrainien « ingrat » envers Donald Trump et dresse un sombre portrait des pourparlers pour mettre fin à la guerre entre la Russie et l'Ukraine. Résumé tiré du titre seulement (article non accessible). Le dossier peut toucher le pétrole, l'or et l'euro.",
    "summary_en": "US Secretary of State Marco Rubio called Ukraine's president 'ungrateful' to Donald Trump and offered a grim view of talks to end the Russia-Ukraine war. Summary based on the headline only (article not accessible). The issue can affect oil, gold and the euro.",
+   "time": "04:16",
+   "title": "Ukraine : Rubio dit Zelensky « ingrat » envers Trump et se montre pessimiste sur les pourparlers",
+   "title_en": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
    "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html"
   },
   {
-   "date": "2026-12-10",
-   "time": "04:15",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usd",
     "eurusd",
@@ -2407,138 +2454,154 @@
     "audusd",
     "xauusd"
    ],
-   "title": "Obligations : les taux mondiaux restent près de creux de plusieurs mois malgré la Fed",
-   "title_en": "Global yields cling near multi-month lows as haven flows defy Fed hike",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les craintes sur les valorisations de l'IA poussent les investisseurs vers les obligations : le taux allemand à 10 ans est à 3,174 %, près d'un creux de quatre mois, et le japonais à 2,636 %, au plus bas depuis plus de deux semaines. Des hausses de taux de la BCE et de la Banque du Japon sont attendues la semaine prochaine. Un CPI américain plus fort que prévu jeudi pourrait ramener le taux américain à 10 ans au-dessus de 5 %.",
    "summary_en": "Worries about AI valuations are pushing investors into bonds: Germany's 10-year yield is at 3.174%, near a four-month low, and Japan's at 2.636%, its lowest in more than two weeks. The ECB and the Bank of Japan are expected to hike next week. A hotter-than-expected US CPI on Thursday could push the US 10-year yield back above 5%.",
+   "time": "04:15",
+   "title": "Obligations : les taux mondiaux restent près de creux de plusieurs mois malgré la Fed",
+   "title_en": "Global yields cling near multi-month lows as haven flows defy Fed hike",
    "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455"
   },
   {
    "date": "2026-12-10",
-   "time": "03:30",
-   "source": "FXStreet",
-   "impact": "med",
-   "assets": [
-    "usdchf",
-    "usd"
-   ],
-   "title": "La BNS laisse son taux à 0 % et relève un peu ses prévisions d'inflation",
-   "title_en": "SNB holds rate at 0% and nudges up inflation forecasts",
-   "summary": "La Banque nationale suisse maintient son taux directeur à 0 %, comme prévu. Selon son communiqué, l'inflation atteindrait 0,9 % en 2027 et en 2028, contre 0,8 % prévu en septembre. L'écart avec la Fed (4,00 % à 4,25 %) reste large, un élément clé pour l'USD/CHF.",
-   "summary_en": "The Swiss National Bank kept its policy rate at 0%, as expected. According to its statement, inflation should average 0.9% in 2027 and 2028, versus 0.8% forecast in September. The gap with the Fed (4.00%-4.25%) stays wide, a key factor for USD/CHF.",
-   "url": "https://www.fxstreet.com/news/swiss-national-bank-leaves-interest-rates-unchanged-at-0-202612100831"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "03:19",
+   "time": "04:06",
    "source": "Investing.com",
    "impact": "med",
    "assets": [
     "nasdaq",
     "spx500",
+    "us30"
+   ],
+   "title": "Les contrats à terme américains reculent : Nasdaq 100 -1,1 % avant le CPI",
+   "title_en": "U.S. futures fall ahead of CPI: Nasdaq 100 down 1.1%",
+   "summary": "À 3 h 10, les contrats à terme sur le Nasdaq 100 perdaient 1,1 %, ceux du S&P 500 et du Dow 0,7 %, ce qui efface le gain de la veille en soirée. Kevin Warsh dit ne pas être « particulièrement concentré » sur la Bourse, et la Fed prévoit deux autres hausses en 2027. Le marché attend le CPI de novembre.",
+   "summary_en": "At 3:10 ET, Nasdaq 100 futures were down 1.1% and S&P 500 and Dow futures 0.7%, erasing the previous evening's gain. Kevin Warsh said he is not \"terribly focused\" on equity markets, and the Fed projects two more hikes in 2027. Markets await November CPI.",
+   "url": "https://ca.investing.com/news/economy-news/nvidia-flags-material-fines-warsh-comments-cpi-ahead--whats-moving-markets-5006141"
+  },
+  {
+   "assets": [
+    "usdchf",
     "usd"
    ],
-   "title": "Les bourses européennes reculent après la Fed et le dossier Nvidia",
-   "title_en": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
+   "summary": "La Banque nationale suisse maintient son taux directeur à 0 %, comme prévu. Selon son communiqué, l'inflation atteindrait 0,9 % en 2027 et en 2028, contre 0,8 % prévu en septembre. L'écart avec la Fed (4,00 % à 4,25 %) reste large, un élément clé pour l'USD/CHF.",
+   "summary_en": "The Swiss National Bank kept its policy rate at 0%, as expected. According to its statement, inflation should average 0.9% in 2027 and 2028, versus 0.8% forecast in September. The gap with the Fed (4.00%-4.25%) stays wide, a key factor for USD/CHF.",
+   "time": "03:30",
+   "title": "La BNS laisse son taux à 0 % et relève un peu ses prévisions d'inflation",
+   "title_en": "SNB holds rate at 0% and nudges up inflation forecasts",
+   "url": "https://www.fxstreet.com/news/swiss-national-bank-leaves-interest-rates-unchanged-at-0-202612100831"
+  },
+  {
+   "assets": [
+    "nasdaq",
+    "spx500",
+    "usd"
+   ],
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le STOXX 600 cède 0,2 % en matinée; le DAX perd 0,3 % et le CAC 40, 0,1 %. La Fed prévoit maintenant un taux médian de 4,6 % en 2027, contre 4,1 % en septembre, et les marchés voient environ deux chances sur trois d'une autre hausse en janvier. Le CPI américain sort à 8 h 30 (heure de l'Est).",
    "summary_en": "The STOXX 600 is down 0.2% in morning trading; the DAX is off 0.3% and the CAC 40 0.1%. The Fed's median 2027 rate projection rose to 4.6% from 4.1% in September, and markets see roughly a two-thirds chance of another hike in January. US CPI is due at 8:30 a.m. ET.",
+   "time": "03:19",
+   "title": "Les bourses européennes reculent après la Fed et le dossier Nvidia",
+   "title_en": "European shares slip as hawkish Fed and Nvidia risk sour mood",
    "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-hawkish-fed-and-nvidia-risk-sour-mood-5078335"
   },
   {
-   "date": "2026-12-10",
-   "time": "02:27",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "eurusd",
     "usd"
    ],
-   "title": "L'euro glisse sous 1,0880 $ : l'inflation allemande ralentit à 2,7 %",
-   "title_en": "Euro slips below 1.0880 as German inflation slows to 2.7%",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'EUR/USD recule sous 1,0880 après avoir été repoussé vers 1,0900. L'inflation harmonisée allemande est confirmée à 2,7 % sur un an en novembre, contre 2,9 % en octobre. Le marché attend maintenant le CPI américain de 8 h 30 (heure de l'Est), prévu à 3,7 % sur un an.",
    "summary_en": "EUR/USD fell below 1.0880 after being rejected near 1.0900. German harmonized inflation was confirmed at 2.7% year over year in November, down from 2.9% in October. Markets now await US CPI at 8:30 a.m. ET, forecast at 3.7% year over year.",
+   "time": "02:27",
+   "title": "L'euro glisse sous 1,0880 $ : l'inflation allemande ralentit à 2,7 %",
+   "title_en": "Euro slips below 1.0880 as German inflation slows to 2.7%",
    "url": "https://www.fxstreet.com/news/euro-edges-lower-as-german-data-confirms-that-inflation-moderated-in-november-202612100727"
   },
   {
-   "date": "2026-12-10",
-   "time": "01:54",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "usd",
     "eurusd"
    ],
-   "title": "L'indice dollar tient près de 104,65; Commerzbank juge le risque de la Fed sous-estimé",
-   "title_en": "Dollar index holds near 104.65; Commerzbank sees Fed risk as underpriced",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "Le DXY se négocie autour de 104,65 en début de séance européenne, avant le CPI. Les marchés évaluent à 73,5 % la probabilité d'une autre hausse de la Fed fin janvier, selon l'outil FedWatch du CME. Commerzbank note que le bond du dollar après la Fed s'est effacé en moins d'une heure et que les marchés sous-estiment peut-être son ton ferme.",
    "summary_en": "The DXY trades around 104.65 in early European trading, ahead of CPI. Markets price a 73.5% chance of another Fed hike in late January, according to CME FedWatch. Commerzbank notes the dollar's post-Fed jump was reversed within an hour and that markets may be underestimating the Fed's hawkish stance.",
+   "time": "01:54",
+   "title": "L'indice dollar tient près de 104,65; Commerzbank juge le risque de la Fed sous-estimé",
+   "title_en": "Dollar index holds near 104.65; Commerzbank sees Fed risk as underpriced",
    "url": "https://www.fxstreet.com/news/us-dollar-index-price-forecast-holds-gains-above-10450-bullish-vibe-remains-intact-202612100654"
   },
   {
-   "date": "2026-12-10",
-   "time": "01:13",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "xagusd",
     "usd"
    ],
-   "title": "L'argent chute de plus de 3 % vers 45,50 $ après la Fed",
-   "title_en": "Silver tumbles more than 3% to near $45.50 after the Fed",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'argent perd un peu plus de 3 % vers 45,50 $ l'once en début de séance européenne, sous sa moyenne mobile de 20 jours (environ 45,90 $). La Fed prévoit deux autres hausses en 2027, plus que le marché n'en attendait, ce qui nuit aux métaux sans rendement. Le CPI américain sort à 8 h 30 (heure de l'Est); la prévision est de -0,1 % sur un mois.",
    "summary_en": "Silver fell just over 3% to near $45.50 an ounce in early European trade, below its 20-day average (about $45.90). The Fed projects two more hikes in 2027, more than the market expected, which hurts non-yielding metals. US CPI is due at 8:30 a.m. ET; the forecast is -0.1% on the month.",
+   "time": "01:13",
+   "title": "L'argent chute de plus de 3 % vers 45,50 $ après la Fed",
+   "title_en": "Silver tumbles more than 3% to near $45.50 after the Fed",
    "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-tumbles-to-near-4550-as-fed-signals-two-rate-hikes-for-2027-202612100613"
   },
   {
-   "date": "2026-12-10",
-   "time": "00:15",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad"
    ],
-   "title": "Le WTI glisse sous 81,50 $ après la hausse des stocks américains",
-   "title_en": "WTI slips below $81.50 as US crude stocks rise",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "Le WTI recule vers 81,40 $ le baril. Les stocks américains de brut ont augmenté de 2,362 millions de barils dans la semaine terminée le 4 décembre, contre 1,5 million attendu. Les attaques récentes près de Fujaïrah, que TD Securities qualifie d'escalade stratégique de l'Iran, maintiennent toutefois une prime de risque.",
    "summary_en": "WTI eased to about $81.40 a barrel. US crude stocks rose 2.362 million barrels in the week ended December 4, versus 1.5 million expected. Recent attacks near Fujairah, which TD Securities calls a strategic escalation from Iran, still support a risk premium.",
+   "time": "00:15",
+   "title": "Le WTI glisse sous 81,50 $ après la hausse des stocks américains",
+   "title_en": "WTI slips below $81.50 as US crude stocks rise",
    "url": "https://www.fxstreet.com/news/wti-drifts-lower-below-8150-as-us-crude-stocks-rise-202612100515"
   },
   {
-   "date": "2026-12-09",
-   "time": "23:59",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "usdjpy",
     "usd"
    ],
-   "title": "L'USD/JPY hésite sous 161 entre la Fed et les attentes de hausse de la BoJ",
-   "title_en": "USD/JPY hesitates below 161 between the Fed and BoJ hike bets",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'USD/JPY se négocie près de 160,75, après avoir touché mercredi son plus haut depuis la fin juillet. Les prix de gros japonais ont accéléré à 7,7 % sur un an en novembre; les attentes de hausse de la Banque du Japon et les craintes d'intervention soutiennent le yen. Le ton ferme de la Fed et les tensions au Moyen-Orient appuient le dollar avant le CPI.",
    "summary_en": "USD/JPY trades near 160.75 after hitting its highest since late July on Wednesday. Japan's wholesale inflation accelerated to 7.7% year over year in November; BoJ hike bets and intervention fears support the yen. The hawkish Fed and Middle East tensions back the dollar ahead of CPI.",
+   "time": "23:59",
+   "title": "L'USD/JPY hésite sous 161 entre la Fed et les attentes de hausse de la BoJ",
+   "title_en": "USD/JPY hesitates below 161 between the Fed and BoJ hike bets",
    "url": "https://fxstreet.com/news/usd-jpy-price-forecast-retains-bullish-bias-around-16100-close-to-multi-month-high-202612100459"
   },
   {
-   "date": "2026-12-09",
-   "time": "23:48",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "btcusd",
     "nasdaq"
    ],
-   "title": "Le bitcoin retombe sous 49 000 $ avant le CPI américain",
-   "title_en": "Bitcoin falls back below $49,000 ahead of US CPI",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Le bitcoin perd près de 3 % depuis minuit UTC, après avoir approché 51 000 $ mercredi, et les contrats à terme Nasdaq cèdent 1 % à 26 593 points. Le CPI de novembre est attendu à 3,7 % sur un an et 2,9 % pour l'inflation de base; un chiffre plus faible pourrait affaiblir les arguments pour d'autres hausses de la Fed.",
    "summary_en": "Bitcoin is down almost 3% since midnight UTC after nearing $51,000 on Wednesday, and Nasdaq futures are off 1% at 26,593. November CPI is expected at 3.7% year over year and 2.9% core; a softer reading could weaken the case for more Fed hikes.",
+   "time": "23:48",
+   "title": "Le bitcoin retombe sous 49 000 $ avant le CPI américain",
+   "title_en": "Bitcoin falls back below $49,000 ahead of US CPI",
    "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
   },
   {
-   "date": "2026-12-09",
-   "time": "23:05",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usdjpy",
     "usd",
@@ -2546,305 +2609,277 @@
     "nzdusd",
     "usdchf"
    ],
-   "title": "Le yen reste près de la zone d'intervention; la BNS se prononce jeudi",
-   "title_en": "Yen hovers near intervention zone; SNB decision due Thursday",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'USD/JPY est à 161,05 après un sommet de 161,68 mercredi, et l'indice dollar gagne 0,1 % à 104,65. L'AUD/USD cède 0,1 % à 0,6595 et le NZD/USD 0,09 % à 0,5431. Les marchés évaluent à 75 % la probabilité d'une autre hausse de la Fed en janvier; la Banque nationale suisse devrait laisser son taux à 0 % jeudi.",
    "summary_en": "USD/JPY is at 161.05 after hitting 161.68 on Wednesday, and the dollar index is up 0.1% at 104.65. AUD/USD is down 0.1% at 0.6595 and NZD/USD down 0.09% at 0.5431. Markets price a 75% chance of another Fed hike in January; the Swiss National Bank is expected to hold at 0% on Thursday.",
+   "time": "23:05",
+   "title": "Le yen reste près de la zone d'intervention; la BNS se prononce jeudi",
+   "title_en": "Yen hovers near intervention zone; SNB decision due Thursday",
    "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107"
   },
   {
-   "date": "2026-12-09",
-   "time": "22:51",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "L'Asie monte grâce aux technos : KOSPI +2,2 %, Nikkei +0,9 %",
-   "title_en": "Asia rises on tech rebound: KOSPI +2.2%, Nikkei +0.9%",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le KOSPI gagne 2,2 %, Taïwan 1 % et le Nikkei 0,9 %, un gain réduit par rapport au début de séance; SoftBank bondit de près de 6 %. Les contrats à terme américains reculent légèrement après la pause de Nscale, ce qui garde l'attention sur le financement de l'IA.",
    "summary_en": "The KOSPI is up 2.2%, Taiwan 1% and the Nikkei 0.9%, trimming its early gain; SoftBank jumped nearly 6%. US futures edged lower after Nscale's construction pause, keeping the focus on AI financing.",
+   "time": "22:51",
+   "title": "L'Asie monte grâce aux technos : KOSPI +2,2 %, Nikkei +0,9 %",
+   "title_en": "Asia rises on tech rebound: KOSPI +2.2%, Nikkei +0.9%",
    "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099"
   },
   {
-   "date": "2026-12-09",
-   "time": "22:13",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "gbpusd",
     "usd"
    ],
-   "title": "La livre sterling recule vers 1,3033 $ avant le CPI américain",
-   "title_en": "Pound eases to around $1.3033 ahead of US CPI",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "Le GBP/USD baisse légèrement autour de 1,3033 en Asie, tandis que l'indice dollar (DXY) gagne 0,1 % à environ 104,70. Le CPI américain de novembre sort jeudi à 8 h 30 (heure de l'Est), avec un consensus de 3,7 %, inchangé. Le PIB mensuel britannique d'octobre suit vendredi, attendu à 0,1 % après 0,2 %.",
    "summary_en": "GBP/USD is slightly lower around 1.3033 in Asia, while the dollar index (DXY) is up 0.1% at about 104.70. November US CPI is due Thursday at 8:30 a.m. ET, with consensus at 3.7%, unchanged. UK monthly GDP for October follows Friday, expected at 0.1% after 0.2%.",
+   "time": "22:13",
+   "title": "La livre sterling recule vers 1,3033 $ avant le CPI américain",
+   "title_en": "Pound eases to around $1.3033 ahead of US CPI",
    "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-20-day-ema-to-act-as-key-barrier-202612100313"
   },
   {
-   "date": "2026-12-09",
-   "time": "21:23",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "btcusd",
     "spx500"
    ],
-   "title": "Nscale suspend son centre de données d'IA : le bitcoin glisse à 48 900 $, le Nasdaq 100 à terme recule",
-   "title_en": "Nscale pauses AI data center: bitcoin slips to $48,900, Nasdaq 100 futures fall",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Nscale, soutenue par Nvidia, suspend temporairement les travaux de son centre de Virginie-Occidentale, lié à un contrat de 45 milliards $ avec Anthropic, en attendant un financement prévu au premier trimestre de 2027. À l'annonce, les contrats à terme Nasdaq 100 ont perdu 1,5 % et le bitcoin plus de 2 %, à 48 900 $.",
    "summary_en": "Nvidia-backed Nscale is temporarily pausing work on its West Virginia data center, tied to a $45 billion Anthropic contract, pending financing expected in the first quarter of 2027. On the news, Nasdaq 100 futures fell 1.5% and bitcoin more than 2% to $48,900.",
+   "time": "21:23",
+   "title": "Nscale suspend son centre de données d'IA : le bitcoin glisse à 48 900 $, le Nasdaq 100 à terme recule",
+   "title_en": "Nscale pauses AI data center: bitcoin slips to $48,900, Nasdaq 100 futures fall",
    "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
   },
   {
-   "date": "2026-12-09",
-   "time": "21:22",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "audusd",
     "nzdusd",
     "usd"
    ],
-   "title": "Les dollars australien et néo-zélandais reculent après la Fed",
-   "title_en": "Australian and New Zealand dollars slip after the Fed",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'AUD/USD glisse près de 0,6580 et le NZD/USD près de 0,5430 en Asie, le dollar américain étant soutenu par la hausse de la Fed. La RBA a maintenu son taux à 4,85 %, tandis que la RBNZ a monté le sien à 3 % et juge d'autres hausses probables. Le CPI américain est attendu jeudi.",
    "summary_en": "AUD/USD slipped to near 0.6580 and NZD/USD to near 0.5430 in Asia, with the US dollar supported by the Fed hike. The RBA held its rate at 4.85%, while the RBNZ raised its own to 3% and sees further hikes as likely. US CPI is due Thursday.",
+   "time": "21:22",
+   "title": "Les dollars australien et néo-zélandais reculent après la Fed",
+   "title_en": "Australian and New Zealand dollars slip after the Fed",
    "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222"
   },
   {
-   "date": "2026-12-09",
-   "time": "21:02",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "usdcad",
     "usoil"
    ],
-   "title": "Le dollar canadien reste fragile : USD/CAD près de 1,4300",
-   "title_en": "Canadian dollar vulnerable: USD/CAD near 1.4300",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'USD/CAD se tient près de 1,4300 en Asie, après avoir reculé d'un sommet de plus de deux semaines. La Banque du Canada a monté son taux pour une deuxième réunion de suite, mais s'éloigne d'un resserrement agressif, alors que la Fed prévoit d'autres hausses en 2027. La faiblesse du pétrole pèse aussi sur le huard.",
    "summary_en": "USD/CAD holds near 1.4300 in Asia after pulling back from a more than two-week high. The Bank of Canada hiked for a second straight meeting but is shifting away from aggressive tightening, while the Fed projects more hikes in 2027. Weak oil prices also weigh on the loonie.",
+   "time": "21:02",
+   "title": "Le dollar canadien reste fragile : USD/CAD près de 1,4300",
+   "title_en": "Canadian dollar vulnerable: USD/CAD near 1.4300",
    "url": "https://www.fxstreet.com/news/canadian-dollar-seems-vulnerable-vs-usd-amid-boc-fed-divergence-and-weak-oil-prices-202612100202"
   },
   {
-   "date": "2026-12-09",
-   "time": "20:29",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "xauusd",
     "xagusd",
     "usd"
    ],
-   "title": "L'or au comptant recule de 1,1 % avant le CPI; l'argent perd 2,7 %",
-   "title_en": "Spot gold slips 1.1% ahead of CPI; silver down 2.7%",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'or au comptant cédait 1,1 % à 3 790,39 $ l'once à 20 h 19 (heure de l'Est), après avoir pris environ 2 % mercredi; l'argent perdait 2,7 % à 45,73 $. L'indice du dollar était presque stable à 104,61. La projection médiane de la Fed prévoit encore 50 points de base de hausses en 2027; le prochain catalyseur est le CPI américain de jeudi.",
    "summary_en": "Spot gold was down 1.1% at $3,790.39 an ounce at 20:19 ET after rising about 2% on Wednesday; silver fell 2.7% to $45.73. The dollar index was little changed at 104.61. The Fed's median projection shows another 50 basis points of hikes in 2027; Thursday's US CPI is the next catalyst.",
+   "time": "20:29",
+   "title": "L'or au comptant recule de 1,1 % avant le CPI; l'argent perd 2,7 %",
+   "title_en": "Spot gold slips 1.1% ahead of CPI; silver down 2.7%",
    "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
   },
   {
-   "date": "2026-12-09",
-   "time": "19:10",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500",
     "us30"
    ],
-   "title": "Les contrats à terme américains montent, portés par Nvidia",
-   "title_en": "U.S. stock futures rise, led by Nvidia",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "À 18 h 51, les contrats à terme sur le Nasdaq 100 gagnaient 0,48 % à 27 013,25, ceux du S&P 500 0,47 % à 7 298,0 et ceux du Dow 0,27 % à 50 931,0. Nvidia prenait environ 3 % après la clôture, le dépôt de son 10-Q apaisant les craintes d'un nouveau retard. Le document révèle toutefois une enquête de la SEC et du département de la Justice sur des livraisons de puces à des entités chinoises visées par des restrictions.",
    "summary_en": "At 18:51 ET, Nasdaq 100 futures were up 0.48% at 27,013.25, S&P 500 futures up 0.47% at 7,298.0 and Dow futures up 0.27% at 50,931.0. Nvidia rose about 3% after hours as its 10-Q filing eased fears of a further delay. The filing also disclosed an SEC and DOJ investigation into chip shipments to restricted Chinese entities.",
+   "time": "19:10",
+   "title": "Les contrats à terme américains montent, portés par Nvidia",
+   "title_en": "U.S. stock futures rise, led by Nvidia",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
   },
   {
-   "date": "2026-12-09",
-   "time": "18:24",
-   "source": "MarketWatch",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "Coinbase minimise les craintes sur le chiffrement du bitcoin",
-   "title_en": "Coinbase CFO plays down bitcoin encryption scare",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "MarketWatch",
    "summary": "Le chef des finances de Coinbase minimise les craintes liées au chiffrement. Il affirme que la plupart des bitcoins conservés par l'entreprise sont déjà protégés contre les ordinateurs quantiques.",
    "summary_en": "Coinbase's CFO played down the encryption scare, saying most of the bitcoins it stores are already \"postquantum resilient\".",
+   "time": "18:24",
+   "title": "Coinbase minimise les craintes sur le chiffrement du bitcoin",
+   "title_en": "Coinbase CFO plays down bitcoin encryption scare",
    "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b"
   },
   {
-   "date": "2026-12-09",
-   "time": "18:06",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "usdjpy",
     "usoil"
    ],
-   "title": "Japon : le Moyen-Orient et le pétrole, plus grand risque de 2027 pour les entreprises",
-   "title_en": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Selon un sondage Reuters, les entreprises japonaises voient le conflit au Moyen-Orient et les prix du pétrole comme leur principal risque pour 2027. Le sujet touche le pétrole et le yen.",
    "summary_en": "A Reuters poll finds Japanese firms see the Middle East conflict and oil prices as their top risk for 2027. It matters for oil and the yen.",
+   "time": "18:06",
+   "title": "Japon : le Moyen-Orient et le pétrole, plus grand risque de 2027 pour les entreprises",
+   "title_en": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll",
    "url": "https://www.investing.com/news/commodities-news/japan-firms-see-middle-east-conflict-oil-prices-as-top-risk-for-2027-reuters-poll-5077794"
   },
   {
-   "date": "2026-12-09",
-   "time": "18:00",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad"
    ],
-   "title": "Pétrole : BMO voit des prix plus bas en 2027, WTI entre 50 $ et 100 $",
-   "title_en": "BMO sees lower oil prices in 2027, with WTI between $50 and $100",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "BMO s'attend à un pétrole en baisse en 2027, à cause de l'offre mondiale croissante et d'une possible bataille de parts de marché à l'OPEP. La banque voit le WTI entre 50 $ et 100 $ le baril et juge un prix sous 60 $ difficile à maintenir toute une année.",
    "summary_en": "BMO expects crude to fall in 2027 on rising global supply and a possible OPEC battle for market share. It sees WTI between $50 and $100 a barrel and considers prices below $60 hard to sustain for a full year.",
+   "time": "18:00",
+   "title": "Pétrole : BMO voit des prix plus bas en 2027, WTI entre 50 $ et 100 $",
+   "title_en": "BMO sees lower oil prices in 2027, with WTI between $50 and $100",
    "url": "https://www.investing.com/news/stock-market-news/bmo-picks-canadian-oil-winners-as-crude-prices-face-tougher-outlook-in-2027-5077778"
   },
   {
-   "date": "2026-12-09",
-   "time": "17:03",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "xauusd",
     "btcusd",
     "usdjpy",
     "usd"
    ],
-   "title": "L'or rebondit d'environ 2 % à un sommet de trois semaines malgré la Fed",
-   "title_en": "Gold rebounds about 2% to a three-week high despite the Fed",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "L'or a d'abord reculé après la Fed (3 724,22 $ l'once à 14 h 14), avant de se retourner et de gagner environ 2 % à 3 843 $, un sommet de trois semaines, selon Reuters. Le bitcoin a pris environ 5 % et le dollar-yen se négociait au-dessus de 161,00. L'écart entre les taux américains 2 ans et 10 ans s'est réduit à 13 points de base, son plus bas depuis décembre 2024.",
    "summary_en": "Gold first fell after the Fed ($3,724.22 an ounce at 14:14 ET), then reversed to gain about 2% to a three-week high of $3,843, Reuters reports. Bitcoin rose about 5% and dollar/yen traded above 161.00. The US 2s/10s Treasury spread narrowed to 13 basis points, its flattest since December 2024.",
+   "time": "17:03",
+   "title": "L'or rebondit d'environ 2 % à un sommet de trois semaines malgré la Fed",
+   "title_en": "Gold rebounds about 2% to a three-week high despite the Fed",
    "url": "https://au.investing.com/news/economy-news/trading-day-fed-fires-up-the-engines-4824898"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:55",
-   "source": "MarketWatch",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Adobe recule en Bourse : des prévisions faibles assombrissent le secteur des logiciels",
-   "title_en": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "MarketWatch",
    "summary": "Le titre d'Adobe baisse après la publication de prévisions jugées faibles. Cela ajoute à la morosité du secteur des logiciels, qui compte dans le Nasdaq et le S&P 500.",
    "summary_en": "Adobe shares fell after an outlook seen as weak. It adds to the gloom in the software sector, which matters for the Nasdaq and the S&P 500.",
+   "time": "16:55",
+   "title": "Adobe recule en Bourse : des prévisions faibles assombrissent le secteur des logiciels",
+   "title_en": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
    "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:46",
-   "source": "CNBC",
-   "impact": "high",
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "title": "Nvidia dépose son rapport 10-Q retardé; le titre monte",
-   "title_en": "Nvidia files delayed 10-Q report; shares rise",
-   "summary": "Nvidia a déposé son 10-Q, après avoir manqué l'échéance de la semaine dernière. L'entreprise avait jusqu'à 17 h 30 mercredi (heure de l'Est) pour le faire et avait déjà signalé des faiblesses importantes de ses contrôles internes. Le dépôt lève une incertitude qui pesait sur le Nasdaq et le S&P 500. Selon Investing.com, le salaire de base du PDG Jensen Huang est réduit à 1 $; MarketWatch rapporte que Nvidia met en garde contre la volatilité de son titre et des poursuites d'investisseurs. Selon CoinDesk, aucun résultat passé n'est corrigé, mais des amendes liées aux puces passant par Taïwan pourraient être importantes. Le titre monte après le dépôt, selon Investing.com. Reuters ajoute que l'exposition maximale de Nvidia aux garanties de ses partenaires a augmenté de 9,5 G$ à 118 G$.",
-   "summary_en": "Nvidia has filed its 10-Q after missing last week's deadline. The company had until 5:30 p.m. ET Wednesday to do so and had already disclosed material weaknesses in its internal controls. The filing removes an uncertainty that had weighed on the Nasdaq and the S&P 500. Investing.com reports CEO Jensen Huang's base salary was cut to $1; MarketWatch reports Nvidia warned of stock volatility and investor lawsuits. CoinDesk reports no restatement of past financials, but possible fines tied to Taiwan chip export reviews could be material. Shares rose after the filing, per Investing.com. Reuters adds that Nvidia's maximum exposure under partner guarantees rose $9.5 billion to $118 billion.",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "16:38",
-   "source": "CNBC",
-   "impact": "med",
-   "assets": [
-    "usd",
-    "xauusd",
-    "spx500",
-    "nasdaq"
-   ],
-   "title": "Le CPI américain de novembre sort jeudi, au lendemain de la hausse de la Fed",
-   "title_en": "November US CPI report due Thursday, a day after the Fed hike",
-   "summary": "Le rapport très surveillé sur l'inflation américaine (CPI) de novembre sera publié jeudi. Il arrive au lendemain de la hausse de la Fed, qui prévoit d'autres hausses en 2027. Le chiffre peut faire bouger le dollar, les taux, l'or et les indices.",
-   "summary_en": "The closely watched US consumer inflation (CPI) report for November will be released Thursday. It comes a day after the Fed raised rates and projected more hikes in 2027. The number can move the dollar, yields, gold and stock indexes.",
-   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
-  },
-  {
-   "date": "2026-12-09",
-   "time": "16:37",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "spx500",
     "us30"
    ],
-   "title": "La Chambre américaine approuve l'interdiction des voitures chinoises; le sort du projet au Sénat est incertain",
-   "title_en": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "La Chambre des représentants a approuvé un projet de loi interdisant les voitures chinoises. Son adoption au Sénat reste incertaine. Le dossier touche les relations commerciales entre Washington et Pékin.",
    "summary_en": "The US House approved a bill banning Chinese cars. Its passage in the Senate remains uncertain. The issue bears on Washington-Beijing trade relations.",
+   "time": "16:37",
+   "title": "La Chambre américaine approuve l'interdiction des voitures chinoises; le sort du projet au Sénat est incertain",
+   "title_en": "US House approves Chinese car ban bill but fate is uncertain in Senate",
    "url": "https://www.investing.com/news/stock-market-news/us-house-approves-chinese-car-ban-bill-but-fate-is-uncertain-in-senate-5077557"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:31",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "spx500",
     "nasdaq",
     "us30"
    ],
-   "title": "Wall Street termine presque inchangée après la Fed : le Dow cède 0,01 %",
-   "title_en": "Wall Street ends little changed after the Fed; Dow down 0.01%",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Les indices américains ont terminé en ordre dispersé : le Dow Jones a cédé 0,01 % et le S&P 500 a fini stable, selon CNBC. Le S&P 500 et le Nasdaq perdaient encore 1,2 % vers 15 h 30, après la hausse de la Fed et ses prévisions d'autres hausses en 2027.",
    "summary_en": "US indexes closed mixed: the Dow slipped 0.01% and the S&P 500 ended flat, according to CNBC. The S&P 500 and Nasdaq were still down 1.2% around 3:30 p.m. ET after the Fed hike and its projections for more hikes in 2027.",
+   "time": "16:31",
+   "title": "Wall Street termine presque inchangée après la Fed : le Dow cède 0,01 %",
+   "title_en": "Wall Street ends little changed after the Fed; Dow down 0.01%",
    "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-001-5077521"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:28",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usd",
     "xauusd",
     "spx500",
     "nasdaq"
    ],
-   "title": "Warsh présente ses groupes de travail et des changements aux communications de la Fed",
-   "title_en": "Fed chair Warsh outlines task force plans and comm changes",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le président de la Fed, Kevin Warsh, a présenté ses plans de groupes de travail et des changements à la façon dont la Fed communique. Les communications de la Fed guident les attentes de taux, donc le dollar, l'or et les indices.",
    "summary_en": "Fed chair Kevin Warsh outlined task force plans and changes to how the Fed communicates. Fed communications steer rate expectations, and so the dollar, gold and stock indexes.",
+   "time": "16:28",
+   "title": "Warsh présente ses groupes de travail et des changements aux communications de la Fed",
+   "title_en": "Fed chair Warsh outlines task force plans and comm changes",
    "url": "https://www.investing.com/news/stock-market-news/fed-chair-warsh-outlines-task-force-plans-and-comm-changes-93CH-5077505"
   },
   {
-   "date": "2026-12-09",
-   "time": "16:19",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Micron termine en hausse de plus de 11 % : son rachat d'actions de 35 milliards $ est débloqué",
-   "title_en": "Micron ends over 11% higher as $35 billion buyback authorization becomes available",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'action Micron a clôturé en hausse de plus de 11 %, son programme de rachat d'actions de 35 milliards $ devenant disponible après l'expiration d'une restriction liée au CHIPS Act. Le mouvement a soutenu le Nasdaq et les puces.",
    "summary_en": "Micron shares closed more than 11% higher as its $35 billion buyback authorization became available after a CHIPS Act-related restriction expired. The move supported the Nasdaq and chip stocks.",
+   "time": "16:19",
+   "title": "Micron termine en hausse de plus de 11 % : son rachat d'actions de 35 milliards $ est débloqué",
+   "title_en": "Micron ends over 11% higher as $35 billion buyback authorization becomes available",
    "url": "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113"
   },
   {
-   "date": "2026-12-09",
-   "time": "15:30",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad"
    ],
-   "title": "Le pétrole clôture en baisse de 1 $ après une forte hausse des stocks américains de brut",
-   "title_en": "Oil settles $1 lower on hefty US crude stock build",
+   "date": "2026-12-09",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le pétrole a terminé en baisse de 1 $ après une forte hausse des stocks américains. Selon l'EIA, le brut a augmenté de 2,4 millions de barils (1,3 million attendu dans un sondage Reuters), l'essence de 4,4 millions et les distillats de 5,9 millions.",
    "summary_en": "Oil settled $1 lower after a hefty build in US stocks. EIA data showed crude up 2.4 million barrels (1.3 million expected in a Reuters poll), gasoline up 4.4 million and distillates up 5.9 million.",
+   "time": "15:30",
+   "title": "Le pétrole clôture en baisse de 1 $ après une forte hausse des stocks américains de brut",
+   "title_en": "Oil settles $1 lower on hefty US crude stock build",
    "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
   },
   {
@@ -2957,53 +2992,19 @@
    "url": "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856"
   },
   {
-   "date": "2026-12-09",
-   "time": "08:22",
-   "source": "Reuters via Yahoo",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "ASML met en garde contre un projet de loi américain qui pourrait freiner ses ventes en Chine",
-   "title_en": "ASML warns on US bill that could curb its China sales",
-   "summary": "ASML prévient que le MATCH Act, intégré mardi au projet de loi de défense américain, aurait des « conséquences imprévues ». Le texte pourrait restreindre ses machines DUV, encore exportables vers la Chine, qui représente environ 20 % de ses ventes. Les Pays-Bas s'y opposent; le dossier pèse sur tout le secteur des puces.",
-   "summary_en": "ASML warns that the MATCH Act, added Tuesday to the US defense bill, would have \"unintended consequences\". It could restrict its DUV machines, still legal to export to China, which accounts for about 20% of its sales. The Netherlands opposes the bill; the issue matters for the whole chip sector.",
-   "url": "https://www.yahoo.com/news/articles/asml-warns-us-bill-could-132018772.html"
-  },
-  {
-   "assets": [
-    "usdjpy",
-    "usd"
-   ],
    "date": "2026-12-09",
    "impact": "med",
-   "source": "FXStreet",
-   "summary": "Le dollar-yen se négocie au-dessus de 161,00, un niveau que le marché associe à un risque d'intervention des autorités japonaises, à quelques heures de la décision de la Fed. Un dépassement durable pourrait raviver la menace d'un achat de yens par Tokyo.",
-   "summary_en": "USD/JPY is trading above 161.00, a level markets associate with the risk of Japanese intervention, hours before the Fed decision. A sustained break higher could revive the threat of yen-buying by Tokyo.",
-   "time": "06:43",
-   "title": "L'USD/JPY teste la zone d'intervention au-dessus de 161,00 avant la Fed",
-   "title_en": "USD/JPY tests intervention waters above 161.00 ahead of Fed decision",
-   "url": "https://www.fxstreet.com/analysis/usd-jpy-tests-intervention-waters-above-16100-ahead-of-fed-decision-202612091143"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "us30",
-    "btcusd",
-    "usoil",
-    "usd"
-   ],
-   "date": "2026-12-09",
-   "impact": "high",
-   "source": "Investing.com",
-   "summary": "Vers 3 h (HE), les contrats sur le Nasdaq 100 cédaient 241 points (0,9 %), ceux du S&P 500 35 points (0,5 %) et ceux du Dow 203 points (0,4 %), tandis que le rendement du 10 ans américain passait sous 5 % et que le bitcoin gagnait 0,6 % à 48 081,5 $ après neuf semaines de baisse. Nvidia doit déposer son 10-Q d'ici la fin de mercredi, et une hausse d'un quart de point de la Fed est largement attendue, suivie de la conférence de presse de Kevin Warsh et de nouvelles projections. Le pétrole se stabilise après des attaques contre des navires au Moyen-Orient qui ravivent les craintes autour du détroit d'Ormuz.",
-   "summary_en": "Around 3 a.m. ET, Nasdaq 100 futures were down 241 points (0.9%), S&P 500 futures 35 points (0.5%) and Dow futures 203 points (0.4%), while the 10-year Treasury yield slipped below 5% and bitcoin rose 0.6% to $48,081.5 after nine straight weekly declines. Nvidia must file its 10-Q by the end of Wednesday, and a quarter-point Fed hike is widely expected, followed by Kevin Warsh's press conference and new projections. Oil steadied after attacks on vessels in the Middle East revived concerns over the Strait of Hormuz.",
-   "time": "04:04",
-   "title": "Échéance du 10-Q de Nvidia et décision de la Fed : ce qui fait bouger les marchés",
-   "title_en": "Nvidia 10-Q filing deadline; Fed decision ahead - what's moving markets",
-   "url": "https://uk.investing.com/news/economy-news/nvidia-10q-filing-deadline-fed-decision-ahead--whats-moving-markets-5026618"
+   "source": "Reuters via Yahoo",
+   "summary": "ASML prévient que le MATCH Act, intégré mardi au projet de loi de défense américain, aurait des « conséquences imprévues ». Le texte pourrait restreindre ses machines DUV, encore exportables vers la Chine, qui représente environ 20 % de ses ventes. Les Pays-Bas s'y opposent; le dossier pèse sur tout le secteur des puces.",
+   "summary_en": "ASML warns that the MATCH Act, added Tuesday to the US defense bill, would have \"unintended consequences\". It could restrict its DUV machines, still legal to export to China, which accounts for about 20% of its sales. The Netherlands opposes the bill; the issue matters for the whole chip sector.",
+   "time": "08:22",
+   "title": "ASML met en garde contre un projet de loi américain qui pourrait freiner ses ventes en Chine",
+   "title_en": "ASML warns on US bill that could curb its China sales",
+   "url": "https://www.yahoo.com/news/articles/asml-warns-us-bill-could-132018772.html"
   }
  ],
  "live": {
