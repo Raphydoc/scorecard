@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T14:20:04Z",
+ "updatedAt": "2026-12-10T14:47:31Z",
  "econ": {
   "values": {
    "adp": {
@@ -2452,9 +2452,69 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "08:30",
-   "source": "BLS",
-   "impact": "high",
+   "time": "09:25",
+   "source": "CNBC",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "xauusd",
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Trump : le président de la Fed, Warsh, « ne veut pas s'en prendre au conseil »",
+   "title_en": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "summary": "Au lendemain de la hausse de taux de la Fed, Donald Trump affirme que Kevin Warsh « ne veut pas s'en prendre au conseil » de la banque centrale. Les marchés surveillent toute pression politique sur la Fed, qui peut toucher le dollar, les taux et l'or.",
+   "summary_en": "A day after the Fed's rate hike, Donald Trump says Kevin Warsh “doesn't want to take on the board” of the central bank. Markets watch for political pressure on the Fed, which can affect the dollar, yields and gold.",
+   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:13",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usoil",
+    "usdcad"
+   ],
+   "title": "Le pétrole monte : les attaques de pétroliers compensent la pression de l'offre",
+   "title_en": "Oil rises as tanker attack worries offset supply pressure",
+   "summary": "Les craintes liées aux attaques de pétroliers font monter les prix, malgré des perspectives d'offre abondante. Plus tôt, vers 7 h 40, le WTI était à 82,46 $ et le Brent à 90,21 $, tous deux en hausse de 0,6 %.",
+   "summary_en": "Worries over tanker attacks are lifting prices despite an ample supply outlook. Earlier, around 7:40 ET, WTI was at $82.46 and Brent at $90.21, both up 0.6%.",
+   "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:00",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "eurusd",
+    "usd"
+   ],
+   "title": "L'euro glisse vers 1,0843 $ après le CPI américain; l'indice dollar autour de 105",
+   "title_en": "Euro slides to about 1.0843 after US CPI; dollar index near 105",
+   "summary": "L'EUR/USD perdait 0,43 % à environ 1,0843 et l'indice dollar était près de 105,00, proche de son sommet de 21 mois (105,31). L'inflation américaine de base est passée de 2,6 % à 2,9 % et les demandes de chômage ont atteint 193 000, contre 191 000 prévues. La BCE devrait monter son taux à 2,75 % le 17 décembre.",
+   "summary_en": "EUR/USD was down 0.43% at about 1.0843 and the dollar index was near 105.00, close to its 21-month high (105.31). US core inflation rose to 2.9% from 2.6% and jobless claims came in at 193K versus 191K expected. The ECB is expected to hike to 2.75% on December 17.",
+   "url": "https://www.fxstreet.com/news/euro-slides-as-us-cpi-meets-expectations-fed-outlook-remains-hawkish-202612101400"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "08:40",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "usdjpy",
+    "xauusd",
+    "nasdaq"
+   ],
+   "title": "Obligations : le taux américain à 2 ans monte après la hausse de l'inflation de base",
+   "title_en": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
+   "summary": "Le taux américain à 2 ans, très sensible à la Fed, monte après la publication du CPI, au lendemain de la hausse de taux. L'inflation de base est passée de 2,6 % à 2,9 % sur un an en novembre. Des taux plus élevés soutiennent en général le dollar et pèsent sur l'or et les technos.",
+   "summary_en": "The US two-year yield, highly sensitive to the Fed, is rising after the CPI release, a day after the rate hike. Core inflation rose to 2.9% from 2.6% year over year in November. Higher yields generally support the dollar and weigh on gold and tech stocks.",
+   "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455"
+  },
+  {
    "assets": [
     "usd",
     "xauusd",
@@ -2467,71 +2527,60 @@
     "usdjpy",
     "btcusd"
    ],
-   "title": "CPI américain : 3,7 % sur un an en novembre, l'inflation de base remonte à 2,9 % comme prévu",
-   "title_en": "US CPI: 3.7% year over year in November, core rises to 2.9% as expected",
+   "date": "2026-12-10",
+   "impact": "high",
+   "source": "BLS",
    "summary": "Les prix à la consommation ont reculé de 0,1 % sur un mois, surtout à cause de l'essence (-8,6 %), et l'inflation reste à 3,7 % sur un an. L'inflation de base monte de 0,2 % sur un mois et de 2,9 % sur un an, contre 2,6 % en octobre. Les chiffres annuels suivent le consensus, mais CNBC parle d'une inflation persistante et d'un recul de 500 points des contrats à terme du Dow.",
    "summary_en": "Consumer prices fell 0.1% on the month, mainly on gasoline (-8.6%), and inflation holds at 3.7% year over year. Core rose 0.2% on the month and 2.9% on the year, versus 2.6% in October. The annual figures match consensus, but CNBC cites persistent inflation and a 500-point drop in Dow futures.",
+   "time": "08:30",
+   "title": "CPI américain : 3,7 % sur un an en novembre, l'inflation de base remonte à 2,9 % comme prévu",
+   "title_en": "US CPI: 3.7% year over year in November, core rises to 2.9% as expected",
    "url": "https://www.bls.gov/news.release/cpi.htm"
   },
   {
-   "date": "2026-12-10",
-   "time": "07:56",
-   "source": "Investing.com",
-   "impact": "med",
-   "assets": [
-    "usoil",
-    "usdcad"
-   ],
-   "title": "Pétrole : le WTI remonte vers 82,50 $, le Brent autour de 90 $",
-   "title_en": "Oil: WTI edges up to about $82.50, Brent around $90",
-   "summary": "Vers 7 h 40, le WTI gagnait 0,6 % à 82,46 $ et le Brent 0,6 % à 90,21 $. Les attaques de navires près du détroit d'Ormuz et de nouvelles sanctions américaines liées au brut iranien soutiennent les prix. La hausse des stocks américains (+2,4 millions de barils) et la prévision de l'EIA d'un Brent à 85 $ en moyenne en 2027 freinent la remontée.",
-   "summary_en": "Around 7:40 ET, WTI was up 0.6% at $82.46 and Brent up 0.6% at $90.21. Ship attacks near the Strait of Hormuz and new US sanctions tied to Iranian crude support prices. The US stock build (+2.4 million barrels) and the EIA's forecast of an $85 average Brent in 2027 limit the rebound.",
-   "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "07:34",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Avant l'ouverture : Birkenstock et Oxford Industries plongent, les titres « neocloud » reculent",
-   "title_en": "Premarket movers: Birkenstock, Oxford Industries sink; neocloud stocks slide",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Birkenstock et Oxford Industries chutent avant l'ouverture à New York. Les titres « neocloud » (infonuagique d'IA) reculent aussi, ce qui touche le secteur techno du Nasdaq.",
    "summary_en": "Birkenstock and Oxford Industries are sinking premarket in New York. Neocloud (AI cloud) stocks are also sliding, which touches the Nasdaq's tech sector.",
+   "time": "07:34",
+   "title": "Avant l'ouverture : Birkenstock et Oxford Industries plongent, les titres « neocloud » reculent",
+   "title_en": "Premarket movers: Birkenstock, Oxford Industries sink; neocloud stocks slide",
    "url": "https://www.investing.com/news/stock-market-news/premarket-movers-birkenstock-oxford-industries-sink-neocloud-stocks-slide-5079152"
   },
   {
-   "date": "2026-12-10",
-   "time": "07:32",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "xauusd",
     "usd"
    ],
-   "title": "L'or recule : la Fed annonce d'autres hausses et le marché attend le CPI",
-   "title_en": "Gold slips as Fed signals further rate hikes, investors await CPI data",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "L'or recule ce matin alors que la Fed signale d'autres hausses de taux. Les investisseurs attendent maintenant les chiffres américains de l'inflation (CPI).",
    "summary_en": "Gold is slipping this morning as the Fed signals further rate hikes. Investors are now waiting for U.S. inflation (CPI) data.",
+   "time": "07:32",
+   "title": "L'or recule : la Fed annonce d'autres hausses et le marché attend le CPI",
+   "title_en": "Gold slips as Fed signals further rate hikes, investors await CPI data",
    "url": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954"
   },
   {
-   "date": "2026-12-10",
-   "time": "07:12",
-   "source": "Investing.com",
-   "impact": "med",
    "assets": [
     "usdcad",
     "usd",
     "usoil"
    ],
-   "title": "Le dollar canadien perd 0,5 % : la Banque du Canada laisse entrevoir une pause",
-   "title_en": "Canadian dollar weakens as BoC signals pause",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Investing.com",
    "summary": "Le dollar américain vaut environ 1,4325 $ CA, après un sommet à 1,43535, un creux du huard depuis le 24 novembre. La Banque du Canada a monté son taux à 2,75 %, mais juge sa politique bien placée contre l'inflation, ce que le marché lit comme une pause possible en janvier. Le recul du pétrole (WTI à 81,67 $) et l'indice dollar en hausse à 104,60 pèsent aussi.",
    "summary_en": "USD/CAD is near 1.4325 after touching 1.43535, the loonie's weakest since Nov. 24. The Bank of Canada raised its rate to 2.75% but said policy is well positioned on inflation, which markets read as a possible January pause. Lower oil (WTI at $81.67) and a dollar index up at 104.60 also feature.",
+   "time": "07:12",
+   "title": "Le dollar canadien perd 0,5 % : la Banque du Canada laisse entrevoir une pause",
+   "title_en": "Canadian dollar weakens as BoC signals pause",
    "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062"
   },
   {
@@ -2551,18 +2600,18 @@
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
   },
   {
-   "date": "2026-12-10",
-   "time": "06:13",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Nvidia : Jensen Huang rencontre aujourd'hui à huis clos le comité du renseignement de la Chambre",
-   "title_en": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "Le PDG de Nvidia est attendu jeudi devant le comité du renseignement de la Chambre, en séance classifiée. Les autorités américaines et singapouriennes enquêtent sur Megaspeed, un ancien client clé, pour une possible contrebande de puces vers la Chine. Le dossier pèse sur les règles d'exportation et sur un gros titre du Nasdaq.",
    "summary_en": "Nvidia's CEO faces the House Intelligence Committee Thursday in a classified session. U.S. and Singaporean authorities are investigating Megaspeed, a former key customer, over possible chip smuggling to China. The matter bears on export rules and on a Nasdaq heavyweight.",
+   "time": "06:13",
+   "title": "Nvidia : Jensen Huang rencontre aujourd'hui à huis clos le comité du renseignement de la Chambre",
+   "title_en": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
    "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785"
   },
   {
@@ -2689,24 +2738,6 @@
   },
   {
    "assets": [
-    "usd",
-    "eurusd",
-    "usdjpy",
-    "audusd",
-    "xauusd"
-   ],
-   "date": "2026-12-10",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Les craintes sur les valorisations de l'IA poussent les investisseurs vers les obligations : le taux allemand à 10 ans est à 3,174 %, près d'un creux de quatre mois, et le japonais à 2,636 %, au plus bas depuis plus de deux semaines. Des hausses de taux de la BCE et de la Banque du Japon sont attendues la semaine prochaine. Un CPI américain plus fort que prévu jeudi pourrait ramener le taux américain à 10 ans au-dessus de 5 %.",
-   "summary_en": "Worries about AI valuations are pushing investors into bonds: Germany's 10-year yield is at 3.174%, near a four-month low, and Japan's at 2.636%, its lowest in more than two weeks. The ECB and the Bank of Japan are expected to hike next week. A hotter-than-expected US CPI on Thursday could push the US 10-year yield back above 5%.",
-   "time": "04:15",
-   "title": "Obligations : les taux mondiaux restent près de creux de plusieurs mois malgré la Fed",
-   "title_en": "Global yields cling near multi-month lows as haven flows defy Fed hike",
-   "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455"
-  },
-  {
-   "assets": [
     "usdchf",
     "usd"
    ],
@@ -2735,21 +2766,6 @@
    "title": "Les bourses européennes reculent après la Fed et le dossier Nvidia",
    "title_en": "European shares slip as hawkish Fed and Nvidia risk sour mood",
    "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-hawkish-fed-and-nvidia-risk-sour-mood-5078335"
-  },
-  {
-   "assets": [
-    "eurusd",
-    "usd"
-   ],
-   "date": "2026-12-10",
-   "impact": "med",
-   "source": "FXStreet",
-   "summary": "L'EUR/USD recule sous 1,0880 après avoir été repoussé vers 1,0900. L'inflation harmonisée allemande est confirmée à 2,7 % sur un an en novembre, contre 2,9 % en octobre. Le marché attend maintenant le CPI américain de 8 h 30 (heure de l'Est), prévu à 3,7 % sur un an.",
-   "summary_en": "EUR/USD fell below 1.0880 after being rejected near 1.0900. German harmonized inflation was confirmed at 2.7% year over year in November, down from 2.9% in October. Markets now await US CPI at 8:30 a.m. ET, forecast at 3.7% year over year.",
-   "time": "02:27",
-   "title": "L'euro glisse sous 1,0880 $ : l'inflation allemande ralentit à 2,7 %",
-   "title_en": "Euro slips below 1.0880 as German inflation slows to 2.7%",
-   "url": "https://www.fxstreet.com/news/euro-edges-lower-as-german-data-confirms-that-inflation-moderated-in-november-202612100727"
   },
   {
    "assets": [
@@ -3060,23 +3076,6 @@
    "title": "Le pétrole clôture en baisse de 1 $ après une forte hausse des stocks américains de brut",
    "title_en": "Oil settles $1 lower on hefty US crude stock build",
    "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188"
-  },
-  {
-   "assets": [
-    "btcusd",
-    "usd",
-    "xauusd",
-    "xagusd"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Le bitcoin est passé sous 50 000 $ après la hausse de la Fed, puis est remonté juste au-dessus à la clôture. Le dollar a bondi vers un sommet de deux ans avant d'effacer ses gains. Selon CoinDesk, l'or et l'argent ont fini en hausse sur la journée et les taux des obligations américaines ont baissé.",
-   "summary_en": "Bitcoin fell below $50,000 after the Fed hike, then recovered to just above that level by the close. The dollar spiked toward a two-year high before giving back its gains. CoinDesk says gold and silver rose on the day and Treasury yields fell.",
-   "time": "14:42",
-   "title": "Bitcoin : sous 50 000 $ après la Fed, puis retour juste au-dessus",
-   "title_en": "Bitcoin dips below $50,000 after the Fed, then recovers just above it",
-   "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
   }
  ],
  "live": {
