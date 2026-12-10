@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:17:16Z",
+ "updatedAt": "2026-12-10T17:20:34Z",
  "econ": {
   "values": {
    "adp": {
@@ -40272,30 +40272,79 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-10T16:20:14Z",
+  "asOf": "2026-12-10T17:20:34Z",
   "summary": {
-   "fr": "La baisse s'accentue à Wall Street : le Dow est passé sous 50 000 points, plombé par Caterpillar et Nvidia. Les investisseurs doutent du financement des centres de données d'IA, et le marché voit 80 % de chances d'une autre hausse de la Fed en janvier. Le dollar est à son plus haut depuis mars 2025, ce qui nuit à l'or et au bitcoin.",
-   "en": "Wall Street's drop is deepening: the Dow fell below 50,000, dragged down by Caterpillar and Nvidia. Investors doubt the financing of AI data centers, and markets see an 80% chance of another Fed hike in January. The dollar is at its highest since March 2025, hurting gold and bitcoin.",
+   "fr": "Wall Street accélère sa chute : le Dow perd plus de 1 100 points et passe sous 50 000, avec Caterpillar et Nvidia en forte baisse. Les investisseurs doutent du financement des centres de données d'IA et voient 80 % de chances d'une autre hausse de la Fed en janvier. Le dollar, au plus haut depuis mars 2025, pousse l'or, le pétrole et le bitcoin vers le bas.",
+   "en": "Wall Street's fall is picking up speed: the Dow is down more than 1,100 points, below 50,000, with Caterpillar and Nvidia sharply lower. Investors doubt the financing of AI data centers and see an 80% chance of another Fed hike in January. The dollar, at its highest since March 2025, is pushing gold, oil and bitcoin down.",
    "src": [
+    [
+     "Yahoo Finance : la bourse en direct",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    ],
     [
      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
     ],
     [
-     "Company Chronicle : le Dow passe sous 50 000",
-     "https://thecompanychronicle.com/story/dow-drops-below-50000-selloff-december-10-2026"
-    ],
-    [
-     "FXStreet : la livre passe sous 1,3000",
-     "https://www.fxstreet.com/news/british-pound-sinks-below-13000-as-us-core-inflation-reaccelerates-202612101542"
+     "FXStreet : inflation tenace et Fed ferme",
+     "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
     ]
    ]
   },
   "items": {
    "nasdaq": {
-    "move": "−0,8 %",
-    "fr": "Le Nasdaq recule : Nvidia perd plus de 3 % après avoir averti que des partenaires peinent à financer leurs centres de données, et Nscale a suspendu un gros projet d'IA. Broadcom monte grâce à ses prévisions, ce qui limite les dégâts.",
-    "en": "The Nasdaq is down: Nvidia loses more than 3% after warning that partners struggle to finance data centers, and Nscale paused a big AI project. Broadcom rises on its outlook, limiting the damage.",
+    "move": "−1,9 %",
+    "fr": "Le Nasdaq creuse sa perte : Nvidia recule d'environ 4 %, après avoir averti que des partenaires peinent à financer leurs centres de données. Nscale a aussi suspendu un gros chantier d'IA, ce qui inquiète tout le secteur.",
+    "en": "The Nasdaq's loss deepens: Nvidia is down about 4% after warning that partners struggle to finance data centers. Nscale also paused a big AI project, worrying the whole sector.",
+    "src": [
+     [
+      "Yahoo Finance : la bourse en direct",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     ],
+     [
+      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
+      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
+     ],
+     [
+      "FXStreet : inflation tenace et Fed ferme",
+      "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
+     ]
+    ]
+   },
+   "spx500": {
+    "move": "−1,9 %",
+    "fr": "Le S&P 500 accentue sa baisse : les doutes sur le financement de l'IA font vendre les technos, et les industrielles suivent. Après l'inflation de 8 h 30, le marché voit 80 % de chances d'une hausse de la Fed en janvier.",
+    "en": "The S&P 500's drop deepens: doubts about AI financing hit tech, and industrials follow. After the 8:30 inflation report, markets see an 80% chance of a January Fed hike.",
+    "src": [
+     [
+      "Yahoo Finance : la bourse en direct",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     ],
+     [
+      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
+      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
+     ]
+    ]
+   },
+   "us30": {
+    "move": "−2,2 %",
+    "fr": "Le Dow perd plus de 1 100 points et passe sous 50 000 : Caterpillar chute d'environ 6 % et pèse lourd dans l'indice. La crainte de taux plus hauts et la baisse de Nvidia font le reste.",
+    "en": "The Dow is down more than 1,100 points, below 50,000: Caterpillar drops about 6% and weighs heavily on the index. Fear of higher rates and Nvidia's fall do the rest.",
+    "src": [
+     [
+      "Yahoo Finance : la bourse en direct",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     ],
+     [
+      "Investing.com : Caterpillar parmi les grosses baisses",
+      "https://www.investing.com/news/stock-market-news/caterpillar-and-coeur-dalene-among-market-cap-stock-movers-on-thursday-93CH-5079886"
+     ]
+    ]
+   },
+   "sox": {
+    "move": "−1,6 %",
+    "fr": "Les puces reculent : Nvidia perd environ 4 % après son avertissement sur le financement des centres de données, et AMD et Intel baissent aussi. Broadcom a résisté en matinée grâce à ses prévisions de ventes de puces d'IA.",
+    "en": "Chips fall: Nvidia loses about 4% after its warning on data center financing, and AMD and Intel are down too. Broadcom held up this morning on its AI chip sales forecast.",
     "src": [
      [
       "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
@@ -40304,47 +40353,6 @@
      [
       "Yahoo Finance : la bourse en direct",
       "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-     ]
-    ]
-   },
-   "spx500": {
-    "move": "−0,9 %",
-    "fr": "Le S&P 500 baisse : Nvidia ravive les doutes sur l'IA et, après l'inflation de 8 h 30, le marché voit 80 % de chances d'une hausse de la Fed en janvier. La santé et les industrielles pèsent aussi.",
-    "en": "The S&P 500 is down: Nvidia revives doubts about AI and, after the 8:30 inflation report, markets see an 80% chance of a January Fed hike. Health care and industrials weigh too.",
-    "src": [
-     [
-      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
-      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
-     ],
-     [
-      "Reuters (MarketScreener) : les paris de hausse pèsent",
-      "https://www.marketscreener.com/news/s-p-500-dow-fall-as-rate-hike-bets-build-broadcom-led-chip-gains-cap-losses-ce7850d8d88afe22"
-     ]
-    ]
-   },
-   "us30": {
-    "move": "−1,6 %",
-    "fr": "Le Dow est passé sous 50 000 points : Caterpillar perd 5 à 6 % et pèse lourd dans l'indice. Nvidia et UnitedHealth baissent aussi, et la crainte d'une hausse de la Fed en janvier n'aide pas.",
-    "en": "The Dow fell below 50,000: Caterpillar is down 5 to 6% and weighs heavily on the index. Nvidia and UnitedHealth are lower too, and fears of a January Fed hike don't help.",
-    "src": [
-     [
-      "Company Chronicle : le Dow passe sous 50 000",
-      "https://thecompanychronicle.com/story/dow-drops-below-50000-selloff-december-10-2026"
-     ],
-     [
-      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
-      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
-     ]
-    ]
-   },
-   "sox": {
-    "move": "−1,6 %",
-    "fr": "Les puces reculent : Nvidia perd plus de 3 % après son avertissement sur le financement des centres de données, et AMD et Intel baissent aussi. Broadcom résiste : il relève ses prévisions de ventes de puces d'IA à 125 milliards $.",
-    "en": "Chips fall: Nvidia loses more than 3% after its warning on data center financing, and AMD and Intel are down too. Broadcom holds up after raising its AI chip sales forecast to $125 billion.",
-    "src": [
-     [
-      "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
-      "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
      ],
      [
       "Company Chronicle : le Dow passe sous 50 000",
@@ -40353,17 +40361,17 @@
     ]
    },
    "xauusd": {
-    "move": "−0,9 %",
-    "fr": "L'or recule de son sommet de trois semaines : la Fed prévoit encore deux hausses de taux d'ici la fin de 2027, ce qui nuit à un métal qui ne verse pas d'intérêt. Le dollar fort pèse aussi.",
-    "en": "Gold retreats from a three-week high: the Fed projects two more hikes by the end of 2027, which hurts a metal that pays no interest. The strong dollar weighs too.",
+    "move": "−1,0 %",
+    "fr": "L'or recule de son sommet de trois semaines : la Fed prévoit encore deux hausses de taux d'ici la fin de 2027, ce qui nuit à un métal qui ne verse pas d'intérêt. Le dollar, au plus haut depuis mars 2025, pèse aussi.",
+    "en": "Gold retreats from a three-week high: the Fed projects two more hikes by the end of 2027, which hurts a metal that pays no interest. The dollar, at its highest since March 2025, weighs too.",
     "src": [
      [
-      "Mugglehead : l'or et les minières reculent",
-      "https://mugglehead.com/us-consumer-prices-november-2026-gold-fed-hike/"
+      "USAGOLD : les prévisions de la Fed pèsent sur l'or",
+      "https://usagold.com/daily-precious-metals-market-report-december-10-2026"
      ],
      [
-      "Kitco : l'or sous 3 800 $, l'argent chute",
-      "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+      "FXStreet : inflation tenace et Fed ferme",
+      "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
      ]
     ]
    },
@@ -40398,7 +40406,7 @@
     ]
    },
    "eurusd": {
-    "move": "−0,8 %",
+    "move": "−0,9 %",
     "fr": "L'euro glisse face à un dollar fort : la Fed prévoit d'autres hausses en 2027, alors que Rabobank croit que la banque centrale d'Europe fera une pause après sa hausse de décembre.",
     "en": "The euro slides against a strong dollar: the Fed projects more hikes in 2027, while Rabobank thinks the European Central Bank will pause after a December hike.",
     "src": [
@@ -40409,7 +40417,7 @@
     ]
    },
    "gbpusd": {
-    "move": "−0,7 %",
+    "move": "−0,8 %",
     "fr": "La livre est passée sous 1,30 $ : l'inflation de base américaine remonte et la Fed prévoit d'autres hausses, ce qui pousse le dollar. Plusieurs économistes croient que la Banque d'Angleterre ne bougera pas le 17 décembre.",
     "en": "Sterling fell below $1.30: U.S. core inflation is picking up and the Fed projects more hikes, lifting the dollar. Many economists think the Bank of England won't move on December 17.",
     "src": [
@@ -40420,7 +40428,7 @@
     ]
    },
    "usdjpy": {
-    "move": "+0,3 %",
+    "move": "+0,4 %",
     "fr": "Le dollar monte face au yen : la Fed est à 4 %-4,25 % et prévoit d'autres hausses, alors que le Japon avance lentement. La crainte que Tokyo intervienne limite le gain.",
     "en": "The dollar rises against the yen: the Fed is at 4%-4.25% with more hikes projected, while Japan moves slowly. Fear that Tokyo will step in limits the gain.",
     "src": [
@@ -40535,36 +40543,44 @@
     ]
    },
    "usoil": {
-    "move": "+0,6 %",
-    "fr": "Le pétrole monte un peu : les attaques de pétroliers au Moyen-Orient inquiètent et la Chine regarnit ses réserves. Le dollar fort et la hausse des stocks américains freinent le gain.",
-    "en": "Oil edges up: tanker attacks in the Middle East are a worry and China is rebuilding its stocks. A strong dollar and rising U.S. inventories hold back the gain.",
+    "move": "−0,6 %",
+    "fr": "Le pétrole a effacé son gain du matin : les stocks américains ont monté plus que prévu et on s'attend à un surplus en 2027. Le dollar fort nuit aussi, malgré les attaques de pétroliers au Moyen-Orient.",
+    "en": "Oil erased its morning gain: U.S. inventories rose more than expected and a surplus is expected in 2027. The strong dollar also hurts, despite tanker attacks in the Middle East.",
     "src": [
      [
-      "Business Recorder : les attaques de pétroliers soutiennent le pétrole",
-      "https://www.brecorder.com/news/40452961/oil-rises-as-tanker-attack-worries-offset-supply-pressure"
+      "HDFC Sky : surplus et dollar fort pèsent",
+      "https://hdfcsky.com/news/brent-crude-oil-price-today-december-10-2026-brent-edges-down-0-14percent-to-89-60-as-supply-surplus-looms-stronger-dollar-weighs"
+     ],
+     [
+      "FXStreet : inflation tenace et Fed ferme",
+      "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
      ]
     ]
    },
    "btcusd": {
-    "move": "−5,0 %",
-    "fr": "Le bitcoin efface son bond d'hier au-dessus de 50 000 $ et tombe sous 48 000 $ : la Fed prévoit deux autres hausses de taux et l'inflation reste tenace. Le dollar fort et la baisse des technos n'aident pas.",
-    "en": "Bitcoin erases yesterday's jump above $50,000 and drops below $48,000: the Fed projects two more hikes and inflation stays stubborn. The strong dollar and falling tech stocks don't help.",
+    "move": "−5,5 %",
+    "fr": "Le bitcoin efface son bond d'hier au-dessus de 50 000 $ et tombe sous 48 000 $ : la Fed prévoit deux autres hausses de taux et l'inflation reste tenace. La chute des bourses refroidit aussi le goût du risque.",
+    "en": "Bitcoin erases yesterday's jump above $50,000 and drops below $48,000: the Fed projects two more hikes and inflation stays stubborn. Falling stocks also cool risk appetite.",
     "src": [
      [
-      "CoinDesk : le bitcoin glisse sous 48 000 $",
-      "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+      "Yahoo Finance : le bitcoin sous 48 000 $",
+      "https://finance.yahoo.com/markets/article/bitcoin-falls-below-48000-as-hawkish-fed-persistent-inflation-trims-recent-rally-151941088.html"
      ],
      [
-      "MLQ : le bitcoin rend son gain d'après-Fed",
-      "https://mlq.ai/news/bitcoin-slips-back-to-48000-after-fed-hike-as-us-inflation-data-lands/"
+      "FXStreet : inflation tenace et Fed ferme",
+      "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
      ]
     ]
    },
    "rut": {
-    "move": "−1,1 %",
-    "fr": "Les petites entreprises tombent à leur plus bas depuis le 25 novembre : le marché s'attend à une autre hausse de la Fed en janvier, et les craintes sur l'IA font vendre un peu partout.",
-    "en": "Small caps hit their lowest since November 25: markets expect another Fed hike in January, and AI worries are driving broad selling.",
+    "move": "−2,0 %",
+    "fr": "Les petites entreprises perdent environ 2 % : elles dépendent plus des emprunts, et le marché s'attend à une autre hausse de la Fed en janvier. Les craintes sur l'IA font aussi vendre un peu partout.",
+    "en": "Small caps lose about 2%: they rely more on borrowing, and markets expect another Fed hike in January. AI worries are also driving broad selling.",
     "src": [
+     [
+      "Yahoo Finance : la bourse en direct",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     ],
      [
       "Reuters (GV Wire) : technos et industrielles plombent Wall Street",
       "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
