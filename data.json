@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:20:34Z",
+ "updatedAt": "2026-12-10T17:47:59Z",
  "econ": {
   "values": {
    "adp": {
@@ -2451,6 +2451,55 @@
  },
  "news": [
   {
+   "date": "2026-12-10",
+   "time": "12:24",
+   "source": "Reuters via Investing.com",
+   "impact": "med",
+   "assets": [
+    "usoil",
+    "usdcad"
+   ],
+   "title": "Le pétrole avance à peine : les attaques de pétroliers l'emportent sur les craintes de surplus",
+   "title_en": "Oil edges higher as tanker attacks outweigh oversupply concerns",
+   "summary": "À midi, le Brent gagnait 0,3 % à 89,94 $ et le WTI 0,06 % à 82,12 $. Des navires évitent le port de Fujaïrah, aux Émirats, en raison des attaques. L'AIE prévoit toutefois un retour au surplus dès le 4e trimestre et les stocks américains de brut ont grimpé de 2,4 millions de barils, plus que prévu.",
+   "summary_en": "At noon, Brent was up 0.3% at $89.94 and WTI 0.06% at $82.12. Some ships are avoiding the UAE's Fujairah port because of attacks. The IEA nonetheless expects a return to surplus in Q4, and US crude stocks rose by 2.4 million barrels, more than expected.",
+   "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:06",
+   "source": "FXStreet",
+   "impact": "high",
+   "assets": [
+    "us30",
+    "spx500",
+    "nasdaq",
+    "rut",
+    "eurusd",
+    "usd"
+   ],
+   "title": "Le Dow chute de 2,5 % et le dollar atteint un sommet de 21 mois; l'euro tombe à 1,083 $",
+   "title_en": "Dow tumbles 2.5% and dollar hits a 21-month high; euro falls to 1.083",
+   "summary": "Vers midi, le Dow perdait 2,5 %, le Nasdaq 2,2 % et le S&P 500 1,9 %, sur fond de doutes sur les dépenses en IA et de craintes de hausses de taux. La fuite vers la sécurité porte l'indice dollar au-dessus de 105,30; l'EUR/USD perd 0,80 % à environ 1,083, près de son plus bas depuis avril 2025. Le taux américain à 10 ans recule à 4,91 %.",
+   "summary_en": "Around midday, the Dow was down 2.5%, the Nasdaq 2.2% and the S&P 500 1.9%, amid doubts about AI spending and rate-hike fears. The flight to safety lifted the dollar index above 105.30; EUR/USD is down 0.80% at about 1.083, near its lowest since April 2025. The US 10-year yield eased to 4.91%.",
+   "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "12:06",
+   "source": "FXStreet",
+   "impact": "med",
+   "assets": [
+    "xauusd",
+    "xagusd"
+   ],
+   "title": "L'or recule de plus de 2 % et l'argent de 5 % dans la vente généralisée",
+   "title_en": "Gold down more than 2%, silver 5% in broad sell-off",
+   "summary": "L'or se négociait à environ 3 750,72 $ l'once (-2,15 %) et l'argent à 44,58 $ (-5,09 %). L'inflation persistante et le ton ferme de la Fed pèsent à la fois sur les actions, les métaux et le bitcoin.",
+   "summary_en": "Gold traded at about $3,750.72 an ounce (-2.15%) and silver at $44.58 (-5.09%). Sticky inflation and a hawkish Fed are weighing on stocks, metals and bitcoin alike.",
+   "url": "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
+  },
+  {
    "assets": [
     "btcusd"
    ],
@@ -2478,23 +2527,6 @@
    "title": "La livre sterling passe sous 1,3000 $; l'indice dollar à son plus haut depuis mars 2025",
    "title_en": "British pound sinks below 1.3000; dollar index at its highest since March 2025",
    "url": "https://www.fxstreet.com/news/british-pound-sinks-below-13000-as-us-core-inflation-reaccelerates-202612101542"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "10:35",
-   "source": "Investing.com",
-   "impact": "high",
-   "assets": [
-    "us30",
-    "spx500",
-    "nasdaq",
-    "rut"
-   ],
-   "title": "Wall Street accentue ses pertes : le Dow perd plus de 2 %, Caterpillar chute de 6 %",
-   "title_en": "Wall Street losses deepen: Dow down more than 2%, Caterpillar sinks 6%",
-   "summary": "Le Dow perdait 2,33 % à 49 555 et le S&P 500 1,91 % à 7 119, selon le tableau affiché par Investing.com en fin d'avant-midi; l'Associated Press rapporte un recul allant jusqu'à 2 % du S&P 500. Le VIX bondissait de 15,6 % à 23,96. Les craintes de hausses de taux après le CPI et les doutes sur l'IA pèsent; Caterpillar perdait 6,2 % et Applied Materials 5,5 %.",
-   "summary_en": "The Dow was down 2.33% at 49,555 and the S&P 500 1.91% at 7,119, per the quote table shown by Investing.com late this morning; the Associated Press reports the S&P 500 fell as much as 2%. The VIX jumped 15.6% to 23.96. Rate-hike fears after the CPI and doubts about AI are weighing; Caterpillar was down 6.2% and Applied Materials 5.5%.",
-   "url": "https://www.investing.com/news/stock-market-news/caterpillar-and-coeur-dalene-among-market-cap-stock-movers-on-thursday-93CH-5079886"
   },
   {
    "assets": [
@@ -2527,51 +2559,6 @@
    "title": "Trump : le président de la Fed, Warsh, « ne veut pas s'en prendre au conseil »",
    "title_en": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
    "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
-  },
-  {
-   "assets": [
-    "usoil",
-    "usdcad"
-   ],
-   "date": "2026-12-10",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Les craintes liées aux attaques de pétroliers font monter les prix, malgré des perspectives d'offre abondante. Plus tôt, vers 7 h 40, le WTI était à 82,46 $ et le Brent à 90,21 $, tous deux en hausse de 0,6 %.",
-   "summary_en": "Worries over tanker attacks are lifting prices despite an ample supply outlook. Earlier, around 7:40 ET, WTI was at $82.46 and Brent at $90.21, both up 0.6%.",
-   "time": "09:13",
-   "title": "Le pétrole monte : les attaques de pétroliers compensent la pression de l'offre",
-   "title_en": "Oil rises as tanker attack worries offset supply pressure",
-   "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
-  },
-  {
-   "assets": [
-    "eurusd",
-    "usd"
-   ],
-   "date": "2026-12-10",
-   "impact": "med",
-   "source": "FXStreet",
-   "summary": "L'EUR/USD perdait 0,43 % à environ 1,0843 et l'indice dollar était près de 105,00, proche de son sommet de 21 mois (105,31). L'inflation américaine de base est passée de 2,6 % à 2,9 % et les demandes de chômage ont atteint 193 000, contre 191 000 prévues. La BCE devrait monter son taux à 2,75 % le 17 décembre.",
-   "summary_en": "EUR/USD was down 0.43% at about 1.0843 and the dollar index was near 105.00, close to its 21-month high (105.31). US core inflation rose to 2.9% from 2.6% and jobless claims came in at 193K versus 191K expected. The ECB is expected to hike to 2.75% on December 17.",
-   "time": "09:00",
-   "title": "L'euro glisse vers 1,0843 $ après le CPI américain; l'indice dollar autour de 105",
-   "title_en": "Euro slides to about 1.0843 after US CPI; dollar index near 105",
-   "url": "https://www.fxstreet.com/news/euro-slides-as-us-cpi-meets-expectations-fed-outlook-remains-hawkish-202612101400"
-  },
-  {
-   "assets": [
-    "xauusd",
-    "xagusd"
-   ],
-   "date": "2026-12-10",
-   "impact": "med",
-   "source": "Kitco",
-   "summary": "Vers 8 h 50, l'or au comptant perdait 1,57 % à 3 771,60 $ l'once et l'argent 2,79 % à 45,57 $. L'or se replie de son sommet de trois semaines atteint mercredi : la Fed prévoit un taux de 4,6 % fin 2027, contre 4,1 % en septembre. Des taux plus élevés pèsent sur les métaux, qui ne versent pas d'intérêt.",
-   "summary_en": "Around 8:50 a.m., spot gold was down 1.57% at $3,771.60 an ounce and silver down 2.79% at $45.57. Gold is retreating from Wednesday's three-week high: the Fed projects a 4.6% rate at end-2027, up from 4.1% in September. Higher rates weigh on metals, which pay no interest.",
-   "time": "08:58",
-   "title": "L'or retombe sous 3 800 $, l'argent recule de près de 3 %",
-   "title_en": "Gold falls below $3,800, silver drops nearly 3%",
-   "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
   },
   {
    "assets": [
