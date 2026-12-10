@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T15:20:44Z",
+ "updatedAt": "2026-12-10T15:46:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -120,8 +120,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 58.33,
    "cotChange": -10.46,
-   "crowdLong": 61,
-   "uCrowd": "2026-12-10T13:43:00Z",
+   "crowdLong": 63,
+   "uCrowd": "2026-12-10T15:46:00Z",
    "uCot": "2026-12-07T13:45:00Z"
   },
   "usd": {
@@ -201,8 +201,8 @@
    "cotLong": 65.78,
    "cotChange": 9.01,
    "uCot": "2026-12-07T13:45:00Z",
-   "crowdLong": 44,
-   "uCrowd": "2026-12-10T13:43:00Z"
+   "crowdLong": 43,
+   "uCrowd": "2026-12-10T15:46:00Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -2424,12 +2424,12 @@
   "next": "2027-01-27",
   "step": "25 pb",
   "probs": {
-   "hike": 75,
-   "hold": 25,
+   "hike": 80,
+   "hold": 20,
    "cut": 0
   },
   "asOf": "2026-12-10",
-  "checkedAt": "2026-12-10T13:43:00Z",
+  "checkedAt": "2026-12-10T15:46:00Z",
   "events": [
    {
     "date": "2026-12-30",
@@ -2443,11 +2443,11 @@
   "source": "CME FedWatch",
   "via": "article",
   "prevProbs": {
-   "hike": 70.5,
-   "hold": 29.5,
+   "hike": 75,
+   "hold": 25,
    "cut": 0
   },
-  "prevDate": "2026-12-09"
+  "prevDate": "2026-12-10"
  },
  "news": [
   {
