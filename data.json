@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T18:20:21Z",
+ "updatedAt": "2026-12-10T18:48:15Z",
  "econ": {
   "values": {
    "adp": {
@@ -2451,6 +2451,21 @@
  },
  "news": [
   {
+   "assets": [
+    "gbpusd",
+    "usd"
+   ],
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
+   "summary": "Le GBP/USD met fin à quatre séances de gains et tombe à environ 1,2941, tout près du creux de la semaine dernière (1,2918). La fuite du risque et le ton ferme de la Fed portent l'indice dollar à environ 105,36, un sommet de 21 mois. Le PIB britannique d'octobre (+0,1 % attendu) sort vendredi, et la Banque d'Angleterre décide le 17 décembre.",
+   "summary_en": "GBP/USD ends a four-day winning streak, falling to about 1.2941, just above last week's low (1.2918). Risk aversion and a hawkish Fed lift the dollar index to about 105.36, a 21-month high. UK October GDP (+0.1% expected) is due Friday, and the Bank of England decides on December 17.",
+   "time": "12:31",
+   "title": "La livre sterling perd 0,9 % à environ 1,294 $, près de son plus bas depuis avril 2025",
+   "title_en": "British pound falls 0.9% to about 1.294, near its lowest since April 2025",
+   "url": "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
+  },
+  {
    "date": "2026-12-10",
    "time": "12:24",
    "source": "Reuters via Investing.com",
@@ -2468,7 +2483,7 @@
   {
    "date": "2026-12-10",
    "time": "12:06",
-   "source": "FXStreet",
+   "source": "FXStreet et Associated Press",
    "impact": "high",
    "assets": [
     "us30",
@@ -2480,8 +2495,8 @@
    ],
    "title": "Le Dow chute de 2,5 % et le dollar atteint un sommet de 21 mois; l'euro tombe à 1,083 $",
    "title_en": "Dow tumbles 2.5% and dollar hits a 21-month high; euro falls to 1.083",
-   "summary": "Vers midi, le Dow perdait 2,5 %, le Nasdaq 2,2 % et le S&P 500 1,9 %, sur fond de doutes sur les dépenses en IA et de craintes de hausses de taux. La fuite vers la sécurité porte l'indice dollar au-dessus de 105,30; l'EUR/USD perd 0,80 % à environ 1,083, près de son plus bas depuis avril 2025. Le taux américain à 10 ans recule à 4,91 %.",
-   "summary_en": "Around midday, the Dow was down 2.5%, the Nasdaq 2.2% and the S&P 500 1.9%, amid doubts about AI spending and rate-hike fears. The flight to safety lifted the dollar index above 105.30; EUR/USD is down 0.80% at about 1.083, near its lowest since April 2025. The US 10-year yield eased to 4.91%.",
+   "summary": "Vers midi, le Dow perdait 2,5 %, le Nasdaq 2,2 % et le S&P 500 1,9 %, sur fond de doutes sur les dépenses en IA et de craintes de hausses de taux. La fuite vers la sécurité porte l'indice dollar au-dessus de 105,30; l'EUR/USD perd 0,80 % à environ 1,083, près de son plus bas depuis avril 2025. Le taux américain à 10 ans recule à 4,91 %. Selon l'AP, près de 97 % des titres du S&P 500 reculent : Ciena perd 10,9 %, Caterpillar 6,2 % et Nvidia 4,3 %, tandis que Broadcom gagne 3,4 %.",
+   "summary_en": "Around midday, the Dow was down 2.5%, the Nasdaq 2.2% and the S&P 500 1.9%, amid doubts about AI spending and rate-hike fears. The flight to safety lifted the dollar index above 105.30; EUR/USD is down 0.80% at about 1.083, near its lowest since April 2025. The US 10-year yield eased to 4.91%. According to AP, nearly 97% of S&P 500 stocks are falling: Ciena is down 10.9%, Caterpillar 6.2% and Nvidia 4.3%, while Broadcom is up 3.4%.",
    "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
   },
   {
@@ -2515,21 +2530,6 @@
   },
   {
    "assets": [
-    "gbpusd",
-    "usd"
-   ],
-   "date": "2026-12-10",
-   "impact": "med",
-   "source": "FXStreet",
-   "summary": "Le GBP/USD perd 0,74 % à 1,2957 et l'indice dollar gagne 0,75 % à 105,36. La remontée de l'inflation de base américaine (de 2,6 % à 2,9 %) et les prévisions de la Fed soutiennent le dollar. Le marché voit 87 % de chances d'une hausse de la Banque d'Angleterre le 17 décembre, mais 30 des 56 économistes sondés par Reuters attendent un maintien à 4 %.",
-   "summary_en": "GBP/USD is down 0.74% at 1.2957 and the dollar index is up 0.75% at 105.36. The rebound in US core inflation (from 2.6% to 2.9%) and the Fed's projections support the dollar. Markets price an 87% chance of a Bank of England hike on December 17, but 30 of 56 economists polled by Reuters expect a hold at 4%.",
-   "time": "10:42",
-   "title": "La livre sterling passe sous 1,3000 $; l'indice dollar à son plus haut depuis mars 2025",
-   "title_en": "British pound sinks below 1.3000; dollar index at its highest since March 2025",
-   "url": "https://www.fxstreet.com/news/british-pound-sinks-below-13000-as-us-core-inflation-reaccelerates-202612101542"
-  },
-  {
-   "assets": [
     "nasdaq",
     "spx500"
    ],
@@ -2542,6 +2542,20 @@
    "title": "Micron monte encore : son programme de rachat de plus de 35 milliards $ est utilisable",
    "title_en": "Micron rallies again as its $35 billion-plus buyback becomes usable",
    "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-rallying-today-93CH-5079777"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:47",
+   "source": "CNBC",
+   "impact": "med",
+   "assets": [
+    "btcusd"
+   ],
+   "title": "Bitcoin : ce que les FNB révèlent de la tolérance des investisseurs à la baisse",
+   "title_en": "What bitcoin ETFs are signaling about investor pain tolerance as prices plunge",
+   "summary": "Les FNB crypto ont perdu environ 7 milliards $ depuis le début de l'année, alors que le bitcoin est récemment tombé sous 41 000 $, un creux depuis janvier 2024, avant de remonter vers 48 000 $. Les entrées cumulées dans les FNB bitcoin au comptant dépassent toutefois encore 70 milliards $ depuis 2024. BlackRock attribue une bonne part des sorties à des fonds spéculatifs qui liquident leurs positions d'arbitrage.",
+   "summary_en": "Crypto ETFs have lost about $7 billion year to date, as bitcoin recently fell below $41,000, its lowest since January 2024, before recovering to about $48,000. Cumulative spot bitcoin ETF inflows still exceed $70 billion since 2024. BlackRock attributes much of the outflow to hedge funds unwinding arbitrage trades.",
+   "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
   },
   {
    "assets": [
