@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T00:48:41Z",
+ "asOf": "2026-12-10T10:56:13Z",
  "values": {
   "eu_cpi": {
    "a": 3.7,
@@ -179,76 +179,39 @@
  },
  "crowd": {
   "eurgbp": {
-   "long": 75,
-   "u": "2026-12-10T00:48:41Z"
+   "long": 73,
+   "u": "2026-12-10T10:56:13Z"
   },
   "eurjpy": {
    "long": 50,
-   "u": "2026-12-10T00:48:41Z"
+   "u": "2026-12-10T10:56:13Z"
   },
   "eurchf": {
-   "long": 72,
-   "u": "2026-12-10T00:48:41Z"
+   "long": 71,
+   "u": "2026-12-10T10:56:13Z"
   },
   "eurcad": {
-   "long": 58,
-   "u": "2026-12-10T00:48:41Z"
+   "long": 57,
+   "u": "2026-12-10T10:56:13Z"
   },
   "euraud": {
-   "long": 50,
-   "u": "2026-12-10T00:48:41Z"
+   "long": 56,
+   "u": "2026-12-10T10:56:13Z"
   },
   "gbpaud": {
-   "long": 48,
-   "u": "2026-12-10T00:48:41Z"
+   "long": 51,
+   "u": "2026-12-10T10:56:13Z"
   },
   "sox": {
    "long": 76,
-   "u": "2026-12-10T00:48:41Z"
+   "u": "2026-12-10T10:56:13Z"
   },
   "gdx": {
    "long": 93,
-   "u": "2026-12-10T00:48:41Z"
+   "u": "2026-12-10T10:56:13Z"
   }
  },
  "calendar": [
-  {
-   "date": "2026-12-07",
-   "time": "05:00",
-   "kind": "intl",
-   "cc": "EU",
-   "key": "eu_gdp",
-   "name": "Zone euro · PIB QoQ (T3, estimation)",
-   "unit": "%",
-   "prev": 0.4,
-   "f": 0.4,
-   "a": 0.4,
-   "assets": {
-    "eurusd": 1,
-    "eurjpy": 1,
-    "eurgbp": 1,
-    "eurcad": 1,
-    "eurchf": 1,
-    "euraud": 1
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "time": "18:50",
-   "kind": "intl",
-   "cc": "JP",
-   "key": "jp_gdp",
-   "name": "Japon · PIB QoQ révisé (T3)",
-   "note": "Estimation préliminaire : 0,0 %",
-   "unit": "%",
-   "prev": 0.0,
-   "f": 0.0,
-   "a": -0.2,
-   "assets": {
-    "usdjpy": 2,
-    "eurjpy": 2
-   }
-  },
   {
    "date": "2026-12-13",
    "time": "18:50",
@@ -256,7 +219,7 @@
    "cc": "JP",
    "name": "Japon · Tankan grands manufacturiers (T4)",
    "prev": 24,
-   "f": null,
+   "f": 22,
    "a": null,
    "assets": {
     "usdjpy": 2,
