@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T13:43:00Z",
+ "updatedAt": "2026-12-10T13:44:17Z",
  "econ": {
   "values": {
    "adp": {
@@ -40300,18 +40300,18 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-10T12:20:18Z",
+  "asOf": "2026-12-10T13:44:17Z",
   "summary": {
-   "fr": "La peur que l'argent manque pour l'IA revient : Nscale met en pause un gros centre de données, et les contrats à terme du Nasdaq perdent environ 1 %. Le dollar remonte après la hausse de la Fed, et le franc suisse chute parce que la Suisse garde son taux à 0 %. Tout le monde attend l'inflation américaine à 8 h 30.",
-   "en": "Fears of tight AI funding are back: Nscale paused a big data center and Nasdaq futures are down about 1%. The dollar recovers after the Fed hike, and the Swiss franc drops as Switzerland keeps its rate at 0%. Everyone is waiting for U.S. inflation at 8:30.",
+   "fr": "L'inflation américaine de novembre est sortie comme prévu à 3,7 %, donc elle ne change pas le thème du jour : la Fed prévoit d'autres hausses de taux, et le dollar monte. Les contrats à terme reculaient avant l'ouverture, car la pause d'un centre de données de Nscale et les soucis de Nvidia font craindre pour l'IA. Le franc suisse chute, car la Suisse garde son taux à 0 %.",
+   "en": "U.S. November inflation came in as expected at 3.7%, so the day's theme is unchanged: the Fed projects more hikes and the dollar is rising. Futures were lower before the open, as Nscale's data center pause and Nvidia's troubles raise AI fears. The Swiss franc is dropping as Switzerland keeps its rate at 0%.",
    "src": [
     [
-     "Bloomberg : Nscale et le financement de l'IA",
-     "https://www.swissinfo.ch/eng/stocks-fall-as-nscale-highlights-ai-funding-strain:-markets-wrap/92516573"
+     "StockAnalysis : l'inflation à 3,7 % en novembre",
+     "https://stockanalysis.com/news/cpi-inflation-november-2026/"
     ],
     [
-     "Reuters : les contrats à terme reculent",
-     "https://whtc.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
+     "Yahoo Finance : les contrats à terme glissent",
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
     ],
     [
      "FXStreet : le franc suisse plonge après la BNS",
@@ -40321,10 +40321,14 @@
   },
   "items": {
    "nasdaq": {
-    "move": "−1,1 %",
-    "fr": "Avant l'ouverture (contrats à terme), le Nasdaq recule : Nscale, une firme liée à Nvidia, met en pause un gros centre de données faute de financement. Ça ravive la peur que l'argent manque pour l'IA.",
-    "en": "Before the open (futures), the Nasdaq is falling: Nscale, an Nvidia-backed firm, paused a big data center while it seeks financing. That revives fears that AI money is running short.",
+    "move": "−0,9 %",
+    "fr": "Avant l'ouverture (contrats à terme, vers 7 h 45), le Nasdaq recule : la pause d'un gros centre de données de Nscale fait craindre que l'argent manque pour l'IA. Nvidia inquiète aussi : son patron témoigne à huis clos au Congrès à 14 h.",
+    "en": "Before the open (futures, around 7:45), the Nasdaq is down: Nscale's pause of a big data center raises fears that AI money is running short. Nvidia is a worry too: its CEO testifies behind closed doors in Congress at 2 p.m.",
     "src": [
+     [
+      "Yahoo Finance : les contrats à terme glissent",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+     ],
      [
       "Reuters : les contrats à terme reculent",
       "https://whtc.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
@@ -40336,25 +40340,29 @@
     ]
    },
    "spx500": {
-    "move": "−0,7 %",
-    "fr": "Avant l'ouverture (contrats à terme), le S&P 500 baisse avec les géants techno, à cause de la pause du centre de données de Nscale. La Fed, qui prévoit d'autres hausses en 2027, rend aussi les investisseurs prudents avant l'inflation de 8 h 30.",
-    "en": "Before the open (futures), the S&P 500 falls with big tech because of Nscale's data center pause. The Fed's plan for more hikes in 2027 also keeps investors cautious before the 8:30 inflation report.",
+    "move": "−0,6 %",
+    "fr": "Avant l'ouverture (contrats à terme, vers 7 h 45), le S&P 500 baisse avec les technos, à cause de Nscale et de Nvidia. La Fed, qui prévoit d'autres hausses en 2027, pèse aussi.",
+    "en": "Before the open (futures, around 7:45), the S&P 500 falls with tech because of Nscale and Nvidia. The Fed's plan for more hikes in 2027 also weighs.",
     "src": [
+     [
+      "Yahoo Finance : les contrats à terme glissent",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+     ],
      [
       "Reuters : les contrats à terme reculent",
       "https://whtc.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
-     ],
-     [
-      "Bloomberg : Nscale et le financement de l'IA",
-      "https://www.swissinfo.ch/eng/stocks-fall-as-nscale-highlights-ai-funding-strain:-markets-wrap/92516573"
      ]
     ]
    },
    "us30": {
-    "move": "−0,8 %",
-    "fr": "Avant l'ouverture (contrats à terme), le Dow recule : la Fed prévoit d'autres hausses de taux en 2027, et les craintes sur l'IA pèsent. Apple et Amazon perdent plus de 1 %.",
-    "en": "Before the open (futures), the Dow is down: the Fed projects more rate hikes in 2027 and AI worries weigh. Apple and Amazon are down more than 1%.",
+    "move": "−0,7 %",
+    "fr": "Avant l'ouverture (contrats à terme, vers 7 h 45), le Dow recule : la Fed prévoit d'autres hausses de taux en 2027, et les craintes sur l'IA font baisser Apple et Amazon.",
+    "en": "Before the open (futures, around 7:45), the Dow is down: the Fed projects more hikes in 2027, and AI worries pull down Apple and Amazon.",
     "src": [
+     [
+      "Yahoo Finance : les contrats à terme glissent",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+     ],
      [
       "Reuters : les contrats à terme reculent",
       "https://whtc.com/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
@@ -40363,8 +40371,8 @@
    },
    "sox": {
     "move": "−1,9 %",
-    "fr": "Avant l'ouverture (FNB de puces), les puces baissent après leur bond d'hier : la pause de Nscale et un avertissement de Nvidia font craindre que l'argent manque pour l'IA. Intel, Micron et AMD perdent plus de 2 %; Broadcom monte grâce à ses prévisions.",
-    "en": "Before the open (chip ETF), chips fall after yesterday's jump: Nscale's pause and an Nvidia warning raise fears of tight AI funding. Intel, Micron and AMD are down more than 2%; Broadcom rises on its outlook.",
+    "fr": "Avant l'ouverture (FNB de puces, vers 7 h 20), les puces baissent après leur bond d'hier : la pause de Nscale et un avertissement de Nvidia font craindre que l'argent manque pour l'IA. Intel, Micron et AMD perdent plus de 2 %; Broadcom monte grâce à ses prévisions.",
+    "en": "Before the open (chip ETF, around 7:20), chips fall after yesterday's jump: Nscale's pause and an Nvidia warning raise fears of tight AI funding. Intel, Micron and AMD are down more than 2%; Broadcom rises on its outlook.",
     "src": [
      [
       "Reuters : les contrats à terme reculent",
@@ -40377,20 +40385,24 @@
     ]
    },
    "xauusd": {
-    "move": "−0,0 %",
-    "fr": "L'or a reculé de son sommet de trois semaines touché hier soir, car la Fed prévoit d'autres hausses de taux, ce qui nuit à l'or. Les contrats à terme sont stables, car leur prix de référence d'hier date d'avant ce bond.",
-    "en": "Gold slipped from the three-week high it hit last night, as the Fed projects more rate hikes, which hurts gold. Futures are flat because yesterday's reference price predates that jump.",
+    "move": "−0,1 %",
+    "fr": "L'or est freiné par la Fed, qui prévoit d'autres hausses de taux : l'or ne verse pas d'intérêt. L'inflation américaine de 8 h 30, conforme aux attentes (3,7 %), n'a pas changé la donne.",
+    "en": "Gold is held back by the Fed, which projects more rate hikes: gold pays no interest. The 8:30 U.S. inflation report, in line at 3.7%, did not change the picture.",
     "src": [
      [
       "Business Recorder : l'or recule de son sommet",
       "https://www.brecorder.com/news/40452976/gold-falls-from-3-week-high-as-markets-assess-fed-decision"
+     ],
+     [
+      "StockAnalysis : l'inflation à 3,7 % en novembre",
+      "https://stockanalysis.com/news/cpi-inflation-november-2026/"
      ]
     ]
    },
    "xagusd": {
     "move": "−0,7 %",
-    "fr": "L'argent baisse avec l'or : la Fed prévoit d'autres hausses de taux, ce qui nuit aux métaux, qui ne versent pas d'intérêt. Il a rendu une bonne partie de son bond d'hier soir.",
-    "en": "Silver falls with gold: the Fed projects more rate hikes, which hurts metals that pay no interest. It gave back much of last night's jump.",
+    "fr": "L'argent suit l'or : les hausses de taux prévues par la Fed nuisent aux métaux, qui ne versent pas d'intérêt. Il avait bondi hier, puis a rendu une bonne partie de ce gain.",
+    "en": "Silver follows gold: the Fed's projected hikes hurt metals, which pay no interest. It had jumped yesterday, then gave back much of that gain.",
     "src": [
      [
       "Business Recorder : l'or recule de son sommet",
@@ -40403,24 +40415,24 @@
     ]
    },
    "usd": {
-    "move": "+0,2 %",
-    "fr": "Le dollar remonte : la Fed a haussé son taux hier et en prévoit d'autres en 2027, ce qui rend le dollar plus payant. Le marché attend l'inflation américaine à 8 h 30.",
-    "en": "The dollar recovers: the Fed raised rates yesterday and projects more in 2027, making the dollar pay more. Markets await U.S. inflation at 8:30.",
+    "move": "+0,4 %",
+    "fr": "Le dollar monte : la Fed a haussé son taux hier et en prévoit d'autres en 2027. L'inflation de 8 h 30 n'a pas contredit ça : 3,7 % comme prévu, et l'inflation de base à 2,9 %, contre 2,6 % en septembre.",
+    "en": "The dollar rises: the Fed hiked yesterday and projects more in 2027. The 8:30 inflation report didn't challenge that: 3.7% as expected, with core at 2.9% versus 2.6% in September.",
     "src": [
      [
       "Reuters : le dollar se raffermit après la Fed",
       "https://whtc.com/2026/12/09/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution/"
      ],
      [
-      "FXStreet : le dollar tient avant l'inflation",
-      "https://www.fxstreet.com/news/united-states-dollar-index-holds-ground-ahead-of-cpi-inflation-data-202612100208"
+      "StockAnalysis : l'inflation à 3,7 % en novembre",
+      "https://stockanalysis.com/news/cpi-inflation-november-2026/"
      ]
     ]
    },
    "eurusd": {
-    "move": "−0,2 %",
-    "fr": "L'euro recule parce que le dollar se raffermit après la Fed. L'inflation allemande, confirmée à 2,7 % contre 2,9 % en octobre, ne l'aide pas.",
-    "en": "The euro slips as the dollar firms after the Fed. German inflation, confirmed at 2.7% versus 2.9% in October, doesn't help.",
+    "move": "−0,4 %",
+    "fr": "L'euro recule parce que le dollar se renforce après la hausse de la Fed. L'inflation allemande, ralentie à 2,7 %, réduit aussi le besoin de hausses de taux en Europe.",
+    "en": "The euro falls as the dollar strengthens after the Fed hike. German inflation, slowing to 2.7%, also reduces the need for rate hikes in Europe.",
     "src": [
      [
       "Reuters : le dollar se raffermit après la Fed",
@@ -40433,7 +40445,7 @@
     ]
    },
    "gbpusd": {
-    "move": "−0,2 %",
+    "move": "−0,3 %",
     "fr": "La livre baisse parce que le dollar profite des hausses de taux prévues par la Fed. La hausse attendue de la Banque d'Angleterre la semaine prochaine limite le recul.",
     "en": "Sterling falls as the dollar benefits from the Fed's projected hikes. The Bank of England hike expected next week limits the drop.",
     "src": [
@@ -40449,17 +40461,21 @@
    },
    "usdjpy": {
     "move": "+0,1 %",
-    "fr": "Le dollar reste près de son sommet de quatre mois face au yen, grâce aux hausses prévues par la Fed. Il avance peu, car on craint que Tokyo intervienne au-dessus de 160.",
-    "en": "The dollar stays near a four-month high against the yen, thanks to the Fed's projected hikes. It gains little because traders fear Tokyo could step in above 160.",
+    "fr": "Le dollar reste près de son sommet de quatre mois face au yen, grâce aux hausses prévues par la Fed. Il avance peu : Tokyo dit se coordonner avec Washington sur les devises, et on craint une intervention.",
+    "en": "The dollar stays near a four-month high against the yen, thanks to the Fed's projected hikes. Gains are small: Tokyo says it is coordinating with Washington on currencies, and traders fear intervention.",
     "src": [
      [
       "Reuters : le dollar se raffermit après la Fed",
       "https://whtc.com/2026/12/09/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution/"
+     ],
+     [
+      "TradingPedia : Tokyo et Washington se coordonnent sur les devises",
+      "https://www.tradingpedia.com/2026/12/10/eur-jpy-tests-near-term-support-as-downtrend-persists/"
      ]
     ]
    },
    "usdcad": {
-    "move": "+0,0 %",
+    "move": "+0,1 %",
     "fr": "Le dollar tient autour de 1,43 $ CA : la Banque du Canada ne parle plus d'autres hausses, alors que la Fed en prévoit encore. Ça laisse le huard faible.",
     "en": "The dollar holds near C$1.43: the Bank of Canada no longer mentions more hikes, while the Fed still projects some. That leaves the loonie weak.",
     "src": [
@@ -40470,6 +40486,43 @@
      [
       "FXStreet : le huard perd du terrain",
       "https://www.fxstreet.com/news/canadian-dollar-loses-ground-after-fed-boc-hike-rates-202612100610"
+     ]
+    ]
+   },
+   "usdchf": {
+    "move": "+0,7 %",
+    "fr": "Le franc suisse chute : la Banque nationale suisse a laissé son taux à 0 % et dit pouvoir encore intervenir sur le marché des devises. L'écart avec la Fed (4 %-4,25 %) pousse le dollar près d'un sommet de 20 mois.",
+    "en": "The Swiss franc drops: the Swiss National Bank left its rate at 0% and says it can still act in currency markets. The gap with the Fed (4%-4.25%) pushes the dollar near a 20-month high.",
+    "src": [
+     [
+      "FXStreet : le franc suisse plonge après la BNS",
+      "https://www.fxstreet.com/news/swiss-franc-dives-below-08570-as-the-snb-leaves-rates-on-hold-at-0-202612100939"
+     ],
+     [
+      "Bloomberg : la BNS garde son taux à zéro",
+      "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388"
+     ]
+    ]
+   },
+   "audusd": {
+    "move": "−0,4 %",
+    "fr": "L'aussie recule : la Fed prévoit d'autres hausses de taux, alors que la banque centrale d'Australie vient de laisser le sien à 4,85 %. Ça avantage le dollar américain.",
+    "en": "The Aussie falls: the Fed projects more hikes while Australia's central bank just left its rate at 4.85%. That favors the U.S. dollar.",
+    "src": [
+     [
+      "FXStreet : l'aussie sous 0,66",
+      "https://fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222"
+     ]
+    ]
+   },
+   "nzdusd": {
+    "move": "−0,6 %",
+    "fr": "Le kiwi recule parce que le dollar se raffermit après la Fed. La hausse d'hier en Nouvelle-Zélande, à 3 %, ne suffit pas à le soutenir.",
+    "en": "The kiwi slips as the dollar firms after the Fed. Yesterday's New Zealand hike to 3% isn't enough to hold it up.",
+    "src": [
+     [
+      "FXStreet : le kiwi reste sous 0,545",
+      "https://www.fxstreet.com/news/new-zealand-dollar-holds-losses-below-05450-as-fed-delivers-hawkish-rate-hike-us-cpi-data-eyed-202612100130"
      ]
     ]
    },
@@ -40484,45 +40537,8 @@
      ]
     ]
    },
-   "audusd": {
-    "move": "−0,2 %",
-    "fr": "L'aussie recule : la Fed prévoit d'autres hausses de taux, alors que la banque centrale d'Australie vient de laisser le sien à 4,85 %. Ça avantage le dollar américain.",
-    "en": "The Aussie falls: the Fed projects more hikes while Australia's central bank just left its rate at 4.85%. That favors the U.S. dollar.",
-    "src": [
-     [
-      "FXStreet : l'aussie sous 0,66",
-      "https://fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222"
-     ]
-    ]
-   },
-   "nzdusd": {
-    "move": "−0,4 %",
-    "fr": "Le kiwi recule parce que le dollar se raffermit après la Fed. La hausse d'hier en Nouvelle-Zélande, à 3 %, ne suffit pas à le soutenir.",
-    "en": "The kiwi slips as the dollar firms after the Fed. Yesterday's New Zealand hike to 3% isn't enough to hold it up.",
-    "src": [
-     [
-      "FXStreet : le kiwi reste sous 0,545",
-      "https://www.fxstreet.com/news/new-zealand-dollar-holds-losses-below-05450-as-fed-delivers-hawkish-rate-hike-us-cpi-data-eyed-202612100130"
-     ]
-    ]
-   },
-   "usdchf": {
-    "move": "+0,6 %",
-    "fr": "Le franc suisse chute : la Banque nationale suisse a laissé son taux à 0 % et dit pouvoir encore intervenir sur le marché des devises. L'écart avec la Fed (4 %-4,25 %) pousse le dollar près d'un sommet de 20 mois.",
-    "en": "The Swiss franc drops: the Swiss National Bank left its rate at 0% and says it can still act in currency markets. The gap with the Fed (4%-4.25%) pushes the dollar near a 20-month high.",
-    "src": [
-     [
-      "FXStreet : le franc suisse plonge après la BNS",
-      "https://www.fxstreet.com/news/swiss-franc-dives-below-08570-as-the-snb-leaves-rates-on-hold-at-0-202612100939"
-     ],
-     [
-      "Bloomberg : la BNS garde son taux à zéro",
-      "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388"
-     ]
-    ]
-   },
    "eurchf": {
-    "move": "+0,4 %",
+    "move": "+0,3 %",
     "fr": "L'euro monte face au franc : la Suisse a laissé son taux à 0 %, alors que la banque centrale d'Europe devrait hausser le sien la semaine prochaine. La Suisse se dit aussi prête à intervenir sur sa monnaie.",
     "en": "The euro gains on the franc: Switzerland left its rate at 0% while the European Central Bank is expected to hike next week. The Swiss also say they are ready to act on their currency.",
     "src": [
@@ -40536,11 +40552,41 @@
      ]
     ]
    },
-   "usoil": {
-    "move": "+0,4 %",
-    "fr": "Le pétrole se stabilise après sa baisse d'hier : les attaques de pétroliers près de Fujairah et les sanctions contre l'Iran le soutiennent. Les stocks américains en hausse et le surplus attendu en 2027 freinent la remontée.",
-    "en": "Oil steadies after yesterday's drop: tanker attacks near Fujairah and Iran sanctions support it. Rising U.S. stockpiles and an expected 2027 surplus cap the rebound.",
+   "eurgbp": {
+    "move": "−0,1 %",
+    "fr": "L'euro baisse face à la livre : l'inflation allemande a ralenti à 2,7 %, ce qui fait douter d'autres hausses de taux en Europe en 2027.",
+    "en": "The euro falls against the pound: German inflation slowed to 2.7%, casting doubt on more European rate hikes in 2027.",
     "src": [
+     [
+      "FinScans : l'euro glisse face à la livre",
+      "https://finscans.com/news/2026/12/10/euro-slips-to-08335-against-pound-as-german-inflation-cools"
+     ]
+    ]
+   },
+   "eurjpy": {
+    "move": "−0,3 %",
+    "fr": "L'euro recule un peu face au yen : Tokyo dit se coordonner de près avec Washington sur les devises, ce qui rend prudents ceux qui vendent le yen. L'inflation allemande plus faible nuit aussi à l'euro.",
+    "en": "The euro slips against the yen: Tokyo says it is coordinating closely with Washington on currencies, making yen sellers cautious. Softer German inflation also hurts the euro.",
+    "src": [
+     [
+      "TradingPedia : Tokyo et Washington se coordonnent sur les devises",
+      "https://www.tradingpedia.com/2026/12/10/eur-jpy-tests-near-term-support-as-downtrend-persists/"
+     ],
+     [
+      "FXStreet : l'euro glisse, l'inflation allemande ralentit",
+      "https://www.fxstreet.com/news/euro-edges-lower-as-german-data-confirms-that-inflation-moderated-in-november-202612100727"
+     ]
+    ]
+   },
+   "usoil": {
+    "move": "+1,0 %",
+    "fr": "Le pétrole monte : les menaces sur les pétroliers près du détroit d'Ormuz font craindre pour l'approvisionnement. Les stocks américains en hausse et le surplus attendu en 2027 limitent le gain.",
+    "en": "Oil rises: threats to tankers near the Strait of Hormuz raise supply fears. Rising U.S. stockpiles and an expected 2027 surplus cap the gain.",
+    "src": [
+     [
+      "TipRanks : Ormuz soutient le pétrole",
+      "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
+     ],
      [
       "Irish Times : le pétrole se stabilise",
       "https://www.irishtimes.com/business/markets/2026/12/10/oil-steadies-as-supply-outlook-outweighs-tanker-attacks/"
@@ -40548,13 +40594,13 @@
     ]
    },
    "btcusd": {
-    "move": "−4,5 %",
-    "fr": "Le bitcoin repasse sous 49 000 $ : il suit la baisse des titres technos, causée par la pause de Nscale. Les hausses de taux prévues par la Fed rendent aussi les investisseurs prudents.",
-    "en": "Bitcoin falls back below $49,000: it follows the drop in tech stocks caused by Nscale's pause. The Fed's projected rate hikes also make investors cautious.",
+    "move": "−4,7 %",
+    "fr": "Le bitcoin efface son bond d'hier au-dessus de 50 000 $ : la Fed prévoit deux autres hausses de taux, et la pause de Nscale fait fuir le risque. Les achats par les FNB (environ 800 M$ en trois jours) ne suffisent pas.",
+    "en": "Bitcoin erases yesterday's jump above $50,000: the Fed projects two more hikes, and Nscale's pause is driving investors away from risk. ETF buying (about $800M in three days) isn't enough.",
     "src": [
      [
-      "Crypto Economy : le bitcoin sous 49 000 $",
-      "https://crypto-economy.com/bitcoin-below-49k-before-cpi-release/"
+      "CoinDesk : le bitcoin sous 48 000 $",
+      "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
      ],
      [
       "Bloomberg : Nscale et le financement de l'IA",
