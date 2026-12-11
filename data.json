@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:12:03Z",
+ "updatedAt": "2026-12-11T17:19:48Z",
  "econ": {
   "values": {
    "adp": {
@@ -40394,11 +40394,15 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-11T16:21:03Z",
+  "asOf": "2026-12-11T17:19:48Z",
   "summary": {
    "fr": "Wall Street hésite près de zéro après la chute d'environ 3 % de jeudi : les puces (Micron, Broadcom) rebondissent, mais les doutes sur le financement de l'IA et la peur d'autres hausses de la Fed en 2027 freinent tout rebond. Le pétrole s'effondre de près de 7 % après le vote de la Chambre contre la guerre en Iran et l'arrivée de Gadi Eisenkot à la tête d'Israël, ce qui fait bondir les compagnies aériennes et chuter les pétrolières. Le dollar recule de son sommet de 21 mois, et le bitcoin glisse sous 46 000 $.",
    "en": "Wall Street hovers near flat after Thursday's roughly 3% drop: chips (Micron, Broadcom) bounce, but AI funding doubts and fears of more Fed hikes in 2027 cap any rebound. Oil plunges nearly 7% after the House vote against the Iran war and Gadi Eisenkot taking over in Israel, sending airlines up and oil majors down. The dollar eases from its 21-month high, and bitcoin slips below $46,000.",
    "src": [
+    [
+     "Bloomberg via swissinfo : les actions hésitent, la chute du pétrole aide les obligations",
+     "https://www.swissinfo.ch/eng/us-stocks-churn-after-rout-as-oil-drop-lifts-bonds:-markets-wrap/92524393"
+    ],
     [
      "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
      "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
@@ -40406,30 +40410,26 @@
     [
      "TipRanks : la Bourse volatile, le pétrole recule",
      "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
-    ],
-    [
-     "Yahoo Finance : la Bourse en direct du 11 décembre",
-     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−0,5 %",
-    "fr": "L'or recule un peu, vers 3 727 $, après avoir touché 3 643 $ dans la nuit : la Fed prévoit encore deux hausses de taux en 2027 et l'inflation reste à 3,7 %, ce qui nuit à un métal qui ne rapporte pas d'intérêt. Le repli du dollar limite les dégâts, mais l'or file vers une perte d'environ 3,7 % sur la semaine.",
-    "en": "Gold dips toward $3,727 after touching $3,643 overnight: the Fed still projects two more hikes in 2027 and inflation sits at 3.7%, which hurts a metal that pays no interest. The softer dollar limits the damage, but gold is headed for a weekly loss of about 3.7%.",
+    "move": "≈ 0 %",
+    "fr": "L'or efface sa chute de la nuit (creux vers 3 641 $) et revient près de zéro, autour de 3 700-3 750 $ : la dégringolade du pétrole calme les craintes d'inflation, ce qui fait baisser le taux américain à 10 ans (4,86 %) et le dollar. Mais les deux hausses de la Fed prévues en 2027 l'empêchent de vraiment remonter.",
+    "en": "Gold erases its overnight drop (low near $3,641) and is back near flat around $3,700-3,750: the oil plunge eases inflation fears, pulling the U.S. 10-year yield (4.86%) and the dollar lower. But the Fed's two projected hikes for 2027 keep it from a real rebound.",
     "src": [
      [
-      "Reuters via Yahoo Finance : l'or vers une perte hebdomadaire",
-      "https://finance.yahoo.com/markets/commodities/articles/gold-heads-weekly-loss-3-100619734.html"
+      "Bloomberg via swissinfo : les actions hésitent, la chute du pétrole aide les obligations",
+      "https://www.swissinfo.ch/eng/us-stocks-churn-after-rout-as-oil-drop-lifts-bonds:-markets-wrap/92524393"
      ],
      [
-      "FXStreet : l'or rebondit au-dessus de 3 700 $",
-      "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
+      "FXStreet : le dollar recule, le pétrole et les actions chutent",
+      "https://www.fxstreet.com/analysis/usd-pulls-back-while-oil-and-stocks-slump-202612111224"
      ],
      [
-      "Yahoo Finance : la Bourse en direct du 11 décembre",
-      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+      "Yahoo Finance : prix de l'or du 11 décembre",
+      "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-friday-december-11-2026-gold-prices-fall-hard-at-open-as-rate-increase-makes-presence-felt-across-markets-122426100.html"
      ]
     ]
    },
@@ -40509,7 +40509,7 @@
     ]
    },
    "btcusd": {
-    "move": "−4 %",
+    "move": "−3 %",
     "fr": "Le bitcoin glisse sous 46 000 $ : la hausse de taux de la Fed, les deux autres hausses prévues en 2027 et l'inflation à 3,7 % éloignent les acheteurs d'actifs risqués. La crainte que l'informatique quantique menace le chiffrement des cryptos pèse aussi.",
     "en": "Bitcoin slides below $46,000: the Fed's rate hike, two more hikes projected for 2027 and 3.7% inflation keep buyers away from risky assets. Fears that quantum computing could threaten crypto encryption also weigh.",
     "src": [
@@ -40524,13 +40524,13 @@
     ]
    },
    "usoil": {
-    "move": "−6,8 %",
+    "move": "−7,4 %",
     "fr": "Le pétrole s'effondre vers 76 $ (WTI), son plus bas en quatre mois : la Chambre des représentants a voté de justesse pour stopper l'action militaire contre l'Iran sans l'accord du Congrès, et le Parlement israélien a approuvé un gouvernement mené par Gadi Eisenkot à la place de Netanyahou. Moins de risque de guerre, donc moins de risque pour l'offre.",
     "en": "Oil plunges toward $76 (WTI), a four-month low: the U.S. House narrowly voted to halt military action against Iran without Congress's approval, and Israel's parliament approved a government led by Gadi Eisenkot in place of Netanyahu. Less war risk means less supply risk.",
     "src": [
      [
-      "TipRanks : la Bourse volatile, le pétrole recule",
-      "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
+      "Bloomberg via swissinfo : les actions hésitent, la chute du pétrole aide les obligations",
+      "https://www.swissinfo.ch/eng/us-stocks-churn-after-rout-as-oil-drop-lifts-bonds:-markets-wrap/92524393"
      ],
      [
       "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
