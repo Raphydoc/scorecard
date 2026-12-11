@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:19:44Z",
+  "updatedAt": "2026-12-11T14:47:42Z",
   "econ": {
     "values": {
       "adp": {
@@ -2499,6 +2499,23 @@
   "news": [
     {
       "date": "2026-12-11",
+      "time": "08:14",
+      "source": "Reuters via Yahoo Finance",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500",
+        "us30",
+        "usoil"
+      ],
+      "title": "Wall Street vise une ouverture stable : les puces rebondissent, mais les craintes de hausses de taux persistent",
+      "title_en": "Wall St set for flat open as chip stocks rebound; rate-hike worries linger",
+      "summary": "À 8 h 14 (HE), les contrats à terme du Dow reculaient de 45 points (0,09 %), ceux du S&P 500 étaient stables et ceux du Nasdaq 100 gagnaient 61,75 points (0,24 %), après une chute d'environ 3 % des trois grands indices jeudi. Les puces rebondissent avant l'ouverture (Micron +2,9 %, Broadcom +1,4 %, Nvidia +0,3 %), tandis que Dell (-6 %) et GameStop (-13,8 %) reculent et que le pétrole perd plus de 5 %. Le président de la Fed, Kevin Warsh, juge l'inflation « trop élevée » après la hausse d'un quart de point de mercredi, ce qui alimente les paris sur d'autres resserrements.",
+      "summary_en": "At 08:14 ET, Dow E-minis were down 45 points (0.09%), S&P 500 E-minis were flat and Nasdaq 100 E-minis rose 61.75 points (0.24%), after the three main indexes ended about 3% lower on Thursday. Chip stocks rebounded premarket (Micron +2.9%, Broadcom +1.4%, Nvidia +0.3%), while Dell (-6%) and GameStop (-13.8%) fell and oil dropped more than 5%. Fed Chair Kevin Warsh said inflation remained \"too high\" after Wednesday's quarter-point hike, fuelling bets on further tightening.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+    },
+    {
+      "date": "2026-12-11",
       "time": "06:24",
       "source": "MarketWatch",
       "impact": "med",
@@ -2594,25 +2611,6 @@
       "summary": "Le bitcoin a reculé de 2,1 % à 46 996 $ vers 5 h 16 (HE), mais gagne près de 10 % sur la semaine, sa première semaine positive en 10. La hausse de taux de la Fed, ses signaux de nouvelles hausses en 2027 et l'inflation tenace de novembre pèsent; le bitcoin cède 46 % depuis le début de 2026. L'ether recule de 0,7 % à 1 458 $.",
       "summary_en": "Bitcoin slid 2.1% to $46,996 around 5:16 a.m. ET but was up nearly 10% for the week, its first positive week in 10. The Fed's rate hike, signals of more hikes in 2027 and sticky November inflation weigh; bitcoin is down 46% so far in 2026. Ether fell 0.7% to $1,458.",
       "url": "https://investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "us30",
-        "usoil",
-        "xauusd",
-        "usd"
-      ],
-      "date": "2026-12-11",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Vers 4 h 27 (HE), les contrats à terme du Nasdaq 100 perdaient 243 points (0,9 %), ceux du S&P 500 44 points (0,6 %) et ceux du Dow 266 points (0,5 %), la glissade de la tech s'étendant au reste du marché. Les doutes sur la rentabilité des dépenses en IA (le réseau électrique du Texas reporte 18 projets liés à l'IA, environ 11 GW) et l'attente d'au moins deux autres hausses de la Fed en 2027 pèsent; les taux obligataires reculent, l'or monte et le Brent chute de plus de 4 %.",
-      "summary_en": "Around 04:27 ET, Nasdaq 100 futures were down 243 points (0.9%), S&P 500 futures 44 points (0.6%) and Dow futures 266 points (0.5%) as the tech slump spread to the broader market. Doubts over AI spending payoffs (Texas' grid postponed 18 AI-related projects, about 11 GW) and expectations of at least two more Fed hikes in 2027 weigh; Treasury yields fell, gold rose and Brent dropped more than 4%.",
-      "time": "04:53",
-      "title": "Les contrats à terme américains reculent : le Nasdaq 100 cède 0,9 % sur les craintes liées à l'IA et aux taux",
-      "title_en": "US stock futures slip as AI and rate jitters persist; Nasdaq 100 futures down 0.9%",
-      "url": "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
     },
     {
       "assets": [
