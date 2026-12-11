@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:42:26Z",
+ "updatedAt": "2026-12-11T05:42:18Z",
  "econ": {
   "values": {
    "adp": {
@@ -2451,10 +2451,40 @@
  },
  "news": [
   {
-   "date": "2026-12-10",
-   "time": "22:18",
-   "source": "Reuters via Investing.com",
+   "date": "2026-12-11",
+   "time": "00:26",
+   "source": "Investing.com",
    "impact": "high",
+   "assets": [
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Les puces asiatiques s'effondrent : SK Hynix -7,5 %, TSMC -4 %, Taïwan -4,7 % sur fond de craintes liées à l'IA",
+   "title_en": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+   "summary": "Les valeurs technologiques asiatiques chutent vendredi : l'indice de Taïwan perd 4,7 %, le KOSPI 4,8 % et le Nikkei 3,3 %, avec SK Hynix (-7,5 %), Samsung (-5,2 %) et TSMC (-4 %) en tête des reculs. Les doutes sur la rentabilité des dépenses en infrastructures d'IA (projet de centre de données suspendu par Nscale, 18 projets retardés au Texas) et la perspective d'autres hausses de la Fed pèsent. Les contrats à terme du Nasdaq 100 cèdent 0,8 % et ceux du S&P 500 0,4 %.",
+   "summary_en": "Asian tech stocks slid Friday: Taiwan fell 4.7%, the KOSPI 4.8% and the Nikkei 3.3%, led by SK Hynix (-7.5%), Samsung (-5.2%) and TSMC (-4%). Doubts about returns on AI infrastructure spending (Nscale pausing a data centre project, 18 projects delayed in Texas) and expectations of more Fed hikes weighed. Nasdaq 100 futures fell 0.8% and S&P 500 futures 0.4%.",
+   "url": "https://in.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5752783"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "23:54",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "usdjpy",
+    "audusd",
+    "nzdusd",
+    "eurusd",
+    "gbpusd"
+   ],
+   "title": "Le dollar vise une 7e semaine de hausse; le kiwi au plus bas depuis 2009, Tokyo prêt à intervenir",
+   "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+   "summary": "Le dollar américain, près d'un sommet de 21 mois (indice à 105,63), se dirige vers une septième hausse hebdomadaire d'affilée après son plus fort gain quotidien de l'année jeudi. L'USD/JPY se tient vers 161,53 alors que la ministre des Finances Satsuki Katayama répète que Tokyo est prêt à intervenir; la BoJ devrait relever son taux à 1,5 % les 17 et 18 décembre. Le NZD/USD (0,5349) touche son plus bas depuis 2009 et l'AUD/USD (0,6490) son plus bas en environ un an.",
+   "summary_en": "The US dollar, near a 21-month high (index at 105.63), is headed for a seventh straight weekly gain after its biggest daily rise of the year on Thursday. USD/JPY sits near 161.53 as Finance Minister Satsuki Katayama repeated Tokyo is ready to intervene; the BoJ is expected to raise rates to 1.5% on Dec. 17-18. NZD/USD (0.5349) hit its weakest since 2009 and AUD/USD (0.6490) its lowest in about a year.",
+   "url": "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
+  },
+  {
    "assets": [
     "nasdaq",
     "spx500",
@@ -2464,41 +2494,45 @@
     "xauusd",
     "usoil"
    ],
-   "title": "L'Asie plonge après la déroute de Wall Street : KOSPI -4,6 %, Taïwan -5 %, Nikkei -3 %",
-   "title_en": "Asia slides after Wall Street rout: KOSPI -4.6%, Taiwan -5%, Nikkei -3%",
+   "date": "2026-12-10",
+   "impact": "high",
+   "source": "Reuters via Investing.com",
    "summary": "Les craintes sur le financement de l'IA, ravivées par la pause du centre de données de Nscale en Virginie-Occidentale, frappent l'Asie : le KOSPI recule de 4,6 %, Taïwan de 5 % et le Nikkei de 3 %. Les contrats à terme du Nasdaq perdent 0,9 % et ceux d'Europe 1,3 %, tandis que le taux américain à 10 ans recule de 3,5 points de base à 4,893 %. Le yen, à 161,59 par dollar, ravive le risque d'une intervention de Tokyo.",
    "summary_en": "AI financing worries, revived by Nscale pausing its West Virginia data centre, hit Asia: KOSPI fell 4.6%, Taiwan 5% and the Nikkei 3%. Nasdaq futures lost 0.9% and European futures 1.3%, while the US 10-year yield fell 3.5 bps to 4.893%. The yen at 161.59 per dollar keeps Tokyo intervention risk in focus.",
+   "time": "22:18",
+   "title": "L'Asie plonge après la déroute de Wall Street : KOSPI -4,6 %, Taïwan -5 %, Nikkei -3 %",
+   "title_en": "Asia slides after Wall Street rout: KOSPI -4.6%, Taiwan -5%, Nikkei -3%",
    "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
   },
   {
-   "date": "2026-12-10",
-   "time": "20:20",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "usdjpy",
     "usd"
    ],
-   "title": "L'USD/JPY recule légèrement autour de 161,75 : le risque d'intervention freine le dollar",
-   "title_en": "USD/JPY edges lower from around 161.75 as intervention risk caps the dollar",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "En séance asiatique vendredi, l'USD/JPY recule légèrement après avoir touché la zone de 161,75 jeudi, puis glisse sous le milieu de 161. Les spéculations sur une intervention de Tokyo limitent la hausse, le secrétaire général du Cabinet Minoru Kihara disant surveiller le change avec « un grand sentiment d'urgence ». Une hausse de taux de la Banque du Japon est largement attendue le 18 décembre, tandis que l'écart de taux avec les États-Unis continue de soutenir le dollar.",
    "summary_en": "During Friday's Asian session, USD/JPY edges lower after touching the 161.75 area on Thursday, then slips below the mid-161.00s. Speculation about Japanese intervention is capping the upside, with Chief Cabinet Secretary Minoru Kihara saying he is watching FX moves with \"a high sense of urgency.\" A Bank of Japan rate hike is widely expected on December 18, while the wide US-Japan rate gap keeps supporting the dollar.",
+   "time": "20:20",
+   "title": "L'USD/JPY recule légèrement autour de 161,75 : le risque d'intervention freine le dollar",
+   "title_en": "USD/JPY edges lower from around 161.75 as intervention risk caps the dollar",
    "url": "https://fxstreet.com/news/japanese-yen-bears-turn-cautious-amid-intervention-risk-boj-uncertainty-caps-upside-202612110120"
   },
   {
-   "date": "2026-12-10",
-   "time": "18:05",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "spx500",
     "nasdaq",
     "us30"
    ],
-   "title": "Les contrats à terme du S&P 500 restent stables après la vente massive de jeudi",
-   "title_en": "S&P 500 futures are flat after Thursday's broad sell-off rocks major indexes",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "À la réouverture des contrats à terme jeudi soir, ceux du S&P 500 se maintiennent près de l'équilibre, selon CNBC. Les investisseurs font une pause après la vente généralisée qui a secoué les grands indices américains dans la journée. La séance asiatique de vendredi donnera le ton suivant.",
    "summary_en": "When futures trading resumed Thursday evening, S&P 500 futures held roughly flat, according to CNBC. Investors paused after the broad sell-off that rocked the major U.S. indexes during the day. Friday's Asian session will set the next tone.",
+   "time": "18:05",
+   "title": "Les contrats à terme du S&P 500 restent stables après la vente massive de jeudi",
+   "title_en": "S&P 500 futures are flat after Thursday's broad sell-off rocks major indexes",
    "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
   },
   {
@@ -3056,38 +3090,6 @@
    "title": "Nscale suspend son centre de données d'IA : le bitcoin glisse à 48 900 $, le Nasdaq 100 à terme recule",
    "title_en": "Nscale pauses AI data center: bitcoin slips to $48,900, Nasdaq 100 futures fall",
    "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
-  },
-  {
-   "assets": [
-    "audusd",
-    "nzdusd",
-    "usd"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "FXStreet",
-   "summary": "L'AUD/USD glisse près de 0,6580 et le NZD/USD près de 0,5430 en Asie, le dollar américain étant soutenu par la hausse de la Fed. La RBA a maintenu son taux à 4,85 %, tandis que la RBNZ a monté le sien à 3 % et juge d'autres hausses probables. Le CPI américain est attendu jeudi.",
-   "summary_en": "AUD/USD slipped to near 0.6580 and NZD/USD to near 0.5430 in Asia, with the US dollar supported by the Fed hike. The RBA held its rate at 4.85%, while the RBNZ raised its own to 3% and sees further hikes as likely. US CPI is due Thursday.",
-   "time": "21:22",
-   "title": "Les dollars australien et néo-zélandais reculent après la Fed",
-   "title_en": "Australian and New Zealand dollars slip after the Fed",
-   "url": "https://www.fxstreet.com/news/australian-dollar-weakens-below-06600-after-fed-rate-hike-traders-await-us-cpi-inflation-data-202612100222"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500",
-    "us30"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "À 18 h 51, les contrats à terme sur le Nasdaq 100 gagnaient 0,48 % à 27 013,25, ceux du S&P 500 0,47 % à 7 298,0 et ceux du Dow 0,27 % à 50 931,0. Nvidia prenait environ 3 % après la clôture, le dépôt de son 10-Q apaisant les craintes d'un nouveau retard. Le document révèle toutefois une enquête de la SEC et du département de la Justice sur des livraisons de puces à des entités chinoises visées par des restrictions.",
-   "summary_en": "At 18:51 ET, Nasdaq 100 futures were up 0.48% at 27,013.25, S&P 500 futures up 0.47% at 7,298.0 and Dow futures up 0.27% at 50,931.0. Nvidia rose about 3% after hours as its 10-Q filing eased fears of a further delay. The filing also disclosed an SEC and DOJ investigation into chip shipments to restricted Chinese entities.",
-   "time": "19:10",
-   "title": "Les contrats à terme américains montent, portés par Nvidia",
-   "title_en": "U.S. stock futures rise, led by Nvidia",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
   }
  ],
  "live": {
