@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:42:18Z",
+ "updatedAt": "2026-12-11T06:48:01Z",
  "econ": {
   "values": {
    "adp": {
@@ -2485,6 +2485,22 @@
    "url": "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
   },
   {
+   "date": "2026-12-10",
+   "time": "23:27",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "xauusd",
+    "xagusd",
+    "usd"
+   ],
+   "title": "L'or se dirige vers une perte hebdomadaire de 3,7 %, freiné par un dollar ferme et une Fed restrictive",
+   "title_en": "Gold heads for a 3.7% weekly loss as a firm dollar and hawkish Fed outlook weigh",
+   "summary": "L'or au comptant recule de 1 % à 3 647,75 $ l'once après avoir chuté de près de 4 % la veille, et perd environ 3,7 % sur la semaine; les contrats à terme américains cèdent 2,1 % à 3 668,17 $. L'argent glisse de 1,1 % à 42,65 $. Le dollar fort et la perspective de nouveaux resserrements de la Fed pèsent sur les métaux précieux.",
+   "summary_en": "Spot gold fell 1% to $3,647.75/oz after dropping nearly 4% the previous session and is down about 3.7% for the week; US gold futures lost 2.1% to $3,668.17. Silver slipped 1.1% to $42.65. A strong dollar and the prospect of further Fed tightening are weighing on precious metals.",
+   "url": "https://za.investing.com/news/stock-market-news/gold-prices-head-for-weekly-loss-as-firm-dollar-fed-tightening-outlook-weigh-4623605"
+  },
+  {
    "assets": [
     "nasdaq",
     "spx500",
@@ -2503,6 +2519,21 @@
    "title": "L'Asie plonge après la déroute de Wall Street : KOSPI -4,6 %, Taïwan -5 %, Nikkei -3 %",
    "title_en": "Asia slides after Wall Street rout: KOSPI -4.6%, Taiwan -5%, Nikkei -3%",
    "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:10",
+   "source": "Reuters via Investing.com",
+   "impact": "high",
+   "assets": [
+    "usoil",
+    "usd"
+   ],
+   "title": "Le pétrole recule après le vote de la Chambre pour freiner la guerre contre l'Iran et l'éviction de Netanyahu",
+   "title_en": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+   "summary": "Le WTI perd 1,44 % à 80,73 $ et le Brent 1,29 % à 89,02 $; les deux se dirigent vers une baisse de près de 3 % sur la semaine. La Chambre des représentants a appuyé de justesse une résolution pour arrêter la guerre contre l'Iran sans autorisation du Congrès, et Gadi Eisenkot a remplacé Benjamin Netanyahu comme premier ministre d'Israël. La prime de risque géopolitique s'effrite, même si rien ne garantit la fin du conflit ni le retour à la normale dans le détroit d'Ormuz.",
+   "summary_en": "WTI fell 1.44% to $80.73 and Brent 1.29% to $89.02, both on track for declines of nearly 3% for the week. The US House narrowly backed a resolution to stop the Iran war unless Congress authorizes hostilities, and Gadi Eisenkot ousted Benjamin Netanyahu as Israel's prime minister. The geopolitical risk premium is fading, though neither event guarantees an end to the conflict or normal flows through the Strait of Hormuz.",
+   "url": "https://au.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-4828381"
   },
   {
    "assets": [
@@ -3059,37 +3090,6 @@
    "title": "Le yen reste près de la zone d'intervention; la BNS se prononce jeudi",
    "title_en": "Yen hovers near intervention zone; SNB decision due Thursday",
    "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Le KOSPI gagne 2,2 %, Taïwan 1 % et le Nikkei 0,9 %, un gain réduit par rapport au début de séance; SoftBank bondit de près de 6 %. Les contrats à terme américains reculent légèrement après la pause de Nscale, ce qui garde l'attention sur le financement de l'IA.",
-   "summary_en": "The KOSPI is up 2.2%, Taiwan 1% and the Nikkei 0.9%, trimming its early gain; SoftBank jumped nearly 6%. US futures edged lower after Nscale's construction pause, keeping the focus on AI financing.",
-   "time": "22:51",
-   "title": "L'Asie monte grâce aux technos : KOSPI +2,2 %, Nikkei +0,9 %",
-   "title_en": "Asia rises on tech rebound: KOSPI +2.2%, Nikkei +0.9%",
-   "url": "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "btcusd",
-    "spx500"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Nscale, soutenue par Nvidia, suspend temporairement les travaux de son centre de Virginie-Occidentale, lié à un contrat de 45 milliards $ avec Anthropic, en attendant un financement prévu au premier trimestre de 2027. À l'annonce, les contrats à terme Nasdaq 100 ont perdu 1,5 % et le bitcoin plus de 2 %, à 48 900 $.",
-   "summary_en": "Nvidia-backed Nscale is temporarily pausing work on its West Virginia data center, tied to a $45 billion Anthropic contract, pending financing expected in the first quarter of 2027. On the news, Nasdaq 100 futures fell 1.5% and bitcoin more than 2% to $48,900.",
-   "time": "21:23",
-   "title": "Nscale suspend son centre de données d'IA : le bitcoin glisse à 48 900 $, le Nasdaq 100 à terme recule",
-   "title_en": "Nscale pauses AI data center: bitcoin slips to $48,900, Nasdaq 100 futures fall",
-   "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower"
   }
  ],
  "live": {
