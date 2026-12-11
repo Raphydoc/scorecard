@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:52:36Z",
+ "updatedAt": "2026-12-11T03:42:26Z",
  "econ": {
   "values": {
    "adp": {
@@ -2452,6 +2452,26 @@
  "news": [
   {
    "date": "2026-12-10",
+   "time": "22:18",
+   "source": "Reuters via Investing.com",
+   "impact": "high",
+   "assets": [
+    "nasdaq",
+    "spx500",
+    "us30",
+    "usd",
+    "usdjpy",
+    "xauusd",
+    "usoil"
+   ],
+   "title": "L'Asie plonge après la déroute de Wall Street : KOSPI -4,6 %, Taïwan -5 %, Nikkei -3 %",
+   "title_en": "Asia slides after Wall Street rout: KOSPI -4.6%, Taiwan -5%, Nikkei -3%",
+   "summary": "Les craintes sur le financement de l'IA, ravivées par la pause du centre de données de Nscale en Virginie-Occidentale, frappent l'Asie : le KOSPI recule de 4,6 %, Taïwan de 5 % et le Nikkei de 3 %. Les contrats à terme du Nasdaq perdent 0,9 % et ceux d'Europe 1,3 %, tandis que le taux américain à 10 ans recule de 3,5 points de base à 4,893 %. Le yen, à 161,59 par dollar, ravive le risque d'une intervention de Tokyo.",
+   "summary_en": "AI financing worries, revived by Nscale pausing its West Virginia data centre, hit Asia: KOSPI fell 4.6%, Taiwan 5% and the Nikkei 3%. Nasdaq futures lost 0.9% and European futures 1.3%, while the US 10-year yield fell 3.5 bps to 4.893%. The yen at 161.59 per dollar keeps Tokyo intervention risk in focus.",
+   "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+  },
+  {
+   "date": "2026-12-10",
    "time": "20:20",
    "source": "FXStreet",
    "impact": "med",
@@ -3068,20 +3088,6 @@
    "title": "Les contrats à terme américains montent, portés par Nvidia",
    "title_en": "U.S. stock futures rise, led by Nvidia",
    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
-  },
-  {
-   "assets": [
-    "btcusd"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "MarketWatch",
-   "summary": "Le chef des finances de Coinbase minimise les craintes liées au chiffrement. Il affirme que la plupart des bitcoins conservés par l'entreprise sont déjà protégés contre les ordinateurs quantiques.",
-   "summary_en": "Coinbase's CFO played down the encryption scare, saying most of the bitcoins it stores are already \"postquantum resilient\".",
-   "time": "18:24",
-   "title": "Coinbase minimise les craintes sur le chiffrement du bitcoin",
-   "title_en": "Coinbase CFO plays down bitcoin encryption scare",
-   "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b"
   }
  ],
  "live": {
