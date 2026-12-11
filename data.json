@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T23:42:25Z",
+ "updatedAt": "2026-12-11T00:43:41Z",
  "econ": {
   "values": {
    "adp": {
@@ -2452,9 +2452,21 @@
  "news": [
   {
    "date": "2026-12-10",
-   "time": "17:01",
-   "source": "Reuters via Investing.com",
-   "impact": "high",
+   "time": "18:05",
+   "source": "CNBC",
+   "impact": "med",
+   "assets": [
+    "spx500",
+    "nasdaq",
+    "us30"
+   ],
+   "title": "Les contrats à terme du S&P 500 restent stables après la vente massive de jeudi",
+   "title_en": "S&P 500 futures are flat after Thursday's broad sell-off rocks major indexes",
+   "summary": "À la réouverture des contrats à terme jeudi soir, ceux du S&P 500 se maintiennent près de l'équilibre, selon CNBC. Les investisseurs font une pause après la vente généralisée qui a secoué les grands indices américains dans la journée. La séance asiatique de vendredi donnera le ton suivant.",
+   "summary_en": "When futures trading resumed Thursday evening, S&P 500 futures held roughly flat, according to CNBC. Investors paused after the broad sell-off that rocked the major U.S. indexes during the day. Friday's Asian session will set the next tone.",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
    "assets": [
     "usd",
     "eurusd",
@@ -2465,17 +2477,17 @@
     "spx500",
     "nasdaq"
    ],
-   "title": "Le dollar bondit de 1 % à un sommet de 21 mois; la courbe des taux s'aplatit",
-   "title_en": "Dollar jumps 1% to a 21-month high as the yield curve flattens",
+   "date": "2026-12-10",
+   "impact": "high",
+   "source": "Reuters via Investing.com",
    "summary": "L'indice du dollar a grimpé de 1 % à 105,36, un sommet de 21 mois et sa plus forte hausse quotidienne depuis la mi-2025; il a pris 7 % depuis la hausse de taux du 16 septembre. Les marchés craignent davantage de hausses de taux de la Fed l'an prochain; l'écart 2 ans-10 ans est tombé à 12,5 points de base, son plus bas depuis décembre 2024. Selon Goldman Sachs, la vigueur du dollar explique 40 % du resserrement des conditions financières américaines en trois mois.",
    "summary_en": "The dollar index rose 1% to 105.36, a 21-month high and its biggest daily gain since mid-2025; it is up 7% since the September 16 rate hike. Markets fear more Fed rate hikes next year than signaled; the 2s/10s spread fell to 12.5 basis points, the flattest since December 2024. Goldman Sachs data show dollar strength accounts for 40% of the tightening in US financial conditions over the past three months.",
+   "time": "17:01",
+   "title": "Le dollar bondit de 1 % à un sommet de 21 mois; la courbe des taux s'aplatit",
+   "title_en": "Dollar jumps 1% to a 21-month high as the yield curve flattens",
    "url": "https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572"
   },
   {
-   "date": "2026-12-10",
-   "time": "16:28",
-   "source": "Associated Press",
-   "impact": "high",
    "assets": [
     "us30",
     "spx500",
@@ -2483,72 +2495,76 @@
     "usd",
     "btcusd"
    ],
-   "title": "Wall Street termine en forte baisse : le Dow perd 3,1 %, le S&P 500 2,9 %",
-   "title_en": "Wall Street closes sharply lower: Dow falls 3.1%, S&P 500 2.9%",
+   "date": "2026-12-10",
+   "impact": "high",
+   "source": "Associated Press",
    "summary": "Le S&P 500 a fini en baisse de 2,9 %, le Dow de 3,1 % et le Nasdaq de 3 %; environ 94 % des titres du S&P 500 ont reculé et l'indice est à 9,9 % sous son record. L'inflation à 3,7 % et la hausse de taux de la Fed pèsent; Nvidia a perdu 5 %. Le taux à 10 ans est à 4,92 % et le bitcoin est passé sous 48 000 $.",
    "summary_en": "The S&P 500 ended down 2.9%, the Dow 3.1% and the Nasdaq 3%; about 94% of S&P 500 stocks fell and the index sits 9.9% below its record. Inflation at 3.7% and the Fed's rate hike are weighing; Nvidia lost 5%. The 10-year yield is at 4.92% and bitcoin slipped below $48,000.",
+   "time": "16:28",
+   "title": "Wall Street termine en forte baisse : le Dow perd 3,1 %, le S&P 500 2,9 %",
+   "title_en": "Wall Street closes sharply lower: Dow falls 3.1%, S&P 500 2.9%",
    "url": "https://www.wptf.com/2026/12/10/19866/"
   },
   {
-   "date": "2026-12-10",
-   "time": "16:15",
-   "source": "Yahoo Finance",
-   "impact": "med",
    "assets": [
     "spx500",
     "nasdaq"
    ],
-   "title": "Costco dépasse les attentes : ventes nettes en hausse de 12,7 %",
-   "title_en": "Costco beats estimates as net sales rise 12.7%",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Yahoo Finance",
    "summary": "Costco annonce un bénéfice de 5,66 $ par action (4,95 $ attendu) et des revenus de 75,77 G$ (75,04 G$ attendus). Les ventes comparables montent de 11 %, ou de 7,7 % sans l'essence et les devises. C'est un signe que la consommation américaine tient le coup malgré l'inflation.",
    "summary_en": "Costco reported earnings of $5.66 per share ($4.95 expected) and revenue of $75.77B ($75.04B expected). Comparable sales rose 11%, or 7.7% excluding gasoline and currencies. It is a sign that US consumers are holding up despite inflation.",
+   "time": "16:15",
+   "title": "Costco dépasse les attentes : ventes nettes en hausse de 12,7 %",
+   "title_en": "Costco beats estimates as net sales rise 12.7%",
    "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-corporation-reports-first-211500332.html"
   },
   {
-   "date": "2026-12-10",
-   "time": "15:34",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "nasdaq",
     "spx500"
    ],
-   "title": "Jensen Huang dit au Congrès que Nvidia va revoir son modèle de vente de puces",
-   "title_en": "Jensen Huang tells Congress Nvidia will overhaul chip sales",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "Devant des élus américains, le patron de Nvidia a dit que l'entreprise fournira à l'étranger des systèmes complets dont elle restera propriétaire, pour savoir où ils sont et qui les utilise. Ce changement suit l'aveu que des puces d'IA ont été acheminées en contrebande vers la Chine. Le titre, très lourd dans le Nasdaq et le S&P 500, a perdu 5 % jeudi.",
    "summary_en": "Nvidia's CEO told US lawmakers the company will supply complete systems overseas while keeping ownership, to know where they are and who uses them. The change follows his admission that AI chips were smuggled into China. The stock, a heavyweight in the Nasdaq and S&P 500, fell 5% Thursday.",
+   "time": "15:34",
+   "title": "Jensen Huang dit au Congrès que Nvidia va revoir son modèle de vente de puces",
+   "title_en": "Jensen Huang tells Congress Nvidia will overhaul chip sales",
    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
   },
   {
-   "date": "2026-12-10",
-   "time": "15:00",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "xagusd",
     "usd"
    ],
-   "title": "L'argent chute de près de 7 % à environ 43,89 $",
-   "title_en": "Silver sinks nearly 7% to about $43.89",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'argent se négocie à environ 43,89 $ l'once, en baisse de plus de 3 $ depuis son sommet de 47,18 $. La force du dollar et l'attente d'autres hausses de la Fed en 2027 pèsent sur le métal. FXStreet situe les prochains soutiens à 43,50 $, 42,24 $, puis 40 $.",
    "summary_en": "Silver trades at about $43.89 an ounce, down more than $3 from its $47.18 peak. A strong dollar and expectations of more Fed hikes in 2027 are weighing on the metal. FXStreet sees the next supports at $43.50, $42.24, then $40.",
+   "time": "15:00",
+   "title": "L'argent chute de près de 7 % à environ 43,89 $",
+   "title_en": "Silver sinks nearly 7% to about $43.89",
    "url": "https://www.fxstreet.com/news/silver-price-forecast-bearish-engulfing-threatens-4000-support-202612102000"
   },
   {
-   "date": "2026-12-10",
-   "time": "14:41",
-   "source": "CoinDesk",
-   "impact": "med",
    "assets": [
     "usd",
     "us30",
     "spx500",
     "nasdaq"
    ],
-   "title": "Trump accuse la Fed d'avoir fait chuter la Bourse de 1 500 points",
-   "title_en": "Trump blames the Fed for driving stocks down 1,500 points",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "CoinDesk",
    "summary": "Sur Truth Social, le président Trump écrit que la Fed « vient de faire chuter la Bourse de 1 500 points ». La Fed a relevé son taux mercredi à 4 %–4,25 %, à l'unanimité, et sa projection médiane suppose deux autres hausses. Cette pression politique touche un enjeu sensible pour le dollar et les taux : l'indépendance de la Fed.",
    "summary_en": "On Truth Social, President Trump wrote that the Fed \"just drove down the Stock Market 1500 points.\" The Fed unanimously raised rates Wednesday to 4%–4.25%, and its median projection implies two more hikes. The political pressure touches a sensitive issue for the dollar and yields: Fed independence.",
+   "time": "14:41",
+   "title": "Trump accuse la Fed d'avoir fait chuter la Bourse de 1 500 points",
+   "title_en": "Trump blames the Fed for driving stocks down 1,500 points",
    "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
   },
   {
@@ -2566,34 +2582,34 @@
    "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
   },
   {
-   "date": "2026-12-10",
-   "time": "13:52",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "xauusd",
     "usd"
    ],
-   "title": "L'or plonge à environ 3 719 $ : le dollar grimpe après la Fed",
-   "title_en": "Gold plunges to about $3,719 as the dollar climbs after the Fed",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'or se négocie à environ 3 719 $ l'once, après être monté jusqu'à 3 850 $. L'indice dollar gagne 0,83 % à 105,46, porté par le ton ferme de la Fed et une inflation de base remontée à 2,9 %. Un dollar plus fort pèse sur l'or, même si le taux américain à 10 ans recule à 4,91 %.",
    "summary_en": "Gold trades at about $3,719 an ounce after rallying as high as $3,850. The dollar index is up 0.83% at 105.46, lifted by a hawkish Fed and core inflation rising to 2.9%. A stronger dollar weighs on gold, even as the US 10-year yield eases to 4.91%.",
+   "time": "13:52",
+   "title": "L'or plonge à environ 3 719 $ : le dollar grimpe après la Fed",
+   "title_en": "Gold plunges to about $3,719 as the dollar climbs after the Fed",
    "url": "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852"
   },
   {
-   "date": "2026-12-10",
-   "time": "12:56",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "audusd",
     "nzdusd",
     "usd"
    ],
-   "title": "Le dollar australien perd plus de 1 % à environ 0,652 $, un creux depuis novembre 2025",
-   "title_en": "Australian dollar falls over 1% to about 0.652, lowest since November 2025",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'AUD/USD recule de 1,23 % à environ 0,6520, son plus bas depuis novembre 2025, sous l'effet de la fuite du risque et du ton ferme de la Fed. Le dollar néo-zélandais fait un peu pire. La RBA a laissé son taux à 4,85 % mardi; Standard Chartered voit une baisse comme prochain geste, mais pas avant le 3e trimestre 2027.",
    "summary_en": "AUD/USD is down 1.23% at about 0.6520, its lowest since November 2025, on risk aversion and a hawkish Fed. The New Zealand dollar is doing slightly worse. The RBA held its rate at 4.85% on Tuesday; Standard Chartered sees a cut as its next move, but not before Q3 2027.",
+   "time": "12:56",
+   "title": "Le dollar australien perd plus de 1 % à environ 0,652 $, un creux depuis novembre 2025",
+   "title_en": "Australian dollar falls over 1% to about 0.652, lowest since November 2025",
    "url": "https://www.fxstreet.com/news/australian-dollar-falls-over-1-amid-risk-aversion-hawkish-fed-outlook-202612101756"
   },
   {
@@ -2612,33 +2628,33 @@
    "url": "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
   },
   {
-   "date": "2026-12-10",
-   "time": "12:24",
-   "source": "Reuters via Investing.com",
-   "impact": "med",
    "assets": [
     "usoil",
     "usdcad"
    ],
-   "title": "Le pétrole avance à peine : les attaques de pétroliers l'emportent sur les craintes de surplus",
-   "title_en": "Oil edges higher as tanker attacks outweigh oversupply concerns",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "Reuters via Investing.com",
    "summary": "À midi, le Brent gagnait 0,3 % à 89,94 $ et le WTI 0,06 % à 82,12 $. Des navires évitent le port de Fujaïrah, aux Émirats, en raison des attaques. L'AIE prévoit toutefois un retour au surplus dès le 4e trimestre et les stocks américains de brut ont grimpé de 2,4 millions de barils, plus que prévu.",
    "summary_en": "At noon, Brent was up 0.3% at $89.94 and WTI 0.06% at $82.12. Some ships are avoiding the UAE's Fujairah port because of attacks. The IEA nonetheless expects a return to surplus in Q4, and US crude stocks rose by 2.4 million barrels, more than expected.",
+   "time": "12:24",
+   "title": "Le pétrole avance à peine : les attaques de pétroliers l'emportent sur les craintes de surplus",
+   "title_en": "Oil edges higher as tanker attacks outweigh oversupply concerns",
    "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
   },
   {
-   "date": "2026-12-10",
-   "time": "12:06",
-   "source": "FXStreet",
-   "impact": "med",
    "assets": [
     "eurusd",
     "usd"
    ],
-   "title": "L'euro glisse de 0,8 % à environ 1,083 $, près d'un creux depuis avril 2025",
-   "title_en": "Euro slides 0.8% to about 1.083, near its lowest since April 2025",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "FXStreet",
    "summary": "L'EUR/USD perd 0,80 % à environ 1,083. La chute de Wall Street pousse les investisseurs vers le dollar, dont l'indice dépasse 105,30, un sommet de 21 mois. L'inflation de base américaine, passée de 2,6 % à 2,9 %, renforce l'attente d'autres hausses de la Fed.",
    "summary_en": "EUR/USD is down 0.80% at about 1.083. Wall Street's slide is driving investors into the dollar, whose index tops 105.30, a 21-month high. US core inflation, up from 2.6% to 2.9%, reinforces expectations of more Fed hikes.",
+   "time": "12:06",
+   "title": "L'euro glisse de 0,8 % à environ 1,083 $, près d'un creux depuis avril 2025",
+   "title_en": "Euro slides 0.8% to about 1.083, near its lowest since April 2025",
    "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
   },
   {
@@ -2657,17 +2673,17 @@
    "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-rallying-today-93CH-5079777"
   },
   {
-   "date": "2026-12-10",
-   "time": "09:47",
-   "source": "CNBC",
-   "impact": "med",
    "assets": [
     "btcusd"
    ],
-   "title": "Bitcoin : ce que les FNB révèlent de la tolérance des investisseurs à la baisse",
-   "title_en": "What bitcoin ETFs are signaling about investor pain tolerance as prices plunge",
+   "date": "2026-12-10",
+   "impact": "med",
+   "source": "CNBC",
    "summary": "Les FNB crypto ont perdu environ 7 milliards $ depuis le début de l'année, alors que le bitcoin est récemment tombé sous 41 000 $, un creux depuis janvier 2024, avant de remonter vers 48 000 $. Les entrées cumulées dans les FNB bitcoin au comptant dépassent toutefois encore 70 milliards $ depuis 2024. BlackRock attribue une bonne part des sorties à des fonds spéculatifs qui liquident leurs positions d'arbitrage.",
    "summary_en": "Crypto ETFs have lost about $7 billion year to date, as bitcoin recently fell below $41,000, its lowest since January 2024, before recovering to about $48,000. Cumulative spot bitcoin ETF inflows still exceed $70 billion since 2024. BlackRock attributes much of the outflow to hedge funds unwinding arbitrage trades.",
+   "time": "09:47",
+   "title": "Bitcoin : ce que les FNB révèlent de la tolérance des investisseurs à la baisse",
+   "title_en": "What bitcoin ETFs are signaling about investor pain tolerance as prices plunge",
    "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
   },
   {
@@ -3066,21 +3082,6 @@
    "title": "Japon : le Moyen-Orient et le pétrole, plus grand risque de 2027 pour les entreprises",
    "title_en": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll",
    "url": "https://www.investing.com/news/commodities-news/japan-firms-see-middle-east-conflict-oil-prices-as-top-risk-for-2027-reuters-poll-5077794"
-  },
-  {
-   "assets": [
-    "usoil",
-    "usdcad"
-   ],
-   "date": "2026-12-09",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "BMO s'attend à un pétrole en baisse en 2027, à cause de l'offre mondiale croissante et d'une possible bataille de parts de marché à l'OPEP. La banque voit le WTI entre 50 $ et 100 $ le baril et juge un prix sous 60 $ difficile à maintenir toute une année.",
-   "summary_en": "BMO expects crude to fall in 2027 on rising global supply and a possible OPEC battle for market share. It sees WTI between $50 and $100 a barrel and considers prices below $60 hard to sustain for a full year.",
-   "time": "18:00",
-   "title": "Pétrole : BMO voit des prix plus bas en 2027, WTI entre 50 $ et 100 $",
-   "title_en": "BMO sees lower oil prices in 2027, with WTI between $50 and $100",
-   "url": "https://www.investing.com/news/stock-market-news/bmo-picks-canadian-oil-winners-as-crude-prices-face-tougher-outlook-in-2027-5077778"
   }
  ],
  "live": {
