@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:15:35Z",
+  "updatedAt": "2026-12-11T12:52:36Z",
   "econ": {
     "values": {
       "adp": {
@@ -2452,25 +2452,70 @@
   "news": [
     {
       "date": "2026-12-11",
-      "time": "05:54",
-      "source": "Reuters via Investing.com",
-      "impact": "high",
+      "time": "06:24",
+      "source": "MarketWatch",
+      "impact": "med",
+      "assets": [
+        "spx500",
+        "nasdaq",
+        "us30"
+      ],
+      "title": "La Bourse glisse sur une « grève des acheteurs »; l'historique évoque un taux de réussite de 95 % par la suite",
+      "title_en": "The stock market is sliding on a 'buyers' strike,' and history says a 95% win rate could follow",
+      "summary": "MarketWatch décrit le recul actuel des actions américaines comme une « grève des acheteurs ». Selon l'historique cité dans le titre, ce genre d'épisode a été suivi de gains dans 95 % des cas. Le contenu détaillé de l'article n'a pas pu être consulté.",
+      "summary_en": "MarketWatch describes the current slide in U.S. stocks as a 'buyers' strike.' According to the history cited in the headline, such episodes have been followed by gains 95% of the time. The full article could not be accessed.",
+      "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46"
+    },
+    {
       "assets": [
         "usoil",
         "usd",
         "usdcad"
       ],
-      "title": "Le pétrole chute de 5 % à son plus bas depuis août : la Chambre veut freiner la guerre contre l'Iran, Netanyahou évincé",
-      "title_en": "Oil tumbles 5% to lowest since August after US House vote to curb Iran war, Netanyahu ouster",
+      "date": "2026-12-11",
+      "impact": "high",
+      "source": "Reuters via Investing.com",
       "summary": "Le Brent cède 4,55 $ (-5,05 %) à 85,63 $ et le WTI 4,23 $ (-5,16 %) à 77,68 $ le baril; les deux reculent de plus de 6 % sur la semaine, une deuxième baisse hebdomadaire d'affilée. La Chambre des représentants a adopté de justesse une résolution pour arrêter la guerre contre l'Iran sans autorisation du Congrès, et Gadi Eisenkot a évincé Benyamin Netanyahou comme premier ministre d'Israël, ce qui réduit le risque d'une frappe israélienne unilatérale. Les attaques de navires près d'Ormuz, une Fed restrictive, un dollar fort et la baisse de 14 % des importations chinoises de brut pèsent aussi dans la balance.",
       "summary_en": "Brent fell $4.55 (-5.05%) to $85.63 and WTI $4.23 (-5.16%) to $77.68 a barrel; both are down more than 6% on the week, a second straight weekly loss. The US House narrowly passed a resolution to halt the Iran war unless Congress authorizes it, and Gadi Eisenkot ousted Benjamin Netanyahu as Israel's prime minister, easing the risk of a unilateral Israeli strike. Ship attacks near Hormuz, a hawkish Fed, a strong dollar and a 14% drop in China's crude imports also weigh on the outlook.",
+      "time": "05:54",
+      "title": "Le pétrole chute de 5 % à son plus bas depuis août : la Chambre veut freiner la guerre contre l'Iran, Netanyahou évincé",
+      "title_en": "Oil tumbles 5% to lowest since August after US House vote to curb Iran war, Netanyahu ouster",
       "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
     },
     {
       "date": "2026-12-11",
-      "time": "04:53",
+      "time": "05:42",
       "source": "Investing.com",
       "impact": "med",
+      "assets": [
+        "spx500",
+        "nasdaq",
+        "us30",
+        "rut",
+        "usd"
+      ],
+      "title": "La Bourse américaine peut-elle encaisser deux autres hausses de taux de la Fed? UBS se prononce",
+      "title_en": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+      "summary": "UBS se penche sur la capacité des actions américaines à résister à deux hausses de taux supplémentaires de la Réserve fédérale. La question pèse sur les indices alors que les marchés craignent une Fed plus restrictive. Le texte complet n'a pas pu être consulté; résumé limité au titre.",
+      "summary_en": "UBS examines whether U.S. stocks can withstand two more Federal Reserve rate hikes. The question weighs on indexes as markets fear a more hawkish Fed. The full text could not be accessed; summary limited to the headline.",
+      "url": "https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "05:39",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "audusd",
+        "usd"
+      ],
+      "title": "Citi voit l'AUD/USD baisser davantage sous la pression de l'aversion au risque",
+      "title_en": "Citi sees AUD/USD falling further amid risk-off pressures",
+      "summary": "Citi s'attend à ce que le dollar australien poursuive sa baisse face au dollar américain, en raison du climat d'aversion au risque sur les marchés. Le texte complet n'a pas pu être consulté; résumé limité au titre.",
+      "summary_en": "Citi expects the Australian dollar to keep falling against the U.S. dollar amid risk-off market sentiment. The full text could not be accessed; summary limited to the headline.",
+      "url": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493"
+    },
+    {
       "assets": [
         "nasdaq",
         "spx500",
@@ -2479,90 +2524,90 @@
         "xauusd",
         "usd"
       ],
-      "title": "Les contrats à terme américains reculent : le Nasdaq 100 cède 0,9 % sur les craintes liées à l'IA et aux taux",
-      "title_en": "US stock futures slip as AI and rate jitters persist; Nasdaq 100 futures down 0.9%",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Vers 4 h 27 (HE), les contrats à terme du Nasdaq 100 perdaient 243 points (0,9 %), ceux du S&P 500 44 points (0,6 %) et ceux du Dow 266 points (0,5 %), la glissade de la tech s'étendant au reste du marché. Les doutes sur la rentabilité des dépenses en IA (le réseau électrique du Texas reporte 18 projets liés à l'IA, environ 11 GW) et l'attente d'au moins deux autres hausses de la Fed en 2027 pèsent; les taux obligataires reculent, l'or monte et le Brent chute de plus de 4 %.",
       "summary_en": "Around 04:27 ET, Nasdaq 100 futures were down 243 points (0.9%), S&P 500 futures 44 points (0.6%) and Dow futures 266 points (0.5%) as the tech slump spread to the broader market. Doubts over AI spending payoffs (Texas' grid postponed 18 AI-related projects, about 11 GW) and expectations of at least two more Fed hikes in 2027 weigh; Treasury yields fell, gold rose and Brent dropped more than 4%.",
+      "time": "04:53",
+      "title": "Les contrats à terme américains reculent : le Nasdaq 100 cède 0,9 % sur les craintes liées à l'IA et aux taux",
+      "title_en": "US stock futures slip as AI and rate jitters persist; Nasdaq 100 futures down 0.9%",
       "url": "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
     },
     {
-      "date": "2026-12-11",
-      "time": "04:13",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "AIE : le surplus pétrolier mondial de 2027 réduit à 2,5 millions de barils par jour",
-      "title_en": "IEA: world oil surplus in 2027 cut to 2.5 million barrels per day",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Dans son rapport mensuel, l'Agence internationale de l'énergie ramène le surplus prévu pour 2027 à 2,5 millions de barils par jour (environ 2,4 % de la demande mondiale), contre 3,8 millions auparavant, la guerre en Iran et le conflit en Ukraine freinant l'offre. La production russe a chuté de près de 9 % en novembre et l'AIE abaisse sa prévision 2027 pour la Russie de 300 000 b/j, à 9,6 millions b/j. Un surplus plus mince est un facteur de soutien pour le WTI.",
       "summary_en": "In its monthly report, the International Energy Agency cut its forecast 2027 surplus to 2.5 million barrels per day (about 2.4% of world demand), from 3.8 million previously, as the Iran war and the Ukraine conflict hamper supply. Russian output fell almost 9% in November and the IEA lowered its 2027 Russia forecast by 300,000 bpd to 9.6 million bpd. A thinner surplus is a supportive factor for WTI.",
+      "time": "04:13",
+      "title": "AIE : le surplus pétrolier mondial de 2027 réduit à 2,5 millions de barils par jour",
+      "title_en": "IEA: world oil surplus in 2027 cut to 2.5 million barrels per day",
       "url": "https://www.investing.com/news/commodities-news/world-oil-market-to-see-smaller-surplus-in-2027-iea-says-5081377"
     },
     {
-      "date": "2026-12-11",
-      "time": "03:53",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Les fabricants de puces européens chutent : craintes de hausses de la Fed et du financement de l'IA",
-      "title_en": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Les semi-conducteurs européens suivent l'Asie à la baisse vendredi : Soitec -5,3 %, Infineon -4,3 %, Technoprobe -4 %, et ASML, STMicroelectronics, ASM International et Aixtron perdent plus de 3 %. Une Fed restrictive (hausse d'un quart de point mercredi, deux autres prévues en 2027) et des coûts d'emprunt plus élevés pèsent sur l'infrastructure d'IA financée par la dette. Nvidia a perdu 5,5 % jeudi, sa sixième baisse en sept séances, ce qui garde la pression sur le Nasdaq.",
       "summary_en": "European semiconductors followed Asia lower on Friday: Soitec -5.3%, Infineon -4.3%, Technoprobe -4%, and ASML, STMicroelectronics, ASM International and Aixtron each fell more than 3%. A hawkish Fed (a quarter-point hike Wednesday, two more projected in 2027) and higher borrowing costs weigh on debt-funded AI infrastructure. Nvidia fell 5.5% Thursday, its sixth loss in seven sessions, keeping pressure on the Nasdaq.",
+      "time": "03:53",
+      "title": "Les fabricants de puces européens chutent : craintes de hausses de la Fed et du financement de l'IA",
+      "title_en": "European chip stocks slide as Fed hike fears and AI funding worries bite",
       "url": "https://uk.investing.com/news/stock-market-news/european-chip-stocks-slide-as-fed-hike-fears-and-ai-funding-worries-bite-5031736"
     },
     {
-      "date": "2026-12-11",
-      "time": "03:31",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "gbpusd"
       ],
-      "title": "Le FTSE 100 chute de 1,6 % : l'économie britannique stagne en octobre",
-      "title_en": "London's FTSE 100 drops near two-week lows as UK economy stalls",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le PIB britannique n'a pas progressé en octobre, alors que les économistes attendaient +0,1 % (après +0,2 % en septembre). Le FTSE 100 recule de 1,6 % vers un creux de près de deux semaines. Les marchés évaluent à près de 90 % la probabilité d'une nouvelle hausse de taux de la Banque d'Angleterre le 17 décembre, avec une inflation à 3,6 %, ce qui compte pour la livre (GBP/USD).",
       "summary_en": "UK GDP showed zero growth in October versus expectations of 0.1% (after 0.2% in September). The FTSE 100 fell 1.6% toward a near two-week low. Money markets price nearly a 90% chance of another Bank of England hike on December 17, with inflation at 3.6%, which matters for sterling (GBP/USD).",
+      "time": "03:31",
+      "title": "Le FTSE 100 chute de 1,6 % : l'économie britannique stagne en octobre",
+      "title_en": "London's FTSE 100 drops near two-week lows as UK economy stalls",
       "url": "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268"
     },
     {
-      "date": "2026-12-11",
-      "time": "03:13",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd",
         "nasdaq"
       ],
-      "title": "Les Bourses européennes au plus bas de deux semaines : la déroute du financement de l'IA frappe la tech",
-      "title_en": "European shares slide to 2-week lows as AI financing rout hammers tech",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le STOXX 600 perd 1,6 % vendredi matin après -1,3 % jeudi, et le DAX allemand recule de 2,1 %; la tech et les semi-conducteurs mènent la baisse. La suspension par Nscale d'un centre de données en Virginie-Occidentale et la chute de 5,5 % de Nvidia alimentent les craintes sur le financement de l'IA. Les décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon la semaine prochaine sont le prochain point de mire.",
       "summary_en": "The STOXX 600 fell 1.6% Friday morning after a 1.3% drop Thursday, and Germany's DAX lost 2.1%, led by tech and chip stocks. Nscale's pause of a West Virginia data center and Nvidia's 5.5% slide fuel AI-financing fears. Next week's ECB, Bank of England and Bank of Japan decisions are the next focus.",
+      "time": "03:13",
+      "title": "Les Bourses européennes au plus bas de deux semaines : la déroute du financement de l'IA frappe la tech",
+      "title_en": "European shares slide to 2-week lows as AI financing rout hammers tech",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126"
     },
     {
-      "date": "2026-12-11",
-      "time": "02:59",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "nasdaq"
       ],
-      "title": "Pas encore de rallye du père Noël : Barclays voit plus de risque baissier pour les actions",
-      "title_en": "No Santa rally yet: Barclays flags more equity downside, defence bright spot",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon Barclays, la Fed restrictive a refroidi les espoirs de rallye de fin d'année, et l'analogie avec décembre 2018 (recul d'environ 20 % des actions) revient à la mode. Ses économistes prévoient deux autres hausses de taux de la Fed au premier trimestre 2027, mais l'inflation américaine plus douce en novembre et la baisse du pétrole pourraient marquer un « sommet de fermeté ». La défense est vue comme un point fort.",
       "summary_en": "Barclays says a hawkish Fed has dampened year-end rally hopes, and the December 2018 analogy (a roughly 20% equity drawdown) is back in vogue. Its economists forecast two more Fed hikes in Q1 2027, but softer November U.S. inflation and falling oil may signal 'peak hawkishness'. Defence is seen as a bright spot.",
+      "time": "02:59",
+      "title": "Pas encore de rallye du père Noël : Barclays voit plus de risque baissier pour les actions",
+      "title_en": "No Santa rally yet: Barclays flags more equity downside, defence bright spot",
       "url": "https://www.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5081244"
     },
     {
-      "date": "2026-12-11",
-      "time": "01:09",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
@@ -2570,47 +2615,47 @@
         "usdjpy",
         "audusd"
       ],
-      "title": "Les obligations mondiales s'envolent : le 10 ans américain glisse à 4,883 % sur la déroute du financement de l'IA",
-      "title_en": "Global bonds surge as AI financing rout sends investors fleeing tech; US 10-year yield slips to 4.883%",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le rendement du Trésor américain à 10 ans est tombé à un creux de deux semaines de 4,883 % en séance asiatique, sous la barre des 5 %, tandis que le 10 ans japonais chute à 2,536 % et l'australien à 4,703 %. Les investisseurs fuient la techno après la pause du chantier de centre de données de Nscale en Virginie-Occidentale, faute de financement; les contrats sur le Nasdaq cèdent 0,9 %. La baisse des taux longs contraste avec la hausse de la Fed (4 %–4,25 %), ce qui aplatit la courbe et pèse sur l'appétit pour le risque.",
       "summary_en": "The US 10-year Treasury yield fell to a two-week low of 4.883% in Asian hours, below 5%, while Japan's 10-year dropped to 2.536% and Australia's to 4.703%. Investors fled tech after Nscale paused its West Virginia data-centre build for lack of financing; Nasdaq futures were down 0.9%. Falling long-end yields despite the Fed's hike to 4%–4.25% flatten the curve and weigh on risk appetite.",
+      "time": "01:09",
+      "title": "Les obligations mondiales s'envolent : le 10 ans américain glisse à 4,883 % sur la déroute du financement de l'IA",
+      "title_en": "Global bonds surge as AI financing rout sends investors fleeing tech; US 10-year yield slips to 4.883%",
       "url": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097"
     },
     {
-      "date": "2026-12-11",
-      "time": "00:52",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Nvidia teste ses plus bas : -5,5 % à 125,57 $ jeudi, nouveau recul après la clôture",
-      "title_en": "Nvidia shares test post-Huang departure lows as AI fears mount",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Nvidia a chuté de 5,5 % à 125,57 $ jeudi, sa plus faible clôture depuis le 20 novembre, puis reculait d'environ 1 % à 124,30 $ hors séance. Le titre souffre des craintes sur le financement des infrastructures d'IA, après que Nscale, soutenue par Nvidia, a suspendu un grand projet en Virginie-Occidentale, et de faiblesses importantes du contrôle interne révélées dans son rapport trimestriel tardif. Poids lourd du Nasdaq et du S&P 500, Nvidia continue de peser sur les indices.",
       "summary_en": "Nvidia fell 5.5% to $125.57 on Thursday, its lowest close since Nov. 20, then slipped about 1% to $124.30 after hours. The stock is hit by worries over AI-infrastructure financing after Nvidia-backed Nscale paused a major West Virginia project, and by material internal-control weaknesses disclosed in its delayed quarterly filing. As a heavyweight in the Nasdaq and S&P 500, Nvidia keeps weighing on the indexes.",
+      "time": "00:52",
+      "title": "Nvidia teste ses plus bas : -5,5 % à 125,57 $ jeudi, nouveau recul après la clôture",
+      "title_en": "Nvidia shares test post-Huang departure lows as AI fears mount",
       "url": "https://ca.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5008550"
     },
     {
-      "date": "2026-12-11",
-      "time": "00:26",
-      "source": "Investing.com",
-      "impact": "high",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Les puces asiatiques s'effondrent : SK Hynix -7,5 %, TSMC -4 %, Taïwan -4,7 % sur fond de craintes liées à l'IA",
-      "title_en": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+      "date": "2026-12-11",
+      "impact": "high",
+      "source": "Investing.com",
       "summary": "Les valeurs technologiques asiatiques chutent vendredi : l'indice de Taïwan perd 4,7 %, le KOSPI 4,8 % et le Nikkei 3,3 %, avec SK Hynix (-7,5 %), Samsung (-5,2 %) et TSMC (-4 %) en tête des reculs. Les doutes sur la rentabilité des dépenses en infrastructures d'IA (projet de centre de données suspendu par Nscale, 18 projets retardés au Texas) et la perspective d'autres hausses de la Fed pèsent. Les contrats à terme du Nasdaq 100 cèdent 0,8 % et ceux du S&P 500 0,4 %.",
       "summary_en": "Asian tech stocks slid Friday: Taiwan fell 4.7%, the KOSPI 4.8% and the Nikkei 3.3%, led by SK Hynix (-7.5%), Samsung (-5.2%) and TSMC (-4%). Doubts about returns on AI infrastructure spending (Nscale pausing a data centre project, 18 projects delayed in Texas) and expectations of more Fed hikes weighed. Nasdaq 100 futures fell 0.8% and S&P 500 futures 0.4%.",
+      "time": "00:26",
+      "title": "Les puces asiatiques s'effondrent : SK Hynix -7,5 %, TSMC -4 %, Taïwan -4,7 % sur fond de craintes liées à l'IA",
+      "title_en": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
       "url": "https://in.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5752783"
     },
     {
-      "date": "2026-12-10",
-      "time": "23:54",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "usdjpy",
@@ -2619,26 +2664,30 @@
         "eurusd",
         "gbpusd"
       ],
-      "title": "Le dollar vise une 7e semaine de hausse; le kiwi au plus bas depuis 2009, Tokyo prêt à intervenir",
-      "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
+      "date": "2026-12-10",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le dollar américain, près d'un sommet de 21 mois (indice à 105,63), se dirige vers une septième hausse hebdomadaire d'affilée après son plus fort gain quotidien de l'année jeudi. L'USD/JPY se tient vers 161,53 alors que la ministre des Finances Satsuki Katayama répète que Tokyo est prêt à intervenir; la BoJ devrait relever son taux à 1,5 % les 17 et 18 décembre. Le NZD/USD (0,5349) touche son plus bas depuis 2009 et l'AUD/USD (0,6490) son plus bas en environ un an.",
       "summary_en": "The US dollar, near a 21-month high (index at 105.63), is headed for a seventh straight weekly gain after its biggest daily rise of the year on Thursday. USD/JPY sits near 161.53 as Finance Minister Satsuki Katayama repeated Tokyo is ready to intervene; the BoJ is expected to raise rates to 1.5% on Dec. 17-18. NZD/USD (0.5349) hit its weakest since 2009 and AUD/USD (0.6490) its lowest in about a year.",
+      "time": "23:54",
+      "title": "Le dollar vise une 7e semaine de hausse; le kiwi au plus bas depuis 2009, Tokyo prêt à intervenir",
+      "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
       "url": "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
     },
     {
-      "date": "2026-12-10",
-      "time": "23:27",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd",
         "xagusd",
         "usd"
       ],
-      "title": "L'or se dirige vers une perte hebdomadaire de 3,7 %, freiné par un dollar ferme et une Fed restrictive",
-      "title_en": "Gold heads for a 3.7% weekly loss as a firm dollar and hawkish Fed outlook weigh",
+      "date": "2026-12-10",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'or au comptant recule de 1 % à 3 647,75 $ l'once après avoir chuté de près de 4 % la veille, et perd environ 3,7 % sur la semaine; les contrats à terme américains cèdent 2,1 % à 3 668,17 $. L'argent glisse de 1,1 % à 42,65 $. Le dollar fort et la perspective de nouveaux resserrements de la Fed pèsent sur les métaux précieux.",
       "summary_en": "Spot gold fell 1% to $3,647.75/oz after dropping nearly 4% the previous session and is down about 3.7% for the week; US gold futures lost 2.1% to $3,668.17. Silver slipped 1.1% to $42.65. A strong dollar and the prospect of further Fed tightening are weighing on precious metals.",
+      "time": "23:27",
+      "title": "L'or se dirige vers une perte hebdomadaire de 3,7 %, freiné par un dollar ferme et une Fed restrictive",
+      "title_en": "Gold heads for a 3.7% weekly loss as a firm dollar and hawkish Fed outlook weigh",
       "url": "https://za.investing.com/news/stock-market-news/gold-prices-head-for-weekly-loss-as-firm-dollar-fed-tightening-outlook-weigh-4623605"
     },
     {
@@ -3046,51 +3095,6 @@
       "title": "Citi : la hausse de la RBNZ à 3 % change la donne pour le NZD/AUD, mais le NZD/USD reste faible",
       "title_en": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
       "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735"
-    },
-    {
-      "assets": [
-        "xauusd"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "MarketWatch",
-      "summary": "L'or a chuté d'un tiers depuis son sommet historique. Morgan Stanley et le World Gold Council voient malgré tout un potentiel de rebond.",
-      "summary_en": "Gold has fallen a third from its record high. Morgan Stanley and the World Gold Council nonetheless still see potential for a rebound.",
-      "time": "05:42",
-      "title": "L'or a perdu un tiers depuis son record; Morgan Stanley et le World Gold Council voient un rebond possible",
-      "title_en": "Gold has plunged a third from its record high; Morgan Stanley and the World Gold Council still see rebound potential",
-      "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
-    },
-    {
-      "assets": [
-        "eurusd"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Bank of America avertit que la BCE pourrait resserrer la liquidité en euros en haussant les réserves obligatoires imposées aux banques. Une liquidité plus serrée peut influencer les taux à court terme et l'euro.",
-      "summary_en": "Bank of America warns the ECB may tighten euro liquidity by raising banks' reserve requirements. Tighter liquidity can affect short-term rates and the euro.",
-      "time": "05:35",
-      "title": "BofA : la BCE pourrait resserrer la liquidité en euros en relevant les réserves obligatoires",
-      "title_en": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
-      "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713"
-    },
-    {
-      "assets": [
-        "usd",
-        "xauusd",
-        "spx500",
-        "nasdaq"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "MarketWatch",
-      "summary": "Après la conférence de presse de Kevin Warsh, les économistes de Wall Street ne s'entendent pas sur le nombre de hausses de taux à venir : une, deux ou trois. Le rythme de la Fed influence directement le dollar, l'or et les indices.",
-      "summary_en": "After Kevin Warsh's press conference, Wall Street economists disagree on how many more rate hikes are coming: one, two or three. The Fed's pace directly affects the dollar, gold and stock indexes.",
-      "time": "05:09",
-      "title": "Fed : une, deux ou trois autres hausses? Les économistes de Wall Street sont divisés",
-      "title_en": "One more rate hike, two or three? Wall Street economists split after Warsh's Fed press conference",
-      "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6"
     }
   ],
   "live": {
