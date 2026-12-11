@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:47:42Z",
+  "updatedAt": "2026-12-11T15:15:19Z",
   "econ": {
     "values": {
       "adp": {
@@ -40391,18 +40391,18 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-11T14:19:44Z",
+    "asOf": "2026-12-11T15:15:19Z",
     "summary": {
-      "fr": "Après la chute d'environ 3 % de jeudi causée par la pause du centre de données de Nscale, les contrats à terme de Wall Street se redressent un peu, menés par un rebond des puces (Micron, Nvidia, Broadcom). L'argent reste toutefois prudent : les taux américains et le dollar reculent, et le pétrole plonge de 5 % après le vote de la Chambre contre la guerre en Iran et le départ de Netanyahou.",
-      "en": "After Thursday's roughly 3% drop triggered by Nscale's data-center pause, Wall Street futures recover slightly, led by a chip bounce (Micron, Nvidia, Broadcom). Investors remain cautious, though: U.S. yields and the dollar ease, and oil plunges 5% after the House vote against the Iran war and Netanyahu's ouster.",
+      "fr": "Wall Street hésite près de zéro après la chute d'environ 3 % de jeudi : les puces (Micron, Broadcom) rebondissent un peu, mais Nvidia et les banques restent sous pression et l'inflation tenace fait craindre d'autres hausses de la Fed. Le pétrole plonge d'environ 6 % après le vote de la Chambre contre la guerre en Iran et le départ de Netanyahou, le dollar recule de son sommet de 21 mois et le bitcoin perd 3 %.",
+      "en": "Wall Street hovers near flat after Thursday's roughly 3% drop: chips (Micron, Broadcom) bounce a bit, but Nvidia and banks stay under pressure and sticky inflation stokes fears of more Fed hikes. Oil plunges about 6% after the House vote against the Iran war and Netanyahu's exit, the dollar eases off its 21-month high and bitcoin loses 3%.",
       "src": [
         [
-          "Reuters via Yahoo : les contrats à terme remontent",
-          "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+          "Yahoo Finance : la Bourse en direct du 11 décembre",
+          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
         ],
         [
-          "FXStreet/TMGM : le dollar souffle après un sommet de 21 mois",
-          "https://www.tmgm.com/en/analysis/market-news/article/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
+          "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
+          "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
         ],
         [
           "Reuters via Investing.com : le pétrole chute de 5 %",
@@ -40412,9 +40412,9 @@
     },
     "items": {
       "xauusd": {
-        "move": "+0,1 %",
-        "fr": "L'or remonte vers 3 730 $ après avoir touché 3 643 $ dans la nuit : le dollar recule de son sommet de 21 mois, ce qui soulage le métal. Mais l'inflation encore à 3,7 % et l'attente d'au moins deux autres hausses de la Fed en 2027 limitent le rebond, et l'or file vers une perte hebdomadaire.",
-        "en": "Gold climbs back toward $3,730 after touching $3,643 overnight: the dollar is easing off its 21-month high, which helps the metal. But inflation still at 3.7% and expectations of at least two more Fed hikes in 2027 cap the rebound, and gold is headed for a weekly loss.",
+        "move": "−0,3 %",
+        "fr": "L'or tourne autour de 3 730 $ après avoir touché 3 643 $ dans la nuit : le recul du dollar le soutient, mais l'inflation à 3,7 % et l'attente d'autres hausses de la Fed en 2027 le freinent, car l'or ne rapporte pas d'intérêt. Il file vers une perte hebdomadaire.",
+        "en": "Gold hovers around $3,730 after touching $3,643 overnight: the weaker dollar supports it, but 3.7% inflation and expected Fed hikes in 2027 hold it back, since gold pays no interest. It is headed for a weekly loss.",
         "src": [
           [
             "FXStreet : l'or rebondit au-dessus de 3 700 $",
@@ -40427,48 +40427,52 @@
         ]
       },
       "nasdaq": {
-        "move": "+0,5 % (contrats à terme)",
-        "fr": "Les contrats du Nasdaq 100 ont effacé leurs pertes de la nuit et montent un peu : après la chute de 3 % de jeudi, des acheteurs reviennent sur Nvidia, Micron et Broadcom. La pause du centre de données de Nscale et la peur d'autres hausses de taux gardent quand même les investisseurs nerveux.",
-        "en": "Nasdaq 100 futures have erased their overnight losses and edge higher: after Thursday's 3% drop, buyers return to Nvidia, Micron and Broadcom. Nscale's data-center pause and fears of more rate hikes still keep investors nervous.",
+        "move": "+0,2 %",
+        "fr": "Le Nasdaq ouvre en légère hausse après sa chute de 3 % jeudi : Micron (+3 %) et Broadcom (+2,6 %) rebondissent, et Meta monte. Mais Nvidia continue de glisser (examen des exportations de puces et de son PDG) et Dell perd plus de 8 %, donc la remontée reste fragile.",
+        "en": "The Nasdaq opens slightly higher after Thursday's 3% drop: Micron (+3%) and Broadcom (+2.6%) bounce and Meta rises. But Nvidia keeps slipping (scrutiny of chip exports and its CEO) and Dell loses more than 8%, so the rebound stays fragile.",
         "src": [
           [
-            "Reuters via Yahoo : les contrats à terme remontent",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ],
           [
-            "Yahoo : Nvidia rebondit avant l'ouverture",
-            "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-planet-labs-rh-122738392.html"
+            "Yahoo Finance : la Bourse en direct du 11 décembre",
+            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
           ]
         ]
       },
       "spx500": {
-        "move": "+0,3 % (contrats à terme)",
-        "fr": "Les contrats du S&P 500 remontent légèrement après la chute de près de 3 % de jeudi : la techno rebondit avant l'ouverture, et des rehaussements d'analystes (Airbnb, Cloudflare) aident. Le marché reste prudent, car la Fed (Warsh juge l'inflation encore trop haute) pourrait monter ses taux encore en 2027.",
-        "en": "S&P 500 futures edge higher after Thursday's nearly 3% drop: tech bounces before the open and analyst upgrades (Airbnb, Cloudflare) help. The market stays cautious, as the Fed (Warsh says inflation is still too high) could keep hiking in 2027.",
+        "move": "−0,1 %",
+        "fr": "Le S&P 500 hésite autour de zéro après sa chute de 2,9 % jeudi. La baisse du pétrole aide les compagnies aériennes, mais l'inflation tenace fait craindre d'autres hausses de la Fed, et les grandes banques américaines sont maintenant en marché baissier.",
+        "en": "The S&P 500 hovers around flat after Thursday's 2.9% drop. Cheaper oil lifts airlines, but sticky inflation stokes fears of more Fed hikes, and big U.S. banks are now in a bear market.",
         "src": [
           [
-            "Reuters via Yahoo : les contrats à terme remontent",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+            "Yahoo Finance : la Bourse en direct du 11 décembre",
+            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
           ],
           [
-            "Investing.com : la vente de l'IA et les taux",
-            "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
+            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ]
         ]
       },
       "us30": {
-        "move": "+0,2 % (contrats à terme)",
-        "fr": "Les contrats du Dow remontent un peu après la pire séance depuis novembre : la techno se reprend avant l'ouverture. La crainte d'un manque de financement pour l'IA et d'autres hausses de taux limite la remontée.",
-        "en": "Dow futures tick higher after the worst session since November: tech recovers before the open. Fears of an AI funding shortfall and more rate hikes cap the rebound.",
+        "move": "−0,1 %",
+        "fr": "Le Dow recule à peine à l'ouverture après sa pire séance depuis novembre : la chute du pétrole et des rehaussements d'analystes (Airbnb, Cloudflare) aident, mais la faiblesse des banques et la peur d'autres hausses de taux freinent tout rebond.",
+        "en": "The Dow dips only slightly at the open after its worst day since November: falling oil and analyst upgrades (Airbnb, Cloudflare) help, but weak banks and fears of more rate hikes hold back any rebound.",
         "src": [
           [
-            "Reuters via Yahoo : les contrats à terme remontent",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+            "Yahoo Finance : la Bourse en direct du 11 décembre",
+            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+          ],
+          [
+            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ]
         ]
       },
       "usd": {
-        "move": "−0,5 %",
+        "move": "−0,4 %",
         "fr": "Le dollar recule de son sommet de 21 mois : jeudi, la panique sur la techno l'avait fait monter comme valeur refuge, mais aujourd'hui l'argent va vers les obligations américaines et le taux à 10 ans baisse sous 4,9 %. Moins de rendement rend le dollar un peu moins attirant.",
         "en": "The dollar pulls back from its 21-month high: on Thursday, the tech panic lifted it as a safe haven, but today money moves into U.S. Treasuries and the 10-year yield dips below 4.9%. Lower yields make the dollar a bit less attractive.",
         "src": [
@@ -40477,16 +40481,20 @@
             "https://www.tmgm.com/en/analysis/market-news/article/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
           ],
           [
-            "Investing.com : ruée vers les obligations",
-            "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097"
+            "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
+            "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
           ]
         ]
       },
       "btcusd": {
-        "move": "+0,0 %",
-        "fr": "Le bitcoin stagne autour de 46 800 $, près d'une 10e semaine de baisse d'affilée, un record. La vente de la techno liée à l'IA et des craintes sur la cryptographie face aux nouveaux outils d'IA et au quantique gardent les acheteurs prudents.",
-        "en": "Bitcoin is flat around $46,800, close to a record 10th straight weekly loss. The AI-driven tech selloff and worries about cryptography in the face of new AI tools and quantum computing keep buyers cautious.",
+        "move": "−3 %",
+        "fr": "Le bitcoin retombe sous 46 500 $ : la hausse de taux de la Fed et l'inflation chaude de novembre éloignent les acheteurs d'actifs risqués, et la crainte que l'IA et le quantique menacent le chiffrement des chaînes de blocs pèse encore. Il reste quand même en hausse sur la semaine.",
+        "en": "Bitcoin drops back below $46,500: the Fed's rate hike and hot November inflation keep buyers away from risky assets, and fears that AI and quantum computing could threaten blockchain encryption still weigh. It is still up for the week.",
         "src": [
+          [
+            "Investing.com : le bitcoin glisse sous 47 000 $",
+            "https://ph.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-2748180"
+          ],
           [
             "CoinDesk : vers une 10e semaine de baisse",
             "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
@@ -40494,25 +40502,29 @@
         ]
       },
       "usoil": {
-        "move": "−5,2 %",
-        "fr": "Le pétrole plonge à son plus bas depuis août : la Chambre des représentants a voté pour freiner la guerre contre l'Iran, et Netanyahou a été remplacé par Gadi Eisenkot, ce qui réduit le risque de frappe israélienne. Moins de risque de guerre veut dire moins de risque de pénurie, même si l'AIE voit un surplus plus petit en 2027.",
-        "en": "Oil plunges to its lowest since August: the U.S. House voted to curb the Iran war, and Netanyahu was replaced by Gadi Eisenkot, easing the risk of an Israeli strike. Less war risk means less supply risk, even though the IEA now sees a smaller 2027 surplus.",
+        "move": "−6 %",
+        "fr": "Le pétrole plonge à son plus bas en quatre mois : la Chambre des représentants a voté pour freiner la guerre contre l'Iran, et Netanyahou a été écarté au profit de Gadi Eisenkot, ce qui réduit le risque de conflit. L'AIE prévoit aussi une baisse de la demande de pétrole cette année.",
+        "en": "Oil plunges to a four-month low: the U.S. House voted to curb the Iran war, and Netanyahu was pushed out in favor of Gadi Eisenkot, lowering the risk of conflict. The IEA also expects oil demand to fall this year.",
         "src": [
           [
             "Reuters via Investing.com : le pétrole chute de 5 %",
             "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
           ],
           [
-            "CoinDesk : nouvelles en direct du 11 décembre",
-            "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
+            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ]
         ]
       },
       "eurusd": {
-        "move": "+0,6 %",
-        "fr": "L'euro remonte au-dessus de 1,08 $ après un creux de 20 mois : la baisse des taux américains, causée par la fuite vers les obligations, affaiblit le dollar. ING doute toutefois d'une remontée durable, la Fed restant ferme.",
-        "en": "The euro climbs back above $1.08 after a 20-month low: falling U.S. yields, driven by the rush into bonds, weaken the dollar. ING doubts a lasting recovery, though, with the Fed still hawkish.",
+        "move": "+0,4 %",
+        "fr": "L'euro remonte vers 1,08 $ après un creux de 20 mois : la baisse des taux américains affaiblit le dollar, et la BCE devrait monter son taux jeudi prochain. Le gain s'effrite toutefois depuis le sommet de 1,0849, car la Fed prévoit deux autres hausses en 2027.",
+        "en": "The euro climbs back toward $1.08 after a 20-month low: falling U.S. yields weaken the dollar, and the ECB is expected to hike next Thursday. The gain is fading from the 1.0849 high, though, since the Fed plans two more hikes in 2027.",
         "src": [
+          [
+            "FXStreet : l'euro vers une 7e semaine de baisse",
+            "https://fxstreet.com/news/euro-eyes-seventh-consecutive-weekly-loss-amid-hawkish-fed-outlook-202612111507"
+          ],
           [
             "FXStreet : l'euro rebondit, les taux US baissent",
             "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
@@ -40521,16 +40533,16 @@
       },
       "usdjpy": {
         "move": "−0,2 %",
-        "fr": "Le dollar recule un peu face au yen depuis 161,75 : Tokyo répète qu'il est prêt à intervenir, et la baisse des taux américains réduit l'écart avec le Japon. Une hausse de la Banque du Japon est attendue le 18 décembre.",
-        "en": "The dollar eases slightly against the yen from 161.75: Tokyo repeats it is ready to intervene, and falling U.S. yields narrow the gap with Japan. A Bank of Japan hike is expected on December 18.",
+        "fr": "Le dollar recule un peu face au yen, vers 161,2 : le principal diplomate monétaire du Japon a dit que les mouvements excessifs devraient se corriger, ce qui ravive la peur d'une intervention. La baisse des taux américains aide aussi le yen.",
+        "en": "The dollar eases slightly against the yen, toward 161.2: Japan's top currency diplomat said excessive moves are likely to correct, reviving intervention fears. Falling U.S. yields also help the yen.",
         "src": [
+          [
+            "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
+            "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
+          ],
           [
             "FXStreet : risque d'intervention sur le yen",
             "https://fxstreet.com/news/japanese-yen-bears-turn-cautious-amid-intervention-risk-boj-uncertainty-caps-upside-202612110120"
-          ],
-          [
-            "FXStreet : Forex Today du 11 décembre",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
           ]
         ]
       },
@@ -40574,8 +40586,8 @@
             "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
           ],
           [
-            "FXStreet : l'euro rebondit, les taux US baissent",
-            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
+            "FXStreet : l'euro vers une 7e semaine de baisse",
+            "https://fxstreet.com/news/euro-eyes-seventh-consecutive-weekly-loss-amid-hawkish-fed-outlook-202612111507"
           ]
         ]
       },
@@ -40606,17 +40618,17 @@
         ]
       },
       "sox": {
-        "move": "hausse en préouverture (−4,7 % jeudi)",
-        "fr": "Les fabricants de puces rebondissent avant l'ouverture (Micron +3,5 %, Broadcom +1,6 %, Nvidia +1,3 %) après la dégringolade de jeudi. La veille, la pause du centre de données de Nscale, faute de financement, avait fait chuter le secteur, et les puces ont encore glissé en Asie et en Europe cette nuit.",
-        "en": "Chipmakers bounce before the open (Micron +3.5%, Broadcom +1.6%, Nvidia +1.3%) after Thursday's tumble. The day before, Nscale's data-center pause for lack of funding sank the sector, and chips slid again in Asia and Europe overnight.",
+        "move": "mitigé (−4,7 % jeudi)",
+        "fr": "Les puces rebondissent en partie à l'ouverture (Micron près de +3 %, Broadcom +2,6 %), mais Nvidia glisse encore, visée par des critiques sur la sécurité de ses exportations et une enquête sur un ex-client soupçonné de contrebande vers la Chine. La pause du centre de données de Nscale garde les doutes sur le financement de l'IA.",
+        "en": "Chips partly rebound at the open (Micron nearly +3%, Broadcom +2.6%), but Nvidia keeps slipping amid criticism of its export security and a probe into a former customer suspected of smuggling chips to China. Nscale's data-center pause keeps AI funding doubts alive.",
         "src": [
           [
-            "Reuters via Yahoo : les contrats à terme remontent",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+            "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
+            "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
           ],
           [
-            "Investing.com : les puces européennes chutent",
-            "https://uk.investing.com/news/stock-market-news/european-chip-stocks-slide-as-fed-hike-fears-and-ai-funding-worries-bite-5031736"
+            "Yahoo Finance : la Bourse en direct du 11 décembre",
+            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
           ]
         ]
       },
