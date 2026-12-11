@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:47:39Z",
+  "updatedAt": "2026-12-11T12:15:35Z",
   "econ": {
     "values": {
       "adp": {
@@ -40340,379 +40340,228 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-10T22:14:11Z",
+    "asOf": "2026-12-11T12:15:35Z",
     "summary": {
-      "fr": "Grosse chute à Wall Street : à la clôture, le Dow perd 3,1 %, le S&P 500 2,9 % et le Nasdaq 3 %. Les doutes sur le financement de l'IA, les ennuis de Nvidia et la crainte d'autres hausses de la Fed font vendre presque tout, au point que Trump blâme la Fed. Le dollar sert de refuge, à un sommet de 21 mois, pendant que l'or et le bitcoin tombent.",
-      "en": "Wall Street sank: at the close, the Dow lost 3.1%, the S&P 500 2.9% and the Nasdaq 3%. Doubts about AI financing, Nvidia's troubles and fear of more Fed hikes drove broad selling, to the point that Trump blamed the Fed. The dollar is the safe haven, at a 21-month high, while gold and bitcoin fall.",
+      "fr": "Le thème du jour reste la crainte d'un manque de financement pour l'IA : après la pause d'un centre de données de Nscale, les Bourses d'Asie et d'Europe chutent et les contrats à terme de Wall Street reculent encore. L'argent se réfugie dans les obligations, les taux américains baissent et le dollar recule de son sommet. Le pétrole plonge de 5 % après le vote de la Chambre contre la guerre en Iran et le départ de Netanyahou.",
+      "en": "The theme of the day is still fear of an AI funding shortfall: after Nscale paused a data center, Asian and European stocks slide and Wall Street futures fall further. Money is moving into bonds, U.S. yields drop and the dollar slips from its high. Oil plunges 5% after the House vote against the Iran war and Netanyahu's ouster.",
       "src": [
         [
-          "AP : Wall Street termine en forte baisse",
-          "https://www.wptf.com/2026/12/10/19866/"
+          "Investing.com : les contrats à terme reculent sur l'IA et les taux",
+          "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
         ],
         [
-          "CoinDesk : Trump blâme la Fed",
-          "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
+          "FXStreet : l'euro rebondit, les taux US baissent",
+          "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
         ],
         [
-          "FXStreet : l'euro plonge vers 1,08",
-          "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
+          "Reuters via Investing.com : le pétrole chute de 5 %",
+          "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
         ]
       ]
     },
     "items": {
       "nasdaq": {
-        "move": "−3,0 %",
-        "fr": "Le Nasdaq finit en baisse d'environ 3 % : Nvidia perd 5 % après avoir prévenu que ses partenaires peinent à trouver l'argent, les terrains et l'électricité pour leurs centres de données. La pause d'un grand projet de Nscale inquiète tout le secteur de l'IA.",
-        "en": "The Nasdaq closed down about 3%: Nvidia lost 5% after warning that partners are struggling to find the money, land and power for their data centers. The pause of a large Nscale project worries the whole AI sector.",
+        "move": "−0,9 % (contrats à terme)",
+        "fr": "Avant l'ouverture, les contrats du Nasdaq 100 reculent encore : la pause d'un gros centre de données de Nscale, faute de financement, fait douter que les dépenses en IA rapportent. Nvidia, qui a aussi signalé des faiblesses de contrôle interne, continue de peser.",
+        "en": "Before the open, Nasdaq 100 futures keep sliding: Nscale pausing a big data center for lack of financing raises doubts that AI spending will pay off. Nvidia, which also disclosed internal-control weaknesses, keeps weighing.",
         "src": [
           [
-            "AP : Wall Street termine en forte baisse",
-            "https://www.wptf.com/2026/12/10/19866/"
+            "Investing.com : les contrats à terme reculent sur l'IA et les taux",
+            "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
           ],
           [
-            "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
-            "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-          ],
-          [
-            "Yahoo Finance : le Dow perd 1 500 points",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+            "Investing.com : Nvidia à son plus bas depuis novembre",
+            "https://ca.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5008550"
           ]
         ]
       },
       "spx500": {
-        "move": "−2,9 %",
-        "fr": "Le S&P 500 finit en baisse de 2,9 % et 94 % de ses titres reculent : la Fed a haussé son taux hier et on craint une autre hausse en janvier. Les doutes sur le financement de l'IA s'ajoutent; l'indice est maintenant près de 10 % sous son record.",
-        "en": "The S&P 500 closed down 2.9% with 94% of its stocks lower: the Fed hiked yesterday and markets fear another hike in January. Doubts over AI financing add to it; the index now sits nearly 10% below its record.",
+        "move": "−0,6 % (contrats à terme)",
+        "fr": "Les contrats du S&P 500 baissent après la chute de près de 3 % de jeudi : la crainte d'un manque d'argent pour l'IA s'étend au reste du marché. Les marchés s'attendent aussi à au moins deux autres hausses de taux de la Fed en 2027.",
+        "en": "S&P 500 futures fall after Thursday's nearly 3% drop: fears of an AI funding shortfall are spreading to the broader market. Markets also expect at least two more Fed rate hikes in 2027.",
         "src": [
           [
-            "AP : Wall Street termine en forte baisse",
-            "https://www.wptf.com/2026/12/10/19866/"
+            "Investing.com : les contrats à terme reculent sur l'IA et les taux",
+            "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
           ],
           [
-            "Yahoo Finance : le Dow perd 1 500 points",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-          ],
-          [
-            "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
-            "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
           ]
         ]
       },
       "us30": {
-        "move": "−3,1 %",
-        "fr": "Le Dow finit en baisse de 3,1 %, sa pire journée depuis début novembre. Caterpillar, fournisseur des centres de données de Nscale, chute après la pause d'un projet, et la crainte de taux plus hauts pèse partout; Trump accuse même la Fed d'avoir fait perdre 1 500 points à la Bourse.",
-        "en": "The Dow closed down 3.1%, its worst day since early November. Caterpillar, a supplier to Nscale's data centers, fell after a project was paused, and fear of higher rates weighs everywhere; Trump even blamed the Fed for knocking 1,500 points off the market.",
+        "move": "−0,5 % (contrats à terme)",
+        "fr": "Les contrats du Dow reculent moins que la techno, mais la glissade de l'IA et la perspective d'autres hausses de taux de la Fed pèsent encore après la pire séance depuis novembre.",
+        "en": "Dow futures fall less than tech, but the AI slide and the prospect of more Fed hikes still weigh after the worst session since November.",
         "src": [
           [
-            "AP : Wall Street termine en forte baisse",
-            "https://www.wptf.com/2026/12/10/19866/"
-          ],
-          [
-            "CoinDesk : Trump blâme la Fed",
-            "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
-          ],
-          [
-            "CNBC : pire journée du Dow depuis début novembre",
-            "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
-          ]
-        ]
-      },
-      "sox": {
-        "move": "−3,6 %",
-        "fr": "Nvidia et AMD perdent environ 5 %, car on doute que l'argent suive pour bâtir les centres de données d'IA. Broadcom monte à contre-courant : elle prévoit maintenant 125 milliards $ de ventes d'IA en 2027.",
-        "en": "Nvidia and AMD lose about 5% on doubts that money will be there to build AI data centers. Broadcom bucks the trend: it now expects $125 billion in 2027 AI sales.",
-        "src": [
-          [
-            "GV Wire : Wall Street chute, l'IA et les taux inquiètent",
-            "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
-          ],
-          [
-            "Chip Dispatch : l'IA et les taux frappent les puces",
-            "https://chipdispatch.com/articles/dow-falls-over-1-000-points-as-ai-buildout-and-rate-fears-hit-chip-stocks"
-          ]
-        ]
-      },
-      "xauusd": {
-        "move": "−2,2 %",
-        "fr": "L'or tombe vers 3 720 $ : le dollar, au plus haut depuis 21 mois, le rend plus cher pour les acheteurs étrangers. La Fed prévoit aussi deux autres hausses en 2027, ce qui nuit à un métal qui ne verse pas d'intérêt.",
-        "en": "Gold falls to about $3,720: the dollar, at a 21-month high, makes it pricier for foreign buyers. The Fed also projects two more hikes in 2027, which hurts a metal that pays no interest.",
-        "src": [
-          [
-            "FXStreet : l'or plonge, le dollar grimpe",
-            "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852"
-          ],
-          [
-            "FXStreet : inflation tenace et Fed ferme",
-            "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
-          ]
-        ]
-      },
-      "xagusd": {
-        "move": "−2,6 %",
-        "fr": "L'argent tombe vers 44 $, plus vite que l'or : les hausses prévues par la Fed nuisent aux métaux, et la vente touche presque tout en même temps.",
-        "en": "Silver drops to about $44, faster than gold: the Fed's projected hikes hurt metals, and the selling is hitting almost everything at once.",
-        "src": [
-          [
-            "FXStreet : inflation tenace et Fed ferme",
-            "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706"
-          ],
-          [
-            "Kitco : l'or sous 3 800 $, l'argent chute",
-            "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+            "Investing.com : les contrats à terme reculent sur l'IA et les taux",
+            "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5008384"
           ]
         ]
       },
       "usd": {
-        "move": "+0,8 %",
-        "fr": "Le dollar touche un sommet de 21 mois : la chute des bourses pousse les gens vers lui comme refuge. La Fed prévoit aussi deux autres hausses en 2027, après celle d'hier.",
-        "en": "The dollar hits a 21-month high: falling stocks push people to it as a safe haven. The Fed also projects two more hikes in 2027, after yesterday's.",
+        "move": "−0,5 %",
+        "fr": "Le dollar recule de son sommet de 21 mois : les investisseurs fuient la techno vers les obligations américaines, ce qui fait tomber le taux à 10 ans vers 4,88 %. Des taux plus bas rendent le dollar un peu moins payant.",
+        "en": "The dollar pulls back from its 21-month high: investors flee tech for U.S. Treasuries, pushing the 10-year yield down to about 4.88%. Lower yields make the dollar slightly less rewarding to hold.",
         "src": [
           [
-            "FXStreet : l'euro plonge vers 1,08",
-            "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
+            "FXStreet : l'euro rebondit, les taux US baissent",
+            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
           ],
           [
-            "FXStreet : la livre chute, le dollar monte",
-            "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
+            "Investing.com : ruée vers les obligations",
+            "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097"
           ]
         ]
       },
       "eurusd": {
-        "move": "−0,9 %",
-        "fr": "L'euro glisse vers 1,08 $ : la chute de Wall Street pousse les investisseurs vers le dollar. La Fed, qui prévoit encore deux hausses en 2027, renforce le mouvement.",
-        "en": "The euro slides toward $1.08: Wall Street's fall pushes investors to the dollar. The Fed, which projects two more hikes in 2027, adds to the move.",
+        "move": "+0,6 %",
+        "fr": "L'euro remonte au-dessus de 1,08 $ après un creux de 20 mois : la baisse des taux américains, causée par la fuite vers les obligations, affaiblit le dollar. ING doute toutefois d'une remontée durable, la Fed restant ferme.",
+        "en": "The euro climbs back above $1.08 after a 20-month low: falling U.S. yields, driven by the rush into bonds, weaken the dollar. ING doubts a lasting recovery, though, with the Fed still hawkish.",
         "src": [
           [
-            "FXStreet : l'euro plonge vers 1,08",
-            "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
+            "FXStreet : l'euro rebondit, les taux US baissent",
+            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
           ]
         ]
       },
       "gbpusd": {
-        "move": "−0,9 %",
-        "fr": "La livre tombe vers 1,293 $, près de son plus bas depuis avril 2025 : les bourses chutent et les gens se réfugient dans le dollar. La Fed prévoit aussi d'autres hausses de taux.",
-        "en": "Sterling falls to about $1.293, near its lowest since April 2025: stocks are dropping and people are seeking safety in the dollar. The Fed also projects more hikes.",
+        "move": "+0,4 %",
+        "fr": "La livre remonte vers 1,292 $ grâce au recul du dollar, même si l'économie britannique n'a pas progressé en octobre (0 % contre +0,1 % prévu). Les marchés voient quand même environ 90 % de chances d'une hausse de la Banque d'Angleterre le 17 décembre.",
+        "en": "Sterling climbs toward $1.292 as the dollar retreats, even though the UK economy didn't grow in October (0% vs +0.1% expected). Markets still see about a 90% chance of a Bank of England hike on December 17.",
         "src": [
           [
-            "FXStreet : la livre chute, le dollar monte",
-            "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+          ],
+          [
+            "Investing.com : le FTSE recule, l'économie stagne",
+            "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268"
           ]
         ]
       },
       "usdjpy": {
-        "move": "+0,3 %",
-        "fr": "Le dollar monte face au yen : la Fed est à 4 %-4,25 % et prévoit d'autres hausses. Le Japon devrait hausser son taux à 1,5 % la semaine prochaine et menace d'intervenir, ce qui limite le gain.",
-        "en": "The dollar rises against the yen: the Fed is at 4%-4.25% with more hikes projected. Japan is expected to hike to 1.5% next week and is threatening to step in, which limits the gain.",
+        "move": "−0,2 %",
+        "fr": "Le dollar recule un peu face au yen depuis 161,75 : Tokyo répète qu'il est prêt à intervenir, et la baisse des taux américains réduit l'écart avec le Japon. Une hausse de la Banque du Japon est attendue le 18 décembre.",
+        "en": "The dollar eases slightly against the yen from 161.75: Tokyo repeats it is ready to intervene, and falling U.S. yields narrow the gap with Japan. A Bank of Japan hike is expected on December 18.",
         "src": [
           [
-            "FinScans : le dollar à 161,48 yens",
-            "https://finscans.com/news/2026/12/10/usdjpy-hits-16148-as-us-inflation-data-fuels-further-fed"
+            "FXStreet : risque d'intervention sur le yen",
+            "https://fxstreet.com/news/japanese-yen-bears-turn-cautious-amid-intervention-risk-boj-uncertainty-caps-upside-202612110120"
           ],
           [
-            "TMGM : le yen faiblit après l'inflation",
-            "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-weakens-as-us-cpi-data-validates-feds-restrictive-policy-stance-202612101448"
-          ]
-        ]
-      },
-      "usdcad": {
-        "move": "+0,7 %",
-        "fr": "Le dollar tient autour de 1,44 $ CA : la Banque du Canada ne parle plus d'autres hausses, alors que la Fed en prévoit encore. Ça laisse le huard faible.",
-        "en": "The dollar holds near C$1.44: the Bank of Canada no longer mentions more hikes, while the Fed still projects some. That leaves the loonie weak.",
-        "src": [
-          [
-            "FXStreet : le huard reste vulnérable (BBH)",
-            "https://www.fxstreet.com/news/canadian-dollar-neutral-boc-stance-leaves-loonie-exposed-bbh-202612101209"
-          ],
-          [
-            "FXStreet : le huard perd du terrain",
-            "https://www.fxstreet.com/news/canadian-dollar-loses-ground-after-fed-boc-hike-rates-202612100610"
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
           ]
         ]
       },
       "usdchf": {
-        "move": "+1,4 %",
-        "fr": "Le franc suisse tombe à son plus bas depuis avril 2025 face au dollar : la Suisse garde son taux à 0 %, alors que la Fed est à 4 %-4,25 % et prévoit d'autres hausses. L'argent va où il rapporte plus.",
-        "en": "The Swiss franc hits its lowest against the dollar since April 2025: Switzerland keeps its rate at 0%, while the Fed is at 4%-4.25% with more hikes projected. Money goes where it earns more.",
+        "move": "−0,8 %",
+        "fr": "Le franc suisse rebondit de son plus bas en 20 mois face au dollar : la vente de la techno pousse l'argent vers les obligations américaines, ce qui fait baisser les taux et le dollar. L'écart de taux entre la Fed et la BNS (0 %) limite la remontée.",
+        "en": "The Swiss franc rebounds from a 20-month low against the dollar: the tech selloff sends money into U.S. bonds, lowering yields and the dollar. The rate gap between the Fed and the SNB (0%) limits the recovery.",
         "src": [
           [
-            "FXStreet : le dollar perce face au franc",
-            "https://www.fxstreet.com/news/usd-chf-price-forecast-bulls-eye-08680-as-breakout-accelerates-202612102018"
+            "FXStreet : le franc rebondit",
+            "https://www.fxstreet.com/news/swiss-franc-bounces-up-from-20-month-as-us-yields-decline-hurt-the-us-dollar-202612111155"
+          ]
+        ]
+      },
+      "usdcad": {
+        "move": "−0,4 %",
+        "fr": "Le huard se redresse après un creux de 20 mois près de 1,4415 : le dollar américain recule avec les taux. La chute du pétrole et une Banque du Canada devenue neutre empêchent toutefois une plus forte remontée.",
+        "en": "The loonie recovers after a 20-month low near 1.4415: the U.S. dollar retreats along with yields. Falling oil and a now-neutral Bank of Canada keep the rebound in check.",
+        "src": [
+          [
+            "FXStreet : le dollar canadien remonte",
+            "https://www.fxstreet.com/news/canadian-dollar-gains-after-reaching-20-month-lows-202612110316"
           ],
           [
-            "FXStreet : pourquoi le franc suisse glisse",
-            "https://www.fxstreet.com/news/swiss-franc-plunges-as-banks-weigh-march-snb-rate-hike-prospects-202612101753"
+            "FXStreet : l'euro rebondit, les taux US baissent",
+            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
           ]
         ]
       },
       "audusd": {
-        "move": "−1,3 %",
-        "fr": "L'aussie tombe à son plus bas depuis novembre 2025 : la chute des bourses fait fuir les monnaies plus risquées. La Fed prévoit d'autres hausses, alors que l'Australie garde son taux à 4,85 %.",
-        "en": "The Aussie hits its lowest since November 2025: falling stocks drive people out of riskier currencies. The Fed projects more hikes, while Australia holds at 4.85%.",
+        "move": "+0,5 %",
+        "fr": "L'aussie rebondit après être passé sous 0,65 $, son plus bas depuis novembre 2025, grâce au repli du dollar. Le budget australien, qui prévoit de plus gros déficits et moins de croissance, limite le gain.",
+        "en": "The Aussie rebounds after dipping below $0.65, its lowest since November 2025, as the dollar pulls back. Australia's budget, projecting bigger deficits and slower growth, caps the gain.",
         "src": [
           [
-            "FXStreet : l'aussie perd plus de 1 %",
-            "https://www.fxstreet.com/news/australian-dollar-falls-over-1-amid-risk-aversion-hawkish-fed-outlook-202612101756"
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+          ],
+          [
+            "FXStreet : l'euro rebondit, les taux US baissent",
+            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
           ]
         ]
       },
       "nzdusd": {
-        "move": "−1,3 %",
-        "fr": "Le kiwi est une des monnaies les plus faibles du jour : la chute des bourses favorise le dollar, vu comme un refuge. La hausse d'hier en Nouvelle-Zélande, à 3 %, ne suffit pas à le soutenir.",
-        "en": "The kiwi is one of today's weakest currencies: falling stocks favor the dollar as a safe haven. Yesterday's New Zealand hike to 3% isn't enough to hold it up.",
+        "move": "+0,7 %",
+        "fr": "Le kiwi remonte de son plus bas depuis 2009 : le dollar recule avec la baisse des taux américains. La hausse du taux néo-zélandais à 3 % cette semaine aide aussi un peu.",
+        "en": "The kiwi climbs off its weakest level since 2009: the dollar retreats with falling U.S. yields. New Zealand's rate hike to 3% this week also helps a little.",
         "src": [
           [
-            "FXStreet : la livre chute, le dollar monte",
-            "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
+            "Investing.com : le kiwi au plus bas depuis 2009",
+            "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
           ],
           [
-            "FXStreet : le kiwi reste sous 0,545",
-            "https://www.fxstreet.com/news/new-zealand-dollar-holds-losses-below-05450-as-fed-delivers-hawkish-rate-hike-us-cpi-data-eyed-202612100130"
-          ]
-        ]
-      },
-      "eurcad": {
-        "move": "−0,2 %",
-        "fr": "L'euro rend une partie de son gain d'hier : l'inflation allemande a ralenti à 2,7 %, ce qui pèse un peu sur l'euro. Le huard reste faible, ce qui limite le recul.",
-        "en": "The euro gives back part of yesterday's gain: German inflation slowed to 2.7%, weighing a bit on the euro. The weak loonie limits the drop.",
-        "src": [
-          [
-            "FinScans : l'euro recule face au huard",
-            "https://finscans.com/news/2026/12/10/eurcad-slips-to-15550-as-german-inflation-eases-and-oil"
-          ]
-        ]
-      },
-      "eurchf": {
-        "move": "+0,3 %",
-        "fr": "L'euro monte face au franc : la Suisse garde son taux à 0 %, alors que la banque centrale d'Europe devrait continuer de hausser le sien. Une hausse suisse est vue au plus tôt en mars.",
-        "en": "The euro gains on the franc: Switzerland keeps its rate at 0%, while Europe's central bank is expected to keep hiking. A Swiss hike isn't seen before March.",
-        "src": [
-          [
-            "FXStreet : pourquoi le franc suisse glisse",
-            "https://www.fxstreet.com/news/swiss-franc-plunges-as-banks-weigh-march-snb-rate-hike-prospects-202612101753"
-          ],
-          [
-            "Bloomberg : la BNS garde son taux à zéro",
-            "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388"
+            "FXStreet : l'euro rebondit, les taux US baissent",
+            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
           ]
         ]
       },
       "eurgbp": {
-        "move": "−0,1 %",
-        "fr": "L'euro et la livre font presque du surplace l'un face à l'autre : les deux perdent environ 0,9 % face au dollar, recherché comme refuge pendant la chute des bourses.",
-        "en": "The euro and the pound are flat against each other: both lose about 0.9% to the dollar, sought as a safe haven while stocks fall.",
+        "move": "+0,2 %",
+        "fr": "L'euro gagne un peu sur la livre : l'économie britannique a fait du surplace en octobre, moins bien que prévu, ce qui pèse plus sur la livre que sur l'euro.",
+        "en": "The euro edges up on the pound: the UK economy stalled in October, worse than expected, which weighs more on sterling than on the euro.",
         "src": [
           [
-            "FXStreet : la livre chute, le dollar monte",
-            "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
+            "Investing.com : le FTSE recule, l'économie stagne",
+            "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268"
           ]
         ]
       },
-      "eurjpy": {
-        "move": "−0,7 %",
-        "fr": "L'euro recule un peu face au yen : Tokyo dit se coordonner de près avec Washington sur les devises, ce qui rend prudents ceux qui vendent le yen. L'inflation allemande plus faible nuit aussi à l'euro.",
-        "en": "The euro slips against the yen: Tokyo says it is coordinating closely with Washington on currencies, making yen sellers cautious. Softer German inflation also hurts the euro.",
+      "xauusd": {
+        "move": "+0,1 %",
+        "fr": "L'or se stabilise près de 3 700 $ après une chute de près de 4 % jeudi : la baisse des taux américains et le recul du dollar l'aident un peu, mais la perspective d'autres hausses de la Fed freine toujours le métal.",
+        "en": "Gold steadies near $3,700 after a nearly 4% drop Thursday: falling U.S. yields and a softer dollar help a little, but the prospect of more Fed hikes still holds the metal back.",
         "src": [
           [
-            "TradingPedia : Tokyo et Washington se coordonnent sur les devises",
-            "https://www.tradingpedia.com/2026/12/10/eur-jpy-tests-near-term-support-as-downtrend-persists/"
+            "CoinDesk : nouvelles en direct du 11 décembre",
+            "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
           ],
           [
-            "FXStreet : l'euro glisse, l'inflation allemande ralentit",
-            "https://www.fxstreet.com/news/euro-edges-lower-as-german-data-confirms-that-inflation-moderated-in-november-202612100727"
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
           ]
         ]
       },
       "usoil": {
-        "move": "−0,6 %",
-        "fr": "Le pétrole recule un peu : les stocks américains montent, le dollar est fort et l'Agence internationale de l'énergie prévoit un surplus. Les attaques de pétroliers au Moyen-Orient limitent la baisse.",
-        "en": "Oil slips a bit: U.S. inventories are rising, the dollar is strong and the International Energy Agency expects a surplus. Tanker attacks in the Middle East limit the drop.",
+        "move": "−5,2 %",
+        "fr": "Le pétrole plonge à son plus bas depuis août : la Chambre des représentants a voté pour freiner la guerre contre l'Iran, et Netanyahou a été remplacé par Gadi Eisenkot, ce qui réduit le risque de frappe israélienne. Moins de risque de guerre veut dire moins de risque de pénurie.",
+        "en": "Oil plunges to its lowest since August: the U.S. House voted to curb the Iran war, and Netanyahu was replaced by Gadi Eisenkot, easing the risk of an Israeli strike. Less war risk means less risk of a supply shortage.",
         "src": [
           [
-            "Reuters (Investing.com) : surplus et dollar fort",
-            "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025"
+            "Reuters via Investing.com : le pétrole chute de 5 %",
+            "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
           ],
           [
-            "Reuters (Business Recorder) : attaques contre surplus",
-            "https://www.brecorder.com/news/40452961/oil-rises-as-tanker-attack-worries-offset-supply-pressure"
+            "CoinDesk : nouvelles en direct du 11 décembre",
+            "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
           ]
         ]
       },
       "btcusd": {
-        "move": "−5,7 %",
-        "fr": "Le bitcoin efface son bond d'hier vers 51 000 $ et retombe autour de 47 500 $ : la Fed prévoit d'autres hausses et l'inflation reste tenace. La chute des bourses refroidit aussi le goût du risque.",
-        "en": "Bitcoin erases yesterday's jump toward $51,000 and is back near $47,500: the Fed projects more hikes and inflation stays stubborn. Falling stocks also cool risk appetite.",
+        "move": "+0,0 %",
+        "fr": "Le bitcoin stagne autour de 46 800 $, près d'une 10e semaine de baisse d'affilée, un record. La vente de la techno liée à l'IA et des craintes sur la cryptographie face aux nouveaux outils d'IA et au quantique gardent les acheteurs prudents.",
+        "en": "Bitcoin is flat around $46,800, close to a record 10th straight weekly loss. The AI-driven tech selloff and worries about cryptography in the face of new AI tools and quantum computing keep buyers cautious.",
         "src": [
           [
-            "Cointelegraph : le bitcoin revient à 47 000 $",
-            "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets"
-          ],
-          [
-            "CoinDesk : le bitcoin glisse sous 48 000 $",
-            "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike"
-          ]
-        ]
-      },
-      "rut": {
-        "move": "−2,7 %",
-        "fr": "Les petites entreprises, qui dépendent plus des emprunts, souffrent de la crainte d'une autre hausse de la Fed en janvier. Les banques sont aussi vendues : leur indice a perdu plus de 20 % depuis août.",
-        "en": "Small caps, which rely more on borrowing, are hurt by fear of another Fed hike in January. Banks are being sold too: their index is down more than 20% since August.",
-        "src": [
-          [
-            "Yahoo Finance : le Dow perd 1 500 points",
-            "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-          ],
-          [
-            "The Private Banker : Nscale et la Fed pèsent sur Caterpillar et les banques",
-            "https://leprivatebanker.com/2026/12/10/us-stocks-extend-rout-as-dow-sheds-more-than-1000-points-with-nscale-pause-and-fed-hike-path-weighing-on-caterpillar-and-banks/"
-          ],
-          [
-            "Bloomberg : les grandes banques près d'un marché baissier",
-            "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike"
-          ]
-        ]
-      },
-      "gdx": {
-        "move": "−6,0 %",
-        "fr": "Les minières d'or chutent bien plus que l'or : Agnico Eagle perd environ 6 % et Barrick 5 %. Il n'y a pas de mauvaise nouvelle chez elles : les investisseurs vendent de tout, et l'or baisse à cause de la Fed et du dollar fort.",
-        "en": "Gold miners fall much more than gold: Agnico Eagle loses about 6% and Barrick 5%. There's no bad company news: investors are selling everything, and gold is down on the Fed and a strong dollar.",
-        "src": [
-          [
-            "Yahoo Finance : les minières d'or glissent avec le marché",
-            "https://finance.yahoo.com/markets/stocks/articles/wheaton-precious-metals-sinks-5-170040939.html"
-          ],
-          [
-            "Mugglehead : l'or et les minières reculent",
-            "https://mugglehead.com/us-consumer-prices-november-2026-gold-fed-hike/"
-          ]
-        ]
-      },
-      "euraud": {
-        "move": "+0,4 %",
-        "fr": "L'euro monte face à l'aussie : la chute des bourses nuit davantage à la monnaie australienne, jugée plus risquée. Standard Chartered croit aussi que l'Australie baissera son taux plutôt que de le hausser.",
-        "en": "The euro gains on the Aussie: falling stocks hurt Australia's currency more, as it is seen as riskier. Standard Chartered also thinks Australia's next rate move is more likely a cut.",
-        "src": [
-          [
-            "FXStreet : l'aussie perd plus de 1 %",
-            "https://www.fxstreet.com/news/australian-dollar-falls-over-1-amid-risk-aversion-hawkish-fed-outlook-202612101756"
-          ],
-          [
-            "FXStreet : l'euro plonge vers 1,08",
-            "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
-          ]
-        ]
-      },
-      "gbpaud": {
-        "move": "+0,5 %",
-        "fr": "La livre monte face à l'aussie : quand les bourses chutent, les gens vendent d'abord les monnaies plus risquées comme celle de l'Australie. La Banque d'Angleterre pourrait aussi hausser son taux le 17 décembre.",
-        "en": "The pound gains on the Aussie: when stocks fall, people first sell riskier currencies like Australia's. The Bank of England may also hike on December 17.",
-        "src": [
-          [
-            "FXStreet : l'aussie perd plus de 1 %",
-            "https://www.fxstreet.com/news/australian-dollar-falls-over-1-amid-risk-aversion-hawkish-fed-outlook-202612101756"
-          ],
-          [
-            "FXStreet : la livre chute, le dollar monte",
-            "https://www.fxstreet.com/news/british-pound-tumbles-as-risk-aversion-and-hawkish-fed-lift-us-dollar-202612101731"
+            "CoinDesk : vers une 10e semaine de baisse",
+            "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
           ]
         ]
       }
