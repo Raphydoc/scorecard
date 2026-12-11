@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:45:00Z",
+  "updatedAt": "2026-12-11T15:42:27Z",
   "econ": {
     "values": {
       "adp": {
@@ -2499,6 +2499,23 @@
   "news": [
     {
       "date": "2026-12-11",
+      "time": "10:01",
+      "source": "Yahoo Finance",
+      "impact": "med",
+      "assets": [
+        "us30",
+        "spx500",
+        "nasdaq",
+        "usoil"
+      ],
+      "title": "Wall Street hésite à l'ouverture : la chute du pétrole compense les craintes liées à l'IA; huit des 10 plus grandes banques en marché baissier",
+      "title_en": "Wall Street wavers at the open as falling oil offsets AI jitters; eight of the 10 largest US banks in bear-market territory",
+      "summary": "Vers 10 h, le Dow glissait de 0,1 % tandis que le S&P 500 et le Nasdaq gagnaient 0,3 %, au lendemain d'une perte d'environ 1 500 points pour le Dow et de 3 % pour le Nasdaq. Le Brent recule de plus de 5 % à 83 $, son plus bas en quatre mois, après le vote de la Chambre pour freiner la guerre contre l'Iran. Huit des 10 plus grandes banques américaines sont en marché baissier (Capital One -35 %, Goldman -31 %, BofA -30 % depuis leur sommet), un signe de la pression des hausses de taux de la Fed.",
+      "summary_en": "Around 10 a.m., the Dow slipped 0.1% while the S&P 500 and Nasdaq gained 0.3%, a day after the Dow lost about 1,500 points and the Nasdaq fell 3%. Brent fell more than 5% to $83, its lowest in four months, after the House voted to curb the Iran war. Eight of the 10 largest US banks are in bear-market territory (Capital One -35%, Goldman -31%, BofA -30% from their peaks), a sign of pressure from the Fed's rate hikes.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    },
+    {
+      "date": "2026-12-11",
       "time": "08:14",
       "source": "Reuters via Yahoo Finance",
       "impact": "med",
@@ -3126,22 +3143,6 @@
       "title": "Le dollar canadien perd 0,5 % : la Banque du Canada laisse entrevoir une pause",
       "title_en": "Canadian dollar weakens as BoC signals pause",
       "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "us30"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Les contrats à terme reculent alors que la pause du centre de données de Nscale ravive les craintes sur le financement de l'IA. À 3 h 10, le Nasdaq 100 perdait 1,1 %, le S&P 500 et le Dow 0,7 %. Le marché attend le CPI de novembre à 8 h 30.",
-      "summary_en": "Futures are lower as Nscale's data center pause fuels worries about AI funding. At 3:10 ET, Nasdaq 100 futures were down 1.1%, S&P 500 and Dow futures 0.7%. Markets await November CPI at 8:30 ET.",
-      "time": "06:23",
-      "title": "Les contrats à terme américains reculent : Nscale ravive les craintes sur le financement de l'IA",
-      "title_en": "U.S. futures dip as Nscale data center pause fuels AI funding worries",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-nvidia-files-delayed-10q-fed-hikes-rates-5077878"
     }
   ],
   "live": {
