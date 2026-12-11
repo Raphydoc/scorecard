@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:21:03Z",
+  "updatedAt": "2026-12-11T16:42:47Z",
   "econ": {
     "values": {
       "adp": {
@@ -2498,54 +2498,69 @@
   },
   "news": [
     {
-      "date": "2026-12-11",
-      "time": "10:01",
-      "source": "Yahoo Finance",
-      "impact": "med",
       "assets": [
         "us30",
         "spx500",
         "nasdaq",
         "usoil"
       ],
-      "title": "Wall Street hésite à l'ouverture : la chute du pétrole compense les craintes liées à l'IA; huit des 10 plus grandes banques en marché baissier",
-      "title_en": "Wall Street wavers at the open as falling oil offsets AI jitters; eight of the 10 largest US banks in bear-market territory",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Yahoo Finance",
       "summary": "Vers 10 h, le Dow glissait de 0,1 % tandis que le S&P 500 et le Nasdaq gagnaient 0,3 %, au lendemain d'une perte d'environ 1 500 points pour le Dow et de 3 % pour le Nasdaq. Le Brent recule de plus de 5 % à 83 $, son plus bas en quatre mois, après le vote de la Chambre pour freiner la guerre contre l'Iran. Huit des 10 plus grandes banques américaines sont en marché baissier (Capital One -35 %, Goldman -31 %, BofA -30 % depuis leur sommet), un signe de la pression des hausses de taux de la Fed.",
       "summary_en": "Around 10 a.m., the Dow slipped 0.1% while the S&P 500 and Nasdaq gained 0.3%, a day after the Dow lost about 1,500 points and the Nasdaq fell 3%. Brent fell more than 5% to $83, its lowest in four months, after the House voted to curb the Iran war. Eight of the 10 largest US banks are in bear-market territory (Capital One -35%, Goldman -31%, BofA -30% from their peaks), a sign of pressure from the Fed's rate hikes.",
+      "time": "10:01",
+      "title": "Wall Street hésite à l'ouverture : la chute du pétrole compense les craintes liées à l'IA; huit des 10 plus grandes banques en marché baissier",
+      "title_en": "Wall Street wavers at the open as falling oil offsets AI jitters; eight of the 10 largest US banks in bear-market territory",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
-      "date": "2026-12-11",
-      "time": "08:14",
-      "source": "Reuters via Yahoo Finance",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "us30",
         "usoil"
       ],
-      "title": "Wall Street vise une ouverture stable : les puces rebondissent, mais les craintes de hausses de taux persistent",
-      "title_en": "Wall St set for flat open as chip stocks rebound; rate-hike worries linger",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Reuters via Yahoo Finance",
       "summary": "À 8 h 14 (HE), les contrats à terme du Dow reculaient de 45 points (0,09 %), ceux du S&P 500 étaient stables et ceux du Nasdaq 100 gagnaient 61,75 points (0,24 %), après une chute d'environ 3 % des trois grands indices jeudi. Les puces rebondissent avant l'ouverture (Micron +2,9 %, Broadcom +1,4 %, Nvidia +0,3 %), tandis que Dell (-6 %) et GameStop (-13,8 %) reculent et que le pétrole perd plus de 5 %. Le président de la Fed, Kevin Warsh, juge l'inflation « trop élevée » après la hausse d'un quart de point de mercredi, ce qui alimente les paris sur d'autres resserrements.",
       "summary_en": "At 08:14 ET, Dow E-minis were down 45 points (0.09%), S&P 500 E-minis were flat and Nasdaq 100 E-minis rose 61.75 points (0.24%), after the three main indexes ended about 3% lower on Thursday. Chip stocks rebounded premarket (Micron +2.9%, Broadcom +1.4%, Nvidia +0.3%), while Dell (-6%) and GameStop (-13.8%) fell and oil dropped more than 5%. Fed Chair Kevin Warsh said inflation remained \"too high\" after Wednesday's quarter-point hike, fuelling bets on further tightening.",
+      "time": "08:14",
+      "title": "Wall Street vise une ouverture stable : les puces rebondissent, mais les craintes de hausses de taux persistent",
+      "title_en": "Wall St set for flat open as chip stocks rebound; rate-hike worries linger",
       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
     },
     {
-      "date": "2026-12-11",
-      "time": "06:24",
-      "source": "MarketWatch",
-      "impact": "med",
       "assets": [
         "spx500",
         "nasdaq",
         "us30"
       ],
-      "title": "La Bourse glisse sur une « grève des acheteurs »; l'historique évoque un taux de réussite de 95 % par la suite",
-      "title_en": "The stock market is sliding on a 'buyers' strike,' and history says a 95% win rate could follow",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "MarketWatch",
       "summary": "MarketWatch décrit le recul actuel des actions américaines comme une « grève des acheteurs ». Selon l'historique cité dans le titre, ce genre d'épisode a été suivi de gains dans 95 % des cas. Le contenu détaillé de l'article n'a pas pu être consulté.",
       "summary_en": "MarketWatch describes the current slide in U.S. stocks as a 'buyers' strike.' According to the history cited in the headline, such episodes have been followed by gains 95% of the time. The full article could not be accessed.",
+      "time": "06:24",
+      "title": "La Bourse glisse sur une « grève des acheteurs »; l'historique évoque un taux de réussite de 95 % par la suite",
+      "title_en": "The stock market is sliding on a 'buyers' strike,' and history says a 95% win rate could follow",
       "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "06:02",
+      "source": "CoinDesk",
+      "impact": "med",
+      "assets": [
+        "btcusd",
+        "nasdaq"
+      ],
+      "title": "Le bitcoin frôle une série record de 10 semaines de baisse, plombé par les craintes quantiques et la vente des titres de l'IA",
+      "title_en": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "summary": "Le bitcoin se négociait autour de 47 000 $; une clôture dimanche sous 46 492 $ marquerait une 10e baisse hebdomadaire de suite, un record qui battrait la série de neuf semaines de mai 2022. Il a perdu environ 46 % en neuf semaines, pressé par l'avertissement de la NSA sur la cryptographie à courbes elliptiques et par la vente des titres technos (Nasdaq 100 environ 17 % sous son sommet d'octobre).",
+      "summary_en": "Bitcoin was trading around $47,000; a Sunday close below $46,492 would mark a 10th straight weekly decline, breaking the nine-week record set in May 2022. It has lost about 46% over nine weeks, pressured by an NSA warning on elliptic-curve cryptography and the tech selloff (Nasdaq 100 roughly 17% below its October peak).",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
     },
     {
       "assets": [
@@ -2564,10 +2579,6 @@
       "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
     },
     {
-      "date": "2026-12-11",
-      "time": "05:42",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "spx500",
         "nasdaq",
@@ -2575,32 +2586,48 @@
         "rut",
         "usd"
       ],
-      "title": "La Bourse américaine peut-elle encaisser deux autres hausses de taux de la Fed? UBS se prononce",
-      "title_en": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "UBS se penche sur la capacité des actions américaines à résister à deux hausses de taux supplémentaires de la Réserve fédérale. La question pèse sur les indices alors que les marchés craignent une Fed plus restrictive. Le texte complet n'a pas pu être consulté; résumé limité au titre.",
       "summary_en": "UBS examines whether U.S. stocks can withstand two more Federal Reserve rate hikes. The question weighs on indexes as markets fear a more hawkish Fed. The full text could not be accessed; summary limited to the headline.",
+      "time": "05:42",
+      "title": "La Bourse américaine peut-elle encaisser deux autres hausses de taux de la Fed? UBS se prononce",
+      "title_en": "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in",
       "url": "https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504"
     },
     {
-      "date": "2026-12-11",
-      "time": "05:39",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "audusd",
         "usd"
       ],
-      "title": "Citi voit l'AUD/USD baisser davantage sous la pression de l'aversion au risque",
-      "title_en": "Citi sees AUD/USD falling further amid risk-off pressures",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Citi s'attend à ce que le dollar australien poursuive sa baisse face au dollar américain, en raison du climat d'aversion au risque sur les marchés. Le texte complet n'a pas pu être consulté; résumé limité au titre.",
       "summary_en": "Citi expects the Australian dollar to keep falling against the U.S. dollar amid risk-off market sentiment. The full text could not be accessed; summary limited to the headline.",
+      "time": "05:39",
+      "title": "Citi voit l'AUD/USD baisser davantage sous la pression de l'aversion au risque",
+      "title_en": "Citi sees AUD/USD falling further amid risk-off pressures",
       "url": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493"
     },
     {
       "date": "2026-12-11",
-      "time": "05:30",
+      "time": "05:32",
       "source": "Investing.com",
       "impact": "med",
+      "assets": [
+        "xauusd",
+        "xagusd",
+        "usd"
+      ],
+      "title": "L'or rebondit alors que le dollar et les taux reculent en pleine vague de ventes boursières",
+      "title_en": "Gold prices bounce as dollar, yields dip amid stock market selloff",
+      "summary": "L'or au comptant gagnait 1,0 % à 3 720,41 $ l'once vers 5 h 26 (HE), mais reste en baisse d'environ 1,6 % sur la semaine; l'indice du dollar recule après avoir touché son sommet de l'année et le rendement du 10 ans américain glisse vers 4,86 %. La Fed a relevé ses taux de 25 points de base mercredi et ses projections pointent vers au moins 50 points de hausses de plus en 2027, ce qui limite l'attrait du métal jaune.",
+      "summary_en": "Spot gold rose 1.0% to $3,720.41 an ounce around 5:26 a.m. ET but is still down about 1.6% for the week; the dollar index eased after hitting its highest level of the year and the US 10-year yield slipped toward 4.86%. The Fed raised rates by 25 basis points on Wednesday and its projections point to at least another 50 basis points of hikes in 2027, which caps bullion's appeal.",
+      "url": "https://uk.investing.com/news/stock-market-news/gold-prices-head-for-weekly-loss-as-firm-dollar-fed-tightening-outlook-weigh-5031486"
+    },
+    {
       "assets": [
         "spx500",
         "nasdaq",
@@ -2609,25 +2636,15 @@
         "btcusd",
         "usd"
       ],
-      "title": "D'autres hausses de la Fed en 2027 : actions, or et bitcoin peuvent-ils tenir?",
-      "title_en": "More Fed hikes in 2027: can stocks, gold and bitcoin hold up?",
+      "date": "2026-12-11",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "La Fed a relevé ses taux de 25 pb à 4,00 %-4,25 % et la médiane des projections pour fin 2027 passe à 4,6 % (contre 4,1 % en septembre), soit deux hausses de plus. Les marchés de prédiction donnent 67 % de chances d'une hausse en janvier; jeudi, le S&P 500 a perdu 2,9 %, le Nasdaq 3,0 %, l'or plus de 3 % et l'argent plus de 6 %, tandis que le DXY touchait un sommet de 21 mois. Les FNB bitcoin ont tout de même attiré environ 770 M$ en quatre séances.",
       "summary_en": "The Fed raised rates 25bp to 4.00%-4.25% and the median end-2027 projection rose to 4.6% from 4.1% in September, implying two more hikes. Prediction markets put a January hike at 67%; on Thursday the S&P 500 fell 2.9%, the Nasdaq 3.0%, gold more than 3% and silver more than 6%, while the DXY hit a 21-month high. Bitcoin ETFs still drew about $770M over four sessions.",
+      "time": "05:30",
+      "title": "D'autres hausses de la Fed en 2027 : actions, or et bitcoin peuvent-ils tenir?",
+      "title_en": "More Fed hikes in 2027: can stocks, gold and bitcoin hold up?",
       "url": "https://www.investing.com/analysis/more-fed-hikes-in-2027-can-stocks-gold-and-bitcoin-hold-up-200693383"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "05:18",
-      "source": "Investing.com",
-      "impact": "med",
-      "assets": [
-        "btcusd"
-      ],
-      "title": "Le bitcoin glisse sous 47 000 $, mais se dirige vers sa première semaine positive en 10",
-      "title_en": "Bitcoin dips below $47k, but set for first positive week in 10",
-      "summary": "Le bitcoin a reculé de 2,1 % à 46 996 $ vers 5 h 16 (HE), mais gagne près de 10 % sur la semaine, sa première semaine positive en 10. La hausse de taux de la Fed, ses signaux de nouvelles hausses en 2027 et l'inflation tenace de novembre pèsent; le bitcoin cède 46 % depuis le début de 2026. L'ether recule de 0,7 % à 1 458 $.",
-      "summary_en": "Bitcoin slid 2.1% to $46,996 around 5:16 a.m. ET but was up nearly 10% for the week, its first positive week in 10. The Fed's rate hike, signals of more hikes in 2027 and sticky November inflation weigh; bitcoin is down 46% so far in 2026. Ether fell 0.7% to $1,458.",
-      "url": "https://investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884"
     },
     {
       "assets": [
@@ -2768,22 +2785,6 @@
       "title": "Le dollar vise une 7e semaine de hausse; le kiwi au plus bas depuis 2009, Tokyo prêt à intervenir",
       "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
       "url": "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
-    },
-    {
-      "assets": [
-        "xauusd",
-        "xagusd",
-        "usd"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "L'or au comptant recule de 1 % à 3 647,75 $ l'once après avoir chuté de près de 4 % la veille, et perd environ 3,7 % sur la semaine; les contrats à terme américains cèdent 2,1 % à 3 668,17 $. L'argent glisse de 1,1 % à 42,65 $. Le dollar fort et la perspective de nouveaux resserrements de la Fed pèsent sur les métaux précieux.",
-      "summary_en": "Spot gold fell 1% to $3,647.75/oz after dropping nearly 4% the previous session and is down about 3.7% for the week; US gold futures lost 2.1% to $3,668.17. Silver slipped 1.1% to $42.65. A strong dollar and the prospect of further Fed tightening are weighing on precious metals.",
-      "time": "23:27",
-      "title": "L'or se dirige vers une perte hebdomadaire de 3,7 %, freiné par un dollar ferme et une Fed restrictive",
-      "title_en": "Gold heads for a 3.7% weekly loss as a firm dollar and hawkish Fed outlook weigh",
-      "url": "https://za.investing.com/news/stock-market-news/gold-prices-head-for-weekly-loss-as-firm-dollar-fed-tightening-outlook-weigh-4623605"
     },
     {
       "assets": [
