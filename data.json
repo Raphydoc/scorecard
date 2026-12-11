@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T06:48:01Z",
+ "updatedAt": "2026-12-11T07:13:08Z",
  "econ": {
   "values": {
    "adp": {
@@ -36954,48 +36954,48 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-10T22:13:56Z",
+  "asOf": "2026-12-11T07:12:55Z",
   "bankcalls": [
    {
     "bank": "ING",
     "cat": "fx",
-    "market": "DXY",
-    "market_en": "DXY",
+    "date": "2026-12-10",
     "dir": "range",
-    "target": "104,50 – 105,00 (consolidation en décembre)",
-    "target_en": "104.50 – 105.00 (December consolidation)",
     "horizon": "décembre 2026",
     "horizon_en": "December 2026",
-    "date": "2026-12-10",
+    "market": "DXY",
+    "market_en": "DXY",
     "src": "FXStreet",
+    "target": "104,50 – 105,00 (consolidation en décembre)",
+    "target_en": "104.50 – 105.00 (December consolidation)",
     "url": "https://www.fxstreet.com/news/us-dollar-hawkish-fed-underpins-bullish-outlook-ing-202612100820"
    },
    {
     "bank": "Barclays",
     "cat": "cmd",
-    "market": "Brent",
-    "market_en": "Brent",
+    "date": "2026-12-10",
     "dir": "range",
-    "target": "88 $ en moyenne en 2027 (relevé de 85 $)",
-    "target_en": "$88 average in 2027 (raised from $85)",
     "horizon": "2027",
     "horizon_en": "2027",
-    "date": "2026-12-10",
+    "market": "Brent",
+    "market_en": "Brent",
     "src": "Reuters",
+    "target": "88 $ en moyenne en 2027 (relevé de 85 $)",
+    "target_en": "$88 average in 2027 (raised from $85)",
     "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
    },
    {
     "bank": "Barclays",
     "cat": "cmd",
-    "market": "WTI",
-    "market_en": "WTI",
+    "date": "2026-12-10",
     "dir": "range",
-    "target": "82 $ en moyenne en 2027",
-    "target_en": "$82 average in 2027",
     "horizon": "2027",
     "horizon_en": "2027",
-    "date": "2026-12-10",
+    "market": "WTI",
+    "market_en": "WTI",
     "src": "Reuters",
+    "target": "82 $ en moyenne en 2027",
+    "target_en": "$82 average in 2027",
     "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
    },
    {
@@ -37029,15 +37029,15 @@
    {
     "bank": "Morgan Stanley",
     "cat": "cmd",
-    "market": "Brent",
-    "market_en": "Brent",
+    "date": "2026-12-08",
     "dir": "short",
-    "target": "75 $ au T4 2027 (95 $ au T1, abaissé de 100 $)",
-    "target_en": "$75 in Q4 2027 ($95 in Q1, cut from $100)",
     "horizon": "T4 2027",
     "horizon_en": "Q4 2027",
-    "date": "2026-12-08",
+    "market": "Brent",
+    "market_en": "Brent",
     "src": "Bloomberg (via Invezz)",
+    "target": "75 $ au T4 2027 (95 $ au T1, abaissé de 100 $)",
+    "target_en": "$75 in Q4 2027 ($95 in Q1, cut from $100)",
     "url": "https://invezz.com/news/2026/12/09/oil-price-forecast-morgan-stanley-cuts-brent-95-75-2027/"
    },
    {
@@ -38323,70 +38323,104 @@
   ],
   "recaps": [
    {
-    "date": "2026-12-10",
-    "session": "ny",
-    "title": "New York : le Dow plonge de 1 587 points (−3,1 %) et le S&P 500 de 2,9 % sous l’effet d’une inflation tenace et d’une Fed restrictive; le dollar signe son plus fort bond de 2026",
-    "title_en": "New York: the Dow plunges 1,587 points (−3.1%) and the S&P 500 2.9% on sticky inflation and a hawkish Fed; the dollar posts its biggest jump of 2026",
-    "body": "Wall Street a subi sa pire séance en des mois : le S&P 500 a clôturé à 7 046,57 (−2,9 %), à 9,9 % sous son sommet, le Dow à 49 148,59 (−3,1 %) et le Nasdaq à 23 334,34 (−3,0 %) (AP). L’inflation de novembre est restée à 3,7 % sur un an, avec une inflation de base remontée à 2,9 %, au lendemain d’une hausse de la Fed qui prévoit encore deux hausses en 2027; les demandes de chômage sont montées à 193 000 (FXStreet). Les titres liés à l’IA et à l’immobilier ont mené la baisse, alors que le rendement à 10 ans a touché 4,99 % avant de revenir à 4,92 % (AP). Le dollar a profité des paris sur la Fed et de la recherche de sécurité, ce qui a fait chuter l’or (Bloomberg, FXStreet).",
-    "body_en": "Wall Street had its worst session in months: the S&P 500 closed at 7,046.57 (−2.9%), 9.9% below its record, the Dow at 49,148.59 (−3.1%) and the Nasdaq at 23,334.34 (−3.0%) (AP). November inflation held at 3.7% year over year, with core inflation up to 2.9%, a day after a Fed hike that still projects two more hikes in 2027; jobless claims rose to 193,000 (FXStreet). AI-related and housing stocks led the decline, while the 10-year yield touched 4.99% before easing to 4.92% (AP). The dollar benefited from Fed bets and safe-haven demand, which sent gold sharply lower (Bloomberg, FXStreet).",
+    "date": "2026-12-11",
+    "session": "tok",
+    "title": "Tokyo : l’Asie encaisse la débâcle de Wall Street — Taiex −5,1 %, Kospi −4,3 %, Nikkei −3 %; le dollar file vers une 7e semaine de hausse",
+    "title_en": "Tokyo: Asia absorbs Wall Street’s rout — Taiex −5.1%, Kospi −4.3%, Nikkei −3%; the dollar heads for a 7th weekly gain",
+    "body": "Les bourses d’Asie ont plongé vendredi dans le sillage de la chute de 2,9 % du S&P 500, après une inflation américaine de 3,7 % en novembre qui conforte l’idée de nouvelles hausses de la Fed, et sur fond d’inquiétudes quant au financement des infrastructures d’IA (AP). Les places technologiques ont été les plus touchées : Taïwan a perdu 5,1 % et Séoul 4,3 % (AP). Le dollar, porté par la recherche de sécurité, s’approchait d’un sommet de 21 mois et filait vers une septième hausse hebdomadaire d’affilée (Reuters), ce qui a pesé sur l’or, tombé à son plus bas depuis le 4 décembre. Le pétrole a cédé environ 2 % et le bitcoin est passé sous 47 000 $ (AP, CoinDesk).",
+    "body_en": "Asian markets plunged on Friday in the wake of the S&P 500’s 2.9% drop, after U.S. inflation of 3.7% in November reinforced expectations of further Fed hikes, and amid worries about funding for AI infrastructure (AP). Tech-heavy markets were hit hardest: Taiwan lost 5.1% and Seoul 4.3% (AP). The dollar, lifted by safe-haven demand, neared a 21-month high and headed for a seventh straight weekly gain (Reuters), weighing on gold, which hit its lowest since Dec. 4. Oil gave up about 2% and bitcoin slipped below $47,000 (AP, CoinDesk).",
     "sections": {
      "indices": {
-      "fr": "Le Russell 2000 a perdu 3,0 % à 2 653,03; Ciena a chuté de 13,1 % après un bénéfice décevant et Nvidia de 5 %, alors que Broadcom a gagné 2,5 % grâce à ses puces d’IA; Lennar (−3,3 %) et Builders FirstSource (−5,9 %) ont reculé sur la crainte de taux hypothécaires élevés (AP).",
-      "en": "The Russell 2000 lost 3.0% to 2,653.03; Ciena fell 13.1% after a disappointing profit and Nvidia 5%, while Broadcom gained 2.5% on its AI chips; Lennar (−3.3%) and Builders FirstSource (−5.9%) fell on fears of elevated mortgage rates (AP)."
+      "fr": "Vers 23 h 40 HE : Nikkei −3 % à 58 020,32, Kospi −4,3 % à 5 120,72, Taiex −5,1 %, ASX 200 −2,3 % à 8 884,60, Hang Seng −1,2 % à 22 162,98 et Shanghai −1 % à 3 615,40; les contrats à terme américains reculaient aussi (AP).",
+      "en": "Around 11:40 p.m. ET: Nikkei −3% at 58,020.32, Kospi −4.3% at 5,120.72, Taiex −5.1%, ASX 200 −2.3% at 8,884.60, Hang Seng −1.2% at 22,162.98 and Shanghai −1% at 3,615.40; U.S. futures were also lower (AP)."
      },
      "metals": {
-      "fr": "L’or est tombé à 3 719 $ en après-midi, en baisse de plus de 3,4 % sur la journée, pénalisé par le dollar fort et la perspective de nouvelles hausses de taux (FXStreet).",
-      "en": "Gold fell to $3,719 in the afternoon, down more than 3.4% on the day, hurt by the strong dollar and the prospect of further rate hikes (FXStreet)."
+      "fr": "L’or au comptant reculait de 0,9 % à 3 648 $ l’once, son plus bas depuis le 4 décembre et 3,7 % de baisse depuis lundi, pénalisé par le dollar et par une probabilité de 77 % d’une hausse de la Fed en janvier (CME FedWatch); l’argent cédait 1,3 % à 42,53 $ (Reuters).",
+      "en": "Spot gold fell 0.9% to $3,648 an ounce, its lowest since Dec. 4 and down 3.7% on the week, weighed by the dollar and a 77% probability of a Fed hike in January (CME FedWatch); silver lost 1.3% to $42.53 (Reuters)."
      },
      "forex": {
-      "fr": "L’indice Bloomberg du dollar a gagné 0,9 % pour clôturer à son plus haut depuis avril, le plus fort bond de l’année; le DXY atteignait 105,46 (+0,83 %), l’euro est tombé à son plus bas depuis mars 2025 et le yen à 161,72 par dollar (−0,4 %), son plus faible depuis la fin juillet (Bloomberg, FXStreet).",
-      "en": "The Bloomberg dollar index gained 0.9% to close at its highest since April, its biggest jump of the year; the DXY reached 105.46 (+0.83%), the euro fell to its weakest since March 2025 and the yen to 161.72 per dollar (−0.4%), its weakest since late July (Bloomberg, FXStreet)."
+      "fr": "L’indice du dollar était à 105,63 après son plus fort gain quotidien de l’année; l’euro valait 1,0768 $, la livre 1,2909 $, l’USD/JPY 161,51 (près d’un creux de plus de quatre mois pour le yen) et le dollar néo-zélandais a touché 0,5346 $, plus bas depuis 2009; la BoJ, qui se réunit la semaine prochaine, devrait relever son taux (Reuters).",
+      "en": "The dollar index stood at 105.63 after its biggest daily gain of the year; the euro was at $1.0768, sterling $1.2909, USD/JPY 161.51 (near a more-than-four-month low for the yen) and the New Zealand dollar touched $0.5346, its lowest since 2009; the BoJ, which meets next week, is expected to raise rates (Reuters)."
      },
      "crypto": {
-      "fr": "Le bitcoin est retombé sous 48 000 $ après avoir dépassé 50 000 $ la veille (AP).",
-      "en": "Bitcoin fell back below $48,000 after topping $50,000 the day before (AP)."
+      "fr": "Le bitcoin a chuté de plus de 4 % à un peu moins de 46 700 $ en matinée asiatique, après un sommet d’environ 48 850 $ sur 24 heures; Goldman Sachs a retiré son projet de FNB de revenu sur le bitcoin avant son lancement (CoinDesk).",
+      "en": "Bitcoin fell more than 4% to just under $46,700 in Asian morning trade, after a 24-hour high of about $48,850; Goldman Sachs withdrew its planned bitcoin income ETF before launch (CoinDesk)."
      },
      "energy": {
-      "fr": "Le Brent a résisté à la débandade et a clôturé à 90,18 $ le baril, en hausse de 0,5 % (AP).",
-      "en": "Brent held up amid the rout and settled at $90.18 a barrel, up 0.5% (AP)."
+      "fr": "Le Brent perdait 2,1 % à 88,33 $ et le WTI 2,3 % à 80,07 $ tôt vendredi (AP).",
+      "en": "Brent lost 2.1% to $88.33 and WTI 2.3% to $80.07 early Friday (AP)."
      }
     },
+    "sources": [
+     "https://www.clickorlando.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+     "https://www.marketscreener.com/news/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook-ce7850d8dd81f022",
+     "https://finance.yahoo.com/markets/currencies/articles/king-dollar-reigns-ai-trade-012753384.html",
+     "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches"
+    ]
+   },
+   {
+    "body": "Wall Street a subi sa pire séance en des mois : le S&P 500 a clôturé à 7 046,57 (−2,9 %), à 9,9 % sous son sommet, le Dow à 49 148,59 (−3,1 %) et le Nasdaq à 23 334,34 (−3,0 %) (AP). L’inflation de novembre est restée à 3,7 % sur un an, avec une inflation de base remontée à 2,9 %, au lendemain d’une hausse de la Fed qui prévoit encore deux hausses en 2027; les demandes de chômage sont montées à 193 000 (FXStreet). Les titres liés à l’IA et à l’immobilier ont mené la baisse, alors que le rendement à 10 ans a touché 4,99 % avant de revenir à 4,92 % (AP). Le dollar a profité des paris sur la Fed et de la recherche de sécurité, ce qui a fait chuter l’or (Bloomberg, FXStreet).",
+    "body_en": "Wall Street had its worst session in months: the S&P 500 closed at 7,046.57 (−2.9%), 9.9% below its record, the Dow at 49,148.59 (−3.1%) and the Nasdaq at 23,334.34 (−3.0%) (AP). November inflation held at 3.7% year over year, with core inflation up to 2.9%, a day after a Fed hike that still projects two more hikes in 2027; jobless claims rose to 193,000 (FXStreet). AI-related and housing stocks led the decline, while the 10-year yield touched 4.99% before easing to 4.92% (AP). The dollar benefited from Fed bets and safe-haven demand, which sent gold sharply lower (Bloomberg, FXStreet).",
+    "date": "2026-12-10",
+    "sections": {
+     "crypto": {
+      "en": "Bitcoin fell back below $48,000 after topping $50,000 the day before (AP).",
+      "fr": "Le bitcoin est retombé sous 48 000 $ après avoir dépassé 50 000 $ la veille (AP)."
+     },
+     "energy": {
+      "en": "Brent held up amid the rout and settled at $90.18 a barrel, up 0.5% (AP).",
+      "fr": "Le Brent a résisté à la débandade et a clôturé à 90,18 $ le baril, en hausse de 0,5 % (AP)."
+     },
+     "forex": {
+      "en": "The Bloomberg dollar index gained 0.9% to close at its highest since April, its biggest jump of the year; the DXY reached 105.46 (+0.83%), the euro fell to its weakest since March 2025 and the yen to 161.72 per dollar (−0.4%), its weakest since late July (Bloomberg, FXStreet).",
+      "fr": "L’indice Bloomberg du dollar a gagné 0,9 % pour clôturer à son plus haut depuis avril, le plus fort bond de l’année; le DXY atteignait 105,46 (+0,83 %), l’euro est tombé à son plus bas depuis mars 2025 et le yen à 161,72 par dollar (−0,4 %), son plus faible depuis la fin juillet (Bloomberg, FXStreet)."
+     },
+     "indices": {
+      "en": "The Russell 2000 lost 3.0% to 2,653.03; Ciena fell 13.1% after a disappointing profit and Nvidia 5%, while Broadcom gained 2.5% on its AI chips; Lennar (−3.3%) and Builders FirstSource (−5.9%) fell on fears of elevated mortgage rates (AP).",
+      "fr": "Le Russell 2000 a perdu 3,0 % à 2 653,03; Ciena a chuté de 13,1 % après un bénéfice décevant et Nvidia de 5 %, alors que Broadcom a gagné 2,5 % grâce à ses puces d’IA; Lennar (−3,3 %) et Builders FirstSource (−5,9 %) ont reculé sur la crainte de taux hypothécaires élevés (AP)."
+     },
+     "metals": {
+      "en": "Gold fell to $3,719 in the afternoon, down more than 3.4% on the day, hurt by the strong dollar and the prospect of further rate hikes (FXStreet).",
+      "fr": "L’or est tombé à 3 719 $ en après-midi, en baisse de plus de 3,4 % sur la journée, pénalisé par le dollar fort et la perspective de nouvelles hausses de taux (FXStreet)."
+     }
+    },
+    "session": "ny",
     "sources": [
      "https://www.947qdr.com/2026/12/10/19866/",
      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
      "https://www.swissinfo.ch/eng/dollar-posts-biggest-jump-of-2026-on-fed-rate-bets,-haven-demand/92522728",
      "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852"
-    ]
+    ],
+    "title": "New York : le Dow plonge de 1 587 points (−3,1 %) et le S&P 500 de 2,9 % sous l’effet d’une inflation tenace et d’une Fed restrictive; le dollar signe son plus fort bond de 2026",
+    "title_en": "New York: the Dow plunges 1,587 points (−3.1%) and the S&P 500 2.9% on sticky inflation and a hawkish Fed; the dollar posts its biggest jump of 2026"
    },
    {
-    "date": "2026-12-10",
-    "session": "lon",
-    "title": "Londres : le dollar à son plus haut depuis mars 2025 après l’inflation américaine; le STOXX 600 perd 1,2 % et l’or retombe vers 3 750 $",
-    "title_en": "London: the dollar hits its highest since March 2025 after U.S. inflation; the STOXX 600 loses 1.2% and gold falls back toward $3,750",
     "body": "L’inflation américaine de novembre est sortie comme prévu à 3,7 % sur un an (−0,1 % sur un mois), mais l’inflation de base est remontée de 2,6 % à 2,9 %. Le marché évalue maintenant à 80 % les chances d’une hausse de la Fed en janvier, contre environ 74 % plus tôt dans la journée, et l’indice du dollar a touché 105,36. Les bourses d’Europe ont creusé leurs pertes en après-midi avec la chute de Wall Street, sur fond de doutes sur le financement de l’IA après la pause du chantier de Nscale (MLQ, Bloomberg via Newsquawk). Plus tôt, la Banque nationale suisse avait laissé son taux à 0 % pour une sixième rencontre de suite, et le franc a reculé.",
     "body_en": "U.S. November inflation came in as expected at 3.7% year over year (−0.1% on the month), but core inflation rose from 2.6% to 2.9%. Markets now see an 80% chance of a Fed hike in January, up from about 74% earlier in the day, and the dollar index touched 105.36. European stocks extended their losses in the afternoon as Wall Street slid, amid doubts about AI financing after Nscale paused a data center project (MLQ, Bloomberg via Newsquawk). Earlier, the Swiss National Bank kept its rate at 0% for a sixth straight meeting, and the franc weakened.",
+    "date": "2026-12-10",
     "sections": {
-     "indices": {
-      "fr": "Clôture : STOXX 600 −1,24 % (647,87), DAX −1,45 % (25 598,44), CAC 40 −1,37 % (8 260,81), FTSE 100 −0,92 % (10 877,32); SAP a perdu 3,4 % et Aker 7,5 % (MLQ, données CNBC). À New York, le Dow reculait de 2,37 % à 11 h 52 HE.",
-      "en": "Close: STOXX 600 −1.24% (647.87), DAX −1.45% (25,598.44), CAC 40 −1.37% (8,260.81), FTSE 100 −0.92% (10,877.32); SAP lost 3.4% and Aker 7.5% (MLQ, CNBC data). In New York, the Dow was down 2.37% at 11:52 a.m. ET."
-     },
-     "metals": {
-      "fr": "L’or valait environ 3 787 $ peu après l’inflation américaine (Kitco), puis 3 751 $ en fin de séance, en baisse de 2,2 % sur la journée; l’argent perdait 5,1 % à 44,58 $ (FXStreet).",
-      "en": "Gold traded around $3,787 shortly after the U.S. inflation report (Kitco), then about $3,751 late in the session, down 2.2% on the day; silver was down 5.1% at $44.58 (FXStreet)."
-     },
-     "forex": {
-      "fr": "L’euro est passé sous 1,08 $, à 1,0795 (−0,9 %), l’USD/JPY montait de 0,4 % à 161,62 (FXStreet) et l’USD/CAD testait la zone 1,4370-1,4385 (FXEmpire); le dollar a pris jusqu’à 1,2 % contre le franc suisse (Bloomberg).",
-      "en": "The euro fell below $1.08 to 1.0795 (−0.9%), USD/JPY rose 0.4% to 161.62 (FXStreet) and USD/CAD tested the 1.4370–1.4385 zone (FXEmpire); the dollar gained as much as 1.2% against the Swiss franc (Bloomberg)."
-     },
      "crypto": {
-      "fr": "Le bitcoin est passé sous 48 000 $, autour de 47 400 $, malgré environ 803 millions $ d’entrées en trois jours dans les FNB au comptant; l’ether s’échangeait vers 1 464 $ (CoinDesk, FXStreet).",
-      "en": "Bitcoin fell below $48,000, to around $47,400, despite about $803 million of inflows into spot ETFs over three days; ether traded near $1,464 (CoinDesk, FXStreet)."
+      "en": "Bitcoin fell below $48,000, to around $47,400, despite about $803 million of inflows into spot ETFs over three days; ether traded near $1,464 (CoinDesk, FXStreet).",
+      "fr": "Le bitcoin est passé sous 48 000 $, autour de 47 400 $, malgré environ 803 millions $ d’entrées en trois jours dans les FNB au comptant; l’ether s’échangeait vers 1 464 $ (CoinDesk, FXStreet)."
      },
      "energy": {
-      "fr": "Séance en deux temps : vers 9 h HE, le Brent gagnait 0,8 % à 90,38 $ sur la crainte d’attaques de pétroliers au Moyen-Orient (IUX); en fin de séance, le pétrole américain reculait de 0,75 % à 81,72 $ (FXStreet).",
-      "en": "A two-part session: around 9 a.m. ET, Brent was up 0.8% at $90.38 on worries about tanker attacks in the Middle East (IUX); late in the session, U.S. oil was down 0.75% at $81.72 (FXStreet)."
+      "en": "A two-part session: around 9 a.m. ET, Brent was up 0.8% at $90.38 on worries about tanker attacks in the Middle East (IUX); late in the session, U.S. oil was down 0.75% at $81.72 (FXStreet).",
+      "fr": "Séance en deux temps : vers 9 h HE, le Brent gagnait 0,8 % à 90,38 $ sur la crainte d’attaques de pétroliers au Moyen-Orient (IUX); en fin de séance, le pétrole américain reculait de 0,75 % à 81,72 $ (FXStreet)."
+     },
+     "forex": {
+      "en": "The euro fell below $1.08 to 1.0795 (−0.9%), USD/JPY rose 0.4% to 161.62 (FXStreet) and USD/CAD tested the 1.4370–1.4385 zone (FXEmpire); the dollar gained as much as 1.2% against the Swiss franc (Bloomberg).",
+      "fr": "L’euro est passé sous 1,08 $, à 1,0795 (−0,9 %), l’USD/JPY montait de 0,4 % à 161,62 (FXStreet) et l’USD/CAD testait la zone 1,4370-1,4385 (FXEmpire); le dollar a pris jusqu’à 1,2 % contre le franc suisse (Bloomberg)."
+     },
+     "indices": {
+      "en": "Close: STOXX 600 −1.24% (647.87), DAX −1.45% (25,598.44), CAC 40 −1.37% (8,260.81), FTSE 100 −0.92% (10,877.32); SAP lost 3.4% and Aker 7.5% (MLQ, CNBC data). In New York, the Dow was down 2.37% at 11:52 a.m. ET.",
+      "fr": "Clôture : STOXX 600 −1,24 % (647,87), DAX −1,45 % (25 598,44), CAC 40 −1,37 % (8 260,81), FTSE 100 −0,92 % (10 877,32); SAP a perdu 3,4 % et Aker 7,5 % (MLQ, données CNBC). À New York, le Dow reculait de 2,37 % à 11 h 52 HE."
+     },
+     "metals": {
+      "en": "Gold traded around $3,787 shortly after the U.S. inflation report (Kitco), then about $3,751 late in the session, down 2.2% on the day; silver was down 5.1% at $44.58 (FXStreet).",
+      "fr": "L’or valait environ 3 787 $ peu après l’inflation américaine (Kitco), puis 3 751 $ en fin de séance, en baisse de 2,2 % sur la journée; l’argent perdait 5,1 % à 44,58 $ (FXStreet)."
      }
     },
+    "session": "lon",
     "sources": [
      "https://mlq.ai/news/european-stocks-fall-12-at-the-close-as-sap-drops-and-ncc-sinks-25/",
      "https://www.fxstreet.com/analysis/us-cpi-today-sticky-inflation-and-a-hawkish-fed-hit-stocks-gold-and-bitcoin-202612101706",
@@ -38398,7 +38432,9 @@
      "https://www.babypips.com/news/headline-snb-rate-decision-december-2026-hold-0-percent-watchful-inflation",
      "https://www.iux24.com/news/oil-rises-as-middle-east-tanker-attack-worries-offset-growing-supply-pressure-20261210/",
      "https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026"
-    ]
+    ],
+    "title": "Londres : le dollar à son plus haut depuis mars 2025 après l’inflation américaine; le STOXX 600 perd 1,2 % et l’or retombe vers 3 750 $",
+    "title_en": "London: the dollar hits its highest since March 2025 after U.S. inflation; the STOXX 600 loses 1.2% and gold falls back toward $3,750"
    },
    {
     "body": "Les bourses d’Asie ont rebondi après la hausse attendue de la Fed à 4,00-4,25 % : le Kospi a pris jusqu’à 3,5 %, aidé par le dépôt du rapport trimestriel retardé de Nvidia et par les prévisions de Broadcom (Reuters). L’élan s’est toutefois essoufflé : vers 1 h 20 HE, le Nikkei ne gagnait plus que 0,9 % et les contrats à terme sur le Nasdaq 100 perdaient 1,2 % (FXStreet), alors que Nscale a suspendu un chantier de centre de données (CoinDesk). L’or a effacé une bonne partie de son bond d’après-Fed et le bitcoin est repassé sous 49 000 $. L’attention se tourne vers l’inflation américaine (IPC) de novembre, attendue à 3,7 % sur un an à 8 h 30 HE (CoinDesk).",
@@ -39621,160 +39657,84 @@
     ],
     "title": "Le Kospi chute jusqu’à 5,8 % sur les craintes d’une bulle de l’IA, mais les contrats à terme américains rebondissent de plus de 2 %; l’or gagne 0,92 %",
     "title_en": "Kospi sinks as much as 5.8% on AI-bubble fears, but US stock futures rebound more than 2%; gold gains 0.92%"
-   },
-   {
-    "body": "La déroute de l’IA s’est accélérée à New York : le S&P 500 a chuté de 3,59 % à 6 918,45 points, sa septième baisse d’affilée (la plus longue série depuis février 2020), et clôture à plus de 10 % sous son record du 6 octobre, tout comme le Dow, entré lui aussi en correction; le Nasdaq a effacé tous ses gains de 2026 (Fortune). Micron, Broadcom, Nvidia et AMD ont reculé d’environ 12 à 14 %, Anthropic a perdu environ 9 % à sa deuxième séance et le VIX a dépassé 30 pour la première fois depuis mars. Le moral des consommateurs de l’Université du Michigan est remonté à 51,5 (48 en octobre) et les attentes d’inflation à un an ont reculé à 3,7 % (Kitco), mais les marchés restent convaincus d’une hausse de la Fed le 9 décembre (99 % selon CME FedWatch, d’après Reuters). L’or et l’argent ont prolongé leur pire semaine depuis mars, tandis que le pétrole a rebondi sans éviter une troisième perte hebdomadaire.",
-    "body_en": "The AI rout accelerated in New York: the S&P 500 fell 3.59% to 6,918.45, its seventh straight decline (the longest streak since February 2020), closing more than 10% below its Oct. 6 record, as did the Dow, which also entered correction territory; the Nasdaq gave back all of its 2026 gains (Fortune). Micron, Broadcom, Nvidia and AMD fell roughly 12% to 14%, Anthropic lost about 9% in its second session and the VIX topped 30 for the first time since March. University of Michigan consumer sentiment rose to 51.5 (48 in October) and one-year inflation expectations fell to 3.7% (Kitco), but markets remain convinced of a Fed hike on Dec. 9 (99% per CME FedWatch, according to Reuters). Gold and silver extended their worst week since March, while oil rebounded but still posted a third weekly loss.",
-    "date": "2026-11-20",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin dropped 5.67% to $58,308 after a low of $57,680, retesting its 2026 low near $57,700, as about $1.5 billion of positions were liquidated over 24 hours and ether lost 7% (CoinDesk).",
-      "fr": "Le bitcoin a chuté de 5,67 % à 58 308 $ après un creux de 57 680 $, revenant tester son plus bas de l’année vers 57 700 $, alors qu’environ 1,5 G$ de positions ont été liquidées en 24 heures et que l’ether perdait 7 % (CoinDesk)."
-     },
-     "energy": {
-      "en": "WTI gained 1.92% to $83.97 over the session; January Brent settled up 0.6% at $92.57 and January WTI up 1.2% at $83.41, but oil posted a third weekly loss on surplus concerns, with Goldman Sachs flagging the risk of a glut next year (Bloomberg).",
-      "fr": "Le WTI a gagné 1,92 % à 83,97 $ sur la séance; le Brent de janvier a réglé en hausse de 0,6 % à 92,57 $ et le WTI de janvier de 1,2 % à 83,41 $, mais le pétrole aligne une troisième perte hebdomadaire sur fond de surplus, Goldman Sachs évoquant un risque de surabondance l’an prochain (Bloomberg)."
-     },
-     "forex": {
-      "en": "The dollar index rose 0.21% to 103.86; EUR/USD fell 0.25% to 1.0969, USD/JPY slipped 0.11% to 158.50, USD/CAD climbed 0.29% to 1.4349 and AUD/USD lost 0.85% amid risk aversion.",
-      "fr": "L’indice dollar a gagné 0,21 % à 103,86; l’EUR/USD a reculé de 0,25 % à 1,0969, l’USD/JPY de 0,11 % à 158,50, l’USD/CAD a avancé de 0,29 % à 1,4349 et l’AUD/USD a cédé 0,85 % avec l’aversion au risque."
-     },
-     "indices": {
-      "en": "From the 9:30 a.m. open to the close, the Nasdaq 100 plunged 4.25%, the S&P 500 3.24%, the Russell 2000 2.23% and the Dow 1.81%; the S&P 500 ended at 6,918.45, in correction territory (Fortune).",
-      "fr": "De l’ouverture de 9 h 30 à la clôture, le Nasdaq 100 a plongé de 4,25 %, le S&P 500 de 3,24 %, le Russell 2000 de 2,23 % et le Dow de 1,81 %; le S&P 500 a terminé à 6 918,45 points, en correction (Fortune)."
-     },
-     "metals": {
-      "en": "Gold lost 1.30% to $3,526.20 after a low of $3,502.90, at a 14-month low and down about 9.5% on the week, and silver slumped 2.86% to $40.81, hit by forced selling to raise cash (Kitco).",
-      "fr": "L’or a cédé 1,30 % à 3 526,20 $ après un creux de 3 502,90 $, à son plus bas en 14 mois et en baisse d’environ 9,5 % sur la semaine, et l’argent a chuté de 2,86 % à 40,81 $, sous l’effet de ventes forcées pour lever des liquidités (Kitco)."
-     }
-    },
-    "session": "ny",
-    "sources": [
-     "https://fortune.com/2026/11/20/sp-500-correction-panic-selling-ai-selloff-nasdaq-2026-gains-bnp-paribas/",
-     "https://www.kitco.com/news/article/2026-11-20/gold-and-silver-suffer-brutal-losses-liquidity-crunch-deepens-analysts-see",
-     "https://www.kitco.com/news/article/2026-11-20/gold-price-trades-near-3568oz-after-final-consumer-sentiment-rises-515",
-     "https://www.kitco.com/news/off-the-wire/2026-11-20/gold-slides-toward-worst-week-eight-months-hawkish-fed-outlook",
-     "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
-     "https://www.rigzone.com/news/oil_posts_third_weekly_loss_amid_surplus-20-nov-2026-185141-article",
-     "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026"
-    ],
-    "title": "Le S&P 500 tombe en correction après sept baisses de suite; le Nasdaq efface ses gains de 2026 et le bitcoin glisse sous 59 000 $",
-    "title_en": "S&P 500 falls into correction after seven straight losses; Nasdaq wipes out its 2026 gains and bitcoin slips below $59,000"
-   },
-   {
-    "body": "La déroute des titres liés à l’IA s’est propagée à l’Europe : le STOXX 600 cédait 1 % à 631,89 points, en route vers sa pire semaine depuis mars, et le DAX 1,3 %, ASML, ASM International et Infineon perdant plus de 4 % (Reuters, cité par Finimize). À New York, Anthropic glissait d’environ 11 % vers 86 $, à peine au-dessus de son prix d’émission de 83 $, et les puces plongeaient (Micron −11 %, AMD −10 %, Nvidia −6,7 %), alors que le VIX a touché 30,99, un sommet depuis mars (CNBC). L’or a touché son plus bas depuis septembre 2025, en route vers sa pire semaine depuis mars, les paris sur une hausse de la Fed en décembre restant élevés (97,3 % pour 25 pb selon CME FedWatch, d’après Reuters). Le rendement du 10 ans américain reculait toutefois de 6 pb à 4,989 % (CNBC).",
-    "body_en": "The rout in AI-linked stocks spread to Europe: the STOXX 600 fell 1% to 631.89, heading for its worst week since March, and the DAX lost 1.3%, with ASML, ASM International and Infineon down more than 4% (Reuters, via Finimize). In New York, Anthropic slid about 11% to around $86, barely above its $83 IPO price, and chipmakers plunged (Micron −11%, AMD −10%, Nvidia −6.7%), while the VIX hit 30.99, its highest since March (CNBC). Gold touched its lowest since September 2025, heading for its worst week since March, as bets on a December Fed hike stayed high (97.3% for 25 bp per CME FedWatch, according to Reuters). The US 10-year yield, however, fell 6 bp to 4.989% (CNBC).",
-    "date": "2026-11-20",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin lost 3.41% to $59,677, breaking below $60,000 for the first time since July, as listed miners fell 8% to 15% (CoinDesk).",
-      "fr": "Le bitcoin a perdu 3,41 % à 59 677 $, passant sous 60 000 $ pour la première fois depuis juillet, alors que les mineurs cotés chutaient de 8 % à 15 % (CoinDesk)."
-     },
-     "energy": {
-      "en": "WTI fell 1.23% to $81.70 after a low of $80.78, with oil heading for a third weekly loss as ample supply outweighed Iran risk after Trump said he is not rushing a decision on Iran.",
-      "fr": "Le WTI a reculé de 1,23 % à 81,70 $ après un creux de 80,78 $, le pétrole se dirigeant vers une troisième baisse hebdomadaire, l’offre abondante l’emportant sur le risque iranien après que Trump a dit ne pas se presser pour décider sur l’Iran."
-     },
-     "forex": {
-      "en": "The dollar index was flat at 103.76; EUR/USD slipped 0.02% to 1.0983, USD/JPY fell 0.21% to 158.86 and USD/CAD edged up 0.02% to 1.4322, while AUD/USD lost 0.38% on risk aversion.",
-      "fr": "L’indice dollar est resté stable à 103,76; l’EUR/USD a reculé de 0,02 % à 1,0983, l’USD/JPY de 0,21 % à 158,86 et l’USD/CAD a gagné 0,02 % à 1,4322, tandis que l’AUD/USD cédait 0,38 % avec l’aversion au risque."
-     },
-     "indices": {
-      "en": "From the 9:30 a.m. open to 11:30 a.m., the Nasdaq 100 lost 1.10%, the S&P 500 0.70% and the Russell 2000 0.34%, while the Dow gained 0.22%; Nasdaq 100 futures were already down 1.9% before the open (CNBC).",
-      "fr": "Depuis l’ouverture de 9 h 30 jusqu’à 11 h 30, le Nasdaq 100 a perdu 1,10 %, le S&P 500 0,70 % et le Russell 2000 0,34 %, alors que le Dow gagnait 0,22 %; les contrats à terme du Nasdaq 100 cédaient déjà 1,9 % avant l’ouverture (CNBC)."
-     },
-     "metals": {
-      "en": "Gold lost 0.89% to $3,537.90 after a low of $3,527.70, and silver slumped 2.06% to $41.30, pressured by Fed hike expectations and forced selling (Reuters).",
-      "fr": "L’or a cédé 0,89 % à 3 537,90 $ après un creux de 3 527,70 $, et l’argent a chuté de 2,06 % à 41,30 $, sous la pression des attentes de hausse de taux de la Fed et de ventes forcées (Reuters)."
-     }
-    },
-    "session": "lon",
-    "sources": [
-     "https://finimize.com/content/europes-stocks-slide-as-investors-cool-on-ai-trades",
-     "https://www.marketscreener.com/news/gold-set-for-worst-week-in-eight-months-as-firm-dollar-fed-hike-bets-weigh-ce785ed2de80f42d",
-     "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-     "https://www.coindesk.com/tech/2026/11/20/live-news-bitcoin-hovers-just-above-usd61-000-as-anthropic-slides-13-after-nasdaq-debut",
-     "https://www.cornerstonefuturesllc.com/post/morning-highlights-oil-heads-for-a-third-weekly-loss-as-supply-outweighs-iran-risk-houthis-threate"
-    ],
-    "title": "La vente de l’IA gagne l’Europe et Wall Street : les puces s’effondrent, le bitcoin passe sous 60 000 $",
-    "title_en": "AI sell-off hits Europe and Wall Street: chipmakers slump, bitcoin breaks below $60,000"
    }
   ],
   "research": [
    {
     "bank": "ING",
     "date": "2026-12-10",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "ING : la Fed restrictive soutient le dollar, mais le DXY devrait se consolider entre 104,50 et 105,00",
-    "title_en": "ING: a hawkish Fed supports the dollar, but the DXY should consolidate between 104.50 and 105.00",
     "summary": "Chris Turner juge le contexte macro favorable au dollar, mais la saisonnalité de décembre pourrait l’affaiblir un peu; risque de baisse vers 103,70-104,00 si l’inflation déçoit ou si les actions corrigent.",
     "summary_en": "Chris Turner sees a dollar-positive macro backdrop, but December seasonality could weaken it slightly; downside risk to 103.70-104.00 if inflation undershoots or equities correct.",
+    "title": "ING : la Fed restrictive soutient le dollar, mais le DXY devrait se consolider entre 104,50 et 105,00",
+    "title_en": "ING: a hawkish Fed supports the dollar, but the DXY should consolidate between 104.50 and 105.00",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.fxstreet.com/news/us-dollar-hawkish-fed-underpins-bullish-outlook-ing-202612100820"
    },
    {
     "bank": "Commerzbank",
     "date": "2026-12-10",
-    "topic": "TAUX",
-    "topic_en": "RATES",
-    "title": "Commerzbank : le marché sous-estime le risque de nouvelles hausses de la Fed",
-    "title_en": "Commerzbank: markets underestimate the risk of further Fed hikes",
     "summary": "Ses économistes prévoient une autre hausse en mars, avec un risque de hausses supplémentaires; le dollar aurait besoin d’une réévaluation plus restrictive pour progresser face à l’euro.",
     "summary_en": "Its economists expect another hike in March, with upside risk of more; the dollar would need a more hawkish repricing to gain against the euro.",
+    "title": "Commerzbank : le marché sous-estime le risque de nouvelles hausses de la Fed",
+    "title_en": "Commerzbank: markets underestimate the risk of further Fed hikes",
+    "topic": "TAUX",
+    "topic_en": "RATES",
     "url": "https://www.fxstreet.com/news/us-dollar-fed-risk-underpriced-commerzbank-202612100647"
    },
    {
     "bank": "MUFG",
     "date": "2026-12-10",
-    "topic": "FX",
-    "topic_en": "FX",
-    "title": "MUFG : les hausses de la Fed en 2027 probablement concentrées en janvier et en mars",
-    "title_en": "MUFG: the Fed’s 2027 hikes are likely front-loaded into January and March",
     "summary": "Le DXY a touché 105,25 après la Fed avant de revenir vers 104,60; l’écart 2-10 ans s’est réduit à 16 pb, un pas vers l’inversion qui signale souvent un ralentissement.",
     "summary_en": "The DXY hit 105.25 after the Fed before slipping toward 104.60; the 2s10s spread narrowed to 16 bp, a step toward inversion that often signals slowing growth.",
+    "title": "MUFG : les hausses de la Fed en 2027 probablement concentrées en janvier et en mars",
+    "title_en": "MUFG: the Fed’s 2027 hikes are likely front-loaded into January and March",
+    "topic": "FX",
+    "topic_en": "FX",
     "url": "https://www.mufgresearch.com/fx/fx-daily-snapshot-10-december-2026"
    },
    {
     "bank": "Morgan Stanley",
     "date": "2026-12-10",
-    "topic": "TAUX",
-    "topic_en": "RATES",
-    "title": "Morgan Stanley prévoit trois hausses de la Fed en 2027, jusqu’à 4,75-5,00 %",
-    "title_en": "Morgan Stanley expects three Fed hikes in 2027, to 4.75-5.00%",
     "summary": "Selon un tableau de Reuters, la banque voit des hausses en janvier, mars et avril; BofA, JPMorgan, Deutsche Bank, UBS et Barclays en prévoient deux (4,50-4,75 %).",
     "summary_en": "According to a Reuters factbox, the bank sees hikes in January, March and April; BofA, JPMorgan, Deutsche Bank, UBS and Barclays expect two (4.50-4.75%).",
+    "title": "Morgan Stanley prévoit trois hausses de la Fed en 2027, jusqu’à 4,75-5,00 %",
+    "title_en": "Morgan Stanley expects three Fed hikes in 2027, to 4.75-5.00%",
+    "topic": "TAUX",
+    "topic_en": "RATES",
     "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747"
    },
    {
     "bank": "Citi",
     "date": "2026-12-10",
-    "topic": "TAUX",
-    "topic_en": "RATES",
-    "title": "Citi voit une hausse de la Fed en janvier, puis trois baisses jusqu’à 3,50-3,75 % fin 2027",
-    "title_en": "Citi sees a Fed hike in January, then three cuts to 3.50-3.75% by end-2027",
     "summary": "Citi se démarque dans le tableau de Reuters avec des baisses en juin, septembre et novembre; Goldman Sachs prévoit une hausse en mars puis une baisse en novembre.",
     "summary_en": "Citi stands out in the Reuters factbox with cuts in June, September and November; Goldman Sachs expects a hike in March then a cut in November.",
+    "title": "Citi voit une hausse de la Fed en janvier, puis trois baisses jusqu’à 3,50-3,75 % fin 2027",
+    "title_en": "Citi sees a Fed hike in January, then three cuts to 3.50-3.75% by end-2027",
+    "topic": "TAUX",
+    "topic_en": "RATES",
     "url": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747"
    },
    {
     "bank": "Barclays",
     "date": "2026-12-10",
-    "topic": "PÉTROLE",
-    "topic_en": "OIL",
-    "title": "Barclays relève sa prévision 2027 pour le Brent à 88 $",
-    "title_en": "Barclays raises its 2027 Brent forecast to $88",
     "summary": "La banque relève le Brent de 85 $ à 88 $ et voit le WTI à 82 $ en 2027, citant des stocks en baisse et un marché plus serré que prévu; risques orientés à la hausse (Reuters).",
     "summary_en": "The bank raises Brent from $85 to $88 and sees WTI at $82 in 2027, citing falling inventories and a tighter-than-expected market; risks skewed to the upside (Reuters).",
+    "title": "Barclays relève sa prévision 2027 pour le Brent à 88 $",
+    "title_en": "Barclays raises its 2027 Brent forecast to $88",
+    "topic": "PÉTROLE",
+    "topic_en": "OIL",
     "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
    },
    {
     "bank": "Morgan Stanley",
     "date": "2026-12-08",
-    "topic": "PÉTROLE",
-    "topic_en": "OIL",
-    "title": "Morgan Stanley abaisse le Brent du T1 2027 à 95 $ et le voit à 75 $ au T4",
-    "title_en": "Morgan Stanley cuts Q1 2027 Brent to $95 and sees $75 by Q4",
     "summary": "La banque anticipe un surplus mondial d’environ 2,8 millions de barils par jour en 2027, mais garde une prime de risque liée au Moyen-Orient à court terme (Bloomberg).",
     "summary_en": "The bank expects a global surplus of about 2.8 million barrels a day in 2027, but keeps a Middle East risk premium near term (Bloomberg).",
+    "title": "Morgan Stanley abaisse le Brent du T1 2027 à 95 $ et le voit à 75 $ au T4",
+    "title_en": "Morgan Stanley cuts Q1 2027 Brent to $95 and sees $75 by Q4",
+    "topic": "PÉTROLE",
+    "topic_en": "OIL",
     "url": "https://invezz.com/news/2026/12/09/oil-price-forecast-morgan-stanley-cuts-brent-95-75-2027/"
    },
    {
