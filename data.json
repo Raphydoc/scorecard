@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:42:27Z",
+  "updatedAt": "2026-12-11T16:21:03Z",
   "econ": {
     "values": {
       "adp": {
@@ -40392,143 +40392,166 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-11T15:15:19Z",
+    "asOf": "2026-12-11T16:21:03Z",
     "summary": {
-      "fr": "Wall Street hésite près de zéro après la chute d'environ 3 % de jeudi : les puces (Micron, Broadcom) rebondissent un peu, mais Nvidia et les banques restent sous pression et l'inflation tenace fait craindre d'autres hausses de la Fed. Le pétrole plonge d'environ 6 % après le vote de la Chambre contre la guerre en Iran et le départ de Netanyahou, le dollar recule de son sommet de 21 mois et le bitcoin perd 3 %.",
-      "en": "Wall Street hovers near flat after Thursday's roughly 3% drop: chips (Micron, Broadcom) bounce a bit, but Nvidia and banks stay under pressure and sticky inflation stokes fears of more Fed hikes. Oil plunges about 6% after the House vote against the Iran war and Netanyahu's exit, the dollar eases off its 21-month high and bitcoin loses 3%.",
+      "fr": "Wall Street hésite près de zéro après la chute d'environ 3 % de jeudi : les puces (Micron, Broadcom) rebondissent, mais les doutes sur le financement de l'IA et la peur d'autres hausses de la Fed en 2027 freinent tout rebond. Le pétrole s'effondre de près de 7 % après le vote de la Chambre contre la guerre en Iran et l'arrivée de Gadi Eisenkot à la tête d'Israël, ce qui fait bondir les compagnies aériennes et chuter les pétrolières. Le dollar recule de son sommet de 21 mois, et le bitcoin glisse sous 46 000 $.",
+      "en": "Wall Street hovers near flat after Thursday's roughly 3% drop: chips (Micron, Broadcom) bounce, but AI funding doubts and fears of more Fed hikes in 2027 cap any rebound. Oil plunges nearly 7% after the House vote against the Iran war and Gadi Eisenkot taking over in Israel, sending airlines up and oil majors down. The dollar eases from its 21-month high, and bitcoin slips below $46,000.",
       "src": [
+        [
+          "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
+          "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
+        ],
+        [
+          "TipRanks : la Bourse volatile, le pétrole recule",
+          "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
+        ],
         [
           "Yahoo Finance : la Bourse en direct du 11 décembre",
           "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-        ],
-        [
-          "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
-          "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
-        ],
-        [
-          "Reuters via Investing.com : le pétrole chute de 5 %",
-          "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
         ]
       ]
     },
     "items": {
       "xauusd": {
-        "move": "−0,3 %",
-        "fr": "L'or tourne autour de 3 730 $ après avoir touché 3 643 $ dans la nuit : le recul du dollar le soutient, mais l'inflation à 3,7 % et l'attente d'autres hausses de la Fed en 2027 le freinent, car l'or ne rapporte pas d'intérêt. Il file vers une perte hebdomadaire.",
-        "en": "Gold hovers around $3,730 after touching $3,643 overnight: the weaker dollar supports it, but 3.7% inflation and expected Fed hikes in 2027 hold it back, since gold pays no interest. It is headed for a weekly loss.",
+        "move": "−0,5 %",
+        "fr": "L'or recule un peu, vers 3 727 $, après avoir touché 3 643 $ dans la nuit : la Fed prévoit encore deux hausses de taux en 2027 et l'inflation reste à 3,7 %, ce qui nuit à un métal qui ne rapporte pas d'intérêt. Le repli du dollar limite les dégâts, mais l'or file vers une perte d'environ 3,7 % sur la semaine.",
+        "en": "Gold dips toward $3,727 after touching $3,643 overnight: the Fed still projects two more hikes in 2027 and inflation sits at 3.7%, which hurts a metal that pays no interest. The softer dollar limits the damage, but gold is headed for a weekly loss of about 3.7%.",
         "src": [
+          [
+            "Reuters via Yahoo Finance : l'or vers une perte hebdomadaire",
+            "https://finance.yahoo.com/markets/commodities/articles/gold-heads-weekly-loss-3-100619734.html"
+          ],
           [
             "FXStreet : l'or rebondit au-dessus de 3 700 $",
             "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
           ],
           [
-            "CNBC : l'or en route vers une perte hebdomadaire",
-            "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html"
+            "Yahoo Finance : la Bourse en direct du 11 décembre",
+            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
           ]
         ]
       },
       "nasdaq": {
         "move": "+0,2 %",
-        "fr": "Le Nasdaq ouvre en légère hausse après sa chute de 3 % jeudi : Micron (+3 %) et Broadcom (+2,6 %) rebondissent, et Meta monte. Mais Nvidia continue de glisser (examen des exportations de puces et de son PDG) et Dell perd plus de 8 %, donc la remontée reste fragile.",
-        "en": "The Nasdaq opens slightly higher after Thursday's 3% drop: Micron (+3%) and Broadcom (+2.6%) bounce and Meta rises. But Nvidia keeps slipping (scrutiny of chip exports and its CEO) and Dell loses more than 8%, so the rebound stays fragile.",
+        "fr": "Le Nasdaq remonte un peu après sa chute de 3 % jeudi : Micron et Broadcom gagnent près de 4 % et Meta 3,6 %, et des rehaussements de JPMorgan font monter Roblox et AppLovin. Mais Alphabet (−2,7 %), Dell (−7 %) et les « néoclouds » comme CoreWeave reculent, car les doutes sur le financement de l'IA persistent.",
+        "en": "The Nasdaq edges up after Thursday's 3% drop: Micron and Broadcom gain nearly 4% and Meta 3.6%, and JPMorgan upgrades lift Roblox and AppLovin. But Alphabet (−2.7%), Dell (−7%) and 'neoclouds' like CoreWeave fall as doubts about AI funding linger.",
         "src": [
           [
-            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
+            "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
+            "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
           ],
           [
-            "Yahoo Finance : la Bourse en direct du 11 décembre",
-            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+            "TipRanks : la Bourse volatile, le pétrole recule",
+            "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
           ]
         ]
       },
       "spx500": {
-        "move": "−0,1 %",
-        "fr": "Le S&P 500 hésite autour de zéro après sa chute de 2,9 % jeudi. La baisse du pétrole aide les compagnies aériennes, mais l'inflation tenace fait craindre d'autres hausses de la Fed, et les grandes banques américaines sont maintenant en marché baissier.",
-        "en": "The S&P 500 hovers around flat after Thursday's 2.9% drop. Cheaper oil lifts airlines, but sticky inflation stokes fears of more Fed hikes, and big U.S. banks are now in a bear market.",
+        "move": "≈ 0 %",
+        "fr": "Le S&P 500 tourne autour de zéro après sa chute de 2,9 % jeudi. La chute du pétrole fait bondir les compagnies aériennes (Southwest et United +7,6 %) mais plombe Exxon et Chevron (−5 %), et l'inflation tenace fait craindre d'autres hausses de la Fed.",
+        "en": "The S&P 500 hovers around flat after Thursday's 2.9% drop. Plunging oil sends airlines soaring (Southwest and United +7.6%) but drags Exxon and Chevron (−5%), and sticky inflation stokes fears of more Fed hikes.",
         "src": [
+          [
+            "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
+            "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
+          ],
           [
             "Yahoo Finance : la Bourse en direct du 11 décembre",
             "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-          ],
-          [
-            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ]
         ]
       },
       "us30": {
         "move": "−0,1 %",
-        "fr": "Le Dow recule à peine à l'ouverture après sa pire séance depuis novembre : la chute du pétrole et des rehaussements d'analystes (Airbnb, Cloudflare) aident, mais la faiblesse des banques et la peur d'autres hausses de taux freinent tout rebond.",
-        "en": "The Dow dips only slightly at the open after its worst day since November: falling oil and analyst upgrades (Airbnb, Cloudflare) help, but weak banks and fears of more rate hikes hold back any rebound.",
+        "fr": "Le Dow recule à peine après sa pire séance depuis novembre : la baisse du pétrole aide les transporteurs, mais Chevron perd environ 5 % et les grandes banques restent en marché baissier sous la pression des hausses de taux.",
+        "en": "The Dow barely dips after its worst day since November: falling oil helps transport stocks, but Chevron loses about 5% and big banks stay in a bear market under the weight of rate hikes.",
         "src": [
+          [
+            "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
+            "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
+          ],
           [
             "Yahoo Finance : la Bourse en direct du 11 décembre",
             "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-          ],
-          [
-            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ]
         ]
       },
       "usd": {
-        "move": "−0,4 %",
-        "fr": "Le dollar recule de son sommet de 21 mois : jeudi, la panique sur la techno l'avait fait monter comme valeur refuge, mais aujourd'hui l'argent va vers les obligations américaines et le taux à 10 ans baisse sous 4,9 %. Moins de rendement rend le dollar un peu moins attirant.",
-        "en": "The dollar pulls back from its 21-month high: on Thursday, the tech panic lifted it as a safe haven, but today money moves into U.S. Treasuries and the 10-year yield dips below 4.9%. Lower yields make the dollar a bit less attractive.",
+        "move": "−0,5 %",
+        "fr": "Le dollar recule de son sommet de 21 mois (105,76 jeudi) : la panique sur la techno l'avait fait monter comme valeur refuge, mais aujourd'hui les investisseurs encaissent leurs gains. La Fed, qui prévoit deux autres hausses en 2027, limite la baisse.",
+        "en": "The dollar eases from its 21-month high (105.76 on Thursday): the tech panic lifted it as a safe haven, but today investors take profits. The Fed's plan for two more hikes in 2027 limits the drop.",
         "src": [
           [
-            "FXStreet/TMGM : le dollar souffle après un sommet de 21 mois",
-            "https://www.tmgm.com/en/analysis/market-news/article/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
+            "FXStreet : le dollar souffle après un sommet de 21 mois",
+            "https://fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
           ],
           [
-            "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
-            "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+          ]
+        ]
+      },
+      "xagusd": {
+        "move": "−0,3 %",
+        "fr": "L'argent glisse vers 43 $ comme l'or : les hausses de taux de la Fed prévues pour 2027 rendent les métaux, qui ne rapportent pas d'intérêt, moins attirants. Le recul du dollar aujourd'hui empêche une plus forte baisse.",
+        "en": "Silver slips toward $43 alongside gold: the Fed's planned 2027 rate hikes make metals, which pay no interest, less attractive. Today's softer dollar keeps the drop small.",
+        "src": [
+          [
+            "Reuters via Yahoo Finance : l'or et l'argent reculent",
+            "https://finance.yahoo.com/markets/commodities/articles/gold-heads-weekly-loss-3-100619734.html"
+          ],
+          [
+            "FXStreet : le dollar souffle après un sommet de 21 mois",
+            "https://fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
           ]
         ]
       },
       "btcusd": {
-        "move": "−3 %",
-        "fr": "Le bitcoin retombe sous 46 500 $ : la hausse de taux de la Fed et l'inflation chaude de novembre éloignent les acheteurs d'actifs risqués, et la crainte que l'IA et le quantique menacent le chiffrement des chaînes de blocs pèse encore. Il reste quand même en hausse sur la semaine.",
-        "en": "Bitcoin drops back below $46,500: the Fed's rate hike and hot November inflation keep buyers away from risky assets, and fears that AI and quantum computing could threaten blockchain encryption still weigh. It is still up for the week.",
+        "move": "−4 %",
+        "fr": "Le bitcoin glisse sous 46 000 $ : la hausse de taux de la Fed, les deux autres hausses prévues en 2027 et l'inflation à 3,7 % éloignent les acheteurs d'actifs risqués. La crainte que l'informatique quantique menace le chiffrement des cryptos pèse aussi.",
+        "en": "Bitcoin slides below $46,000: the Fed's rate hike, two more hikes projected for 2027 and 3.7% inflation keep buyers away from risky assets. Fears that quantum computing could threaten crypto encryption also weigh.",
         "src": [
           [
-            "Investing.com : le bitcoin glisse sous 47 000 $",
-            "https://ph.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-2748180"
+            "Decrypt via Yahoo Finance : le bitcoin sous 46 000 $",
+            "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-under-46k-dollar-150337890.html"
           ],
           [
-            "CoinDesk : vers une 10e semaine de baisse",
-            "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+            "Yahoo Finance : la Bourse en direct du 11 décembre",
+            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
           ]
         ]
       },
       "usoil": {
-        "move": "−6 %",
-        "fr": "Le pétrole plonge à son plus bas en quatre mois : la Chambre des représentants a voté pour freiner la guerre contre l'Iran, et Netanyahou a été écarté au profit de Gadi Eisenkot, ce qui réduit le risque de conflit. L'AIE prévoit aussi une baisse de la demande de pétrole cette année.",
-        "en": "Oil plunges to a four-month low: the U.S. House voted to curb the Iran war, and Netanyahu was pushed out in favor of Gadi Eisenkot, lowering the risk of conflict. The IEA also expects oil demand to fall this year.",
+        "move": "−6,8 %",
+        "fr": "Le pétrole s'effondre vers 76 $ (WTI), son plus bas en quatre mois : la Chambre des représentants a voté de justesse pour stopper l'action militaire contre l'Iran sans l'accord du Congrès, et le Parlement israélien a approuvé un gouvernement mené par Gadi Eisenkot à la place de Netanyahou. Moins de risque de guerre, donc moins de risque pour l'offre.",
+        "en": "Oil plunges toward $76 (WTI), a four-month low: the U.S. House narrowly voted to halt military action against Iran without Congress's approval, and Israel's parliament approved a government led by Gadi Eisenkot in place of Netanyahu. Less war risk means less supply risk.",
         "src": [
+          [
+            "TipRanks : la Bourse volatile, le pétrole recule",
+            "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
+          ],
+          [
+            "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
+            "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
+          ],
           [
             "Reuters via Investing.com : le pétrole chute de 5 %",
             "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
-          ],
-          [
-            "Yahoo Finance : la Bourse se stabilise après la vente de l'IA",
-            "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-steadies-massive-144837426.html"
           ]
         ]
       },
       "eurusd": {
-        "move": "+0,4 %",
-        "fr": "L'euro remonte vers 1,08 $ après un creux de 20 mois : la baisse des taux américains affaiblit le dollar, et la BCE devrait monter son taux jeudi prochain. Le gain s'effrite toutefois depuis le sommet de 1,0849, car la Fed prévoit deux autres hausses en 2027.",
-        "en": "The euro climbs back toward $1.08 after a 20-month low: falling U.S. yields weaken the dollar, and the ECB is expected to hike next Thursday. The gain is fading from the 1.0849 high, though, since the Fed plans two more hikes in 2027.",
+        "move": "+0,6 %",
+        "fr": "L'euro remonte au-dessus de 1,08 $ après un creux de 20 mois : le dollar se replie après son sommet et la BCE devrait monter son taux jeudi prochain. Mais la Fed prévoit deux hausses de plus en 2027, donc l'euro reste en route vers une 7e semaine de baisse.",
+        "en": "The euro climbs back above $1.08 after a 20-month low: the dollar pulls back from its peak and the ECB is expected to hike next Thursday. But the Fed plans two more hikes in 2027, so the euro is still on track for a seventh weekly loss.",
         "src": [
           [
             "FXStreet : l'euro vers une 7e semaine de baisse",
             "https://fxstreet.com/news/euro-eyes-seventh-consecutive-weekly-loss-amid-hawkish-fed-outlook-202612111507"
           ],
           [
-            "FXStreet : l'euro rebondit, les taux US baissent",
-            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
+            "FXStreet : le dollar souffle après un sommet de 21 mois",
+            "https://fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
           ]
         ]
       },
@@ -40564,8 +40587,8 @@
       },
       "gbpusd": {
         "move": "+0,4 %",
-        "fr": "La livre remonte vers 1,292 $ grâce au recul du dollar, même si l'économie britannique n'a pas progressé en octobre (0 % contre +0,1 % prévu). Les marchés voient quand même environ 90 % de chances d'une hausse de la Banque d'Angleterre le 17 décembre.",
-        "en": "Sterling climbs toward $1.292 as the dollar retreats, even though the UK economy didn't grow in October (0% vs +0.1% expected). Markets still see about a 90% chance of a Bank of England hike on December 17.",
+        "fr": "La livre remonte vers 1,296 $ grâce au recul du dollar, même si l'économie britannique n'a pas progressé en octobre (0 % contre +0,1 % prévu). Les marchés voient encore une hausse probable de la Banque d'Angleterre le 17 décembre.",
+        "en": "Sterling climbs toward $1.296 as the dollar retreats, even though the UK economy didn't grow in October (0% vs +0.1% expected). Markets still see a likely Bank of England hike on December 17.",
         "src": [
           [
             "FXStreet : Forex Today du 11 décembre",
@@ -40620,31 +40643,31 @@
       },
       "sox": {
         "move": "mitigé (−4,7 % jeudi)",
-        "fr": "Les puces rebondissent en partie à l'ouverture (Micron près de +3 %, Broadcom +2,6 %), mais Nvidia glisse encore, visée par des critiques sur la sécurité de ses exportations et une enquête sur un ex-client soupçonné de contrebande vers la Chine. La pause du centre de données de Nscale garde les doutes sur le financement de l'IA.",
-        "en": "Chips partly rebound at the open (Micron nearly +3%, Broadcom +2.6%), but Nvidia keeps slipping amid criticism of its export security and a probe into a former customer suspected of smuggling chips to China. Nscale's data-center pause keeps AI funding doubts alive.",
+        "fr": "Les puces rebondissent en partie : Micron et Broadcom gagnent près de 4 % après les bons résultats de Broadcom. Mais Nvidia reste à plat ou en baisse, visée par un examen de ses contrôles à l'exportation, et Nscale, appuyée par Nvidia, a mis en pause un centre de données en Virginie-Occidentale.",
+        "en": "Chips partly bounce: Micron and Broadcom gain nearly 4% after Broadcom's strong results. But Nvidia stays flat to lower amid scrutiny of its export controls, and Nvidia-backed Nscale paused a data center in West Virginia.",
         "src": [
           [
-            "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
-            "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
+            "Reuters via Business Recorder : Wall Street oscille, l'IA rebondit, le pétrole chute",
+            "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets"
           ],
           [
-            "Yahoo Finance : la Bourse en direct du 11 décembre",
-            "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+            "TipRanks : la Bourse volatile, le pétrole recule",
+            "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
           ]
         ]
       },
       "eurcad": {
         "move": "+0,3 %",
-        "fr": "L'euro monte plus que le huard face au dollar américain : la chute de 5 % du pétrole freine la remontée de la devise canadienne, qui dépend beaucoup du brut.",
-        "en": "The euro rises more than the loonie against the U.S. dollar: oil's 5% plunge holds back the Canadian currency, which depends heavily on crude.",
+        "fr": "L'euro monte plus que le huard face au dollar américain : la chute de près de 7 % du pétrole freine la remontée de la devise canadienne, qui dépend beaucoup du brut.",
+        "en": "The euro rises more than the loonie against the U.S. dollar: oil's nearly 7% plunge holds back the Canadian currency, which depends heavily on crude.",
         "src": [
           [
             "FXStreet : le dollar canadien remonte",
             "https://www.fxstreet.com/news/canadian-dollar-gains-after-reaching-20-month-lows-202612110316"
           ],
           [
-            "Reuters via Investing.com : le pétrole chute de 5 %",
-            "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+            "TipRanks : la Bourse volatile, le pétrole recule",
+            "https://www.tipranks.com/news/u-s-stocks-volatile-after-a-steep-selloff-on-ai-financing-concerns-oil-prices-fall"
           ]
         ]
       },
@@ -40667,6 +40690,21 @@
           [
             "Tradingpedia : l'EUR/JPY près de 174",
             "https://tradingpedia.com/2026/12/11/eur-jpy-nears-174-00-as-traders-weigh-hike-yen-risks"
+          ]
+        ]
+      },
+      "euraud": {
+        "move": "+0,2 %",
+        "fr": "L'euro gagne un peu sur l'aussie : la mise à jour budgétaire australienne prévoit de plus gros déficits jusqu'en 2030 et moins de croissance, ce qui freine la devise australienne.",
+        "en": "The euro edges up against the Aussie: Australia's mid-year budget update projects bigger deficits through 2030 and slower growth, holding back the Australian currency.",
+        "src": [
+          [
+            "FXStreet : l'aussie faiblit après le budget",
+            "https://www.fxstreet.com/news/australian-dollar-weakens-to-near-06500-after-the-mid-year-budget-202612110151"
+          ],
+          [
+            "FXStreet : Forex Today du 11 décembre",
+            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
           ]
         ]
       }
