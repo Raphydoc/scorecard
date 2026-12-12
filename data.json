@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:47:14Z",
+  "updatedAt": "2026-12-12T21:42:08Z",
   "econ": {
     "values": {
       "adp": {
@@ -2544,6 +2544,20 @@
       "url": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
     },
     {
+      "date": "2026-12-12",
+      "time": "12:43",
+      "source": "CoinDesk",
+      "impact": "med",
+      "assets": [
+        "btcusd"
+      ],
+      "title": "Un mineur de bitcoin rafle 23,2 BTC (environ 1,1 M$) égarés à la suite d'une erreur de transfert",
+      "title_en": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "summary": "Un mineur non identifié a réclamé 23,2 BTC, d'une valeur d'environ 1,1 M$, restés immobiles pendant plus de dix ans puis déplacés dans un transfert de type Taproot mal formé (20 octets au lieu de 32), ce qui permettait à n'importe qui de les dépenser sans signature. La réclamation a été incluse environ 45 heures plus tard dans le bloc 979 794. L'épisode rappelle les risques techniques liés aux transferts de vieux bitcoins, un thème sensible pour le marché crypto qui reste ouvert la fin de semaine.",
+      "summary_en": "An unidentified miner claimed 23.2 BTC, worth about $1.1 million, that had sat untouched for over a decade before being moved in a malformed Taproot-style transfer (20 bytes instead of 32), letting anyone spend the funds without a signature. The claim was included about 45 hours later in block 979,794. The episode highlights technical risks around moving old bitcoin, a sensitive theme for the crypto market, which stays open on weekends.",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
+    },
+    {
       "assets": [
         "usoil"
       ],
@@ -3116,26 +3130,6 @@
       "title": "Le dollar vise une 7e semaine de hausse; le kiwi au plus bas depuis 2009, Tokyo prêt à intervenir",
       "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
       "url": "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "us30",
-        "usd",
-        "usdjpy",
-        "xauusd",
-        "usoil"
-      ],
-      "date": "2026-12-10",
-      "impact": "high",
-      "source": "Reuters via Investing.com",
-      "summary": "Les craintes sur le financement de l'IA, ravivées par la pause du centre de données de Nscale en Virginie-Occidentale, frappent l'Asie : le KOSPI recule de 4,6 %, Taïwan de 5 % et le Nikkei de 3 %. Les contrats à terme du Nasdaq perdent 0,9 % et ceux d'Europe 1,3 %, tandis que le taux américain à 10 ans recule de 3,5 points de base à 4,893 %. Le yen, à 161,59 par dollar, ravive le risque d'une intervention de Tokyo.",
-      "summary_en": "AI financing worries, revived by Nscale pausing its West Virginia data centre, hit Asia: KOSPI fell 4.6%, Taiwan 5% and the Nikkei 3%. Nasdaq futures lost 0.9% and European futures 1.3%, while the US 10-year yield fell 3.5 bps to 4.893%. The yen at 161.59 per dollar keeps Tokyo intervention risk in focus.",
-      "time": "22:18",
-      "title": "L'Asie plonge après la déroute de Wall Street : KOSPI -4,6 %, Taïwan -5 %, Nikkei -3 %",
-      "title_en": "Asia slides after Wall Street rout: KOSPI -4.6%, Taiwan -5%, Nikkei -3%",
-      "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
     }
   ],
   "live": {
