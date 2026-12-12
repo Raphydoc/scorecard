@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:47:00Z",
+  "updatedAt": "2026-12-12T19:47:29Z",
   "econ": {
     "values": {
       "adp": {
@@ -2499,6 +2499,36 @@
   "news": [
     {
       "date": "2026-12-12",
+      "time": "13:36",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "xagusd",
+        "xauusd",
+        "usd"
+      ],
+      "title": "BCA Research : l'argent devra attendre l'été prochain pour surpasser l'or",
+      "title_en": "Why silver must wait until next summer to outshine gold: BCA Research",
+      "summary": "Selon BCA Research, une remontée durable de l'argent n'est « pas encore dans les cartes » : le métal doit attendre que le dollar américain et les taux réels américains atteignent un sommet, soit vers l'été prochain. Malgré un sixième déficit d'offre annuel consécutif estimé, ce sont surtout les flux dans les FNB d'argent qui suivent le prix. L'argent a sous-performé l'or sur un mois et sur un an; BCA s'attend à ce qu'il le surpasse seulement quand le dollar baissera.",
+      "summary_en": "BCA Research says a sustained silver rally is \"not yet in the cards\": the metal must wait for the U.S. dollar and U.S. real rates to peak, around next summer. Despite an estimated sixth straight annual supply deficit, silver ETP flows track prices far more closely. Silver has underperformed gold over the past month and year; BCA expects it to outperform only once the dollar turns lower.",
+      "url": "https://ca.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5010859"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "13:21",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "btcusd"
+      ],
+      "title": "Bernstein : une attaque cryptographique du bitcoin par l'IA serait économiquement irréaliste",
+      "title_en": "Bitcoin in the AI age: Bernstein says an AI-driven attack is economically impractical",
+      "summary": "Selon Bernstein, casser une seule clé exposée coûterait de 1,5 à 15 G$ avec des puces spécialisées, et bien plus avec des GPU loués; la récente vente du bitcoin (environ 47 000 $) aurait déjà intégré une bonne partie du risque. Environ 7,1 M de BTC (35 % de l'offre) sont jugés vulnérables, et des contributeurs de Bitcoin Core visent des propositions de signatures post-quantiques d'ici fin janvier 2027.",
+      "summary_en": "Bernstein says breaking a single exposed key would cost $1.5B to $15B with purpose-built ASICs, and far more with rented GPUs; bitcoin's recent selloff (to about $47,000) has priced in much of the risk. About 7.1M BTC (35% of supply) is deemed vulnerable, and Bitcoin Core contributors aim for post-quantum signature proposals by end of January 2027.",
+      "url": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
+    },
+    {
+      "date": "2026-12-12",
       "time": "12:39",
       "source": "Investing.com (Reuters)",
       "impact": "med",
@@ -3105,43 +3135,6 @@
       "title": "L'USD/JPY recule légèrement autour de 161,75 : le risque d'intervention freine le dollar",
       "title_en": "USD/JPY edges lower from around 161.75 as intervention risk caps the dollar",
       "url": "https://fxstreet.com/news/japanese-yen-bears-turn-cautious-amid-intervention-risk-boj-uncertainty-caps-upside-202612110120"
-    },
-    {
-      "assets": [
-        "spx500",
-        "nasdaq",
-        "us30"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "CNBC",
-      "summary": "À la réouverture des contrats à terme jeudi soir, ceux du S&P 500 se maintiennent près de l'équilibre, selon CNBC. Les investisseurs font une pause après la vente généralisée qui a secoué les grands indices américains dans la journée. La séance asiatique de vendredi donnera le ton suivant.",
-      "summary_en": "When futures trading resumed Thursday evening, S&P 500 futures held roughly flat, according to CNBC. Investors paused after the broad sell-off that rocked the major U.S. indexes during the day. Friday's Asian session will set the next tone.",
-      "time": "18:05",
-      "title": "Les contrats à terme du S&P 500 restent stables après la vente massive de jeudi",
-      "title_en": "S&P 500 futures are flat after Thursday's broad sell-off rocks major indexes",
-      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-    },
-    {
-      "assets": [
-        "usd",
-        "eurusd",
-        "usdjpy",
-        "gbpusd",
-        "audusd",
-        "usdcad",
-        "spx500",
-        "nasdaq"
-      ],
-      "date": "2026-12-10",
-      "impact": "high",
-      "source": "Reuters via Investing.com",
-      "summary": "L'indice du dollar a grimpé de 1 % à 105,36, un sommet de 21 mois et sa plus forte hausse quotidienne depuis la mi-2025; il a pris 7 % depuis la hausse de taux du 16 septembre. Les marchés craignent davantage de hausses de taux de la Fed l'an prochain; l'écart 2 ans-10 ans est tombé à 12,5 points de base, son plus bas depuis décembre 2024. Selon Goldman Sachs, la vigueur du dollar explique 40 % du resserrement des conditions financières américaines en trois mois.",
-      "summary_en": "The dollar index rose 1% to 105.36, a 21-month high and its biggest daily gain since mid-2025; it is up 7% since the September 16 rate hike. Markets fear more Fed rate hikes next year than signaled; the 2s/10s spread fell to 12.5 basis points, the flattest since December 2024. Goldman Sachs data show dollar strength accounts for 40% of the tightening in US financial conditions over the past three months.",
-      "time": "17:01",
-      "title": "Le dollar bondit de 1 % à un sommet de 21 mois; la courbe des taux s'aplatit",
-      "title_en": "Dollar jumps 1% to a 21-month high as the yield curve flattens",
-      "url": "https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572"
     }
   ],
   "live": {
