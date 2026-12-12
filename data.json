@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:47:29Z",
+  "updatedAt": "2026-12-12T20:47:14Z",
   "econ": {
     "values": {
       "adp": {
@@ -2499,60 +2499,76 @@
   "news": [
     {
       "date": "2026-12-12",
-      "time": "13:36",
+      "time": "15:21",
       "source": "Investing.com",
       "impact": "med",
+      "assets": [
+        "eurusd",
+        "xauusd",
+        "usd"
+      ],
+      "title": "ING : les ménages de la zone euro délaissent les dépôts pour les placements; environ 16 % de rendement boursier en 2026",
+      "title_en": "ING: Eurozone households shift from deposits to investments, earning about 16% on equities in 2026",
+      "summary": "Selon un rapport d'ING, les investisseurs particuliers de la zone euro ont obtenu en moyenne environ 16 % sur les actions en 2026, loin des quelque 2 % des dépôts bancaires; au premier semestre, les ménages ont placé 137 G€ dans des fonds et FNB contre 84 G€ en dépôts. Les actions américaines ont rapporté 8,4 % en dollars, mais près de 16 % pour un investisseur européen grâce à la vigueur du dollar. Malgré une chute d'environ 30 % de l'or depuis ses sommets de janvier, les particuliers européens en ont acheté net 86 tonnes (environ 13 G$) en neuf mois.",
+      "summary_en": "According to an ING report, eurozone retail investors earned an average of about 16% on equities in 2026, far above the roughly 2% on bank deposits; in the first half, households put €137 billion into funds and ETFs versus €84 billion into deposits. U.S. equities returned 8.4% in dollar terms but nearly 16% for euro investors thanks to the stronger dollar. Despite gold falling about 30% from its January highs, European individuals bought a net 86 tonnes (about $13 billion) in the first nine months.",
+      "url": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664"
+    },
+    {
       "assets": [
         "xagusd",
         "xauusd",
         "usd"
       ],
-      "title": "BCA Research : l'argent devra attendre l'été prochain pour surpasser l'or",
-      "title_en": "Why silver must wait until next summer to outshine gold: BCA Research",
+      "date": "2026-12-12",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon BCA Research, une remontée durable de l'argent n'est « pas encore dans les cartes » : le métal doit attendre que le dollar américain et les taux réels américains atteignent un sommet, soit vers l'été prochain. Malgré un sixième déficit d'offre annuel consécutif estimé, ce sont surtout les flux dans les FNB d'argent qui suivent le prix. L'argent a sous-performé l'or sur un mois et sur un an; BCA s'attend à ce qu'il le surpasse seulement quand le dollar baissera.",
       "summary_en": "BCA Research says a sustained silver rally is \"not yet in the cards\": the metal must wait for the U.S. dollar and U.S. real rates to peak, around next summer. Despite an estimated sixth straight annual supply deficit, silver ETP flows track prices far more closely. Silver has underperformed gold over the past month and year; BCA expects it to outperform only once the dollar turns lower.",
+      "time": "13:36",
+      "title": "BCA Research : l'argent devra attendre l'été prochain pour surpasser l'or",
+      "title_en": "Why silver must wait until next summer to outshine gold: BCA Research",
       "url": "https://ca.investing.com/news/commodities-news/why-silver-must-wait-until-next-summer-to-outshine-gold-strategist-5010859"
     },
     {
-      "date": "2026-12-12",
-      "time": "13:21",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Bernstein : une attaque cryptographique du bitcoin par l'IA serait économiquement irréaliste",
-      "title_en": "Bitcoin in the AI age: Bernstein says an AI-driven attack is economically impractical",
+      "date": "2026-12-12",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon Bernstein, casser une seule clé exposée coûterait de 1,5 à 15 G$ avec des puces spécialisées, et bien plus avec des GPU loués; la récente vente du bitcoin (environ 47 000 $) aurait déjà intégré une bonne partie du risque. Environ 7,1 M de BTC (35 % de l'offre) sont jugés vulnérables, et des contributeurs de Bitcoin Core visent des propositions de signatures post-quantiques d'ici fin janvier 2027.",
       "summary_en": "Bernstein says breaking a single exposed key would cost $1.5B to $15B with purpose-built ASICs, and far more with rented GPUs; bitcoin's recent selloff (to about $47,000) has priced in much of the risk. About 7.1M BTC (35% of supply) is deemed vulnerable, and Bitcoin Core contributors aim for post-quantum signature proposals by end of January 2027.",
+      "time": "13:21",
+      "title": "Bernstein : une attaque cryptographique du bitcoin par l'IA serait économiquement irréaliste",
+      "title_en": "Bitcoin in the AI age: Bernstein says an AI-driven attack is economically impractical",
       "url": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
     },
     {
-      "date": "2026-12-12",
-      "time": "12:39",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Yémen : l'agence houthie Saba rapporte 55 morts dans des frappes saoudiennes à Saada",
-      "title_en": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
+      "date": "2026-12-12",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Selon l'agence Saba, contrôlée par les Houthis, des frappes aériennes saoudiennes vendredi sur un centre de détention à Saada, dans le nord du Yémen, ont fait au moins 55 morts et 27 blessés; Reuters n'a pas pu vérifier le bilan. Les hostilités s'aggravent : les Houthis multiplient les attaques de missiles et de drones contre l'Arabie saoudite, une reprise après la trêve de 2022. Cette escalade dans le Golfe s'ajoute aux tensions autour d'Ormuz et ajoute au risque géopolitique pour le pétrole.",
       "summary_en": "Houthi-run Saba news agency said Saudi airstrikes on Friday on a detention facility in Saada, northern Yemen, killed at least 55 people and injured 27; Reuters could not independently verify the toll. Hostilities are worsening, with the Houthis stepping up missile and drone attacks on Saudi territory, a resurgence after a 2022 truce. The escalation in the Gulf adds to tensions around Hormuz and to geopolitical risk for oil.",
+      "time": "12:39",
+      "title": "Yémen : l'agence houthie Saba rapporte 55 morts dans des frappes saoudiennes à Saada",
+      "title_en": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
       "url": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620"
     },
     {
-      "date": "2026-12-12",
-      "time": "11:55",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "L'appli crypto australienne Bamboo gèle les retraits : environ 18,5 M$ de fonds de clients en suspens",
-      "title_en": "Australian crypto app Bamboo freezes withdrawals, leaving about $18.5 million of customer funds in limbo",
+      "date": "2026-12-12",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Bamboo a suspendu transactions et retraits le 11 décembre, à court de liquidités après l'insolvabilité d'un prestataire clé et la chute des cryptos; FTI Consulting a été nommé administrateur. Environ 10 600 clients, qui ont investi en moyenne 2 677 $ AU, sont des créanciers non garantis; première assemblée des créanciers le 22 décembre. Un autre signe de stress dans l'écosystème crypto alors que le bitcoin tente de mettre fin à neuf semaines de baisse.",
       "summary_en": "Bamboo halted trading and withdrawals on Dec. 11, short of liquidity after a key service provider became insolvent and crypto prices fell; FTI Consulting was appointed administrator. About 10,600 customers, who invested an average of A$2,677, are unsecured creditors; a first creditors' meeting is set for Dec. 22. Another sign of stress in the crypto ecosystem as bitcoin tries to snap a nine-week slide.",
+      "time": "11:55",
+      "title": "L'appli crypto australienne Bamboo gèle les retraits : environ 18,5 M$ de fonds de clients en suspens",
+      "title_en": "Australian crypto app Bamboo freezes withdrawals, leaving about $18.5 million of customer funds in limbo",
       "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
     },
     {
@@ -3120,21 +3136,6 @@
       "title": "L'Asie plonge après la déroute de Wall Street : KOSPI -4,6 %, Taïwan -5 %, Nikkei -3 %",
       "title_en": "Asia slides after Wall Street rout: KOSPI -4.6%, Taiwan -5%, Nikkei -3%",
       "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
-    },
-    {
-      "assets": [
-        "usdjpy",
-        "usd"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "FXStreet",
-      "summary": "En séance asiatique vendredi, l'USD/JPY recule légèrement après avoir touché la zone de 161,75 jeudi, puis glisse sous le milieu de 161. Les spéculations sur une intervention de Tokyo limitent la hausse, le secrétaire général du Cabinet Minoru Kihara disant surveiller le change avec « un grand sentiment d'urgence ». Une hausse de taux de la Banque du Japon est largement attendue le 18 décembre, tandis que l'écart de taux avec les États-Unis continue de soutenir le dollar.",
-      "summary_en": "During Friday's Asian session, USD/JPY edges lower after touching the 161.75 area on Thursday, then slips below the mid-161.00s. Speculation about Japanese intervention is capping the upside, with Chief Cabinet Secretary Minoru Kihara saying he is watching FX moves with \"a high sense of urgency.\" A Bank of Japan rate hike is widely expected on December 18, while the wide US-Japan rate gap keeps supporting the dollar.",
-      "time": "20:20",
-      "title": "L'USD/JPY recule légèrement autour de 161,75 : le risque d'intervention freine le dollar",
-      "title_en": "USD/JPY edges lower from around 161.75 as intervention risk caps the dollar",
-      "url": "https://fxstreet.com/news/japanese-yen-bears-turn-cautious-amid-intervention-risk-boj-uncertainty-caps-upside-202612110120"
     }
   ],
   "live": {
