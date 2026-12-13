@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:47:27Z",
+  "updatedAt": "2026-12-13T22:46:55Z",
   "econ": {
     "values": {
       "adp": {
@@ -2499,66 +2499,80 @@
   "news": [
     {
       "date": "2026-12-13",
-      "time": "15:36",
-      "source": "Investing.com (Reuters)",
-      "impact": "high",
+      "time": "16:48",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usoil"
+      ],
+      "title": "Goldman Sachs : une pénurie de pétroliers ne devrait pas freiner la production de brut",
+      "title_en": "Goldman Sachs: a tanker shortage is unlikely to constrain crude oil production",
+      "summary": "Goldman Sachs s'attend à ce que les taux de fret du brut continuent de se modérer jusqu'en 2027; le taux moyen mondial a reculé à environ 15 $ le baril en novembre, encore environ cinq fois sa moyenne de 2025. Près de 25 % de la capacité des pétroliers actifs est inutilisée et la flotte devrait croître de 6 % à 8 % par an en 2027 et 2028. Un accord de paix au Moyen-Orient est le principal risque baissier pour le fret, tandis qu'une escalade des attaques contre des pétroliers pourrait le faire grimper.",
+      "summary_en": "Goldman Sachs expects global crude freight rates to keep moderating through 2027; the global average rate eased to around $15 per barrel in November, still about five times its 2025 average. Nearly 25% of loading capacity among active tankers is idle and fleet capacity is forecast to grow 6% to 8% annually in 2027 and 2028. A Middle East peace deal is the biggest downside risk to freight, while escalating tanker attacks could push rates higher.",
+      "url": "https://www.investing.com/news/commodities-news/will-a-global-tanker-shortage-eventually-constrain-crude-oil-production-5084103"
+    },
+    {
       "assets": [
         "usoil",
         "xauusd",
         "usd"
       ],
-      "title": "Ormuz : l'Iran affirme que cinq pétroliers ont heurté des mines, Washington nie que des navires aient été touchés",
-      "title_en": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+      "date": "2026-12-13",
+      "impact": "high",
+      "source": "Investing.com (Reuters)",
       "summary": "Les Gardiens de la révolution iraniens affirment que cinq pétroliers ont heurté des mines navales et pris feu dans le détroit d'Ormuz depuis tôt dimanche, et disent avoir abattu un drone américain MQ-9 et capturé un MQM-170. Le Commandement central américain (CENTCOM) dément : aucun navire n'a été touché et les routes de transit principales restent dégagées. Cette affirmation contestée ravive le risque sur l'offre de pétrole juste avant la réouverture des contrats à terme dimanche soir, après la chute de 5 % du brut vendredi.",
       "summary_en": "Iran's Revolutionary Guards say five tankers struck naval mines and caught fire in the Strait of Hormuz since early Sunday, and claim the US lost an MQ-9 drone and that they captured an MQM-170. US Central Command denies it, saying no ships were hit and primary transit routes remain clear. The disputed claim revives oil-supply risk just before futures reopen Sunday evening, after crude's 5% drop on Friday.",
+      "time": "15:36",
+      "title": "Ormuz : l'Iran affirme que cinq pétroliers ont heurté des mines, Washington nie que des navires aient été touchés",
+      "title_en": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
       "url": "https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
     },
     {
-      "date": "2026-12-13",
-      "time": "05:23",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
         "audusd",
         "nzdusd"
       ],
-      "title": "Citi après la Fed : acheter le dollar, surtout contre l'euro et le dollar australien",
-      "title_en": "Citi's post-FOMC FX playbook: buy the dollar, especially against the euro and Australian dollar",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Citi conseille de profiter du recul du dollar après la réunion de la Fed pour l'acheter, particulièrement contre le dollar australien et l'euro, en raison d'un biais restrictif persistant de la Fed vers 2027 : huit membres prévoient 75 points de base de hausses supplémentaires l'an prochain. La banque juge que la BCE et la RBA sont plus contraintes et que les devises sensibles au risque (AUD, NZD) pourraient encore glisser. Prochain test : l'IPC américain de jeudi, où le marché attend une hausse de 0,2 % de l'inflation de base sur un mois.",
       "summary_en": "Citi advises buying the dollar after its post-Fed dip, particularly against the Australian dollar and the euro, citing a persistent Fed tightening bias into 2027: eight policymakers project an additional 75 basis points of hikes next year. The bank sees the ECB and RBA as more constrained and says risk-sensitive currencies (AUD, NZD) could weaken further. Next test: Thursday's U.S. CPI, where markets expect a 0.2% monthly rise in core inflation.",
+      "time": "05:23",
+      "title": "Citi après la Fed : acheter le dollar, surtout contre l'euro et le dollar australien",
+      "title_en": "Citi's post-FOMC FX playbook: buy the dollar, especially against the euro and Australian dollar",
       "url": "https://ng.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-2858557"
     },
     {
-      "date": "2026-12-13",
-      "time": "04:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Analystes et IA : Micron et Tesla dégradés, Meta, Amazon, Alphabet et Broadcom parmi les choix pour 2027",
-      "title_en": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Bernstein abaisse Micron à « performance de marché » et coupe sa cible à 760 $ (contre 1 300 $), s'attendant à un sommet des prix de la mémoire puis à une normalisation en 2028. BNP Paribas fait passer Tesla à « sous-performance » avec une cible de 268 $ (contre 420 $) après la fin des pourparlers de fusion avec SpaceX. JPMorgan désigne Meta, Amazon et Alphabet comme ses choix Internet pour 2027 et Citi nomme Broadcom, des noms lourds dans le Nasdaq et le S&P 500.",
       "summary_en": "Bernstein cut Micron to Market-Perform and lowered its target to $760 from $1,300, expecting memory prices to peak and normalize in 2028. BNP Paribas cut Tesla to Underperform with a $268 target (from $420) after the end of merger talks with SpaceX. JPMorgan named Meta, Amazon and Alphabet its top internet picks for 2027 and Citi picked Broadcom, heavyweights in the Nasdaq and S&P 500.",
+      "time": "04:00",
+      "title": "Analystes et IA : Micron et Tesla dégradés, Meta, Amazon, Alphabet et Broadcom parmi les choix pour 2027",
+      "title_en": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
       "url": "https://ca.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5010852"
     },
     {
-      "date": "2026-12-12",
-      "time": "15:21",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "eurusd",
         "xauusd",
         "usd"
       ],
-      "title": "ING : les ménages de la zone euro délaissent les dépôts pour les placements; environ 16 % de rendement boursier en 2026",
-      "title_en": "ING: Eurozone households shift from deposits to investments, earning about 16% on equities in 2026",
+      "date": "2026-12-12",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon un rapport d'ING, les investisseurs particuliers de la zone euro ont obtenu en moyenne environ 16 % sur les actions en 2026, loin des quelque 2 % des dépôts bancaires; au premier semestre, les ménages ont placé 137 G€ dans des fonds et FNB contre 84 G€ en dépôts. Les actions américaines ont rapporté 8,4 % en dollars, mais près de 16 % pour un investisseur européen grâce à la vigueur du dollar. Malgré une chute d'environ 30 % de l'or depuis ses sommets de janvier, les particuliers européens en ont acheté net 86 tonnes (environ 13 G$) en neuf mois.",
       "summary_en": "According to an ING report, eurozone retail investors earned an average of about 16% on equities in 2026, far above the roughly 2% on bank deposits; in the first half, households put €137 billion into funds and ETFs versus €84 billion into deposits. U.S. equities returned 8.4% in dollar terms but nearly 16% for euro investors thanks to the stronger dollar. Despite gold falling about 30% from its January highs, European individuals bought a net 86 tonnes (about $13 billion) in the first nine months.",
+      "time": "15:21",
+      "title": "ING : les ménages de la zone euro délaissent les dépôts pour les placements; environ 16 % de rendement boursier en 2026",
+      "title_en": "ING: Eurozone households shift from deposits to investments, earning about 16% on equities in 2026",
       "url": "https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664"
     },
     {
@@ -2592,17 +2606,17 @@
       "url": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
     },
     {
-      "date": "2026-12-12",
-      "time": "12:43",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Un mineur de bitcoin rafle 23,2 BTC (environ 1,1 M$) égarés à la suite d'une erreur de transfert",
-      "title_en": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "date": "2026-12-12",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Un mineur non identifié a réclamé 23,2 BTC, d'une valeur d'environ 1,1 M$, restés immobiles pendant plus de dix ans puis déplacés dans un transfert de type Taproot mal formé (20 octets au lieu de 32), ce qui permettait à n'importe qui de les dépenser sans signature. La réclamation a été incluse environ 45 heures plus tard dans le bloc 979 794. L'épisode rappelle les risques techniques liés aux transferts de vieux bitcoins, un thème sensible pour le marché crypto qui reste ouvert la fin de semaine.",
       "summary_en": "An unidentified miner claimed 23.2 BTC, worth about $1.1 million, that had sat untouched for over a decade before being moved in a malformed Taproot-style transfer (20 bytes instead of 32), letting anyone spend the funds without a signature. The claim was included about 45 hours later in block 979,794. The episode highlights technical risks around moving old bitcoin, a sensitive theme for the crypto market, which stays open on weekends.",
+      "time": "12:43",
+      "title": "Un mineur de bitcoin rafle 23,2 BTC (environ 1,1 M$) égarés à la suite d'une erreur de transfert",
+      "title_en": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
       "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
     },
     {
@@ -3111,24 +3125,6 @@
       "title": "Pas encore de rallye du père Noël : Barclays voit plus de risque baissier pour les actions",
       "title_en": "No Santa rally yet: Barclays flags more equity downside, defence bright spot",
       "url": "https://www.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5081244"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "usd",
-        "usdjpy",
-        "audusd"
-      ],
-      "date": "2026-12-11",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Le rendement du Trésor américain à 10 ans est tombé à un creux de deux semaines de 4,883 % en séance asiatique, sous la barre des 5 %, tandis que le 10 ans japonais chute à 2,536 % et l'australien à 4,703 %. Les investisseurs fuient la techno après la pause du chantier de centre de données de Nscale en Virginie-Occidentale, faute de financement; les contrats sur le Nasdaq cèdent 0,9 %. La baisse des taux longs contraste avec la hausse de la Fed (4 %–4,25 %), ce qui aplatit la courbe et pèse sur l'appétit pour le risque.",
-      "summary_en": "The US 10-year Treasury yield fell to a two-week low of 4.883% in Asian hours, below 5%, while Japan's 10-year dropped to 2.536% and Australia's to 4.703%. Investors fled tech after Nscale paused its West Virginia data-centre build for lack of financing; Nasdaq futures were down 0.9%. Falling long-end yields despite the Fed's hike to 4%–4.25% flatten the curve and weigh on risk appetite.",
-      "time": "01:09",
-      "title": "Les obligations mondiales s'envolent : le 10 ans américain glisse à 4,883 % sur la déroute du financement de l'IA",
-      "title_en": "Global bonds surge as AI financing rout sends investors fleeing tech; US 10-year yield slips to 4.883%",
-      "url": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097"
     }
   ],
   "live": {
