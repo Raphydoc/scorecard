@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:42:08Z",
+  "updatedAt": "2026-12-13T20:47:24Z",
   "econ": {
     "values": {
       "adp": {
@@ -2498,6 +2498,38 @@
   },
   "news": [
     {
+      "date": "2026-12-13",
+      "time": "05:23",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "usd",
+        "eurusd",
+        "audusd",
+        "nzdusd"
+      ],
+      "title": "Citi après la Fed : acheter le dollar, surtout contre l'euro et le dollar australien",
+      "title_en": "Citi's post-FOMC FX playbook: buy the dollar, especially against the euro and Australian dollar",
+      "summary": "Citi conseille de profiter du recul du dollar après la réunion de la Fed pour l'acheter, particulièrement contre le dollar australien et l'euro, en raison d'un biais restrictif persistant de la Fed vers 2027 : huit membres prévoient 75 points de base de hausses supplémentaires l'an prochain. La banque juge que la BCE et la RBA sont plus contraintes et que les devises sensibles au risque (AUD, NZD) pourraient encore glisser. Prochain test : l'IPC américain de jeudi, où le marché attend une hausse de 0,2 % de l'inflation de base sur un mois.",
+      "summary_en": "Citi advises buying the dollar after its post-Fed dip, particularly against the Australian dollar and the euro, citing a persistent Fed tightening bias into 2027: eight policymakers project an additional 75 basis points of hikes next year. The bank sees the ECB and RBA as more constrained and says risk-sensitive currencies (AUD, NZD) could weaken further. Next test: Thursday's U.S. CPI, where markets expect a 0.2% monthly rise in core inflation.",
+      "url": "https://ng.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-2858557"
+    },
+    {
+      "date": "2026-12-13",
+      "time": "04:00",
+      "source": "Investing.com",
+      "impact": "med",
+      "assets": [
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "Analystes et IA : Micron et Tesla dégradés, Meta, Amazon, Alphabet et Broadcom parmi les choix pour 2027",
+      "title_en": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+      "summary": "Bernstein abaisse Micron à « performance de marché » et coupe sa cible à 760 $ (contre 1 300 $), s'attendant à un sommet des prix de la mémoire puis à une normalisation en 2028. BNP Paribas fait passer Tesla à « sous-performance » avec une cible de 268 $ (contre 420 $) après la fin des pourparlers de fusion avec SpaceX. JPMorgan désigne Meta, Amazon et Alphabet comme ses choix Internet pour 2027 et Citi nomme Broadcom, des noms lourds dans le Nasdaq et le S&P 500.",
+      "summary_en": "Bernstein cut Micron to Market-Perform and lowered its target to $760 from $1,300, expecting memory prices to peak and normalize in 2028. BNP Paribas cut Tesla to Underperform with a $268 target (from $420) after the end of merger talks with SpaceX. JPMorgan named Meta, Amazon and Alphabet its top internet picks for 2027 and Citi picked Broadcom, heavyweights in the Nasdaq and S&P 500.",
+      "url": "https://ca.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5010852"
+    },
+    {
       "date": "2026-12-12",
       "time": "15:21",
       "source": "Investing.com",
@@ -3096,40 +3128,6 @@
       "title": "Nvidia teste ses plus bas : -5,5 % à 125,57 $ jeudi, nouveau recul après la clôture",
       "title_en": "Nvidia shares test post-Huang departure lows as AI fears mount",
       "url": "https://ca.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5008550"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500"
-      ],
-      "date": "2026-12-11",
-      "impact": "high",
-      "source": "Investing.com",
-      "summary": "Les valeurs technologiques asiatiques chutent vendredi : l'indice de Taïwan perd 4,7 %, le KOSPI 4,8 % et le Nikkei 3,3 %, avec SK Hynix (-7,5 %), Samsung (-5,2 %) et TSMC (-4 %) en tête des reculs. Les doutes sur la rentabilité des dépenses en infrastructures d'IA (projet de centre de données suspendu par Nscale, 18 projets retardés au Texas) et la perspective d'autres hausses de la Fed pèsent. Les contrats à terme du Nasdaq 100 cèdent 0,8 % et ceux du S&P 500 0,4 %.",
-      "summary_en": "Asian tech stocks slid Friday: Taiwan fell 4.7%, the KOSPI 4.8% and the Nikkei 3.3%, led by SK Hynix (-7.5%), Samsung (-5.2%) and TSMC (-4%). Doubts about returns on AI infrastructure spending (Nscale pausing a data centre project, 18 projects delayed in Texas) and expectations of more Fed hikes weighed. Nasdaq 100 futures fell 0.8% and S&P 500 futures 0.4%.",
-      "time": "00:26",
-      "title": "Les puces asiatiques s'effondrent : SK Hynix -7,5 %, TSMC -4 %, Taïwan -4,7 % sur fond de craintes liées à l'IA",
-      "title_en": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
-      "url": "https://in.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5752783"
-    },
-    {
-      "assets": [
-        "usd",
-        "usdjpy",
-        "audusd",
-        "nzdusd",
-        "eurusd",
-        "gbpusd"
-      ],
-      "date": "2026-12-10",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Le dollar américain, près d'un sommet de 21 mois (indice à 105,63), se dirige vers une septième hausse hebdomadaire d'affilée après son plus fort gain quotidien de l'année jeudi. L'USD/JPY se tient vers 161,53 alors que la ministre des Finances Satsuki Katayama répète que Tokyo est prêt à intervenir; la BoJ devrait relever son taux à 1,5 % les 17 et 18 décembre. Le NZD/USD (0,5349) touche son plus bas depuis 2009 et l'AUD/USD (0,6490) son plus bas en environ un an.",
-      "summary_en": "The US dollar, near a 21-month high (index at 105.63), is headed for a seventh straight weekly gain after its biggest daily rise of the year on Thursday. USD/JPY sits near 161.53 as Finance Minister Satsuki Katayama repeated Tokyo is ready to intervene; the BoJ is expected to raise rates to 1.5% on Dec. 17-18. NZD/USD (0.5349) hit its weakest since 2009 and AUD/USD (0.6490) its lowest in about a year.",
-      "time": "23:54",
-      "title": "Le dollar vise une 7e semaine de hausse; le kiwi au plus bas depuis 2009, Tokyo prêt à intervenir",
-      "title_en": "Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low",
-      "url": "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
     }
   ],
   "live": {
