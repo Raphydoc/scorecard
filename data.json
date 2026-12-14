@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:19:28Z",
+  "updatedAt": "2026-12-14T13:42:40Z",
   "econ": {
     "values": {
       "adp": {
@@ -2499,9 +2499,22 @@
   "news": [
     {
       "date": "2026-12-14",
-      "time": "06:11",
-      "source": "Investing.com (Reuters)",
+      "time": "07:15",
+      "source": "CoinDesk",
       "impact": "med",
+      "assets": [
+        "btcusd",
+        "usd",
+        "nasdaq",
+        "spx500"
+      ],
+      "title": "Le marché obligataire envoie un signal que les actifs à risque pourraient ne pas aimer, prévient CoinDesk",
+      "title_en": "The bond market is trying to tell us something, and risk assets may not like it",
+      "summary": "Le bitcoin se négocie vers 46 875 $, après un creux d'environ 45 636 $ vendredi. L'écart 2 ans-5 ans du Trésor est passé sous zéro la semaine dernière, son niveau le plus négatif en deux ans, et l'écart 2 ans-10 ans n'est plus qu'à 12 points de base de l'inversion; six des huit inversions 2-10 ans ont précédé une récession de 6 à 23 mois. Malgré tout, les FNB américains au comptant sur le bitcoin ont attiré près de 571 M$ la semaine dernière.",
+      "summary_en": "Bitcoin trades near $46,875 after a Friday low around $45,636. The Treasury 2s5s spread dipped below zero last week, its most negative in two years, and the 2s10s is 12 basis points from inversion; six of eight 2s10s inversions preceded recessions by six to 23 months. Still, U.S. spot bitcoin ETFs drew nearly $571 million last week.",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it"
+    },
+    {
       "assets": [
         "spx500",
         "us30",
@@ -2509,33 +2522,33 @@
         "rut",
         "usoil"
       ],
-      "title": "Contrats à terme : Wall Street cherche une direction après la vente sur l'IA; Anthropic recule de 3,1 % avant l'ouverture",
-      "title_en": "US stock futures muted as AI stocks steady after selloff; Anthropic down 3.1% premarket",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Vers 5 h 30 (HE), les E-minis du Dow gagnaient 140 points (+0,29 %) et ceux du S&P 500 0,19 %, tandis que ceux du Nasdaq 100 cédaient 0,08 %, après une deuxième semaine de pertes alimentée par les craintes liées à l'IA et la hausse de taux de 25 pb de la Fed. Anthropic glissait de 3,1 % avant l'ouverture malgré des avis surtout favorables de Morgan Stanley et Jefferies à la fin de la période de silence post-PAPE; Nvidia était stable. La semaine compte l'IPP, les ventes au détail, les résultats d'Oracle et de Micron et un discours d'Alberto Musalem (Fed de St. Louis) aujourd'hui.",
       "summary_en": "Around 5:30 a.m. ET, Dow E-minis were up 140 points (0.29%) and S&P 500 E-minis 0.19%, while Nasdaq 100 E-minis slipped 0.08%, after a second weekly loss driven by AI worries and the Fed's 25-basis-point hike. Anthropic fell 3.1% premarket despite largely bullish ratings from Morgan Stanley and Jefferies after its post-IPO quiet period ended; Nvidia was flat. The week brings PPI, retail sales, Oracle and Micron earnings, and comments from St. Louis Fed President Alberto Musalem today.",
+      "time": "06:11",
+      "title": "Contrats à terme : Wall Street cherche une direction après la vente sur l'IA; Anthropic recule de 3,1 % avant l'ouverture",
+      "title_en": "US stock futures muted as AI stocks steady after selloff; Anthropic down 3.1% premarket",
       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
     },
     {
-      "date": "2026-12-14",
-      "time": "05:24",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "eurusd",
         "gbpusd",
         "usoil"
       ],
-      "title": "Les Bourses européennes ouvrent en hausse, portées par les banques et l'automobile; Puma chute de 12,5 %",
-      "title_en": "European shares open higher on strength in banks, autos; Puma falls",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Le STOXX 600 gagne 0,23 % à 645,15 points vers 10 h GMT après avoir clôturé vendredi à un creux de deux semaines; l'énergie monte de 0,9 % avec le rebond du pétrole depuis ses creux de quatre mois et les banques de 0,7 %. L'automobile avance de 1 % (BMW +3,4 %, Volkswagen +3,7 %) après un relèvement de Barclays, tandis que Puma glisse de 12,5 % sur un avertissement de perte. La BCE devrait relever ses taux d'un quart de point jeudi, une semaine après la Fed.",
       "summary_en": "The STOXX 600 rose 0.23% to 645.15 points by 1001 GMT after ending Friday at a two-week low; energy gained 0.9% as oil rebounded from four-month lows and banks rose 0.7%. Autos climbed 1% (BMW +3.4%, Volkswagen +3.7%) after a Barclays upgrade, while Puma slid 12.5% on a wider-loss warning. The ECB is widely expected to deliver a quarter-point hike on Thursday, a week after the Fed.",
+      "time": "05:24",
+      "title": "Les Bourses européennes ouvrent en hausse, portées par les banques et l'automobile; Puma chute de 12,5 %",
+      "title_en": "European shares open higher on strength in banks, autos; Puma falls",
       "url": "https://investing.com/news/economy-news/european-shares-open-higher-on-strength-in-banksautos-puma-falls-5084622"
     },
     {
-      "date": "2026-12-14",
-      "time": "05:16",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd",
         "gbpusd",
@@ -2543,17 +2556,17 @@
         "usdjpy",
         "usd"
       ],
-      "title": "Crypto, semaine à venir : décisions de la BCE, de la BoE et de la BoJ, et test de Glamsterdam pour Ethereum",
-      "title_en": "ECB, BOE and BOJ rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin se négocie près de 47 434 $; un analyste cité situe un support à 45 000 $, avec un possible retest vers 41 000 $ s'il cède, et 50 000 $ à reprendre pour inverser la tendance. Au menu : PPI américain mardi (est. -0,2 % m/m), CPI britannique mercredi (est. 3,7 %), puis BoE (est. 4,25 %) et BCE (refi est. 2,90 %) jeudi, et BoJ (est. 1,5 %). La mise à jour Glamsterdam d'Ethereum s'active mardi sur le réseau de test Hoodi, le dernier avant le réseau principal.",
       "summary_en": "Bitcoin trades near $47,434; a quoted analyst sees support at $45,000, a possible retest near $41,000 if it breaks, and $50,000 needed for a trend reversal. On deck: U.S. PPI Tuesday (est. -0.2% m/m), U.K. CPI Wednesday (est. 3.7%), then BoE (est. 4.25%) and ECB (refi est. 2.90%) Thursday, and the BoJ (est. 1.5%). Ethereum's Glamsterdam upgrade activates Tuesday on the Hoodi testnet, the last before mainnet.",
+      "time": "05:16",
+      "title": "Crypto, semaine à venir : décisions de la BCE, de la BoE et de la BoJ, et test de Glamsterdam pour Ethereum",
+      "title_en": "ECB, BOE and BOJ rate decisions, Ethereum's Glamsterdam test: Crypto Week Ahead",
       "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead"
     },
     {
-      "date": "2026-12-14",
-      "time": "05:08",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
@@ -2563,17 +2576,17 @@
         "gbpusd",
         "usdjpy"
       ],
-      "title": "Cinq choses à surveiller cette semaine : déblocage d'actions d'Anthropic, Oracle et Micron, BCE, BoE et BoJ",
-      "title_en": "Five things to watch in markets in the week ahead",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Environ 303 millions d'actions d'Anthropic, évaluées à 35 à 37 G$, pourront être vendues dès le 15 décembre; Oracle publie ses résultats lundi après la clôture et Micron jeudi. La BCE, la Banque d'Angleterre et la Banque du Japon devraient relever leurs taux, et l'IPP américain de novembre est attendu après la plus forte hausse annuelle en quatre ans le mois précédent. Plusieurs membres de la Fed (Musalem, Bowman, Williams) s'exprimeront et Trump rencontre Xi au G20 en Floride.",
       "summary_en": "About 303 million Anthropic shares, worth $35-37 billion, become eligible for sale from Dec. 15; Oracle reports after Monday's close and Micron on Thursday. The ECB, Bank of England and Bank of Japan are expected to raise rates, and U.S. November PPI is due after the prior reading posted its largest annual gain in four years. Fed officials Musalem, Bowman and Williams speak, and Trump meets Xi at the G20 in Florida.",
+      "time": "05:08",
+      "title": "Cinq choses à surveiller cette semaine : déblocage d'actions d'Anthropic, Oracle et Micron, BCE, BoE et BoJ",
+      "title_en": "Five things to watch in markets in the week ahead",
       "url": "https://investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5084738"
     },
     {
-      "date": "2026-12-14",
-      "time": "04:17",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
@@ -2581,33 +2594,33 @@
         "gbpusd",
         "xauusd"
       ],
-      "title": "Les obligations mondiales reprennent leur souffle avant la série de décisions des banques centrales",
-      "title_en": "Global bonds catch breath ahead of central bank gauntlet",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Le rendement du 10 ans américain se stabilise autour de 4,9 %, le Bund allemand est stable à 3,123 % et le JGB 10 ans japonais monte à 2,565 %, sa première hausse en six séances. Les marchés attendent une hausse de 25 points de base de la BCE jeudi (taux de dépôt à 2,75 %) et de la BoJ vendredi (à 1,50 %), tandis que la décision de la Banque d'Angleterre s'annonce beaucoup plus serrée. La Fed et la Banque du Canada ont relevé leurs taux la semaine dernière.",
       "summary_en": "The U.S. 10-year yield steadied around 4.9%, the German Bund was flat at 3.123% and Japan's 10-year JGB rose to 2.565%, its first gain in six sessions. Markets expect 25 bp hikes from the ECB on Thursday (deposit rate to 2.75%) and the BoJ on Friday (to 1.50%), while the Bank of England decision looks far more finely balanced. The Fed and Bank of Canada hiked last week.",
+      "time": "04:17",
+      "title": "Les obligations mondiales reprennent leur souffle avant la série de décisions des banques centrales",
+      "title_en": "Global bonds catch breath ahead of central bank gauntlet",
       "url": "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
     },
     {
-      "date": "2026-12-14",
-      "time": "04:14",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd",
         "nasdaq",
         "usd"
       ],
-      "title": "Le bitcoin glisse sous 47 000 $ alors que la dette adossée aux puces d'IA atteint 232 G$",
-      "title_en": "AI chip-backed debt reaches $232 billion as bitcoin falls below $47,000",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin a reculé vers 46 500 $ lundi matin, en baisse d'environ 3 %, dans le sillage des valeurs technologiques : le Nasdaq 100 est à environ 17 % sous son sommet et le S&P 500 à plus de 10 % sous son record d'octobre. Les prêts garantis par des puces d'IA atteignent 232 G$, presque tous levés en 2026 (Financial Times). Avec la Fed à 4,00 %–4,25 % et plus de 80 % de probabilité d'une autre hausse en janvier, le DXY au-dessus de 105 pèse sur les actifs risqués.",
       "summary_en": "Bitcoin slid toward $46,500 Monday morning, down about 3%, tracking tech stocks: the Nasdaq 100 is about 17% below its peak and the S&P 500 more than 10% below its October record. Loans backed by AI chips have reached $232 billion, almost all raised in 2026 (Financial Times). With the Fed at 4.00%–4.25% and over 80% odds of another hike in January, a DXY above 105 weighs on risk assets.",
+      "time": "04:14",
+      "title": "Le bitcoin glisse sous 47 000 $ alors que la dette adossée aux puces d'IA atteint 232 G$",
+      "title_en": "AI chip-backed debt reaches $232 billion as bitcoin falls below $47,000",
       "url": "https://coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
     },
     {
-      "date": "2026-12-14",
-      "time": "03:14",
-      "source": "Investing.com (ING)",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
@@ -2615,34 +2628,34 @@
         "usdjpy",
         "gbpusd"
       ],
-      "title": "ING : les devises cycliques restent vulnérables; l'EUR/USD pourrait glisser vers 1,07",
-      "title_en": "FX Outlook: Activity currencies remain vulnerable",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (ING)",
       "summary": "ING juge le DXY suracheté mais voit encore un potentiel vers 106,50 cette semaine, et l'EUR/USD pourrait reculer vers 1,07 (résistance à 1,0880/0900). Le dollar australien figure parmi les pires devises du G10 depuis le virage restrictif de la Fed début novembre. ING attend des hausses de la BCE, de la BoE et de la BoJ (à 1,50 % vendredi) et situe une zone d'intervention possible États-Unis–Japon vers 162-164 sur l'USD/JPY.",
       "summary_en": "ING sees the DXY as overbought but still able to push toward 106.50 this week, while EUR/USD could fall toward 1.07 (resistance at 1.0880/0900). The Australian dollar has been among the worst G10 performers since the Fed's hawkish turn in early November. ING expects hikes from the ECB, BoE and BoJ (to 1.50% on Friday) and sees a possible joint US-Japan intervention zone around 162-164 in USD/JPY.",
+      "time": "03:14",
+      "title": "ING : les devises cycliques restent vulnérables; l'EUR/USD pourrait glisser vers 1,07",
+      "title_en": "FX Outlook: Activity currencies remain vulnerable",
       "url": "https://www.investing.com/analysis/fx-daily-activity-currencies-remain-vulnerable-200693493"
     },
     {
-      "date": "2026-12-14",
-      "time": "02:00",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdjpy",
         "usoil",
         "xauusd",
         "usd"
       ],
-      "title": "Tokyo : le Nikkei 225 clôture en hausse de 2,00 %, porté par SoftBank et Lasertec",
-      "title_en": "Japan stocks higher at close of trade; Nikkei 225 up 2.00%",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Nikkei 225 a gagné 2,00 % lundi, mené par Tokyo Electric Power (+7,93 %), Lasertec (+6,49 %) et SoftBank Group (+5,85 %), tandis que les assureurs Tokio Marine (−4,83 %) et Sompo (−3,37 %) reculaient. L'USD/JPY montait de 0,13 % à 161,58, le WTI de 0,97 % à 77,29 $ et l'or (février) cédait 0,32 % à 3 731,70 $. Le yen reste près des niveaux jugés propices à une intervention avant la décision de la BoJ vendredi.",
       "summary_en": "The Nikkei 225 gained 2.00% on Monday, led by Tokyo Electric Power (+7.93%), Lasertec (+6.49%) and SoftBank Group (+5.85%), while insurers Tokio Marine (−4.83%) and Sompo (−3.37%) fell. USD/JPY rose 0.13% to 161.58, WTI rose 0.97% to $77.29 and February gold slipped 0.32% to $3,731.70. The yen remains near levels seen as prone to intervention ahead of Friday's BoJ decision.",
+      "time": "02:00",
+      "title": "Tokyo : le Nikkei 225 clôture en hausse de 2,00 %, porté par SoftBank et Lasertec",
+      "title_en": "Japan stocks higher at close of trade; Nikkei 225 up 2.00%",
       "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-200-5084435"
     },
     {
-      "date": "2026-12-14",
-      "time": "01:52",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "usdjpy",
@@ -2650,31 +2663,31 @@
         "eurusd",
         "gbpusd"
       ],
-      "title": "Le dollar se maintient près d'un sommet de 21 mois avant une semaine chargée en banques centrales",
-      "title_en": "Dollar holds near 21-month high ahead of central bank-packed week",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'indice du dollar reste près de son plus haut depuis mars 2025 après la hausse de taux de la Fed la semaine dernière; le USD/JPY est stable à 161,39, au-dessus du seuil de 160 qui avait déclenché une intervention plus tôt cette année, et l'AUD/USD recule de 0,18 %. Selon le CME FedWatch, les marchés voient 83 % de chances d'une autre hausse de 25 pb fin janvier et 52,1 % d'une hausse additionnelle en mars. La Banque du Japon devrait porter son taux à 1,50 %, et la BCE et la Banque d'Angleterre devraient aussi relever leurs taux.",
       "summary_en": "The dollar index holds near its highest since March 2025 after last week's Fed rate hike; USD/JPY is flat at 161.39, above the 160 level that drew intervention earlier this year, and AUD/USD is down 0.18%. CME FedWatch shows an 83% chance of another 25 bp hike in late January and 52.1% of an additional hike in March. The BOJ is expected to lift rates to 1.50%, and the ECB and Bank of England are also expected to hike.",
+      "time": "01:52",
+      "title": "Le dollar se maintient près d'un sommet de 21 mois avant une semaine chargée en banques centrales",
+      "title_en": "Dollar holds near 21-month high ahead of central bank-packed week",
       "url": "https://ph.investing.com/news/forex-news/dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-2751291"
     },
     {
-      "date": "2026-12-14",
-      "time": "01:29",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Bitcoin : les ventes forcées sont terminées, selon l'analyste qui avait prédit la chute depuis 126 000 $",
-      "title_en": "BTC's forced selling is over, says analyst who called the crash from $126,000",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Markus Thielen (10x Research) estime que la vague de ventes du début décembre est terminée : le creux de 40 864 $ du 5 décembre est tombé dans sa zone cible de 39 000 à 41 000 $, et les FNB bitcoin au comptant américains ont attiré 570,89 M$ la semaine dernière, mettant fin à six semaines de sorties de plus de 6 G$. La volatilité implicite à 30 jours est retombée sous 70 % (près de 150 % début décembre), mais les volumes restent minces; un passage sous 40 864 $ invaliderait ce scénario.",
       "summary_en": "Markus Thielen (10x Research) says early-December forced selling appears over: the Dec. 5 low of $40,864 fell within his $39,000-$41,000 target zone, and U.S. spot bitcoin ETFs took in $570.89 million last week, ending six weeks of outflows totaling over $6 billion. 30-day implied volatility fell below 70% from a near-150% record, but volume is thin; a break below $40,864 would invalidate the call.",
+      "time": "01:29",
+      "title": "Bitcoin : les ventes forcées sont terminées, selon l'analyste qui avait prédit la chute depuis 126 000 $",
+      "title_en": "BTC's forced selling is over, says analyst who called the crash from $126,000",
       "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
     },
     {
-      "date": "2026-12-14",
-      "time": "00:39",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
@@ -2682,119 +2695,119 @@
         "usdjpy",
         "gbpusd"
       ],
-      "title": "Morning Bid : une rafale de banques centrales face à Nvidia",
-      "title_en": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "La BCE, la Banque du Japon et la Banque d'Angleterre devraient relever leurs taux de 25 points de base cette semaine (la BoE étant la plus incertaine), tandis que la Suède et la Norvège resteraient en pause. Les contrats à terme impliquent environ 90 % de chances d'une autre hausse de la BCE à 3,0 % d'ici juillet, et la BoJ est quasi certaine de monter à 1,5 % vendredi. Nvidia, qui a perdu près de la moitié de sa valeur (2 800 G$ de capitalisation) depuis son sommet d'octobre, reste sous pression avant le témoignage jeudi du secrétaire au Commerce Howard Lutnick sur les exportations de puces vers la Chine.",
       "summary_en": "The ECB, Bank of Japan and Bank of England are expected to raise rates by 25 basis points this week (the BoE seen as a closer call), while Sweden and Norway are seen on hold. Futures imply around a 90% chance of a further ECB move to 3.0% by July, and the BoJ is near certain to hike to 1.5% on Friday. Nvidia, which has almost halved in value ($2.8 trillion in market cap) since its October peak, stays in focus ahead of Commerce Secretary Howard Lutnick's testimony Thursday on chip export restrictions to China.",
+      "time": "00:39",
+      "title": "Morning Bid : une rafale de banques centrales face à Nvidia",
+      "title_en": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
       "url": "https://investing.com/news/economy-news/morning-bid-fistful-of-central-banks-shoot-it-out-with-nvidia-5084328"
     },
     {
-      "date": "2026-12-14",
-      "time": "00:21",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usdjpy"
       ],
-      "title": "Japon : la Chambre haute adopte la baisse temporaire de la taxe de vente sur les aliments",
-      "title_en": "Japan upper house passes bill for temporary sales tax cut on food items",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "La Chambre haute du Japon a adopté lundi la loi qui abaisse pendant deux ans la taxe à la consommation sur les aliments, de 8 % à 1 %, à compter d'avril prochain. Mesure phare de la première ministre Sanae Takaichi pour soutenir une économie fragile, elle aidera les ménages mais alourdira des finances publiques déjà détériorées, un enjeu suivi pour le yen et les obligations japonaises à l'approche de la décision de la Banque du Japon.",
       "summary_en": "Japan's upper house on Monday passed legislation for a scheduled two-year cut in the consumption tax on food items, to 1% from 8%, starting in April next year. A flagship policy of Prime Minister Sanae Takaichi to support a fragile economy, it will help households but strain already worsening public finances, a point watched for the yen and Japanese bonds ahead of the Bank of Japan decision.",
+      "time": "00:21",
+      "title": "Japon : la Chambre haute adopte la baisse temporaire de la taxe de vente sur les aliments",
+      "title_en": "Japan upper house passes bill for temporary sales tax cut on food items",
       "url": "https://www.investing.com/news/economy-news/japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items-5084307"
     },
     {
-      "date": "2026-12-13",
-      "time": "23:52",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usdjpy"
       ],
-      "title": "Japon : le moral des entreprises atteint un sommet de 35 ans au Tankan de décembre",
-      "title_en": "Japan business sentiment hits 35-year high in December quarter - Tankan survey",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'indice des grands manufacturiers du Tankan de la Banque du Japon grimpe à +27 (contre +24 en septembre et +26 prévu), son plus haut depuis mai 1991; celui des grands non-manufacturiers passe à +36 (contre +35). Les investissements prévus des grands manufacturiers augmentent de 11,4 %. Cette vigueur donne à la BoJ de la marge pour continuer de monter ses taux; une hausse de 25 points de base est largement attendue cette semaine, ce qui compte pour le yen.",
       "summary_en": "The Bank of Japan's Tankan large manufacturers index rose to +27 (from +24 in September, forecast +26), the highest since May 1991; large non-manufacturers rose to +36 (from +35). Large manufacturers' capex plans rose 11.4%. The strength gives the BoJ room to keep raising rates, with a 25-basis-point hike widely expected this week, which matters for the yen.",
+      "time": "23:52",
+      "title": "Japon : le moral des entreprises atteint un sommet de 35 ans au Tankan de décembre",
+      "title_en": "Japan business sentiment hits 35-year high in December quarter - Tankan survey",
       "url": "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
     },
     {
-      "date": "2026-12-13",
-      "time": "23:30",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd",
         "usd"
       ],
-      "title": "L'or recule, pesé par un dollar plus fort et une Fed perçue comme restrictive",
-      "title_en": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'or recule en début de séance asiatique, freiné par la vigueur du dollar et des perspectives restrictives de la Fed, selon Investing.com. L'article n'a pas pu être lu en entier; ce résumé reprend seulement le titre. Un dollar plus fort et des taux plus élevés réduisent l'attrait du métal jaune, qui ne verse pas de rendement.",
       "summary_en": "Gold slipped early in Asian trading, weighed by a stronger dollar and a hawkish Fed outlook, according to Investing.com. The full article could not be read; this summary only reflects the headline. A stronger dollar and higher rates reduce the appeal of non-yielding bullion.",
+      "time": "23:30",
+      "title": "L'or recule, pesé par un dollar plus fort et une Fed perçue comme restrictive",
+      "title_en": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
       "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267"
     },
     {
-      "date": "2026-12-13",
-      "time": "22:40",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "usdjpy"
       ],
-      "title": "Les Bourses asiatiques montent, portées par le rebond des fabricants de puces; les craintes liées à l'IA persistent",
-      "title_en": "Asia stocks rise as chipmakers rebound; AI concerns remain",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le Nikkei 225 grimpe de 2,1 % et le KOSPI de près de 2 %, menés par SK Hynix (+4,4 %) et TSMC (+2 %), après le rebond de 1,1 % du Nasdaq vendredi. Les investisseurs restent prudents sur la rentabilité des énormes dépenses en IA, alors que la semaine compte les résultats d'Oracle et de Micron et des hausses de taux de 25 points de base attendues de la Banque du Japon, de la BCE et de la Banque d'Angleterre.",
       "summary_en": "The Nikkei 225 rose 2.1% and the KOSPI nearly 2%, led by SK Hynix (+4.4%) and TSMC (+2%), after the Nasdaq's 1.1% rebound on Friday. Investors remain wary about returns on heavy AI spending, with Oracle and Micron results due this week and 25-basis-point hikes expected from the Bank of Japan, ECB and Bank of England.",
+      "time": "22:40",
+      "title": "Les Bourses asiatiques montent, portées par le rebond des fabricants de puces; les craintes liées à l'IA persistent",
+      "title_en": "Asia stocks rise as chipmakers rebound; AI concerns remain",
       "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5034392"
     },
     {
-      "date": "2026-12-13",
-      "time": "22:04",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "btcusd"
       ],
-      "title": "Le bitcoin plafonne vers 47 000 $, freiné par les taux et les craintes de sécurité",
-      "title_en": "Bitcoin stalls at $47k as rates, security jitters persist",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Le bitcoin recule de 0,2 % à 47 865,1 $ (21 h 42 HE) au début de la séance asiatique, après une hausse de près de 11 % la semaine dernière depuis des creux de près de trois ans. Les taux en hausse et les craintes que l'IA ou l'informatique quantique brisent le chiffrement pèsent; selon Chainalysis, plus de 30 G$ de bitcoins ont quitté des adresses vulnérables en une semaine, dont seulement 3 % sont arrivés directement sur des plateformes d'échange. L'ether gagne 0,5 % à 1 477,84 $.",
       "summary_en": "Bitcoin slipped 0.2% to $47,865.1 (9:42 p.m. ET) as Asian trading began, after rising nearly 11% last week from near three-year lows. Rising rates and fears that AI or quantum computing could break encryption weigh; Chainalysis said over $30 billion in bitcoin moved out of quantum-vulnerable addresses in one week, with only 3% reaching exchanges directly. Ether rose 0.5% to $1,477.84.",
+      "time": "22:04",
+      "title": "Le bitcoin plafonne vers 47 000 $, freiné par les taux et les craintes de sécurité",
+      "title_en": "Bitcoin stalls at $47k as rates, security jitters persist",
       "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-stalls-at-47k-as-rates-security-jitters-persist-5084231"
     },
     {
-      "date": "2026-12-13",
-      "time": "21:30",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "us30",
         "spx500"
       ],
-      "title": "GE Aerospace changera la conception d'un joint des moteurs GE9X du Boeing 777X, selon The Air Current",
-      "title_en": "GE Aerospace to revise engine seal design for Boeing 777X, The Air Current reports",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "GE Aerospace adopte une nouvelle conception du joint intermédiaire (« mid-seal ») des moteurs GE9X destinés au programme 777X de Boeing, selon The Air Current, qui cite des sources proches du dossier. GE aurait informé Boeing et la FAA du changement la semaine dernière; Reuters n'a pas pu vérifier l'information. À surveiller pour Boeing, composante du Dow Jones, à l'ouverture de lundi.",
       "summary_en": "GE Aerospace is moving to a different mid-seal design for the GE9X engines it supplies for Boeing's 777X program, The Air Current reported, citing people close to the matter. GE reportedly told Boeing and the FAA about the change last week; Reuters could not immediately verify the report. Worth watching for Boeing, a Dow Jones component, at Monday's open.",
+      "time": "21:30",
+      "title": "GE Aerospace changera la conception d'un joint des moteurs GE9X du Boeing 777X, selon The Air Current",
+      "title_en": "GE Aerospace to revise engine seal design for Boeing 777X, The Air Current reports",
       "url": "https://www.investing.com/news/stock-market-news/ge-aerospace-to-revise-engine-seal-design-for-boeing-777x-the-air-current-reports-5084214"
     },
     {
-      "date": "2026-12-13",
-      "time": "20:53",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Le pétrole rebondit de son creux de quatre mois par crainte de nouvelles attaques des Houthis",
-      "title_en": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Le WTI gagne 51 cents (0,7 %) à 77,71 $ et le Brent 65 cents (0,8 %) à 85,42 $, après des chutes de 5,8 % et 6 % vendredi et des pertes hebdomadaires de plus de 7 %, au plus bas depuis août. Les Houthis revendiquent cinq opérations contre des cibles saoudiennes, dont le port de Djeddah et une station de pompage de l'oléoduc Est-Ouest. L'AIE a par ailleurs réduit de plus d'un tiers sa prévision d'excédent pétrolier pour 2027.",
       "summary_en": "WTI rose 51 cents (0.7%) to $77.71 and Brent 65 cents (0.8%) to $85.42, after losses of 5.8% and 6% on Friday and weekly drops of over 7% to their lowest since August. The Houthis claimed five operations against Saudi targets, including Jeddah's port and a pumping station on the East-West pipeline. The IEA also cut its 2027 oil surplus forecast by more than a third.",
+      "time": "20:53",
+      "title": "Le pétrole rebondit de son creux de quatre mois par crainte de nouvelles attaques des Houthis",
+      "title_en": "Oil rebounds from four-month lows on fear of more Houthi attacks",
       "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
     },
     {
-      "date": "2026-12-13",
-      "time": "20:26",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usd",
         "eurusd",
@@ -2803,55 +2816,59 @@
         "audusd",
         "nzdusd"
       ],
-      "title": "Le dollar se raffermit avant une rafale de décisions de banques centrales (BCE, BoJ, BoE)",
-      "title_en": "Dollar firms as traders await slew of key central bank decisions",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "L'indice du dollar se tient près d'un sommet de 21 mois à 105,49 après une 7e hausse hebdomadaire de suite (+0,5 %); il gagne plus de 7 % cette année. La BCE, la Banque du Japon et la Banque d'Angleterre devraient toutes relever leurs taux cette semaine (la BoE est plus incertaine). L'EUR/USD est à 1,0783, le GBP/USD à 1,2916, l'USD/JPY à 161,39 (risque d'intervention du Japon) et le NZD/USD à 0,5385, près de son plus bas depuis 2009.",
       "summary_en": "The dollar index held near a 21-month high at 105.49 after a seventh straight weekly gain (+0.5%) and is up more than 7% this year. The ECB, BoJ and BoE are all expected to hike this week, with the BoE a closer call. EUR/USD sat at 1.0783, GBP/USD at 1.2916, USD/JPY at 161.39 (intervention watch) and NZD/USD at 0.5385, near its weakest since 2009.",
+      "time": "20:26",
+      "title": "Le dollar se raffermit avant une rafale de décisions de banques centrales (BCE, BoJ, BoE)",
+      "title_en": "Dollar firms as traders await slew of key central bank decisions",
       "url": "https://investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
     },
     {
-      "date": "2026-12-13",
-      "time": "19:51",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usoil",
         "spx500"
       ],
-      "title": "Baker Hughes cède ses systèmes de pression sous-marins et de surface à Expro pour 3,5 G$",
-      "title_en": "Baker Hughes to sell pressure systems business to Expro in $3.5 billion deal",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Baker Hughes vend son unité SSPS à Expro pour 3,5 G$, dont environ 1,9 G$ en espèces et des actions d'Expro; elle conservera 47 % de l'entité combinée. Le nouveau groupe viserait environ 4,4 G$ de revenus et 150 M$ de synergies annuelles; la clôture est prévue au second semestre 2027. L'opération s'ajoute à la vague de restructurations du secteur pétrolier.",
       "summary_en": "Baker Hughes is selling its SSPS unit to Expro for $3.5 billion, including about $1.9 billion in cash plus Expro shares, and will keep a 47% stake in the combined company. The group targets about $4.4 billion in revenue and $150 million in annual synergies; closing is expected in the second half of 2027. The deal adds to a wave of restructuring in the oil services sector.",
+      "time": "19:51",
+      "title": "Baker Hughes cède ses systèmes de pression sous-marins et de surface à Expro pour 3,5 G$",
+      "title_en": "Baker Hughes to sell pressure systems business to Expro in $3.5 billion deal",
       "url": "https://www.investing.com/news/stock-market-news/baker-hughes-to-sell-pressure-systems-business-to-expro-in-35-billion-deal-5084161"
     },
     {
-      "date": "2026-12-13",
-      "time": "19:20",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500"
       ],
-      "title": "Microsoft signale une panne mondiale de ses services Azure",
-      "title_en": "Microsoft flags outage in Azure services",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Microsoft a indiqué dimanche soir un problème touchant Azure en Amériques, en Europe et en Asie, attribué à la défaillance d'un composant logiciel, sans preuve d'incident de cybersécurité. La panne survient après des problèmes de Microsoft 365 samedi, résolus dimanche matin, et une panne mondiale de plus de deux jours à la mi-novembre. À surveiller pour l'action Microsoft et le Nasdaq à l'ouverture de la semaine.",
       "summary_en": "Microsoft said Sunday evening it identified an issue affecting Azure across the Americas, Europe and Asia, blamed on a failing software component, with no evidence of a cybersecurity event. It follows Microsoft 365 issues on Saturday, resolved by Sunday morning, and a global outage lasting more than two days in mid-November. Worth watching for Microsoft shares and the Nasdaq as the week opens.",
+      "time": "19:20",
+      "title": "Microsoft signale une panne mondiale de ses services Azure",
+      "title_en": "Microsoft flags outage in Azure services",
       "url": "https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153"
     },
     {
-      "date": "2026-12-13",
-      "time": "18:43",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil",
         "gbpusd"
       ],
-      "title": "BP vend ses activités en mer du Nord à Serica Energy pour jusqu'à 3,6 G$",
-      "title_en": "BP to sell North Sea business to Serica Energy for up to $3.6 bln",
+      "date": "2026-12-13",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "BP cède quatre champs en production (ETAP, Glen Lyon, Clair et Clair Ridge) pour 2,45 G$ à la clôture plus jusqu'à 1,15 G$ de paiements conditionnels; Serica reprend environ 1,3 G$ d'obligations de démantèlement. Ces actifs représentent environ 80 000 barils d'équivalent pétrole par jour de la production de BP en 2026; la clôture est prévue d'ici fin 2027. Un recentrage majeur du secteur pétrolier britannique, après 60 ans de production de BP en mer du Nord.",
       "summary_en": "BP is selling four producing fields (ETAP, Glen Lyon, Clair and Clair Ridge) for $2.45 billion at completion plus up to $1.15 billion in contingent payments; Serica assumes about $1.3 billion in decommissioning obligations. The assets account for about 80,000 barrels of oil equivalent per day of BP's 2026 production; completion is expected by end-2027. A major reshaping of the UK oil sector after 60 years of BP North Sea production.",
+      "time": "18:43",
+      "title": "BP vend ses activités en mer du Nord à Serica Energy pour jusqu'à 3,6 G$",
+      "title_en": "BP to sell North Sea business to Serica Energy for up to $3.6 bln",
       "url": "https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141"
     },
     {
@@ -3113,22 +3130,6 @@
       "title": "Titres de la semaine : Broadcom bondit de 11,2 %, Nvidia cède 7,6 %, les banques reculent après la hausse de la Fed",
       "title_en": "Stocks of the week: Broadcom jumps 11.2%, Nvidia sheds 7.6%, banks slide after Fed hike",
       "url": "https://ph.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-2749639"
-    },
-    {
-      "assets": [
-        "nasdaq",
-        "spx500",
-        "btcusd"
-      ],
-      "date": "2026-12-11",
-      "impact": "med",
-      "source": "Investing.com",
-      "summary": "Oracle publie lundi après la clôture (carnet de commandes de 664 G$ et flux de trésorerie disponible de -5 G$ au dernier trimestre), Micron jeudi soir (revenus prévus de 61,5 G$, ± 1,5 G$) et Nike jeudi après la clôture. Mardi, jusqu'à 303 millions d'actions d'Anthropic deviennent vendables (levée partielle de la période de blocage), et le secrétaire au Commerce Howard Lutnick témoigne jeudi sur les contrôles à l'exportation, l'enjeu politique clé pour Nvidia. Strategy détenait 853 000 bitcoins au 6 décembre.",
-      "summary_en": "Oracle reports Monday after the close (RPO of $664 billion and free cash flow of -$5 billion last quarter), Micron Thursday evening (guided revenue of $61.5 billion, ± $1.5 billion) and Nike Thursday after the close. On Tuesday up to 303 million Anthropic shares become eligible for sale in a partial lock-up release, and Commerce Secretary Howard Lutnick testifies Thursday on export controls, the key policy event for Nvidia. Strategy held 853,000 bitcoin as of December 6.",
-      "time": "22:04",
-      "title": "Semaine du 14 au 18 décembre : Oracle, Micron, Nike et le déblocage d'actions d'Anthropic à surveiller",
-      "title_en": "Week of Dec. 14–18: Oracle, Micron, Nike and Anthropic's lock-up release in focus",
-      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
     }
   ],
   "live": {
