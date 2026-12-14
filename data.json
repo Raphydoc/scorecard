@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:41:00Z",
+  "updatedAt": "2026-12-14T19:47:25Z",
   "econ": {
     "values": {
       "adp": {
@@ -2435,113 +2435,126 @@
   "news": [
     {
       "date": "2026-12-14",
-      "time": "12:33",
-      "source": "Investing.com",
+      "time": "13:56",
+      "source": "Investing.com (Reuters)",
       "impact": "med",
+      "assets": [
+        "usoil",
+        "spx500",
+        "nasdaq",
+        "usd"
+      ],
+      "title": "G20 : Xi et Trump divisés sur les tarifs avant leurs pourparlers commerciaux de mardi",
+      "title_en": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+      "summary": "Au sommet du G20, Xi Jinping a plaidé pour plus de coopération plutôt que des restrictions commerciales, tandis que Trump a défendu ses tarifs. Les deux dirigeants doivent discuter mardi de la prolongation de la trêve commerciale, qui expire le 10 janvier et plafonne à 20 % les tarifs américains sur les importations chinoises. Trump a aussi évoqué une possible vente de brut américain à la Chine, un enjeu pour le pétrole et les actions.",
+      "summary_en": "At the G20 summit, Xi Jinping called for cooperation rather than trade restrictions, while Trump defended his tariffs. The two leaders are set to discuss on Tuesday extending the trade truce, which expires January 10 and caps U.S. tariffs on Chinese imports at 20%. Trump also floated a possible sale of U.S. crude to China, a factor for oil and equities.",
+      "url": "https://www.investing.com/news/commodities-news/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit-5085759"
+    },
+    {
       "assets": [
         "usdcad",
         "usd",
         "usoil"
       ],
-      "title": "Le TSX recule : la crainte d'une hausse de taux de la Fed éclipse un IPC canadien plus faible que prévu",
-      "title_en": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'inflation canadienne a ralenti à 2,4 % sur un an en novembre (contre 3,1 % en octobre et 2,6 % attendu), avec une baisse mensuelle des prix de 0,6 % (−0,4 % attendu). Malgré ce chiffre plus doux, le S&P/TSX perdait 230 points (−0,67 %) à 34 479,42 vers 12 h 15, à un creux de deux semaines, plombé par l'énergie et la crainte de nouvelles hausses de taux de la Fed. Un IPC plus faible réduit la pression sur la Banque du Canada, un facteur à surveiller pour l'USD/CAD.",
       "summary_en": "Canadian inflation slowed to 2.4% y/y in November (vs 3.1% in October and 2.6% expected), with prices falling 0.6% m/m (vs −0.4% expected). Despite the softer print, the S&P/TSX was down 230 points (−0.67%) at 34,479.42 around 12:15, a two-week low, dragged by energy and fears of further Fed rate hikes. A softer CPI eases pressure on the Bank of Canada, a factor to watch for USD/CAD.",
+      "time": "12:33",
+      "title": "Le TSX recule : la crainte d'une hausse de taux de la Fed éclipse un IPC canadien plus faible que prévu",
+      "title_en": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI",
       "url": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151"
     },
     {
-      "date": "2026-12-14",
-      "time": "12:23",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "Trump dit travailler à une entente pétrolière avec la Chine",
-      "title_en": "Trump says he is working on oil deal with China",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Au sommet du G20 en Floride, Donald Trump a dit vouloir une entente pour envoyer du brut américain vers les raffineries chinoises, parlant d'« une entente formidable pour les deux pays ». La Chine, premier importateur mondial, a vu ses importations de brut atteindre en novembre leur rythme quotidien le plus élevé depuis février, mais son raffinage reste environ 1,5 million de barils par jour sous celui d'il y a un an selon Rystad Energy. Une telle entente soutiendrait la demande pour le pétrole WTI.",
       "summary_en": "At the G20 summit in Florida, Donald Trump said he wants a deal to send U.S. crude to Chinese refineries, calling it \"a tremendous deal for both countries.\" China, the world's top importer, saw November crude imports hit their highest daily rate since February, but its refinery throughput remains about 1.5 million barrels per day below a year earlier, per Rystad Energy. Such a deal would support demand for WTI crude.",
+      "time": "12:23",
+      "title": "Trump dit travailler à une entente pétrolière avec la Chine",
+      "title_en": "Trump says he is working on oil deal with China",
       "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707"
     },
     {
-      "date": "2026-12-14",
-      "time": "11:35",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd"
       ],
-      "title": "Le Kazakhstan ralentit ses ventes d'or en prévision d'une reprise des prix, selon Bloomberg",
-      "title_en": "Kazakhstan pares back bullion sales as gold recovery looms, Bloomberg reports",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "La banque centrale du Kazakhstan va ralentir ses ventes d'or pour éviter d'en liquider trop avant une possible reprise des prix; elle a vendu environ 14 tonnes (près de 2 G$) en deux mois, et la part de l'or dans ses 62 G$ de réserves est passée d'environ 78 % à 72 %, près de sa cible de 70 à 75 %. L'or a reculé d'environ 30 % depuis le début du conflit entre les États-Unis et l'Iran fin février, après un record de 5 600 $ l'once en janvier. Un vendeur officiel de moins pourrait atténuer la pression sur le métal jaune.",
       "summary_en": "Kazakhstan's central bank will slow its gold sales to avoid liquidating too much ahead of a possible price recovery; it has sold about 14 tons (roughly $2 billion) in two months, and gold's share of its $62 billion reserves fell from about 78% to 72%, near its 70%-75% target. Gold has fallen about 30% since the U.S.-Iran conflict began in late February, after a record $5,600/oz in January. One fewer official seller could ease pressure on bullion.",
+      "time": "11:35",
+      "title": "Le Kazakhstan ralentit ses ventes d'or en prévision d'une reprise des prix, selon Bloomberg",
+      "title_en": "Kazakhstan pares back bullion sales as gold recovery looms, Bloomberg reports",
       "url": "https://www.investing.com/news/stock-market-news/kazakhstan-pares-back-bullion-sales-as-gold-recovery-looms-bloomberg-reports-5085658"
     },
     {
-      "date": "2026-12-14",
-      "time": "11:13",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usd",
         "spx500"
       ],
-      "title": "L'Inde et les États-Unis devraient signer un accord commercial lundi après-midi, selon ANI",
-      "title_en": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon l'agence ANI, l'Inde et les États-Unis devraient signer un accord commercial cet après-midi, en pleine ouverture du sommet du G20. L'article n'a pas pu être lu en entier; ce résumé s'en tient au titre.",
       "summary_en": "According to ANI, India and the U.S. are likely to sign a trade deal this afternoon, as the G20 summit gets under way. The full article could not be read; this summary sticks to the headline.",
+      "time": "11:13",
+      "title": "L'Inde et les États-Unis devraient signer un accord commercial lundi après-midi, selon ANI",
+      "title_en": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
       "url": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641"
     },
     {
-      "date": "2026-12-14",
-      "time": "10:43",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "nasdaq",
         "spx500",
         "us30"
       ],
-      "title": "Le Nasdaq gagne près de 1 % : Wall Street entame en hausse une semaine chargée",
-      "title_en": "Nasdaq rises nearly 1% as U.S. stocks kick off busy trading week with gains",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Après une ouverture sans élan, le Nasdaq progresse de près de 1 % et les Bourses américaines lancent en hausse une semaine chargée (banques centrales, résultats d'Oracle ce soir, Nvidia). L'article n'a pas pu être lu en entier; ce résumé s'en tient au titre.",
       "summary_en": "After a muted open, the Nasdaq rose nearly 1% as U.S. stocks kicked off a busy week (central banks, Oracle results tonight, Nvidia). The full article could not be read; this summary sticks to the headline.",
+      "time": "10:43",
+      "title": "Le Nasdaq gagne près de 1 % : Wall Street entame en hausse une semaine chargée",
+      "title_en": "Nasdaq rises nearly 1% as U.S. stocks kick off busy trading week with gains",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169"
     },
     {
-      "date": "2026-12-14",
-      "time": "10:06",
-      "source": "Investing.com (Reuters)",
-      "impact": "med",
       "assets": [
         "usoil",
         "usd"
       ],
-      "title": "Le pétrole rebondit de son creux de quatre mois après de nouvelles attaques au Moyen-Orient",
-      "title_en": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com (Reuters)",
       "summary": "Le Brent gagnait 71 cents (0,8 %) à 85,48 $ et le WTI 83 cents (1,1 %) à 78,03 $, après des pertes hebdomadaires de plus de 7 % et un creux depuis août vendredi. Un pétrolier touché par un projectile dans le détroit d'Ormuz, une attaque iranienne visant une base au Koweït et des opérations houthies contre des cibles saoudiennes (port de Djeddah, oléoduc Est-Ouest) ramènent une prime de risque. L'AIE prévoit toutefois un surplus 2027 plus faible qu'anticipé, et le nouveau gouvernement israélien pourrait apaiser les tensions.",
       "summary_en": "Brent rose 71 cents (0.8%) to $85.48 and WTI 83 cents (1.1%) to $78.03, after weekly losses above 7% and Friday's lowest level since August. A tanker hit by a projectile in the Strait of Hormuz, an Iranian strike targeting a base in Kuwait and Houthi operations against Saudi targets (Jeddah port, East-West pipeline) restored a risk premium. The IEA nonetheless sees a smaller 2027 surplus than expected, and Israel's new government may ease tensions.",
+      "time": "10:06",
+      "title": "Le pétrole rebondit de son creux de quatre mois après de nouvelles attaques au Moyen-Orient",
+      "title_en": "Oil rebounds from 4-month lows on continued attacks in Middle East",
       "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
     },
     {
-      "date": "2026-12-14",
-      "time": "09:03",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "usoil"
       ],
-      "title": "OPEP : la production de brut de l'Arabie saoudite recule en novembre",
-      "title_en": "Saudi crude oil production drops in November, OPEC report says",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "Selon le rapport mensuel de l'OPEP cité par Investing.com, la production de pétrole brut de l'Arabie saoudite a diminué en novembre. Une baisse de l'offre du premier exportateur mondial est un facteur suivi de près pour le WTI, déjà soutenu par les tensions autour d'Ormuz et des Houthis.",
       "summary_en": "According to OPEC's monthly report cited by Investing.com, Saudi Arabia's crude oil production declined in November. Lower supply from the world's top exporter is closely watched for WTI, already supported by tensions around Hormuz and the Houthis.",
+      "time": "09:03",
+      "title": "OPEP : la production de brut de l'Arabie saoudite recule en novembre",
+      "title_en": "Saudi crude oil production drops in November, OPEC report says",
       "url": "https://www.investing.com/news/commodities-news/saudi-crude-oil-production-drops-in-november-opec-report-says-5085435"
     },
     {
-      "date": "2026-12-14",
-      "time": "09:00",
-      "source": "CNBC",
-      "impact": "med",
       "assets": [
         "usd",
         "spx500",
@@ -2549,34 +2562,34 @@
         "us30",
         "xauusd"
       ],
-      "title": "Fed : Alberto Musalem (St. Louis) voit encore « quelques » hausses de taux pour maîtriser l'inflation",
-      "title_en": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "CNBC",
       "summary": "Le président de la Fed de St. Louis, Alberto Musalem, estime que « quelques » hausses de taux supplémentaires seront nécessaires pour contenir l'inflation. Ce ton restrictif, à l'aube d'une semaine chargée en banques centrales, soutient le dollar et pèse sur l'or et les actions sensibles aux taux.",
       "summary_en": "St. Louis Fed President Alberto Musalem says 'a few more' rate hikes will be needed to control inflation. The hawkish tone, at the start of a week packed with central bank decisions, supports the dollar and weighs on gold and rate-sensitive stocks.",
+      "time": "09:00",
+      "title": "Fed : Alberto Musalem (St. Louis) voit encore « quelques » hausses de taux pour maîtriser l'inflation",
+      "title_en": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
       "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
     },
     {
-      "date": "2026-12-14",
-      "time": "07:15",
-      "source": "CoinDesk",
-      "impact": "med",
       "assets": [
         "btcusd",
         "usd",
         "nasdaq",
         "spx500"
       ],
-      "title": "Le marché obligataire envoie un signal que les actifs à risque pourraient ne pas aimer, prévient CoinDesk",
-      "title_en": "The bond market is trying to tell us something, and risk assets may not like it",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "CoinDesk",
       "summary": "Le bitcoin se négocie vers 46 875 $, après un creux d'environ 45 636 $ vendredi. L'écart 2 ans-5 ans du Trésor est passé sous zéro la semaine dernière, son niveau le plus négatif en deux ans, et l'écart 2 ans-10 ans n'est plus qu'à 12 points de base de l'inversion; six des huit inversions 2-10 ans ont précédé une récession de 6 à 23 mois. Malgré tout, les FNB américains au comptant sur le bitcoin ont attiré près de 571 M$ la semaine dernière.",
       "summary_en": "Bitcoin trades near $46,875 after a Friday low around $45,636. The Treasury 2s5s spread dipped below zero last week, its most negative in two years, and the 2s10s is 12 basis points from inversion; six of eight 2s10s inversions preceded recessions by six to 23 months. Still, U.S. spot bitcoin ETFs drew nearly $571 million last week.",
+      "time": "07:15",
+      "title": "Le marché obligataire envoie un signal que les actifs à risque pourraient ne pas aimer, prévient CoinDesk",
+      "title_en": "The bond market is trying to tell us something, and risk assets may not like it",
       "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it"
     },
     {
-      "date": "2026-12-14",
-      "time": "07:07",
-      "source": "Investing.com",
-      "impact": "med",
       "assets": [
         "xauusd",
         "usd",
@@ -2584,10 +2597,14 @@
         "gbpusd",
         "usdjpy"
       ],
-      "title": "L'or n'arrive pas à se défaire de la vigueur du dollar avant les dernières réunions de banques centrales de 2026",
-      "title_en": "Gold unable to shake off dollar strength ahead of final 2026 central bank meetings",
+      "date": "2026-12-14",
+      "impact": "med",
+      "source": "Investing.com",
       "summary": "L'or teste la zone de 3 680 $, avec un soutien entre 3 630 et 3 680 $ et une première résistance à 3 740 $; une cassure sous 3 630 $ pourrait ouvrir la voie à 3 500 $. Le dollar américain se dirige vers une huitième hausse hebdomadaire consécutive, l'EUR/USD a cassé sous 1,0754 et l'USD/JPY approche 162,00. La BoE, la BCE et la BoJ devraient toutes relever leurs taux cette semaine, en plus des données américaines sur les prix à la production et les ventes au détail.",
       "summary_en": "Gold is testing the $3,680 area, with support at $3,630–$3,680 and first resistance at $3,740; a break below $3,630 could open $3,500. The dollar index is on course for an eighth consecutive weekly gain, EUR/USD broke below 1.0754 and USD/JPY is approaching 162.00. The BoE, ECB and BoJ are all expected to raise rates this week, alongside US producer prices and retail sales data.",
+      "time": "07:07",
+      "title": "L'or n'arrive pas à se défaire de la vigueur du dollar avant les dernières réunions de banques centrales de 2026",
+      "title_en": "Gold unable to shake off dollar strength ahead of final 2026 central bank meetings",
       "url": "https://www.investing.com/analysis/gold-unable-to-shake-off-dollar-strength-ahead-of-final-2026-central-bank-meetings-200693524"
     },
     {
@@ -3056,20 +3073,6 @@
       "title": "Bernstein : une attaque cryptographique du bitcoin par l'IA serait économiquement irréaliste",
       "title_en": "Bitcoin in the AI age: Bernstein says an AI-driven attack is economically impractical",
       "url": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629"
-    },
-    {
-      "assets": [
-        "btcusd"
-      ],
-      "date": "2026-12-12",
-      "impact": "med",
-      "source": "CoinDesk",
-      "summary": "Un mineur non identifié a réclamé 23,2 BTC, d'une valeur d'environ 1,1 M$, restés immobiles pendant plus de dix ans puis déplacés dans un transfert de type Taproot mal formé (20 octets au lieu de 32), ce qui permettait à n'importe qui de les dépenser sans signature. La réclamation a été incluse environ 45 heures plus tard dans le bloc 979 794. L'épisode rappelle les risques techniques liés aux transferts de vieux bitcoins, un thème sensible pour le marché crypto qui reste ouvert la fin de semaine.",
-      "summary_en": "An unidentified miner claimed 23.2 BTC, worth about $1.1 million, that had sat untouched for over a decade before being moved in a malformed Taproot-style transfer (20 bytes instead of 32), letting anyone spend the funds without a signature. The claim was included about 45 hours later in block 979,794. The episode highlights technical risks around moving old bitcoin, a sensitive theme for the crypto market, which stays open on weekends.",
-      "time": "12:43",
-      "title": "Un mineur de bitcoin rafle 23,2 BTC (environ 1,1 M$) égarés à la suite d'une erreur de transfert",
-      "title_en": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
     }
   ],
   "live": {
