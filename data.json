@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T14:58:31Z",
+ "updatedAt": "2026-12-14T15:15:20Z",
  "econ": {
   "values": {
    "adp": {
@@ -40251,68 +40251,64 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-14T14:21:10Z",
+  "asOf": "2026-12-14T15:15:20Z",
   "summary": {
-   "fr": "Le dollar touche son plus haut depuis mars 2025 avec plus de 80 % de chances d'une autre hausse de la Fed en janvier, avant une semaine où la BCE, la Banque d'Angleterre et la Banque du Japon devraient monter leurs taux : l'or, l'aussie et le bitcoin reculent. Les contrats à terme américains ont perdu une partie de leur rebond (S&P +0,2 %) avant les résultats d'Oracle, avec Anthropic en baisse avant la fin de son blocage d'actions. Le pétrole remonte par peur d'autres attaques des Houthis, et le huard faiblit après une inflation canadienne plus basse que prévu.",
-   "en": "The dollar hits its highest since March 2025 with over 80% odds of another Fed hike in January, ahead of a week in which the ECB, BoE and BoJ are expected to hike: gold, the Aussie and bitcoin fall. U.S. futures have given back part of their rebound (S&P +0.2%) ahead of Oracle's results, with Anthropic lower before its lockup expiry. Oil rises on fear of more Houthi attacks, and the loonie weakens after softer-than-expected Canadian inflation.",
+   "fr": "Wall Street rebondit à l'ouverture, menée par la techno et les puces (Nasdaq +1,1 %, semi-conducteurs +1,7 %) après la vente liée à l'IA de la semaine dernière, en attendant les résultats d'Oracle ce soir; Anthropic recule avant la fin de son blocage. Le dollar reste près d'un sommet de 21 mois après le ton dur de Musalem (Fed) avant une semaine de hausses de taux (BCE, Banque d'Angleterre, Banque du Japon) : l'or, l'argent, les mines d'or, l'aussie et le bitcoin reculent. Le pétrole remonte sur la baisse de production saoudienne et la peur des Houthis.",
+   "en": "Wall Street rebounds at the open, led by tech and chips (Nasdaq +1.1%, semis +1.7%) after last week's AI-driven selloff, ahead of Oracle's results tonight; Anthropic slips before its lockup expiry. The dollar stays near a 21-month high after Fed's Musalem's hawkish tone ahead of a week of hikes (ECB, BoE, BoJ): gold, silver, gold miners, the Aussie and bitcoin fall. Oil rises on lower Saudi output and Houthi fears.",
    "src": [
     [
-     "FXStreet : le dollar près d'un sommet de 21 mois, 80 % de chances d'une hausse en janvier",
-     "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
+     "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
+     "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
     ],
     [
-     "TipRanks : contrats à terme timides après les pertes liées à l'IA",
-     "https://www.tipranks.com/news/stock-futures-muted-after-last-weeks-ai-related-losses"
+     "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
+     "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
     ],
     [
-     "FXStreet : le huard recule après une inflation plus faible",
-     "https://www.fxstreet.com/news/canadian-dollar-underperforms-as-softer-inflation-strengthens-case-for-boc-pause-202612141412"
+     "Invezz : l'OPEP réduit sa demande, la production saoudienne baisse",
+     "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
     ]
    ]
   },
   "items": {
-   "spx500": {
-    "move": "+0,2 % (contrats à terme)",
-    "fr": "Les contrats à terme du S&P 500 ne gagnent plus qu'environ 0,2 % (contre +0,5 % plus tôt) : on rachète après une semaine à −3,2 %, mais l'élan s'essouffle avant les résultats d'Oracle ce soir et une semaine de hausses de taux (BCE, Banque d'Angleterre, Banque du Japon). L'arrêt par Nscale d'un centre de données lié à Anthropic ravive les doutes sur l'IA.",
-    "en": "S&P 500 futures are now up only about 0.2% (vs +0.5% earlier): buyers return after a −3.2% week, but momentum fades ahead of Oracle's results tonight and a week of rate hikes (ECB, BoE, BoJ). Nscale halting a data center tied to Anthropic revives AI doubts.",
+   "nasdaq": {
+    "move": "+1,1 %",
+    "fr": "Le Nasdaq 100 rebondit à l'ouverture : on rachète la techno après le gros recul de la semaine dernière, avec les puces en tête. Oracle monte avant ses résultats de ce soir (on y cherche des signes sur le financement de ses centres de données), mais Anthropic recule avant la fin de son blocage d'actions et après la sortie d'un nouveau modèle d'OpenAI.",
+    "en": "The Nasdaq 100 rebounds at the open: investors buy back tech after last week's steep drop, led by chips. Oracle rises before tonight's results (watched for data-center funding clues), but Anthropic slips ahead of its lockup expiry and after a rival OpenAI model launch.",
     "src": [
      [
-      "TipRanks : contrats à terme timides après les pertes liées à l'IA",
-      "https://www.tipranks.com/news/stock-futures-muted-after-last-weeks-ai-related-losses"
+      "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
+      "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
      ],
      [
-      "TradingKey : contrats à terme en hausse, Oracle avant ses résultats",
-      "https://www.tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey"
+      "Finwire : le Nasdaq ouvre en hausse, Oracle en vue",
+      "https://finwire.io/news/stock-markets-news/nasdaq-opens-higher-as-ai-concerns-persist-oracle-earnings-in-focus"
      ]
     ]
    },
-   "nasdaq": {
-    "move": "+0,1 % (contrats à terme)",
-    "fr": "Les contrats à terme du Nasdaq 100 sont presque à plat : Oracle monte d'environ 3 % avant ses résultats, un test des dépenses en IA, mais Anthropic recule de 2 à 4 % avant la fin du blocage de 303 millions d'actions demain, et l'arrêt d'un centre de données lié à Anthropic pèse sur l'humeur IA.",
-    "en": "Nasdaq 100 futures are nearly flat: Oracle rises about 3% before its results, a test of AI spending, but Anthropic falls 2-4% ahead of tomorrow's lockup expiry on 303 million shares, and a halted Anthropic-linked data center weighs on AI sentiment.",
+   "spx500": {
+    "move": "+0,6 %",
+    "fr": "Le S&P 500 monte avec la techno, qui reprend une partie de la vente liée à l'IA de la semaine dernière (−3,2 %). Le taux à 10 ans recule un peu, ce qui aide, mais les hausses de taux attendues cette semaine (BCE, Banque d'Angleterre, Banque du Japon) et les résultats d'Oracle ce soir limitent l'élan.",
+    "en": "The S&P 500 rises with tech, which recoups part of last week's AI-driven selloff (−3.2%). A slightly lower 10-year yield helps, but this week's expected hikes (ECB, BoE, BoJ) and Oracle's results tonight limit the move.",
     "src": [
      [
-      "TipRanks : contrats à terme timides après les pertes liées à l'IA",
-      "https://www.tipranks.com/news/stock-futures-muted-after-last-weeks-ai-related-losses"
+      "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
+      "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
      ],
      [
-      "Invezz : 5 choses à savoir avant l'ouverture",
-      "https://invezz.com/news/2026/12/14/dow-futures-jump-151-points-5-things-to-know-before-wall-street-opens/"
-     ],
-     [
-      "TradingKey : contrats à terme en hausse, Oracle avant ses résultats",
-      "https://www.tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey"
+      "AP : les Bourses reprennent pied après la vente des titres IA",
+      "https://www.ksat.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
      ]
     ]
    },
    "us30": {
-    "move": "+0,3 % (contrats à terme)",
-    "fr": "Les contrats à terme du Dow gagnent environ 0,3 % après une semaine à −3,5 % : achats à bon compte et rebond du pétrole qui aide les pétrolières. Les gains ont fondu depuis la nuit, car on attend la rencontre Trump-Xi au G20 mardi sans grande percée prévue.",
-    "en": "Dow futures gain about 0.3% after a −3.5% week: bargain hunting and oil's rebound help energy names. Gains have faded since overnight, with Tuesday's Trump-Xi G20 meeting not expected to bring a major breakthrough.",
+    "move": "+0,2 %",
+    "fr": "Le Dow avance moins que le Nasdaq : son rebond profite surtout aux pétrolières grâce au pétrole qui remonte, mais Boeing est freiné après l'échec des tests du correctif de GE Aerospace pour un joint du moteur GE9X du 777X.",
+    "en": "The Dow lags the Nasdaq: energy names benefit from oil's rebound, but Boeing is held back after GE Aerospace's fix for a GE9X engine seal on the 777X failed validation tests.",
     "src": [
      [
-      "TipRanks : contrats à terme timides après les pertes liées à l'IA",
-      "https://www.tipranks.com/news/stock-futures-muted-after-last-weeks-ai-related-losses"
+      "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
+      "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
      ],
      [
       "Invezz : 5 choses à savoir avant l'ouverture",
@@ -40321,112 +40317,142 @@
     ]
    },
    "rut": {
-    "move": "légère hausse (contrats à terme)",
-    "fr": "Les petites entreprises suivent le léger rebond général, mais le taux à 10 ans près de 4,9 % et plus de 80 % de chances d'une autre hausse de la Fed en janvier pèsent sur ces sociétés qui empruntent beaucoup.",
-    "en": "Small caps follow the modest broad rebound, but the 10-year yield near 4.9% and over 80% odds of another Fed hike in January weigh on these debt-heavy companies.",
+    "move": "+0,6 %",
+    "fr": "Les petites entreprises suivent le rebond général, aidées par un taux à 10 ans en léger recul. La perspective d'une autre hausse de la Fed en janvier (plus de 80 % de chances) limite toutefois les gains de ces sociétés qui empruntent beaucoup.",
+    "en": "Small caps follow the broad rebound, helped by a slightly lower 10-year yield. Odds of another Fed hike in January (over 80%) still cap gains for these debt-heavy firms.",
     "src": [
      [
-      "Yahoo Finance : les contrats à terme montent avant Oracle et les banques centrales",
-      "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
+      "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
+      "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
      ],
      [
       "FXStreet : le dollar près d'un sommet de 21 mois, 80 % de chances d'une hausse en janvier",
       "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
+     ]
+    ]
+   },
+   "sox": {
+    "move": "+1,7 %",
+    "fr": "Les semi-conducteurs mènent le rebond après la vente de la semaine dernière liée aux craintes sur les dépenses en IA : le mouvement est parti d'Asie, où les fabricants de puces ont fait remonter les Bourses (Kospi, Nikkei). Nvidia et Micron (résultats jeudi) montent, même si des analystes doutent encore des prévisions de Nvidia.",
+    "en": "Chipmakers lead the rebound after last week's selloff on AI-spending worries: the move started in Asia, where chipmakers lifted markets (Kospi, Nikkei). Nvidia and Micron (results Thursday) rise, though some analysts still doubt Nvidia's forecasts.",
+    "src": [
+     [
+      "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
+      "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
+     ],
+     [
+      "AP : les Bourses reprennent pied après la vente des titres IA",
+      "https://www.ksat.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+     ],
+     [
+      "Benzinga : Nvidia monte lundi, mais des analystes restent prudents",
+      "https://www.benzinga.com/markets/tech/26/12/64111265/nvidia-may-need-to-deliver-bad-news-before-chip-stocks-can-rally-again"
      ]
     ]
    },
    "usd": {
-    "move": "+0,25 %",
-    "fr": "Le dollar (DXY ≈ 105,8) touche son plus haut depuis mars 2025 : après la hausse de la Fed la semaine dernière, le marché voit plus de 80 % de chances d'une autre en janvier. La tension au Moyen-Orient et la faiblesse des Bourses ajoutent une demande de valeur refuge.",
-    "en": "The dollar (DXY ≈ 105.8) hits its highest since March 2025: after last week's Fed hike, markets see over 80% odds of another in January. Middle East tension and weak equities add safe-haven demand.",
+    "move": "+0,3 %",
+    "fr": "Le dollar (DXY ≈ 105,8) reste près de son plus haut depuis mars 2025 : Alberto Musalem (Fed de St. Louis) dit que « quelques » hausses de plus seront nécessaires, et le marché voit plus de 80 % de chances d'une autre hausse en janvier.",
+    "en": "The dollar (DXY ≈ 105.8) stays near its highest since March 2025: St. Louis Fed's Alberto Musalem says 'a few more' hikes will be needed, and markets see over 80% odds of another hike in January.",
     "src": [
+     [
+      "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
+      "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+     ],
      [
       "FXStreet : le dollar près d'un sommet de 21 mois, 80 % de chances d'une hausse en janvier",
       "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
-     ],
-     [
-      "FXStreet : Forex Today, début de semaine calme",
-      "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
      ]
     ]
    },
    "xauusd": {
-    "move": "−0,4 %",
-    "fr": "L'or glisse vers 3 700 $ : le dollar à un sommet de 21 mois et la perspective d'autres hausses de la Fed rendent le métal, qui ne rapporte pas d'intérêt, moins attirant. Des prises de profits ajoutent à la baisse.",
-    "en": "Gold slips toward $3,700: a 21-month-high dollar and the prospect of more Fed hikes make the non-yielding metal less attractive. Profit-taking adds to the drop.",
+    "move": "−1,0 %",
+    "fr": "L'or descend sous 3 710 $ : le dollar fort et le taux à 10 ans près de 4,9 % rendent le métal, qui ne rapporte pas d'intérêt, moins attirant. Le discours dur de Musalem (Fed) et la semaine de hausses de taux (BCE, Banque d'Angleterre, Banque du Japon) ajoutent à la pression.",
+    "en": "Gold drops below $3,710: a strong dollar and the 10-year yield near 4.9% make the non-yielding metal less attractive. Fed's Musalem's hawkish remarks and a week of rate hikes (ECB, BoE, BoJ) add pressure.",
     "src": [
      [
-      "FXStreet : l'or peine face à la Fed et au dollar",
-      "https://www.fxstreet.com/news/gold-struggles-to-attract-buyers-amid-hawkish-fed-outlook-strong-us-dollar-202612141109"
+      "Invezz : l'or recule de 0,8 % avant les banques centrales",
+      "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
      ],
      [
-      "FXStreet : bitcoin sous 46 900 $, l'or et l'argent reculent, le pétrole rebondit",
-      "https://www.fxstreet.com/analysis/bitcoin-slides-below-46-900-as-40-000-retest-looms-gold-could-see-lower-3-000s-as-oil-rebounds-202612141201"
+      "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
+      "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
      ]
     ]
    },
    "xagusd": {
-    "move": "−0,8 %",
-    "fr": "L'argent recule avec l'or : prises de profits sur les métaux précieux, dollar fort et taux américains élevés. Le cuivre baisse aussi, ce qui nuit à l'argent, aussi utilisé en industrie.",
-    "en": "Silver falls with gold: profit-taking in precious metals, a strong dollar and high U.S. yields. Copper is also lower, which hurts silver's industrial side.",
+    "move": "−2,3 %",
+    "fr": "L'argent chute plus que l'or, vers 42,70 $ : même pression du dollar fort et des taux élevés, amplifiée parce que ce métal est plus volatil et aussi industriel. Il reste en route vers sa pire année depuis plus de 10 ans.",
+    "en": "Silver falls harder than gold, toward $42.70: the same strong-dollar and high-yield pressure, amplified because this metal is more volatile and partly industrial.",
     "src": [
      [
-      "FXStreet : bitcoin sous 46 900 $, l'or et l'argent reculent, le pétrole rebondit",
-      "https://www.fxstreet.com/analysis/bitcoin-slides-below-46-900-as-40-000-retest-looms-gold-could-see-lower-3-000s-as-oil-rebounds-202612141201"
+      "Invezz : l'or recule de 0,8 % avant les banques centrales",
+      "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
+     ],
+     [
+      "FXStreet : l'argent recule le 14 décembre",
+      "https://www.fxstreet.com/news/silver-price-today-silver-falls-according-to-fxstreet-data-202612140936"
+     ]
+    ]
+   },
+   "gdx": {
+    "move": "−2,5 %",
+    "fr": "Les mines d'or reculent plus que le métal : quand l'or et l'argent baissent (dollar fort, autres hausses de la Fed attendues), les profits des producteurs fondent plus vite, alors leurs actions amplifient le mouvement.",
+    "en": "Gold miners fall more than the metal: when gold and silver drop (strong dollar, more Fed hikes expected), producers' profits shrink faster, so their shares amplify the move.",
+    "src": [
+     [
+      "Invezz : l'or recule de 0,8 % avant les banques centrales",
+      "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
      ]
     ]
    },
    "usoil": {
-    "move": "+1,0 %",
-    "fr": "Le WTI remonte vers 78 $ après un creux de 4 mois : on craint d'autres attaques des Houthis contre l'Arabie saoudite après leurs frappes de samedi, dont le port de Djeddah. Trump dit aussi qu'il pourrait mettre son veto à une loi limitant le financement militaire contre l'Iran.",
-    "en": "WTI climbs toward $78 from a 4-month low: traders fear more Houthi attacks on Saudi Arabia after Saturday's strikes, including Jeddah port. Trump also said he could veto a bill limiting military funding against Iran.",
+    "move": "+1,2 %",
+    "fr": "Le WTI remonte vers 78 $ après son creux de 4 mois de vendredi : la production saoudienne a chuté d'environ 12 % en novembre selon l'OPEP, et on craint d'autres attaques des Houthis. Trump dit aussi qu'il mettrait probablement son veto à une loi limitant les frappes contre l'Iran. L'OPEP baisse toutefois encore sa prévision de demande.",
+    "en": "WTI climbs toward $78 from Friday's 4-month low: Saudi output fell about 12% in November per OPEC, and more Houthi attacks are feared. Trump also said he'd likely veto a bill restricting strikes on Iran. OPEC did cut its demand forecast again, though.",
     "src": [
+     [
+      "Invezz : l'OPEP réduit sa demande, la production saoudienne baisse",
+      "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
+     ],
      [
       "Reuters via Investing.com : le pétrole rebondit sur la peur des Houthis",
       "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
-     ],
-     [
-      "Invezz : 5 choses à savoir avant l'ouverture",
-      "https://invezz.com/news/2026/12/14/dow-futures-jump-151-points-5-things-to-know-before-wall-street-opens/"
      ]
     ]
    },
    "btcusd": {
-    "move": "−1,5 %",
-    "fr": "Le bitcoin recule vers 46 900 $ : il suit les actions techno, plombées par les craintes sur le financement de l'IA (232 G$ de prêts garantis par des puces), et souffre des taux élevés et du dollar fort. On craint aussi des ventes de fin d'année pour raisons fiscales.",
-    "en": "Bitcoin slides toward $46,900: it tracks tech stocks hit by AI-financing worries ($232B of chip-backed loans) and suffers from high yields and a strong dollar. Year-end tax-loss selling is also feared.",
+    "move": "−1,6 %",
+    "fr": "Le bitcoin glisse vers 46 800 $ : la Fed promet d'autres hausses et cette semaine, la BCE, la Banque d'Angleterre et la Banque du Japon devraient monter leurs taux, ce qui nuit aux actifs risqués. Les FNB américains ont aussi connu des sorties jeudi et vendredi, et le bitcoin ne profite pas du rebond de la techno.",
+    "en": "Bitcoin slips toward $46,800: the Fed signals more hikes and the ECB, BoE and BoJ are expected to hike this week, hurting risk assets. U.S. spot ETFs also saw outflows Thursday and Friday, and bitcoin isn't joining the tech rebound.",
     "src": [
+     [
+      "Bitcoin Magazine : le bitcoin repasse sous 47 000 $",
+      "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000"
+     ],
      [
       "CoinDesk : le bitcoin sous 47 000 $ avec la techno",
       "https://coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
-     ],
-     [
-      "FXStreet : bitcoin sous 46 900 $, l'or et l'argent reculent, le pétrole rebondit",
-      "https://www.fxstreet.com/analysis/bitcoin-slides-below-46-900-as-40-000-retest-looms-gold-could-see-lower-3-000s-as-oil-rebounds-202612141201"
-     ],
-     [
-      "CoinDesk : le marché obligataire envoie un avertissement",
-      "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it"
      ]
     ]
    },
    "eurusd": {
-    "move": "−0,2 %",
-    "fr": "L'euro glisse vers 1,076 $, près d'un creux de 20 mois : le dollar profite des attentes d'autres hausses de la Fed. La hausse de taux de la BCE attendue jeudi est déjà dans les prix, et on s'attend à un ton prudent de Lagarde.",
-    "en": "The euro slips toward $1.076, near a 20-month low: the dollar benefits from expectations of more Fed hikes. Thursday's expected ECB hike is already priced in, and Lagarde is seen sounding non-committal.",
+    "move": "−0,3 %",
+    "fr": "L'euro glisse vers 1,075 $, près d'un creux de 20 mois : le dollar profite du ton dur de Musalem (Fed) et des attentes d'une autre hausse en janvier. La hausse de taux de la BCE attendue jeudi est déjà dans les prix.",
+    "en": "The euro slips toward $1.075, near a 20-month low: the dollar benefits from Fed's Musalem's hawkish tone and expectations of another January hike. Thursday's expected ECB hike is already priced in.",
     "src": [
+     [
+      "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
+      "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+     ],
      [
       "FXStreet : la Fed rachète des bons, d'autres banques centrales vont monter",
       "https://www.fxstreet.com/analysis/fed-resumes-bill-purchases-as-more-central-banks-prepare-to-hike-202612141035"
-     ],
-     [
-      "FXStreet : le dollar près d'un sommet de 21 mois, 80 % de chances d'une hausse en janvier",
-      "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
      ]
     ]
    },
    "gbpusd": {
-    "move": "−0,2 %",
+    "move": "−0,4 %",
     "fr": "La livre recule vers 1,289 $, près de son creux de l'année face à un dollar fort. Le marché donne environ 74 % de chances à une hausse de la Banque d'Angleterre jeudi, et l'inflation britannique de mercredi décidera.",
     "en": "The pound slips toward $1.289, near its yearly low against a strong dollar. Markets see about 74% odds of a Bank of England hike Thursday, with Wednesday's UK inflation seen as decisive.",
     "src": [
@@ -40441,7 +40467,7 @@
     ]
    },
    "usdjpy": {
-    "move": "+0,25 %",
+    "move": "+0,2 %",
     "fr": "Le dollar monte vers 161,8 yens grâce à l'écart de taux. La peur d'une intervention de Tokyo et une hausse de taux de plus en plus certaine de la Banque du Japon vendredi (vers 1,50 %) limitent la hausse.",
     "en": "The dollar rises toward 161.8 yen on the rate gap. Fear of Tokyo intervention and an increasingly certain Bank of Japan hike Friday (to 1.50%) cap the move.",
     "src": [
@@ -40456,9 +40482,9 @@
     ]
    },
    "usdcad": {
-    "move": "+0,3 %",
-    "fr": "Le huard faiblit vers 1,442, son plus bas depuis mars 2025 : l'inflation canadienne de novembre tombe à 2,4 % (2,6 % attendu, 3,1 % avant), ce qui pousse la Banque du Canada vers une pause. Le dollar américain fort ajoute à la pression.",
-    "en": "The loonie weakens toward 1.442, its weakest since March 2025: Canadian November inflation drops to 2.4% (2.6% expected, 3.1% prior), pushing the Bank of Canada toward a pause. The strong U.S. dollar adds pressure.",
+    "move": "+0,4 %",
+    "fr": "Le huard faiblit vers 1,443, son plus bas depuis mars 2025 : l'inflation canadienne de novembre tombe à 2,4 % (2,6 % attendu), ce qui pousse la Banque du Canada vers une pause. Le rebond du pétrole n'arrive pas à compenser le dollar américain fort.",
+    "en": "The loonie weakens toward 1.443, its weakest since March 2025: Canadian November inflation drops to 2.4% (2.6% expected), pushing the Bank of Canada toward a pause. Oil's rebound can't offset the strong U.S. dollar.",
     "src": [
      [
       "FXStreet : le huard recule après une inflation plus faible",
@@ -40467,9 +40493,9 @@
     ]
    },
    "audusd": {
-    "move": "−0,6 %",
-    "fr": "L'aussie est la pire devise majeure, vers 0,649 $ : la Fed promet d'autres hausses alors que la RBA garde son taux et que NAB prévoit une baisse dès mai. La baisse du cuivre et la prudence avant la rencontre Trump-Xi n'aident pas.",
-    "en": "The Aussie is the worst major, near $0.649: the Fed signals more hikes while the RBA holds and NAB sees a cut by May. Falling copper and caution before the Trump-Xi meeting don't help.",
+    "move": "−0,9 %",
+    "fr": "L'aussie est la pire devise majeure, vers 0,647 $ : la Fed promet d'autres hausses alors que la RBA garde son taux et que NAB prévoit une baisse dès mai. La chute de l'or et de l'argent et la prudence avant la rencontre Trump-Xi au G20 pèsent aussi.",
+    "en": "The Aussie is the worst major, near $0.647: the Fed signals more hikes while the RBA holds and NAB sees a cut by May. Falling gold and silver and caution before the Trump-Xi G20 meeting also weigh.",
     "src": [
      [
       "FXStreet : l'aussie faiblit vers 0,6500, Fed dure et Trump-Xi",
@@ -40482,7 +40508,7 @@
     ]
    },
    "nzdusd": {
-    "move": "−0,4 %",
+    "move": "−0,5 %",
     "fr": "Le kiwi recule avec l'aussie : ces devises liées à la croissance mondiale souffrent quand la Fed promet d'autres hausses et que le dollar touche un sommet de 21 mois.",
     "en": "The kiwi falls with the Aussie: these growth-linked currencies suffer when the Fed signals more hikes and the dollar hits a 21-month high.",
     "src": [
@@ -40497,7 +40523,7 @@
     ]
    },
    "usdchf": {
-    "move": "+0,2 %",
+    "move": "+0,4 %",
     "fr": "Le dollar monte face au franc suisse : l'écart de taux se creuse, avec une Fed qui monte encore ses taux alors que la BNS reste à 0 %.",
     "en": "The dollar rises against the Swiss franc: the rate gap widens, with the Fed still hiking while the SNB stays at 0%.",
     "src": [
@@ -40512,7 +40538,7 @@
     ]
    },
    "euraud": {
-    "move": "+0,3 %",
+    "move": "+0,6 %",
     "fr": "L'euro monte face à l'aussie : la devise australienne, sensible à la croissance mondiale, chute davantage que l'euro face au dollar fort, et la BCE devrait monter son taux jeudi alors que la RBA reste sur pause.",
     "en": "The euro rises against the Aussie: the growth-sensitive Australian currency falls more than the euro against the strong dollar, and the ECB should hike Thursday while the RBA stays on hold.",
     "src": [
@@ -40527,7 +40553,7 @@
     ]
    },
    "gbpaud": {
-    "move": "+0,3 %",
+    "move": "+0,5 %",
     "fr": "La livre gagne sur l'aussie : l'aussie recule beaucoup plus que la livre face au dollar, et la Banque d'Angleterre pourrait monter son taux jeudi alors que la RBA ne bouge pas.",
     "en": "The pound gains on the Aussie: the Aussie falls much more than sterling against the dollar, and the Bank of England may hike Thursday while the RBA stays put.",
     "src": [
@@ -40542,7 +40568,7 @@
     ]
    },
    "eurgbp": {
-    "move": "≈ 0 %",
+    "move": "+0,1 %",
     "fr": "L'euro-livre reste collé autour de 0,835 : la BCE et la Banque d'Angleterre décident toutes deux jeudi, alors les investisseurs attendent avant de choisir un camp.",
     "en": "EUR/GBP stays stuck around 0.835: the ECB and the Bank of England both decide Thursday, so investors wait before picking a side.",
     "src": [
