@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:14:02Z",
+ "updatedAt": "2026-12-14T16:47:28Z",
  "econ": {
   "values": {
    "adp": {
@@ -2435,19 +2435,49 @@
  "news": [
   {
    "date": "2026-12-14",
-   "time": "09:36",
+   "time": "11:13",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "spx500"
+   ],
+   "title": "L'Inde et les États-Unis devraient signer un accord commercial lundi après-midi, selon ANI",
+   "title_en": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
+   "summary": "Selon l'agence ANI, l'Inde et les États-Unis devraient signer un accord commercial cet après-midi, en pleine ouverture du sommet du G20. L'article n'a pas pu être lu en entier; ce résumé s'en tient au titre.",
+   "summary_en": "According to ANI, India and the U.S. are likely to sign a trade deal this afternoon, as the G20 summit gets under way. The full article could not be read; this summary sticks to the headline.",
+   "url": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:43",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "nasdaq",
+    "spx500",
+    "us30"
+   ],
+   "title": "Le Nasdaq gagne près de 1 % : Wall Street entame en hausse une semaine chargée",
+   "title_en": "Nasdaq rises nearly 1% as U.S. stocks kick off busy trading week with gains",
+   "summary": "Après une ouverture sans élan, le Nasdaq progresse de près de 1 % et les Bourses américaines lancent en hausse une semaine chargée (banques centrales, résultats d'Oracle ce soir, Nvidia). L'article n'a pas pu être lu en entier; ce résumé s'en tient au titre.",
+   "summary_en": "After a muted open, the Nasdaq rose nearly 1% as U.S. stocks kicked off a busy week (central banks, Oracle results tonight, Nvidia). The full article could not be read; this summary sticks to the headline.",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:06",
    "source": "Investing.com (Reuters)",
    "impact": "med",
    "assets": [
-    "us30",
-    "spx500",
-    "nasdaq"
+    "usoil",
+    "usd"
    ],
-   "title": "Wall Street ouvre sans élan alors que le secteur de l'IA oscille après ses pertes",
-   "title_en": "Wall St opens muted as AI sector seesaws after losses",
-   "summary": "À l'ouverture de la dernière semaine complète de l'année, le Dow gagnait 25,1 points (+0,05 %) à 49 018,96, le S&P 500 15,3 points (+0,22 %) à 7 081,46 et le Nasdaq 35,2 points (+0,15 %) à 23 623,20. Les titres liés à l'IA alternent entre gains et pertes après la récente vente provoquée par les inquiétudes sur le financement de cette technologie, à l'approche d'une semaine chargée en décisions de banques centrales.",
-   "summary_en": "As the year's last full trading week began, the Dow rose 25.1 points (0.05%) to 49,018.96, the S&P 500 gained 15.3 points (0.22%) to 7,081.46 and the Nasdaq added 35.2 points (0.15%) to 23,623.20. AI-linked stocks swung between gains and losses after a recent selloff driven by worries about financing the technology, ahead of a week packed with central bank decisions.",
-   "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-muted-as-ai-sector-seesaws-after-losses-5085558"
+   "title": "Le pétrole rebondit de son creux de quatre mois après de nouvelles attaques au Moyen-Orient",
+   "title_en": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+   "summary": "Le Brent gagnait 71 cents (0,8 %) à 85,48 $ et le WTI 83 cents (1,1 %) à 78,03 $, après des pertes hebdomadaires de plus de 7 % et un creux depuis août vendredi. Un pétrolier touché par un projectile dans le détroit d'Ormuz, une attaque iranienne visant une base au Koweït et des opérations houthies contre des cibles saoudiennes (port de Djeddah, oléoduc Est-Ouest) ramènent une prime de risque. L'AIE prévoit toutefois un surplus 2027 plus faible qu'anticipé, et le nouveau gouvernement israélien pourrait apaiser les tensions.",
+   "summary_en": "Brent rose 71 cents (0.8%) to $85.48 and WTI 83 cents (1.1%) to $78.03, after weekly losses above 7% and Friday's lowest level since August. A tanker hit by a projectile in the Strait of Hormuz, an Iranian strike targeting a base in Kuwait and Houthi operations against Saudi targets (Jeddah port, East-West pipeline) restored a risk premium. The IEA nonetheless sees a smaller 2027 surplus than expected, and Israel's new government may ease tensions.",
+   "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
   },
   {
    "date": "2026-12-14",
@@ -2797,20 +2827,6 @@
   },
   {
    "assets": [
-    "usoil"
-   ],
-   "date": "2026-12-13",
-   "impact": "med",
-   "source": "Investing.com (Reuters)",
-   "summary": "Le WTI gagne 51 cents (0,7 %) à 77,71 $ et le Brent 65 cents (0,8 %) à 85,42 $, après des chutes de 5,8 % et 6 % vendredi et des pertes hebdomadaires de plus de 7 %, au plus bas depuis août. Les Houthis revendiquent cinq opérations contre des cibles saoudiennes, dont le port de Djeddah et une station de pompage de l'oléoduc Est-Ouest. L'AIE a par ailleurs réduit de plus d'un tiers sa prévision d'excédent pétrolier pour 2027.",
-   "summary_en": "WTI rose 51 cents (0.7%) to $77.71 and Brent 65 cents (0.8%) to $85.42, after losses of 5.8% and 6% on Friday and weekly drops of over 7% to their lowest since August. The Houthis claimed five operations against Saudi targets, including Jeddah's port and a pumping station on the East-West pipeline. The IEA also cut its 2027 oil surplus forecast by more than a third.",
-   "time": "20:53",
-   "title": "Le pétrole rebondit de son creux de quatre mois par crainte de nouvelles attaques des Houthis",
-   "title_en": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-   "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
-  },
-  {
-   "assets": [
     "usd",
     "eurusd",
     "gbpusd",
@@ -3057,20 +3073,6 @@
    "title": "Trump recevra Xi à souper mardi à la fin du G20 de Miami; la trêve commerciale, qui expire le 10 janvier, au menu",
    "title_en": "Trump to host Xi for dinner Tuesday at end of Miami G20; trade truce expiring Jan. 10 on the agenda",
    "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
-  },
-  {
-   "assets": [
-    "btcusd"
-   ],
-   "date": "2026-12-12",
-   "impact": "med",
-   "source": "CoinDesk",
-   "summary": "Le bitcoin gagne 2,3 % sur 24 heures à environ 47 700 $, après un creux de 45 000 $, porté surtout par les achats sur les contrats perpétuels (Binance). Il doit clôturer dimanche au-dessus de 46 492 $ pour signer sa première semaine positive depuis début octobre; sinon, la série de neuf replis hebdomadaires deviendrait un record. Les FNB bitcoin au comptant américains ont pourtant subi 197,2 M$ de sorties nettes vendredi, et QCP Capital surveille 45 000 $ et 50 000 $ avant l'échéance d'options du 25 décembre.",
-   "summary_en": "Bitcoin rose 2.3% over 24 hours to about $47,700 from a $45,000 low, driven mainly by buying in Binance perpetual futures. It needs a Sunday close above $46,492 to post its first green week since early October; otherwise its nine-week losing streak would become a record. U.S. spot bitcoin ETFs still saw $197.2 million of net outflows Friday, and QCP Capital is watching $45,000 and $50,000 ahead of the Dec. 25 options expiry.",
-   "time": "08:38",
-   "title": "Le bitcoin remonte vers 48 000 $ et se rapproche de la fin de neuf semaines de baisse",
-   "title_en": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-   "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
   }
  ],
  "live": {
