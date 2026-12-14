@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T07:42:41Z",
+ "updatedAt": "2026-12-14T08:42:26Z",
  "econ": {
   "values": {
    "adp": {
@@ -2499,6 +2499,42 @@
  "news": [
   {
    "date": "2026-12-14",
+   "time": "03:10",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "eurusd",
+    "gbpusd",
+    "usdjpy",
+    "nasdaq",
+    "spx500"
+   ],
+   "title": "Les Bourses européennes s'éloignent de leurs creux de deux semaines avant une « super semaine » de banques centrales",
+   "title_en": "European shares edge off two-week lows as central bank 'super week' looms",
+   "summary": "Le STOXX 600 gagne 0,1 % à 0,2 %, le DAX 0,42 % et le CAC 40 0,3 %, tandis que le FTSE 100 est stable; la techno reste le point faible en raison des craintes sur les valorisations. La BCE, la Banque d'Angleterre et la Banque du Japon devraient toutes relever leurs taux de 25 points de base cette semaine (BCE et BoJ jugées quasi certaines, BoE plus incertaine). Les résultats d'Oracle et de Micron, le sommet du G20 à Miami et un souper Trump-Xi mardi sont aussi au menu.",
+   "summary_en": "The STOXX 600 is up 0.1%-0.2%, the DAX 0.42% and the CAC 40 0.3%, while the FTSE 100 is flat; tech remains the weak spot on valuation worries. The ECB, Bank of England and Bank of Japan are all expected to raise rates by 25 basis points this week (ECB and BoJ seen as near-certain, BoE more finely balanced). Oracle and Micron earnings, the G20 summit in Miami and a Trump-Xi dinner on Tuesday are also in focus.",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5084543"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "01:52",
+   "source": "Investing.com",
+   "impact": "med",
+   "assets": [
+    "usd",
+    "usdjpy",
+    "audusd",
+    "eurusd",
+    "gbpusd"
+   ],
+   "title": "Le dollar se maintient près d'un sommet de 21 mois avant une semaine chargée en banques centrales",
+   "title_en": "Dollar holds near 21-month high ahead of central bank-packed week",
+   "summary": "L'indice du dollar reste près de son plus haut depuis mars 2025 après la hausse de taux de la Fed la semaine dernière; le USD/JPY est stable à 161,39, au-dessus du seuil de 160 qui avait déclenché une intervention plus tôt cette année, et l'AUD/USD recule de 0,18 %. Selon le CME FedWatch, les marchés voient 83 % de chances d'une autre hausse de 25 pb fin janvier et 52,1 % d'une hausse additionnelle en mars. La Banque du Japon devrait porter son taux à 1,50 %, et la BCE et la Banque d'Angleterre devraient aussi relever leurs taux.",
+   "summary_en": "The dollar index holds near its highest since March 2025 after last week's Fed rate hike; USD/JPY is flat at 161.39, above the 160 level that drew intervention earlier this year, and AUD/USD is down 0.18%. CME FedWatch shows an 83% chance of another 25 bp hike in late January and 52.1% of an additional hike in March. The BOJ is expected to lift rates to 1.50%, and the ECB and Bank of England are also expected to hike.",
+   "url": "https://ph.investing.com/news/forex-news/dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-2751291"
+  },
+  {
+   "date": "2026-12-14",
    "time": "00:39",
    "source": "Investing.com (Reuters)",
    "impact": "med",
@@ -3090,36 +3126,6 @@
    "title": "Alphabet recule de 2,5 % : Piper Sandler abaisse sa cible à 342 $ sur fond de risque lié à l'IA",
    "title_en": "Alphabet slides 2.5% as Piper Sandler trims target to $342 on AI risk",
    "url": "https://investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5082310"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-11",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Meta gagnait environ 2,2 % en matinée, à 663,76 $, après que JPMorgan l'a classée parmi ses trois choix favoris de l'internet pour 2027 (croissance des revenus projetée de 23 %) et que Stifel a amorcé sa couverture avec une recommandation d'achat et une cible de 765 $. Le rebond de ce poids lourd soutient la reprise de la tech au Nasdaq et au S&P 500, malgré des enquêtes réglementaires en Europe et au Royaume-Uni.",
-   "summary_en": "Meta rose about 2.2% in morning trading to $663.76 after JPMorgan named it a top-three internet pick for 2027 (projecting 23% revenue growth) and Stifel initiated coverage with a Buy and a $765 target. The megacap's bounce supports the tech rebound in the Nasdaq and S&P 500, despite regulatory probes in Europe and the UK.",
-   "time": "09:40",
-   "title": "Meta grimpe : JPMorgan en fait un choix de tête pour 2027, Stifel vise 765 $",
-   "title_en": "Meta rallies: JPMorgan names it a top 2027 pick, Stifel targets $765",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-rallying-today-93CH-5082267"
-  },
-  {
-   "assets": [
-    "nasdaq",
-    "spx500"
-   ],
-   "date": "2026-12-11",
-   "impact": "med",
-   "source": "Investing.com",
-   "summary": "Micron gagnait environ 3,2 % en matinée après être devenu le premier fabricant à livrer des échantillons qualifiés de mémoire LPDDR6 de qualité automobile, offrant environ 80 % plus de bande passante que la LPDDR5X. Le titre profite aussi de son autorisation de rachat de 35,16 milliards $ débloquée le 9 décembre et des résultats de Broadcom (revenus de puces IA +245 % à 22,3 milliards $), qui soutiennent les semi-conducteurs et le Nasdaq. Micron publie ses résultats du 1er trimestre fiscal le 17 décembre.",
-   "summary_en": "Micron rose about 3.2% in morning trading after becoming the first memory maker to ship qualified samples of automotive-grade LPDDR6 memory, offering roughly 80% more bandwidth than LPDDR5X. The stock is also supported by its $35.16 billion buyback authorization unlocked on Dec. 9 and by Broadcom's results (AI chip revenue up 245% to $22.3 billion), which lift semiconductors and the Nasdaq. Micron reports fiscal Q1 results on Dec. 17.",
-   "time": "09:39",
-   "title": "Micron grimpe : premiers échantillons de mémoire LPDDR6 pour l'automobile, rachat de 35 G$ débloqué",
-   "title_en": "Micron rallies: first automotive-grade LPDDR6 samples shipped, $35B buyback unlocked",
-   "url": "https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-rallying-today-93CH-5082265"
   }
  ],
  "live": {
