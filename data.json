@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:47:29Z",
+  "updatedAt": "2026-12-14T18:20:02Z",
   "econ": {
     "values": {
       "adp": {
@@ -40288,49 +40288,53 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-14T17:15:43Z",
+    "asOf": "2026-12-14T18:20:02Z",
     "summary": {
-      "fr": "Wall Street a effacé son rebond du matin et recule (S&P 500 −0,4 %, Dow −0,5 %, puces −1 %) : les craintes sur le financement de l'IA reviennent avant Oracle ce soir, Nvidia glisse encore sur l'enquête Chine, et Musalem (Fed) promet d'autres hausses. Le dollar reste près d'un sommet de 21 mois avant les hausses attendues de la BCE, de la Banque d'Angleterre et de la Banque du Japon : l'or, l'argent, les mines d'or, l'aussie et le bitcoin chutent. Le pétrole tient sur la peur d'attaques au Moyen-Orient.",
-      "en": "Wall Street erased its morning rebound and is lower (S&P 500 −0.4%, Dow −0.5%, chips −1%): AI funding worries return ahead of Oracle tonight, Nvidia slips again on the China probe, and the Fed's Musalem promises more hikes. The dollar holds near a 21-month high ahead of expected ECB, BoE and BoJ hikes: gold, silver, miners, the Aussie and bitcoin fall. Oil holds up on fears of Middle East attacks.",
+      "fr": "Wall Street creuse ses pertes (S&P 500 −0,6 %, Nasdaq 100 −0,7 %, puces −1,5 %) : les banques plongent (JPMorgan −3 %) sur la crainte d'autres hausses de la Fed en 2027, et la techno recule avant les résultats d'Oracle ce soir. Le dollar reste près d'un sommet de 21 mois avant les hausses attendues de la BCE, de la Banque d'Angleterre et de la Banque du Japon : l'or, l'argent, les mines d'or, l'aussie et le bitcoin chutent. Le pétrole tient grâce aux tensions au Moyen-Orient et à un projet d'accord Trump-Chine sur le brut.",
+      "en": "Wall Street is deepening its losses (S&P 500 −0.6%, Nasdaq 100 −0.7%, chips −1.5%): banks are sliding (JPMorgan −3%) on fears of more Fed hikes in 2027, and tech retreats ahead of Oracle's results tonight. The dollar holds near a 21-month high ahead of expected ECB, BoE and BoJ hikes: gold, silver, miners, the Aussie and bitcoin fall. Oil holds up on Middle East tensions and a proposed Trump-China crude deal.",
       "src": [
         [
-          "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
-          "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+          "AP (CP24) : Wall Street vacille, les banques reculent",
+          "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+        ],
+        [
+          "Investing.com : pourquoi JPMorgan glisse aujourd'hui",
+          "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720"
         ],
         [
           "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
           "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
-        ],
-        [
-          "Investing.com : le pétrole rebondit de son creux de 4 mois",
-          "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
         ]
       ]
     },
     "items": {
       "nasdaq": {
-        "move": "−0,3 %",
-        "fr": "Le Nasdaq 100 a effacé son rebond du matin : la peur que les coûts d'emprunt plombent les dépenses en IA revient avant les résultats d'Oracle ce soir, et Nvidia recule encore (enquête sur des puces détournées vers la Chine). Oracle monte toutefois d'environ 4 %.",
-        "en": "The Nasdaq 100 erased its morning rebound: worries that rising borrowing costs will squeeze AI spending return ahead of Oracle's results tonight, and Nvidia slips again (scrutiny over chips diverted to China). Oracle is still up about 4%.",
+        "move": "−0,7 %",
+        "fr": "Le Nasdaq 100 creuse ses pertes en après-midi : la peur que les coûts d'emprunt freinent les dépenses en IA revient avant les résultats d'Oracle ce soir, Nvidia et Meta reculent, et Musalem (Fed) promet d'autres hausses. Oracle monte toutefois d'environ 3 % avant ses chiffres.",
+        "en": "The Nasdaq 100 is deepening its losses this afternoon: fears that borrowing costs will curb AI spending return ahead of Oracle's results tonight, Nvidia and Meta slip, and the Fed's Musalem promises more hikes. Oracle is up about 3% ahead of its report.",
         "src": [
           [
             "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
             "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
           ],
           [
-            "Bloomberg (swissinfo) : les actions montent pour lancer une semaine chargée",
-            "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
+            "Bloomberg (swissinfo) : les actions reculent avant Oracle, le dollar monte",
+            "https://www.swissinfo.ch/eng/stocks-drop-ahead-of-oracle-results;-dollar-gains:-markets-wrap/92535621"
           ]
         ]
       },
       "spx500": {
-        "move": "−0,4 %",
-        "fr": "Le S&P 500 est passé dans le rouge : le rebond de la techno s'essouffle avant Oracle, et Musalem (Fed) répète que les taux sont encore trop bas, ce qui fait craindre d'autres hausses jusqu'en 2027.",
-        "en": "The S&P 500 turned negative: the tech rebound fades ahead of Oracle, and the Fed's Musalem repeats that rates are still too low, stoking fears of more hikes into 2027.",
+        "move": "−0,6 %",
+        "fr": "Le S&P 500 perd environ 0,6 % : les banques plongent (JPMorgan −3 % après des baisses de prévisions de Jefferies), la techno s'essouffle avant Oracle, et Musalem (Fed) répète que d'autres hausses de taux seront nécessaires. Bristol Myers chute aussi d'environ 8 % après un essai décevant.",
+        "en": "The S&P 500 is down about 0.6%: banks are sliding (JPMorgan −3% after Jefferies cut its forecasts), tech fades ahead of Oracle, and the Fed's Musalem repeats that more rate hikes will be needed. Bristol Myers also drops about 8% after a disappointing trial.",
         "src": [
           [
-            "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+            "AP (CP24) : Wall Street vacille, les banques reculent",
+            "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+          ],
+          [
+            "Investing.com : pourquoi JPMorgan glisse aujourd'hui",
+            "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720"
           ],
           [
             "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
@@ -40339,43 +40343,47 @@
         ]
       },
       "us30": {
-        "move": "−0,5 %",
-        "fr": "Le Dow est l'indice le plus faible : la perspective d'autres hausses de la Fed jusqu'en 2027 pèse sur les grandes valeurs, et l'espoir d'un rallye de fin d'année s'effrite après un mois difficile pour l'IA.",
-        "en": "The Dow is the weakest index: the prospect of more Fed hikes into 2027 weighs on blue chips, and hopes of a year-end rally fade after a rough month for AI.",
+        "move": "−0,6 %",
+        "fr": "Le Dow recule d'environ 0,6 % : JPMorgan, poids lourd de l'indice, perd 3 % (Jefferies réduit ses prévisions pour les grandes banques et la Fed promet d'autres hausses en 2027, ce qui fait craindre plus de défauts de paiement).",
+        "en": "The Dow is down about 0.6%: heavyweight JPMorgan loses 3% (Jefferies cut its forecasts for big banks and the Fed is promising more hikes in 2027, raising fears of more loan defaults).",
         "src": [
           [
-            "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+            "Investing.com : pourquoi JPMorgan glisse aujourd'hui",
+            "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720"
           ],
           [
-            "CNBC : Musalem (Fed) voit « quelques » hausses de plus",
-            "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+            "AP (CP24) : Wall Street vacille, les banques reculent",
+            "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
           ]
         ]
       },
       "rut": {
-        "move": "−0,3 %",
-        "fr": "Les petites entreprises perdent leur gain du matin : elles dépendent plus du crédit, alors la promesse d'autres hausses de la Fed (plus de 80 % de chances en janvier) leur nuit.",
-        "en": "Small caps lose their morning gain: they rely more on credit, so the promise of more Fed hikes (over 80% odds in January) hurts them.",
+        "move": "−0,7 %",
+        "fr": "Les petites entreprises perdent environ 0,7 % : elles dépendent plus du crédit, et les banques régionales restent sous pression (série record de 10 jours de baisse pour le KRE) avec la promesse d'autres hausses de la Fed.",
+        "en": "Small caps are down about 0.7%: they rely more on credit, and regional banks stay under pressure (a record 10-day losing streak for KRE) as the Fed promises more hikes.",
+        "src": [
+          [
+            "Investing.com : pourquoi JPMorgan glisse aujourd'hui",
+            "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720"
+          ],
+          [
+            "AP (CP24) : Wall Street vacille, les banques reculent",
+            "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
+          ]
+        ]
+      },
+      "sox": {
+        "move": "−1,5 %",
+        "fr": "Les semi-conducteurs mènent la baisse (−1,5 %) : Nvidia recule encore à cause de l'enquête sur des puces détournées vers la Chine (Lutnick témoigne jeudi), et le marché attend Oracle ce soir puis Micron jeudi pour juger les dépenses en IA. Broadcom a perdu l'essentiel de son gain du matin.",
+        "en": "Chipmakers lead the decline (−1.5%): Nvidia slips again on the probe into chips diverted to China (Lutnick testifies Thursday), and the market awaits Oracle tonight and Micron Thursday to judge AI spending. Broadcom has given back most of its morning gain.",
         "src": [
           [
             "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
             "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
           ],
           [
-            "FXStreet : le dollar près d'un sommet de 21 mois, 80 % de chances d'une hausse en janvier",
-            "https://www.fxstreet.com/analysis/us-dollar-sits-near-its-21-month-record-high-with-80-odds-of-a-january-fed-hike-202612141343"
-          ]
-        ]
-      },
-      "sox": {
-        "move": "−1,0 %",
-        "fr": "Les semi-conducteurs ont viré au rouge et mènent la baisse : Nvidia recule encore à cause de l'enquête sur des puces détournées vers la Chine (Lutnick témoigne jeudi), et on attend Oracle ce soir puis Micron jeudi pour juger les dépenses en IA.",
-        "en": "Chip stocks flipped lower and lead the decline: Nvidia slips again over scrutiny of chips diverted to China (Lutnick testifies Thursday), with Oracle tonight and Micron Thursday as tests of AI spending.",
-        "src": [
-          [
-            "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
-            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+            "AP (CP24) : Wall Street vacille, les banques reculent",
+            "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
           ]
         ]
       },
@@ -40429,7 +40437,7 @@
         ]
       },
       "gdx": {
-        "move": "−3,3 %",
+        "move": "−3,4 %",
         "fr": "Les mines d'or reculent plus que le métal : quand l'or et l'argent baissent (dollar fort, autres hausses de la Fed attendues), les profits des producteurs fondent plus vite, alors leurs actions amplifient le mouvement.",
         "en": "Gold miners fall more than the metal: when gold and silver drop (strong dollar, more Fed hikes expected), producers' profits shrink faster, so their shares amplify the move.",
         "src": [
@@ -40444,32 +40452,32 @@
         ]
       },
       "usoil": {
-        "move": "+0,6 %",
-        "fr": "Le WTI remonte vers 78 $ après son creux de 4 mois de vendredi : la production saoudienne a chuté d'environ 12 % en novembre selon l'OPEP, et on craint d'autres attaques des Houthis. Trump dit aussi qu'il mettrait probablement son veto à une loi limitant les frappes contre l'Iran. L'OPEP baisse toutefois encore sa prévision de demande.",
-        "en": "WTI climbs toward $78 from Friday's 4-month low: Saudi output fell about 12% in November per OPEC, and more Houthi attacks are feared. Trump also said he'd likely veto a bill restricting strikes on Iran. OPEC did cut its demand forecast again, though.",
+        "move": "+0,7 %",
+        "fr": "Le WTI remonte vers 78 $ après son creux de 4 mois : la production saoudienne a chuté d'environ 12 % en novembre et on craint d'autres attaques au Moyen-Orient. Au G20, Trump dit aussi négocier avec Xi pour envoyer du brut américain se faire raffiner en Chine, ce qui pourrait soutenir la demande.",
+        "en": "WTI climbs back toward $78 after its 4-month low: Saudi output fell about 12% in November and more Middle East attacks are feared. At the G20, Trump also says he is negotiating with Xi to send U.S. crude to China for refining, which could support demand.",
         "src": [
-          [
-            "Invezz : l'OPEP réduit sa demande, la production saoudienne baisse",
-            "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
-          ],
           [
             "Reuters via Investing.com : le pétrole rebondit sur la peur des Houthis",
             "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
+          ],
+          [
+            "Reuters via Yahoo : Trump travaille à un accord pétrolier avec la Chine",
+            "https://www.yahoo.com/news/articles/trump-says-working-oil-deal-172327861.html"
           ]
         ]
       },
       "btcusd": {
-        "move": "−1,9 %",
-        "fr": "Le bitcoin glisse vers 46 700 $ : les courtiers intègrent d'autres hausses de la Fed, et la BCE, la Banque d'Angleterre et la Banque du Japon devraient monter leurs taux cette semaine. Le recul de la techno en après-midi l'entraîne aussi.",
-        "en": "Bitcoin slips toward $46,700: traders price in more Fed hikes, and the ECB, BoE and BoJ are expected to hike this week. Tech turning lower this afternoon also drags it.",
+        "move": "−2,3 %",
+        "fr": "Le bitcoin perd plus de 2 %, vers 46 500 $ : les courtiers intègrent d'autres hausses de la Fed, la BCE, la Banque d'Angleterre et la Banque du Japon devraient monter leurs taux cette semaine, et la baisse de la techno en après-midi l'entraîne.",
+        "en": "Bitcoin is down more than 2%, near $46,500: traders are pricing in more Fed hikes, the ECB, BoE and BoJ are expected to raise rates this week, and the afternoon tech slide drags it lower.",
         "src": [
           [
             "Yahoo Finance : Dow, S&P 500 et Nasdaq reculent avant Oracle",
             "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
           ],
           [
-            "Bitcoin Magazine : le bitcoin repasse sous 47 000 $",
-            "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000"
+            "Bloomberg (swissinfo) : les actions reculent avant Oracle, le dollar monte",
+            "https://www.swissinfo.ch/eng/stocks-drop-ahead-of-oracle-results;-dollar-gains:-markets-wrap/92535621"
           ]
         ]
       },
@@ -40489,7 +40497,7 @@
         ]
       },
       "gbpusd": {
-        "move": "−0,5 %",
+        "move": "−0,6 %",
         "fr": "La livre recule vers 1,289 $, près de son creux de l'année face à un dollar fort. Le marché donne environ 74 % de chances à une hausse de la Banque d'Angleterre jeudi, et l'inflation britannique de mercredi décidera.",
         "en": "The pound slips toward $1.289, near its yearly low against a strong dollar. Markets see about 74% odds of a Bank of England hike Thursday, with Wednesday's UK inflation seen as decisive.",
         "src": [
@@ -40560,7 +40568,7 @@
         ]
       },
       "usdchf": {
-        "move": "+0,4 %",
+        "move": "+0,5 %",
         "fr": "Le dollar monte face au franc suisse : l'écart de taux se creuse, avec une Fed qui monte encore ses taux alors que la BNS reste à 0 %.",
         "en": "The dollar rises against the Swiss franc: the rate gap widens, with the Fed still hiking while the SNB stays at 0%.",
         "src": [
@@ -40575,7 +40583,7 @@
         ]
       },
       "euraud": {
-        "move": "+0,6 %",
+        "move": "+0,7 %",
         "fr": "L'euro monte face à l'aussie : la devise australienne, sensible à la croissance mondiale, chute davantage que l'euro face au dollar fort, et la BCE devrait monter son taux jeudi alors que la RBA reste sur pause.",
         "en": "The euro rises against the Aussie: the growth-sensitive Australian currency falls more than the euro against the strong dollar, and the ECB should hike Thursday while the RBA stays on hold.",
         "src": [
@@ -40590,7 +40598,7 @@
         ]
       },
       "gbpaud": {
-        "move": "+0,6 %",
+        "move": "+0,5 %",
         "fr": "La livre gagne sur l'aussie : l'aussie recule beaucoup plus que la livre face au dollar, et la Banque d'Angleterre pourrait monter son taux jeudi alors que la RBA ne bouge pas.",
         "en": "The pound gains on the Aussie: the Aussie falls much more than sterling against the dollar, and the Bank of England may hike Thursday while the RBA stays put.",
         "src": [
@@ -40605,7 +40613,7 @@
         ]
       },
       "eurgbp": {
-        "move": "+0,1 %",
+        "move": "+0,2 %",
         "fr": "L'euro-livre reste collé autour de 0,835 : la BCE et la Banque d'Angleterre décident toutes deux jeudi, alors les investisseurs attendent avant de choisir un camp.",
         "en": "EUR/GBP stays stuck around 0.835: the ECB and the Bank of England both decide Thursday, so investors wait before picking a side.",
         "src": [
