@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:42:40Z",
+  "updatedAt": "2026-12-14T12:20:42Z",
   "econ": {
     "values": {
       "adp": {
@@ -40306,334 +40306,270 @@
     ]
   },
   "why": {
-    "asOf": "2026-12-11T22:13:55Z",
+    "asOf": "2026-12-14T12:20:42Z",
     "summary": {
-      "fr": "Wall Street finit en ordre dispersé après la chute de 3 % de jeudi : le Nasdaq gagne 1,1 % grâce aux puces (Micron, Broadcom), le S&P 500 +0,3 %, mais le Dow recule de 0,3 % avec les grandes banques tombées en marché baissier. Le pétrole plonge de près de 6 % après le vote de la Chambre pour freiner la guerre en Iran et le départ de Netanyahou. Goolsbee (Fed de Chicago) évoque des hausses plus agressives et la gouverneure Lisa Cook en voit encore deux ou trois et les indices bouclent une semaine perdante.",
-      "en": "Wall Street ends mixed after Thursday's 3% slide: the Nasdaq gains 1.1% on chips (Micron, Broadcom), the S&P 500 adds 0.3%, but the Dow slips 0.3% as big banks fall into a bear market. Oil sinks nearly 6% after the House vote to curb the Iran war and Netanyahu's ouster. Chicago Fed's Goolsbee floats more aggressive hikes and Governor Lisa Cook sees two or three more, and indexes post a weekly loss.",
+      "fr": "Semaine des banques centrales : la BCE, la Banque d'Angleterre et la Banque du Japon devraient monter leurs taux, et le dollar reste près de son sommet de 21 mois avec 83 % de chances d'une autre hausse de la Fed en janvier, ce qui fait reculer l'or et les devises comme l'aussie. Les contrats à terme américains rebondissent d'environ 0,5 à 0,8 % avant les résultats d'Oracle et le souper Trump-Xi au G20, et le pétrole remonte après des attaques des Houthis contre l'Arabie saoudite.",
+      "en": "Central-bank week: the ECB, Bank of England and Bank of Japan are expected to hike, and the dollar stays near its 21-month high with 83% odds of another Fed hike in January, pushing gold and currencies like the Aussie lower. U.S. futures rebound about 0.5-0.8% ahead of Oracle's results and the Trump-Xi G20 dinner, and oil climbs after Houthi attacks on Saudi Arabia.",
       "src": [
         [
-          "Yahoo Finance : la Bourse en direct, le pétrole compense l'IA",
-          "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+          "FXStreet : Forex Today, début de semaine calme",
+          "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
         ],
         [
-          "Reuters via Korea Times : Wall Street rebondit grâce au pétrole",
-          "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+          "Yahoo Finance : les contrats à terme montent avant Oracle et les banques centrales",
+          "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
         ],
         [
-          "Reuters via MarketScreener : clôture, Cook veut d'autres hausses",
-          "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+          "Reuters via Yahoo Finance : le pétrole rebondit sur la peur des Houthis",
+          "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
         ]
       ]
     },
     "items": {
-      "xauusd": {
-        "move": "−0,1 %",
-        "fr": "L'or tourne autour de 3 745 $, presque inchangé : la chute du pétrole calme les craintes d'inflation et fait baisser le taux à 10 ans (≈ 4,89 %) et le dollar, ce qui l'aide. Mais Goolsbee (Fed de Chicago) parle de hausses de taux peut-être plus agressives, ce qui l'empêche de remonter.",
-        "en": "Gold hovers near $3,745, barely changed: the oil plunge eases inflation fears and pulls the 10-year yield (≈4.89%) and the dollar lower, which helps. But Chicago Fed's Goolsbee floated possibly more aggressive hikes, capping any bounce.",
-        "src": [
-          [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-          ],
-          [
-            "CNBC : l'or vers une perte hebdomadaire, Fed plus dure",
-            "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html"
-          ],
-          [
-            "Reuters via Yahoo Finance : Goolsbee veut peut-être plus d'agressivité",
-            "https://finance.yahoo.com/news/fed-may-more-aggressive-inflation-170135367.html"
-          ]
-        ]
-      },
       "nasdaq": {
-        "move": "+1,1 %",
-        "fr": "Le Nasdaq finit en hausse de 1,1 % après sa chute de 3 % jeudi : Micron et Broadcom mènent le rebond des puces, aidés par la chute du pétrole qui calme les craintes d'inflation. Le gain a fondu en fin de séance : Nvidia a touché son plus bas depuis mai 2025 et le Texas retarde des projets de centres de données, ce qui ravive les doutes sur l'IA.",
-        "en": "The Nasdaq closes up 1.1% after Thursday's 3% drop: Micron and Broadcom lead a chip rebound, helped by the oil slump easing inflation fears. Gains shrank late: Nvidia hit its lowest since May 2025 and Texas delayed data-center projects, reviving AI doubts.",
+        "move": "+0,4 à +0,8 % (contrats à terme)",
+        "fr": "Les contrats à terme du Nasdaq montent avant l'ouverture : les acheteurs reviennent après une semaine perdante, et Oracle grimpe d'environ 2 % avant ses résultats de ce soir, un test pour les dépenses en IA. Les doutes sur la rentabilité de l'IA et la fin du blocage de 303 millions d'actions d'Anthropic (dès mardi) limitent l'élan.",
+        "en": "Nasdaq futures rise before the open: buyers return after a losing week, and Oracle gains about 2% ahead of tonight's results, a test of AI spending. Doubts about AI returns and the end of the lockup on 303 million Anthropic shares (from Tuesday) cap the gain.",
         "src": [
           [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            "Yahoo Finance : les contrats à terme montent avant Oracle et les banques centrales",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
           ],
           [
-            "Reuters via Korea Times : Wall Street rebondit grâce au pétrole",
-            "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+            "Benzinga : contrats à terme en hausse, Trump et l'Iran",
+            "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
           ]
         ]
       },
       "spx500": {
-        "move": "+0,3 %",
-        "fr": "Le S&P 500 termine à peine en hausse (≈ 7 066) après sa chute de 2,9 % jeudi : le pétrole qui plonge fait bondir les compagnies aériennes et la techno, mais Exxon, Chevron et les banques reculent. La crainte d'autres hausses de taux de la Fed en 2027 laisse l'indice en perte pour la semaine.",
-        "en": "The S&P 500 ends barely higher (≈7,066) after Thursday's 2.9% drop: the oil plunge lifts airlines and tech, but Exxon, Chevron and banks fall. Fears of more Fed hikes in 2027 leave the index down for the week.",
+        "move": "+0,5 à +0,8 % (contrats à terme)",
+        "fr": "Les contrats à terme du S&P 500 gagnent environ 0,5 à 0,8 % : rebond après une semaine de pertes, avec l'espoir lié au souper Trump-Xi au G20 en Floride et aux résultats d'Oracle ce soir. La prudence reste de mise avant une semaine chargée en hausses de taux (BCE, Banque d'Angleterre, Banque du Japon).",
+        "en": "S&P 500 futures gain about 0.5-0.8%: a rebound after a losing week, with hopes tied to the Trump-Xi dinner at the G20 in Florida and Oracle's results tonight. Caution remains ahead of a week packed with rate hikes (ECB, Bank of England, Bank of Japan).",
         "src": [
           [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            "Yahoo Finance : les contrats à terme montent avant Oracle et les banques centrales",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
           ],
           [
-            "Reuters via Korea Times : Wall Street rebondit grâce au pétrole",
-            "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+            "Benzinga : contrats à terme en hausse, Trump et l'Iran",
+            "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+          ],
+          [
+            "Euronews : l'Europe monte, le pétrole rebondit",
+            "https://euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
           ]
         ]
       },
       "us30": {
-        "move": "−0,3 %",
-        "fr": "Le Dow efface son rebond et finit en baisse d'environ 0,3 % : 8 des 10 plus grandes banques américaines sont tombées en marché baissier à cause des hausses de taux, et Chevron recule avec le pétrole. La baisse du brut aide les transporteurs, mais pas assez.",
-        "en": "The Dow erases its rebound and closes down about 0.3%: 8 of the 10 largest U.S. banks fell into a bear market on rate-hike fears, and Chevron drops with oil. Cheaper crude helps transports, but not enough.",
+        "move": "+0,6 à +0,7 % (contrats à terme)",
+        "fr": "Les contrats à terme du Dow montent d'environ 0,6 % : les investisseurs rachètent après les pertes de la semaine dernière. Le rebond du pétrole aide les pétrolières, mais la menace d'autres hausses de la Fed (83 % de chances en janvier) garde les gains modestes.",
+        "en": "Dow futures rise about 0.6%: investors buy back after last week's losses. Oil's rebound helps energy names, but the threat of more Fed hikes (83% odds in January) keeps gains modest.",
         "src": [
           [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            "Benzinga : contrats à terme en hausse, Trump et l'Iran",
+            "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
           ],
           [
-            "Reuters via Korea Times : Wall Street rebondit grâce au pétrole",
-            "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
-          ]
-        ]
-      },
-      "usd": {
-        "move": "−0,5 %",
-        "fr": "Le dollar (DXY ≈ 105,2) recule de son sommet de 21 mois : les investisseurs encaissent leurs gains et la chute du pétrole fait baisser les taux américains. Goolsbee (Fed de Chicago), qui juge l'inflation des services « presque inquiétante », limite la baisse.",
-        "en": "The dollar (DXY ≈ 105.2) eases from its 21-month high: traders take profits and the oil slump pulls U.S. yields lower. Chicago Fed's Goolsbee, calling services inflation \"borderline disturbing,\" limits the drop.",
-        "src": [
-          [
-            "FXStreet : le dollar fait une pause après son sommet de 21 mois",
-            "https://www.fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
-          ],
-          [
-            "Reuters via Yahoo Finance : Goolsbee veut peut-être plus d'agressivité",
-            "https://finance.yahoo.com/news/fed-may-more-aggressive-inflation-170135367.html"
-          ]
-        ]
-      },
-      "xagusd": {
-        "move": "−0,3 %",
-        "fr": "L'argent glisse vers 43 $ comme l'or : les hausses de taux de la Fed prévues pour 2027 rendent les métaux, qui ne rapportent pas d'intérêt, moins attirants. Le recul du dollar aujourd'hui empêche une plus forte baisse.",
-        "en": "Silver slips toward $43 alongside gold: the Fed's planned 2027 rate hikes make metals, which pay no interest, less attractive. Today's softer dollar keeps the drop small.",
-        "src": [
-          [
-            "Reuters via Yahoo Finance : l'or et l'argent reculent",
-            "https://finance.yahoo.com/markets/commodities/articles/gold-heads-weekly-loss-3-100619734.html"
-          ],
-          [
-            "FXStreet : le dollar souffle après un sommet de 21 mois",
-            "https://fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
-          ]
-        ]
-      },
-      "btcusd": {
-        "move": "−1,6 %",
-        "fr": "Le bitcoin glisse vers 46 550 $ et s'approche d'une 10e semaine de baisse d'affilée, un record : les hausses de taux de la Fed et les propos durs de Goolsbee éloignent les acheteurs, et la crainte que l'informatique quantique menace le chiffrement pèse aussi. Goldman a aussi abandonné son FNB de revenu bitcoin.",
-        "en": "Bitcoin slips toward $46,550, nearing a record 10th straight weekly loss: Fed hikes and Goolsbee's hawkish remarks deter buyers, and fears that quantum computing could threaten its cryptography also weigh. Goldman also scrapped its bitcoin income ETF.",
-        "src": [
-          [
-            "CoinDesk : le bitcoin proche d'une série record de baisses",
-            "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
-          ],
-          [
-            "CoinDesk : en direct, le bitcoin sous pression",
-            "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
-          ],
-          [
-            "CoinDesk : Goldman abandonne son FNB bitcoin",
-            "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches"
-          ]
-        ]
-      },
-      "usoil": {
-        "move": "−5,8 %",
-        "fr": "Le WTI chute vers 77 $, son plus bas depuis août : la Chambre des représentants a voté pour freiner la guerre en Iran, et Netanyahou a été écarté du pouvoir en Israël. Les investisseurs espèrent la fin du conflit, donc moins de risque de coupure d'approvisionnement.",
-        "en": "WTI sinks toward $77, its lowest since August: the House voted to curb the Iran war and Netanyahu was ousted in Israel. Investors hope for an end to the conflict, meaning less supply-disruption risk.",
-        "src": [
-          [
-            "CNBC : le pétrole chute après le vote sur l'Iran",
-            "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
-          ],
-          [
-            "Reuters via Investing.com : le pétrole plonge au plus bas depuis août",
-            "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
-          ],
-          [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            "Yahoo Finance : les contrats à terme montent avant Oracle et les banques centrales",
+            "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-advance-ahead-095442257.html"
           ]
         ]
       },
       "rut": {
-        "move": "−0,2 %",
-        "fr": "Les petites entreprises finissent en légère baisse : la chute du pétrole et du taux à 10 ans aide, mais la menace d'autres hausses de la Fed pèse sur ces sociétés très endettées, et les banques régionales souffrent avec tout le secteur financier.",
-        "en": "Small caps end slightly lower: falling oil and 10-year yields help, but the threat of more Fed hikes weighs on these debt-heavy companies, and regional banks suffer along with the whole financial sector.",
+        "move": "+0,5 % (contrats à terme)",
+        "fr": "Les contrats à terme des petites entreprises gagnent environ 0,5 %, portés par le rebond général. Mais le taux à 10 ans près de 4,9 % et la forte probabilité d'une autre hausse de la Fed en janvier pèsent sur ces sociétés qui empruntent beaucoup.",
+        "en": "Small-cap futures gain about 0.5%, lifted by the broad rebound. But the 10-year yield near 4.9% and high odds of another Fed hike in January weigh on these debt-heavy companies.",
         "src": [
           [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            "Benzinga : contrats à terme en hausse, Trump et l'Iran",
+            "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+          ]
+        ]
+      },
+      "usd": {
+        "move": "+0,1 %",
+        "fr": "Le dollar (DXY ≈ 105,6) reste tout près de son sommet de 21 mois : après la hausse de taux de la Fed la semaine dernière, les marchés voient 83 % de chances d'une autre hausse en janvier. Les investisseurs attendent les décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon cette semaine.",
+        "en": "The dollar (DXY ≈ 105.6) stays near its 21-month high: after last week's Fed hike, markets see an 83% chance of another in January. Investors await ECB, Bank of England and Bank of Japan decisions this week.",
+        "src": [
+          [
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
+          ],
+          [
+            "Investing.com : le dollar près d'un sommet de 21 mois",
+            "https://ph.investing.com/news/forex-news/dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-2751291"
+          ]
+        ]
+      },
+      "xauusd": {
+        "move": "−0,5 %",
+        "fr": "L'or recule vers 3 700 $ : la perspective de nouvelles hausses de la Fed (83 % de chances en janvier) et un dollar près de son sommet de 21 mois rendent le métal, qui ne rapporte pas d'intérêt, moins attirant.",
+        "en": "Gold slips toward $3,700: the prospect of more Fed hikes (83% odds in January) and a dollar near its 21-month high make the non-yielding metal less attractive.",
+        "src": [
+          [
+            "FXStreet : l'or peine face à la Fed et au dollar",
+            "https://fxstreet.com/news/gold-struggles-to-attract-buyers-amid-hawkish-fed-outlook-strong-us-dollar-202612141109"
+          ],
+          [
+            "Euronews : l'Europe monte, le pétrole rebondit",
+            "https://euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+          ]
+        ]
+      },
+      "usoil": {
+        "move": "+0,7 %",
+        "fr": "Le WTI rebondit vers 77,70 $ après sa chute de près de 6 % vendredi : les Houthis disent avoir frappé cinq cibles saoudiennes samedi, dont le port de Djeddah et une station de pompage d'oléoduc. L'AIE a aussi réduit d'un tiers le surplus de pétrole prévu pour 2027.",
+        "en": "WTI rebounds toward $77.70 after Friday's near-6% drop: the Houthis say they hit five Saudi targets on Saturday, including Jeddah port and a pipeline pumping station. The IEA also cut its forecast 2027 oil surplus by a third.",
+        "src": [
+          [
+            "Reuters via Yahoo Finance : le pétrole rebondit sur la peur des Houthis",
+            "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
+          ],
+          [
+            "Euronews : l'Europe monte, le pétrole rebondit",
+            "https://euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+          ]
+        ]
+      },
+      "btcusd": {
+        "move": "−0,6 %",
+        "fr": "Le bitcoin glisse vers 47 000 $ en suivant la techno : les craintes sur le financement de l'IA (232 G$ de prêts garantis par des puces) et un dollar fort, avec une autre hausse de la Fed attendue en janvier, freinent les actifs risqués.",
+        "en": "Bitcoin slips toward $47,000 tracking tech stocks: worries about AI financing ($232B of chip-backed loans) and a strong dollar, with another Fed hike expected in January, weigh on risk assets.",
+        "src": [
+          [
+            "CoinDesk : le bitcoin sous 47 000 $ avec la techno",
+            "https://coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
           ]
         ]
       },
       "eurusd": {
-        "move": "+0,6 %",
-        "fr": "L'euro remonte au-dessus de 1,08 $ après un creux de 20 mois : le dollar se replie après son sommet et la BCE devrait monter son taux jeudi prochain. Mais la Fed prévoit deux hausses de plus en 2027, donc l'euro reste en route vers une 7e semaine de baisse.",
-        "en": "The euro climbs back above $1.08 after a 20-month low: the dollar pulls back from its peak and the ECB is expected to hike next Thursday. But the Fed plans two more hikes in 2027, so the euro is still on track for a seventh weekly loss.",
-        "src": [
-          [
-            "FXStreet : l'euro vers une 7e semaine de baisse",
-            "https://fxstreet.com/news/euro-eyes-seventh-consecutive-weekly-loss-amid-hawkish-fed-outlook-202612111507"
-          ],
-          [
-            "FXStreet : le dollar souffle après un sommet de 21 mois",
-            "https://fxstreet.com/news/us-dollar-rally-takes-a-breather-after-hitting-21-month-high-202612111206"
-          ]
-        ]
-      },
-      "usdjpy": {
         "move": "−0,2 %",
-        "fr": "Le dollar recule un peu face au yen, vers 161,2 : le principal diplomate monétaire du Japon a dit que les mouvements excessifs devraient se corriger, ce qui ravive la peur d'une intervention. La baisse des taux américains aide aussi le yen.",
-        "en": "The dollar eases slightly against the yen, toward 161.2: Japan's top currency diplomat said excessive moves are likely to correct, reviving intervention fears. Falling U.S. yields also help the yen.",
+        "fr": "L'euro recule sous 1,08 $ : le dollar reste fort grâce aux attentes d'autres hausses de la Fed. La hausse de taux de la BCE prévue jeudi est déjà attendue par le marché, donc elle soutient peu l'euro.",
+        "en": "The euro slips below $1.08: the dollar stays firm on expectations of more Fed hikes. Thursday's expected ECB hike is already priced in, so it offers the euro little support.",
         "src": [
           [
-            "Reuters via MarketScreener : rebond des contrats, l'Asie et l'Europe chutent",
-            "https://www.marketscreener.com/news/us-futures-bounce-but-ai-selloff-knocks-asia-and-europe-ce7850d8d188f327"
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
           ],
           [
-            "FXStreet : risque d'intervention sur le yen",
-            "https://fxstreet.com/news/japanese-yen-bears-turn-cautious-amid-intervention-risk-boj-uncertainty-caps-upside-202612110120"
-          ]
-        ]
-      },
-      "usdcad": {
-        "move": "−0,5 %",
-        "fr": "Le huard remonte vers 1,434 après un creux de 20 mois : le dollar américain fait une pause après son sommet. La chute du pétrole, très importante pour le Canada, et une Banque du Canada en pause empêchent une plus forte remontée.",
-        "en": "The loonie recovers toward 1.434 after a 20-month low: the U.S. dollar pauses after its peak. The oil plunge, key for Canada, and a Bank of Canada on hold prevent a bigger rebound.",
-        "src": [
-          [
-            "FinScans : USD/CAD recule de 0,5 % à 1,4341",
-            "https://finscans.com/news/2026/12/11/usdcad-eases-050-to-14341-as-us-dollar-rally-pauses-after"
-          ],
-          [
-            "Tradingpedia : le pétrole faible pèse sur le huard",
-            "https://www.tradingpedia.com/2026/12/11/usd-stays-firm-against-loonie-as-weak-oil-weighs-on-cad/"
+            "Investing.com (Reuters) : les obligations soufflent avant les banques centrales",
+            "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
           ]
         ]
       },
       "gbpusd": {
-        "move": "+0,4 %",
-        "fr": "La livre remonte vers 1,296 $ grâce au recul du dollar, même si l'économie britannique n'a pas progressé en octobre (0 % contre +0,1 % prévu). Les marchés voient encore une hausse probable de la Banque d'Angleterre le 17 décembre.",
-        "en": "Sterling climbs toward $1.296 as the dollar retreats, even though the UK economy didn't grow in October (0% vs +0.1% expected). Markets still see a likely Bank of England hike on December 17.",
+        "move": "−0,2 %",
+        "fr": "La livre glisse vers 1,289 $ face à un dollar fort. Les investisseurs attendent l'inflation britannique mercredi, puis la Banque d'Angleterre jeudi, dont la décision de monter ou non le taux s'annonce serrée.",
+        "en": "The pound slips toward $1.289 against a firm dollar. Investors await UK inflation Wednesday, then the Bank of England Thursday, whose hike decision looks like a close call.",
         "src": [
           [
-            "FXStreet : Forex Today du 11 décembre",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
           ],
           [
-            "Investing.com : le FTSE recule, l'économie stagne",
-            "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268"
+            "Investing.com (Reuters) : les obligations soufflent avant les banques centrales",
+            "https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684"
+          ]
+        ]
+      },
+      "usdjpy": {
+        "move": "+0,2 %",
+        "fr": "Le dollar monte un peu vers 161,6 yens grâce aux taux américains élevés. La peur d'une intervention de Tokyo et une hausse de taux quasi certaine de la Banque du Japon vendredi, appuyée par un sondage Tankan au plus haut en 35 ans, freinent la hausse.",
+        "en": "The dollar edges up toward 161.6 yen on high U.S. rates. Fear of Tokyo intervention and a near-certain Bank of Japan hike Friday, backed by a 35-year-high Tankan survey, cap the move.",
+        "src": [
+          [
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
+          ],
+          [
+            "Investing.com : le Tankan au plus haut en 35 ans",
+            "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
+          ]
+        ]
+      },
+      "usdcad": {
+        "move": "+0,1 %",
+        "fr": "Le huard faiblit un peu vers 1,439 par dollar américain : le dollar est fort, et on attend aujourd'hui une inflation canadienne en baisse (2,6 % contre 3,1 %), ce qui pousserait la Banque du Canada à ne plus monter son taux. Le rebond du pétrole limite la baisse du huard.",
+        "en": "The loonie softens toward 1.439 per U.S. dollar: the greenback is firm, and Canadian inflation due today is expected to slow (2.6% vs 3.1%), which would keep the Bank of Canada from hiking. Oil's rebound limits the loonie's drop.",
+        "src": [
+          [
+            "FXStreet : USD/CAD près de 1,44, sommet de 21 mois",
+            "https://www.fxstreet.com/news/usd-cad-price-forecast-rebounds-near-14400-21-month-highs-202612140826"
+          ],
+          [
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
           ]
         ]
       },
       "audusd": {
-        "move": "+0,5 %",
-        "fr": "L'aussie rebondit après être passé sous 0,65 $, son plus bas depuis novembre 2025, grâce au repli du dollar. Le budget australien, qui prévoit de plus gros déficits et moins de croissance, limite le gain.",
-        "en": "The Aussie rebounds after dipping below $0.65, its lowest since November 2025, as the dollar pulls back. Australia's budget, projecting bigger deficits and slower growth, caps the gain.",
+        "move": "−0,3 %",
+        "fr": "L'aussie recule vers 0,650 $ : les attentes d'autres hausses de taux aux États-Unis favorisent le dollar. L'aussie est une des pires devises du G10 depuis le virage dur de la Fed, et on attend la rencontre Trump-Xi et l'emploi australien jeudi.",
+        "en": "The Aussie slips toward $0.650: expectations of more U.S. rate hikes favor the dollar. The Aussie has been among the worst G10 currencies since the Fed's hawkish turn, with the Trump-Xi meeting and Australian jobs data Thursday ahead.",
         "src": [
           [
-            "FXStreet : Forex Today du 11 décembre",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
           ],
           [
-            "FXStreet : l'euro vers une 7e semaine de baisse",
-            "https://fxstreet.com/news/euro-eyes-seventh-consecutive-weekly-loss-amid-hawkish-fed-outlook-202612111507"
-          ]
-        ]
-      },
-      "usdchf": {
-        "move": "−0,8 %",
-        "fr": "Le franc suisse rebondit de son plus bas en 20 mois face au dollar : la vente de la techno pousse l'argent vers les obligations américaines, ce qui fait baisser les taux et le dollar. L'écart de taux entre la Fed et la BNS (0 %) limite la remontée.",
-        "en": "The Swiss franc rebounds from a 20-month low against the dollar: the tech selloff sends money into U.S. bonds, lowering yields and the dollar. The rate gap between the Fed and the SNB (0%) limits the recovery.",
-        "src": [
-          [
-            "FXStreet : le franc rebondit",
-            "https://www.fxstreet.com/news/swiss-franc-bounces-up-from-20-month-as-us-yields-decline-hurt-the-us-dollar-202612111155"
+            "Investing.com (ING) : les devises cycliques restent fragiles",
+            "https://www.investing.com/analysis/fx-daily-activity-currencies-remain-vulnerable-200693493"
           ]
         ]
       },
       "nzdusd": {
-        "move": "+0,7 %",
-        "fr": "Le kiwi remonte de son plus bas depuis 2009 : le dollar recule avec la baisse des taux américains. La hausse du taux néo-zélandais à 3 % cette semaine aide aussi un peu.",
-        "en": "The kiwi climbs off its weakest level since 2009: the dollar retreats with falling U.S. yields. New Zealand's rate hike to 3% this week also helps a little.",
+        "move": "−0,4 %",
+        "fr": "Le kiwi recule comme l'aussie : ces devises liées à la croissance mondiale souffrent quand la Fed promet d'autres hausses de taux et que le dollar reste près de son sommet de 21 mois.",
+        "en": "The kiwi slips like the Aussie: these growth-linked currencies suffer when the Fed signals more hikes and the dollar stays near its 21-month high.",
         "src": [
           [
-            "Investing.com : le kiwi au plus bas depuis 2009",
-            "https://ng.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-2855956"
+            "Investing.com (ING) : les devises cycliques restent fragiles",
+            "https://www.investing.com/analysis/fx-daily-activity-currencies-remain-vulnerable-200693493"
           ],
           [
-            "FXStreet : l'euro rebondit, les taux US baissent",
-            "https://www.fxstreet.com/news/euro-bounces-up-above-10800-as-us-yields-fall-amid-a-fresh-ai-selloff-202612110943"
+            "Investing.com : le dollar près d'un sommet de 21 mois",
+            "https://ph.investing.com/news/forex-news/dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-2751291"
           ]
         ]
       },
-      "sox": {
-        "move": "+3,5 %",
-        "fr": "L'indice des puces reprend une bonne partie de sa chute de 4,7 % de jeudi : Micron (+7 %, nouvelle puce pour l'auto) et Broadcom (+6 %, après ses bons résultats) mènent. Nvidia reste à la traîne, visée par le Congrès sur les exportations, et la pause d'un centre de données de Nscale ravive les doutes sur le financement de l'IA.",
-        "en": "The chip index recovers much of Thursday's 4.7% drop: Micron (+7%, new automotive AI chip) and Broadcom (+6%, after solid results) lead. Nvidia lags under congressional export scrutiny, and Nscale pausing a data center revives AI-funding doubts.",
-        "src": [
-          [
-            "Reuters via Korea Times : Wall Street rebondit grâce au pétrole",
-            "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
-          ],
-          [
-            "Yahoo Finance : clôture, pertes hebdomadaires",
-            "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-          ]
-        ]
-      },
-      "eurcad": {
-        "move": "+0,3 %",
-        "fr": "L'euro monte plus que le huard face au dollar américain : la chute de près de 7 % du pétrole freine la remontée de la devise canadienne, qui dépend beaucoup du brut.",
-        "en": "The euro rises more than the loonie against the U.S. dollar: oil's nearly 7% plunge holds back the Canadian currency, which depends heavily on crude.",
-        "src": [
-          [
-            "Tradingpedia : le pétrole faible pèse sur le huard",
-            "https://www.tradingpedia.com/2026/12/11/usd-stays-firm-against-loonie-as-weak-oil-weighs-on-cad/"
-          ],
-          [
-            "CNBC : le pétrole chute après le vote sur l'Iran",
-            "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
-          ]
-        ]
-      },
-      "eurgbp": {
+      "usdchf": {
         "move": "+0,2 %",
-        "fr": "L'euro gagne un peu sur la livre : l'économie britannique a fait du surplace en octobre, moins bien que prévu, ce qui pèse plus sur la livre que sur l'euro.",
-        "en": "The euro edges up on the pound: the UK economy stalled in October, worse than expected, which weighs more on sterling than on the euro.",
+        "fr": "Le dollar monte face au franc suisse : l'écart de taux se creuse, avec une Fed qui monte encore ses taux alors que la BNS reste à 0 %. Le franc a été la devise majeure la plus faible face au dollar depuis une semaine.",
+        "en": "The dollar rises against the Swiss franc: the rate gap widens, with the Fed still hiking while the SNB stays at 0%. The franc has been the weakest major against the dollar over the past week.",
         "src": [
           [
-            "Investing.com : le FTSE recule, l'économie stagne",
-            "https://www.investing.com/news/stock-market-news/londons-ftse-100-drops-near-twoweek-lows-as-uk-economy-stalls-5081268"
-          ]
-        ]
-      },
-      "eurjpy": {
-        "move": "+0,4 %",
-        "fr": "L'euro monte un peu face au yen, vers 174 : la Banque centrale européenne devrait monter son taux jeudi prochain. Mais les menaces d'intervention de Tokyo et une hausse quasi certaine de la Banque du Japon la semaine prochaine limitent le gain.",
-        "en": "The euro edges up against the yen, toward 174: the ECB is expected to hike next Thursday. But Tokyo's intervention threats and a near-certain Bank of Japan hike next week cap the gain.",
-        "src": [
-          [
-            "Tradingpedia : l'EUR/JPY près de 174",
-            "https://tradingpedia.com/2026/12/11/eur-jpy-nears-174-00-as-traders-weigh-hike-yen-risks"
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
           ]
         ]
       },
       "euraud": {
         "move": "+0,2 %",
-        "fr": "L'euro gagne un peu sur l'aussie : la mise à jour budgétaire australienne prévoit de plus gros déficits jusqu'en 2030 et moins de croissance, ce qui freine la devise australienne.",
-        "en": "The euro edges up against the Aussie: Australia's mid-year budget update projects bigger deficits through 2030 and slower growth, holding back the Australian currency.",
+        "fr": "L'euro gagne sur l'aussie : la devise australienne est plus touchée que l'euro par la force du dollar et les attentes d'autres hausses de la Fed, et la BCE devrait monter son taux jeudi.",
+        "en": "The euro gains on the Aussie: the Australian currency is hit harder than the euro by the strong dollar and expectations of more Fed hikes, and the ECB should hike Thursday.",
         "src": [
           [
-            "FXStreet : l'aussie faiblit après le budget",
-            "https://www.fxstreet.com/news/australian-dollar-weakens-to-near-06500-after-the-mid-year-budget-202612110151"
+            "Investing.com (ING) : les devises cycliques restent fragiles",
+            "https://www.investing.com/analysis/fx-daily-activity-currencies-remain-vulnerable-200693493"
           ],
           [
-            "FXStreet : Forex Today du 11 décembre",
-            "https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723"
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
+          ]
+        ]
+      },
+      "gbpaud": {
+        "move": "+0,2 %",
+        "fr": "La livre gagne sur l'aussie : l'aussie recule davantage face au dollar fort, car c'est une devise sensible à la croissance mondiale et aux taux américains.",
+        "en": "The pound gains on the Aussie: the Aussie falls more against the strong dollar, as it is sensitive to global growth and U.S. rates.",
+        "src": [
+          [
+            "Investing.com (ING) : les devises cycliques restent fragiles",
+            "https://www.investing.com/analysis/fx-daily-activity-currencies-remain-vulnerable-200693493"
+          ],
+          [
+            "FXStreet : Forex Today, début de semaine calme",
+            "https://www.fxstreet.com/news/forex-today-calm-start-to-week-ahead-of-key-events-and-data-releases-202612140709"
           ]
         ]
       }
