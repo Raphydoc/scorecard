@@ -256,6 +256,66 @@ try {
   }
 } catch (e) { log.push('Fed : erreur ' + e.message); }
 
+// ---------- 5 b. résultats d'entreprises (Nasdaq.com : calendrier, BPA prévu et réel; Yahoo : réaction de l'action) ----------
+const NQH = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'};
+async function nq(path) { try { const r = await fetch('https://api.nasdaq.com/api/' + path, {headers: NQH, signal: AbortSignal.timeout(15000)}); if (!r.ok) { DBG.push('Nasdaq HTTP ' + r.status + ' ' + path); return null; } return await r.json(); } catch (e) { DBG.push('Nasdaq erreur ' + e.message); return null; } }
+const AI_T = new Set('NVDA AMD AVGO MRVL MU TSM ASML AMAT LRCX KLAC ARM QCOM INTC CBRS MSFT GOOGL GOOG AMZN META ORCL CRWV NBIS DELL SMCI HPE CSCO ANET VRT PLTR SNOW NOW CRM ADBE AAPL TSLA'.split(' '));
+const DOW_T = new Set('AAPL AMGN AMZN AXP BA CAT CRM CSCO CVX DIS GS HD HON IBM JNJ JPM KO MCD MMM MRK MSFT NKE NVDA PG SHW TRV UNH V VZ WMT'.split(' '));
+const NAS_BIG = new Set('NVDA AAPL MSFT AMZN GOOGL GOOG META AVGO TSLA COST NFLX AMD ASML MU QCOM INTC ADBE CSCO PLTR AMAT LRCX KLAC MRVL ARM PANW CRWD'.split(' '));
+const money = v => { const x = +String(v || '').replace(/[$,]/g, ''); return isNaN(x) || String(v || '').trim() === '' || /N\/A/i.test(v) ? null : x; };
+try {
+  const dueE = !ST.earnAt || NOW - Date.parse(ST.earnAt) > 3 * 36e5;
+  if (dueE) {
+    ST.earnAt = NOWISO;
+    const cal = D.calendar = D.calendar || [];
+    const tick = it => (String(it.name || '').match(/\(([A-Z.]{1,6})\)\s*$/) || [])[1];
+    // jours ouvrables : 3 derniers jours, aujourd'hui et les 8 suivants
+    const days = []; for (let k = -3; k <= 10; k++) { const t = new Date(NOW.getTime() + k * 864e5); const wd = new Date(t.toLocaleString('en-US', {timeZone: 'America/Toronto'})).getDay(); if (wd >= 1 && wd <= 5) days.push(etDate(t)); }
+    let added = 0, filled = 0;
+    for (const day of days) {
+      const j = await nq('calendar/earnings?date=' + day); const rows = j && j.data && j.data.rows; if (!Array.isArray(rows)) continue;
+      for (const r of rows) {
+        const sym = String(r.symbol || '').toUpperCase(), cap = money(r.marketCap);
+        if (!sym || !((cap && cap >= 100e9) || (AI_T.has(sym) && cap && cap >= 20e9))) continue;
+        let it = cal.find(x => x.kind === 'earn' && tick(x) === sym && Math.abs(Date.parse(x.date) - Date.parse(day)) <= 4 * 864e5);
+        const pre = /pre-market/.test(r.time || ''), post = /after-hours/.test(r.time || '');
+        if (!it) {
+          const nm = String(r.name || sym).replace(/,? (Inc|Corporation|Corp|Co|Ltd|plc|N\.V\.|Holdings|Incorporated|Company|Platforms|Technologies)\.?$/i, '').replace(/,? (Inc|Corp|Co)\.?$/i, '');
+          const assets = {spx500: 1}; if (NAS_BIG.has(sym)) assets.nasdaq = AI_T.has(sym) ? 2 : 1; if (DOW_T.has(sym)) assets.us30 = 1; if (sym === 'NVDA') { assets.nasdaq = 2; assets.spx500 = 2; assets.btcusd = 1; }
+          it = {date: day, time: pre ? '07:00' : '16:05', id: null, kind: 'earn', ai: AI_T.has(sym), name: `Résultats ${nm} (${sym})`, note: pre ? 'Avant l’ouverture' : post ? 'Après la clôture' : 'Heure à confirmer', assets, epsF: money(r.epsForecast), epsA: null, revF: null, revA: null, move: null, src: 'Nasdaq'};
+          cal.push(it); added++;
+        } else {
+          if (it.date !== day) it.date = day;
+          if (it.epsF == null && money(r.epsForecast) != null) it.epsF = money(r.epsForecast);
+        }
+        // BPA réel : dans le calendrier du jour passé (champ eps) sinon dans le tableau des surprises
+        if (it.epsA == null && day <= TODAY) {
+          let a = money(r.eps);
+          if (a == null && (day < TODAY || etHour(NOW) >= 17)) {
+            const sj = await nq(`company/${sym}/earnings-surprise`), tr = sj && sj.data && sj.data.earningsSurpriseTable && sj.data.earningsSurpriseTable.rows;
+            const [y, m, dd] = day.split('-'), rep = `${+m}/${+dd}/${y}`;
+            const row = Array.isArray(tr) ? tr.find(x => x.dateReported === rep) : null; if (row) { a = money(row.eps); if (it.epsF == null) it.epsF = money(row.consensusForecast); }
+          }
+          if (a != null) { it.epsA = a; filled++; }
+        }
+      }
+    }
+    // réaction de l'action (Yahoo, clôtures quotidiennes)
+    for (const it of cal.filter(x => x.kind === 'earn' && x.epsA != null && x.move == null && x.date >= etDate(NOW.getTime() - 10 * 864e5))) {
+      const sym = tick(it); if (!sym) continue;
+      const yj = await get(`https://query1.finance.yahoo.com/v8/finance/chart/${sym}?range=1mo&interval=1d`, 'json'); const res = yj && yj.chart && yj.chart.result && yj.chart.result[0]; if (!res) continue;
+      const ts = res.timestamp || [], cl = (res.indicators.quote[0] || {}).close || [];
+      const ds = ts.map(t => etDate(t * 1000)), i = ds.indexOf(it.date); if (i < 0) continue;
+      const pre = it.time < '09:30', a = pre ? i : i + 1, b = a - 1;
+      if (cl[a] != null && cl[b] != null && a < ds.length && (a < ds.length - 1 || etHour(NOW) >= 16.1 || ds[a] < TODAY)) { it.move = r1((cl[a] / cl[b] - 1) * 100, 1); filled++; }
+    }
+    // garde 30 jours de résultats
+    D.calendar = cal.filter(x => x.kind !== 'earn' || x.date >= etDate(NOW.getTime() - 30 * 864e5));
+    if (added || filled) { dataChanged = true; }
+    log.push(`résultats d'entreprises : ${added} ajoutés, ${filled} chiffres remplis`);
+  }
+} catch (e) { log.push('résultats : erreur ' + e.message); }
+
 // ---------- 6. Pourquoi ça bouge et recap du jour (prix + manchettes du fil en direct) ----------
 const LV = await get('https://raw.githubusercontent.com/Raphydoc/scorecard/direct/live.json', 'json');
 const SYM = {xauusd: 'GC=F', xagusd: 'SI=F', nasdaq: '^NDX', spx500: '^GSPC', us30: '^DJI', rut: '^RUT', usd: 'DX-Y.NYB', usoil: 'CL=F', btcusd: 'BTC-USD', eurusd: 'EURUSD=X', usdjpy: 'JPY=X', usdcad: 'CAD=X',
