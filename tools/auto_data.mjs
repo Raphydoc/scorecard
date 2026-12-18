@@ -128,6 +128,71 @@ try {
   }
 } catch (e) { log.push('EIA : erreur ' + e.message); }
 
+// ---------- 1 c. données étrangères (sources officielles gratuites) → intl.json ----------
+// prévision = ForexFactory; réel = Eurostat (zone euro), ONS (Royaume-Uni), Statistique Canada
+const MON = {JAN:1, FEB:2, MAR:3, APR:4, MAY:5, JUN:6, JUL:7, AUG:8, SEP:9, OCT:10, NOV:11, DEC:12};
+const isoP = p => /^\d{4}-\d{2}$/.test(p) ? p + '-01' : /^\d{4}-Q\d$/.test(p) ? `${p.slice(0, 4)}-${String((+p.slice(6) - 1) * 3 + 1).padStart(2, '0')}-01` : p.slice(0, 10);
+async function eurostat(ds, q, pick) {
+  const j = await get(`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/${ds}?format=JSON&lang=EN&sinceTimePeriod=2024-01&${q}`, 'json', 25000);
+  if (!j || !j.id || !j.dimension) { DBG.push('Eurostat ' + ds + ' : vide'); return null; }
+  const ids = j.id, size = j.size, stride = ids.map((_, i) => size.slice(i + 1).reduce((a, b) => a * b, 1));
+  const sel = {}; ids.forEach((d, i) => { if (d !== 'time') { const cat = j.dimension[d].category; const keys = Object.keys(cat.index);
+    let k = keys[0]; if (pick && pick[d]) { k = keys.find(x => pick[d].test(cat.label[x] || x)) || null; if (!k) DBG.push(`Eurostat ${ds} : ${d} introuvable (${keys.slice(0, 6).map(x => cat.label[x]).join(' / ')})`); }
+    sel[d] = k == null ? null : cat.index[k]; } });
+  if (Object.values(sel).some(v => v == null)) return null;
+  const tc = j.dimension.time.category.index, ti = ids.indexOf('time');
+  const rows = Object.keys(tc).sort().map(t => { let idx = 0; ids.forEach((d, i) => { idx += (d === 'time' ? tc[t] : sel[d]) * stride[i]; }); const v = j.value[idx]; return v == null ? null : [isoP(t), +v]; }).filter(Boolean);
+  return rows.length ? rows : null;
+}
+async function ons(uri) {
+  const t = await get('https://www.ons.gov.uk/generator?format=csv&uri=' + uri, 'text', 20000); if (!t) return null;
+  const rows = t.split(/\r?\n/).map(l => l.match(/^"(\d{4}) ([A-Z]{3})(?:-([A-Z]{3}))?","(-?[\d.]+)"/)).filter(Boolean)
+    .map(m => { let y = +m[1], mo = MON[m[3] || m[2]]; if (m[3] && MON[m[3]] < MON[m[2]]) y += 0; return [`${y}-${String(mo).padStart(2, '0')}-01`, +m[4]]; });
+  return rows.length ? rows : null;
+}
+async function statcan(vec) {
+  try { const r = await fetch('https://www150.statcan.gc.ca/t1/wds/rest/getDataFromVectorsAndLatestNPeriods', {method: 'POST', headers: {...UA, 'Content-Type': 'application/json'}, body: JSON.stringify([{vectorId: vec, latestN: 15}]), signal: AbortSignal.timeout(20000)});
+    if (!r.ok) { DBG.push('StatCan HTTP ' + r.status); return null; } const j = await r.json(), o = j && j[0] && j[0].object;
+    const rows = (o && o.vectorDataPoint || []).map(p => [p.refPer.slice(0, 10), +p.value]).filter(x => !isNaN(x[1])); return rows.length ? rows : null;
+  } catch (e) { DBG.push('StatCan erreur ' + e.message); return null; }
+}
+const EA = 'geo=EA';
+const FX = [
+  {k: 'eu_cpi', c: 'EUR', ff: {'CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA, {coicop18: /^all-items/i, coicop: /^all-items/i}), d: 1, lag: [0, 1]},
+  {k: 'eu_core', c: 'EUR', ff: {'Core CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA, {coicop18: /excluding energy, food, alcohol/i, coicop: /excluding energy, food, alcohol/i}), d: 1, lag: [0, 1]},
+  {k: 'eu_unemp', c: 'EUR', ff: {'Unemployment Rate': 'level'}, get: () => eurostat('une_rt_m', EA + '&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT'), d: 1, lag: [1, 2]},
+  {k: 'eu_gdp', c: 'EUR', ff: {'Flash GDP q/q': 'level', 'Prelim Flash GDP q/q': 'level', 'Revised GDP q/q': 'level', 'GDP q/q': 'level'}, get: () => eurostat('namq_10_gdp', EA + '&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ'), d: 1, lag: [1, 6], rev: true},
+  {k: 'gb_cpi', c: 'GBP', ff: {'CPI y/y': 'level'}, get: () => ons('/economy/inflationandpriceindices/timeseries/d7g7/mm23'), d: 1, lag: [1, 2]},
+  {k: 'gb_unemp', c: 'GBP', ff: {'Unemployment Rate': 'level'}, get: () => ons('/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms'), d: 1, lag: [1, 3]},
+  {k: 'ca_cpi', c: 'CAD', ff: {'CPI y/y': 'yoy', 'CPI m/m': 'mom'}, get: () => statcan(41690973), d: 1, lag: [1, 2], label: {mom: 'Inflation (CPI) MoM'}},
+  {k: 'ca_jobs', c: 'CAD', ff: {'Employment Change': 'diff'}, get: () => statcan(2062811), d: 1, lag: [0, 2]},
+  {k: 'ca_unemp', c: 'CAD', ff: {'Unemployment Rate': 'level'}, get: () => statcan(2062815), d: 1, lag: [0, 2]},
+  {k: 'ca_gdp', c: 'CAD', ff: {'GDP m/m': 'mom'}, get: () => statcan(65201210), d: 1, lag: [1, 3]},
+];
+ST.fx = ST.fx || {};
+for (const S of FX) {
+  try {
+    const ev = (FF.items || []).filter(x => x.country === S.c && S.ff[x.title]).map(x => ({...x, t: Date.parse(x.date)})).filter(x => x.t <= NOW.getTime() && NOW - x.t < 5 * 864e5).sort((a, b) => b.t - a.t)[0];
+    const rows = await S.get(); if (!rows || rows.length < 2) { log.push(`${S.k} : source muette`); continue; }
+    const calc = ev ? S.ff[ev.title] : 'level', n = rows.length - 1, P = rows[n][0];
+    let v = rows[n][1];
+    if (calc === 'yoy') { const j = rows.findIndex(r => r[0] === (+P.slice(0, 4) - 1) + P.slice(4)); v = j < 0 ? null : (v / rows[j][1] - 1) * 100; }
+    else if (calc === 'mom') v = (v / rows[n - 1][1] - 1) * 100; else if (calc === 'diff') v = v - rows[n - 1][1];
+    if (v == null) continue; const A = r1(v, S.d);
+    ST.fx[S.k] = {p: P, v: A};
+    if (!ev) continue;
+    const d = etDate(ev.t), cur = (INTL.values || {})[S.k] || {};
+    if (cur.d === d && cur.a === A) continue; if (cur.d && cur.d > d) continue;
+    const curP = /^\d{4}-\d{2}-\d{2}$/.test(cur.p || '') ? cur.p : null;
+    const ok = curP ? (curP !== P || (S.rev && cur.a !== A && cur.d !== d)) : (NOW - ev.t > 3 * 36e5);
+    if (!ok) { log.push(`${S.k} : en attente de la source`); continue; }
+    const g = monthsGap(P, d); if (g < S.lag[0] || g > S.lag[1]) { log.push(`${S.k} : période ${P} hors délai (${g} mois)`); continue; }
+    const o = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: S.c === 'EUR' ? 'Eurostat' : S.c === 'GBP' ? 'ONS' : 'Statistique Canada'};
+    if (S.label && S.label[calc]) o.label = S.label[calc];
+    INTL.values = INTL.values || {}; INTL.values[S.k] = o; intlChanged = true; log.push(`${S.k} : ${A} (prévu ${o.f}) le ${d}, période ${P}`);
+  } catch (e) { log.push(`${S.k} : erreur ${e.message}`); }
+}
+
 // ---------- 2. taux 10 ans (direction sur 5 séances, calculée chaque heure dans markets.json) ----------
 if (MK.y10 && MK.y10.dir && MK.asOf && NOW - Date.parse(MK.asOf) < 3 * 36e5 && D.econ.yield10y !== MK.y10.dir) { D.econ.yield10y = MK.y10.dir; dataChanged = true; log.push('taux 10 ans : ' + MK.y10.dir); }
 
