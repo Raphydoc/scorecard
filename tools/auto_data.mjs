@@ -37,8 +37,10 @@ async function dbn(code) {
 // ISM : le communiqué public du mois (« The Manufacturing PMI® registered 48.2 percent in November »)
 const MOIS_EN = ['january','february','march','april','may','june','july','august','september','october','november','december'];
 async function ism(kind) {
-  const url = kind === 'mfg' ? 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/' : 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/services/';
-  const h = await get(url); if (!h) return null;
+  // page du mois : …/ism-pmi-reports/pmi/<mois>/ (ou /services/<mois>/); on essaie le mois passé puis celui d'avant
+  const base = 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/' + (kind === 'mfg' ? 'pmi' : 'services') + '/';
+  let h = null; for (const k of [1, 2]) { const mo = MOIS_EN[(NOW.getUTCMonth() - k + 12) % 12]; h = await get(base + mo + '/'); if (h) break; }
+  if (!h) return null;
   const t = h.replace(/<[^>]+>/g, ' ').replace(/&reg;|®/g, '').replace(/\s+/g, ' ');
   const m = t.match(new RegExp((kind === 'mfg' ? 'Manufacturing' : 'Services') + ' PMI\\s*(?:at|registered)\\s*(\\d{2}(?:\\.\\d)?)\\s*(?:%|percent)[;,.]?\\s*(?:in\\s*)?(\\w+)?', 'i'));
   if (!m) { DBG.push('ISM ' + kind + ' : texte introuvable · ' + t.slice(t.search(/PMI/), t.search(/PMI/) + 160)); return null; }
@@ -105,12 +107,21 @@ for (const S of US) {
 try {
   const ev = ffUSD.filter(x => x.title === 'Crude Oil Inventories' && x.t <= NOW.getTime() && NOW - x.t < 6 * 864e5).sort((a, b) => b.t - a.t)[0];
   if (ev) {
-    const rows = await fred('WCESTUS1', '2026-01-01'), d = etDate(ev.t), cur = (INTL.values || {}).us_eia || {};
-    if (rows && rows.length > 2) {
-      const n = rows.length - 1, P = rows[n][0], A = r1((rows[n][1] - rows[n - 1][1]) / 1000, 1);
+    // rapport hebdomadaire de l'EIA (Weekly Petroleum Status Report, tableau 1 en CSV)
+    const csv = await get('https://ir.eia.gov/wpsr/table1.csv'), d = etDate(ev.t), cur = (INTL.values || {}).us_eia || {};
+    let rows = null;
+    if (csv) {
+      const L = csv.split(/\r?\n/), hd = L.slice(0, 6).join(' '), dm = hd.match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);
+      const ln = L.find(l => /Commercial \(Excluding SPR\)/i.test(l)) || '';
+      const nums = (ln.match(/-?[\d,]+\.?\d*/g) || []).map(x => +x.replace(/,/g, '')).filter(x => !isNaN(x));
+      DBG.push('EIA csv : ' + (dm ? dm[0] : 'date ?') + ' · ' + ln.slice(0, 120));
+      if (dm && nums.length >= 3) { const y = dm[3].length === 2 ? '20' + dm[3] : dm[3]; rows = [[`${y}-${dm[1].padStart(2, '0')}-${dm[2].padStart(2, '0')}`, nums[0], nums[1]]]; }
+    }
+    if (rows) {
+      const P = rows[0][0], A = r1((rows[0][1] - rows[0][2]) / 1000, 1);
       const gap = (Date.parse(d) - Date.parse(P)) / 864e5;
       if (cur.d !== d && gap >= 0 && gap <= 9 && (cur.p ? cur.p !== P : NOW - ev.t > 3 * 36e5)) {
-        INTL.values = INTL.values || {}; INTL.values.us_eia = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: 'WCESTUS1'}; intlChanged = true; log.push(`EIA : ${A} M (prévu ${ffNum(ev.forecast)})`);
+        INTL.values = INTL.values || {}; INTL.values.us_eia = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: 'EIA WPSR'}; intlChanged = true; log.push(`EIA : ${A} M (prévu ${ffNum(ev.forecast)})`);
       }
     }
   }
