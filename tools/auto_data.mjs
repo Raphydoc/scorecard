@@ -33,6 +33,19 @@ async function dbn(code) {
   const j = await get(`https://api.db.nomics.world/v22/series/${code}?observations=1&format=json`, 'json'); const s = j && j.series && j.series.docs && j.series.docs[0];
   if (!s || !s.period) return null; return s.period.map((p, i) => [p.length === 7 ? p + '-01' : p, +s.value[i]]).filter(r => !isNaN(r[1]));
 }
+// ISM : le communiqué public du mois (« The Manufacturing PMI® registered 48.2 percent in November »)
+const MOIS_EN = ['january','february','march','april','may','june','july','august','september','october','november','december'];
+async function ism(kind) {
+  const url = kind === 'mfg' ? 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/' : 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/services/';
+  const h = await get(url); if (!h) return null;
+  const t = h.replace(/<[^>]+>/g, ' ').replace(/&reg;|®/g, '').replace(/\s+/g, ' ');
+  const m = t.match(new RegExp((kind === 'mfg' ? 'Manufacturing' : 'Services') + ' PMI\\s*(?:at|registered)\\s*(\\d{2}(?:\\.\\d)?)\\s*(?:%|percent)[;,.]?\\s*(?:in\\s*)?(\\w+)?', 'i'));
+  if (!m) { console.log('ISM ' + kind + ' : texte introuvable'); return null; }
+  const mi = m[2] ? MOIS_EN.indexOf(m[2].toLowerCase()) : -1; if (mi < 0) return null;
+  const y = mi > NOW.getUTCMonth() ? NOW.getUTCFullYear() - 1 : NOW.getUTCFullYear();
+  const P = `${y}-${String(mi + 1).padStart(2, '0')}-01`;
+  return Array.from({length: 14}, (_, i) => [i === 13 ? P : '1900-01-01', i === 13 ? +m[1] : 0]);
+}
 const ffNum = v => { const m = String(v || '').replace(/[<>,]/g, '').match(/^\s*(-?\d+(?:\.\d+)?)/); return m ? +m[1] : null; };
 
 // ---------- 1. données américaines du score ----------
@@ -48,8 +61,8 @@ const US = [
   {id: 'jolts', ff: {'JOLTS Job Openings': 'level'}, src: ['fred', 'JTSJOL'], d: 2, k: 1 / 1000, lag: [1, 3]},
   {id: 'gdp', ff: {'Advance GDP q/q': 'level', 'Prelim GDP q/q': 'level', 'Final GDP q/q': 'level', 'GDP q/q': 'level'}, src: ['fred', 'A191RL1Q225SBEA'], d: 1, lag: [1, 9], rev: true},
   {id: 'adp', ff: {'ADP Non-Farm Employment Change': 'diff'}, src: ['fred', 'ADPMNUSNERSA'], d: 0, k: 1 / 1000, lag: [0, 2]},
-  {id: 'pmi_mfg', ff: {'ISM Manufacturing PMI': 'level'}, src: ['dbn', 'ISM/pmi/pm'], d: 1, lag: [0, 2]},
-  {id: 'pmi_srv', ff: {'ISM Services PMI': 'level'}, src: ['dbn', 'ISM/nm-pmi/pm'], d: 1, lag: [0, 2]},
+  {id: 'pmi_mfg', ff: {'ISM Manufacturing PMI': 'level'}, src: ['ism', 'mfg'], d: 1, lag: [0, 2]},
+  {id: 'pmi_srv', ff: {'ISM Services PMI': 'level'}, src: ['ism', 'srv'], d: 1, lag: [0, 2]},
 ];
 const monthsGap = (p, d) => (+d.slice(0, 4) - +p.slice(0, 4)) * 12 + (+d.slice(5, 7) - +p.slice(5, 7));
 const ffUSD = (FF.items || []).filter(x => x.country === 'USD').map(x => ({...x, t: Date.parse(x.date)})).filter(x => !isNaN(x.t));
@@ -58,7 +71,7 @@ for (const S of US) {
   try {
     // dernière publication passée de ForexFactory pour cette donnée (4 derniers jours)
     const ev = ffUSD.filter(x => S.ff[x.title] && x.t <= NOW.getTime() && NOW - x.t < 4 * 864e5).sort((a, b) => b.t - a.t)[0];
-    const rows = S.src[0] === 'fred' ? await fred(S.src[1], '2023-01-01') : await dbn(S.src[1]);
+    const rows = S.src[0] === 'fred' ? await fred(S.src[1], '2023-01-01') : S.src[0] === 'ism' ? await ism(S.src[1]) : await dbn(S.src[1]);
     if (!rows || rows.length < 14) { log.push(`${S.id} : source muette`); continue; }
     const calc = ev ? S.ff[ev.title] : 'level';
     const val = i => { const v = rows[i][1], k = S.k || 1;
@@ -86,6 +99,21 @@ for (const S of US) {
     log.push(`${S.id} : ${A} (prévu ${v.f}) le ${d}, période ${P}`);
   } catch (e) { log.push(`${S.id} : erreur ${e.message}`); }
 }
+
+// ---------- 1 b. stocks de pétrole EIA (FRED WCESTUS1, milliers de barils) → intl.json us_eia ----------
+try {
+  const ev = ffUSD.filter(x => x.title === 'Crude Oil Inventories' && x.t <= NOW.getTime() && NOW - x.t < 6 * 864e5).sort((a, b) => b.t - a.t)[0];
+  if (ev) {
+    const rows = await fred('WCESTUS1', '2026-01-01'), d = etDate(ev.t), cur = (INTL.values || {}).us_eia || {};
+    if (rows && rows.length > 2) {
+      const n = rows.length - 1, P = rows[n][0], A = r1((rows[n][1] - rows[n - 1][1]) / 1000, 1);
+      const gap = (Date.parse(d) - Date.parse(P)) / 864e5;
+      if (cur.d !== d && gap >= 0 && gap <= 9 && (cur.p ? cur.p !== P : NOW - ev.t > 3 * 36e5)) {
+        INTL.values = INTL.values || {}; INTL.values.us_eia = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: 'WCESTUS1'}; intlChanged = true; log.push(`EIA : ${A} M (prévu ${ffNum(ev.forecast)})`);
+      }
+    }
+  }
+} catch (e) { log.push('EIA : erreur ' + e.message); }
 
 // ---------- 2. taux 10 ans (direction sur 5 séances, calculée chaque heure dans markets.json) ----------
 if (MK.y10 && MK.y10.dir && MK.asOf && NOW - Date.parse(MK.asOf) < 3 * 36e5 && D.econ.yield10y !== MK.y10.dir) { D.econ.yield10y = MK.y10.dir; dataChanged = true; log.push('taux 10 ans : ' + MK.y10.dir); }
@@ -158,17 +186,18 @@ const KW = {xauusd: /\bgold\b/i, xagusd: /\bsilver\b/i, usoil: /\boil\b|crude|op
 KW.eurcad = new RegExp(KW.eurusd.source + '|' + KW.usdcad.source, 'i'); KW.eurgbp = new RegExp(KW.eurusd.source + '|' + KW.gbpusd.source, 'i'); KW.eurjpy = new RegExp(KW.eurusd.source + '|' + KW.usdjpy.source, 'i');
 KW.eurchf = new RegExp(KW.eurusd.source + '|' + KW.usdchf.source, 'i'); KW.euraud = new RegExp(KW.eurusd.source + '|' + KW.audusd.source, 'i'); KW.gbpaud = new RegExp(KW.gbpusd.source + '|' + KW.audusd.source, 'i');
 const HI = /\bfed\b|federal reserve|fomc|powell|\bcpi\b|inflation|payroll|jobs report|nonfarm|rate (cut|hike|decision)|\becb\b|\bboj\b|tariff|recession/i;
+const hm = t => new Date(t).toLocaleTimeString('fr-CA', {timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).replace(/\s/g, '').replace('h', ' h ');
 const pctFR = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2).replace('.', ',') + ' %', pctEN = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%';
 if (LV && LV.q) {
-  const news = (LV.news || []).filter(n => n.t && NOW - n.t < 20 * 36e5 && n.title && n.url);
+  const news = (LV.news || []).filter(n => n.t && NOW - n.t < 14 * 36e5 && n.title && n.url);
   const mv = {}; for (const [a, s] of Object.entries(SYM)) { const q = LV.q[s]; if (q && q[1] != null && !isNaN(q[1])) mv[a] = +q[1]; }
   const items = {};
   for (const a of Object.keys(SYM)) {
     if (mv[a] == null) continue;
     const rel = news.filter(n => KW[a].test(n.title)).sort((x, y) => (HI.test(y.title) - HI.test(x.title)) || (y.t - x.t)).slice(0, 2);
     const nm = NAME[a], dir = mv[a] > 0.05 ? ['monte', 'is up'] : mv[a] < -0.05 ? ['recule', 'is down'] : ['est stable', 'is flat'];
-    const fr = `${nm[0][0].toUpperCase() + nm[0].slice(1)} ${dir[0]} (${pctFR(mv[a])}). ` + (rel.length ? `Manchettes liées : ${rel.map(n => `« ${n.fr || n.title} »`).join(' ; ')}.` : 'Aucune manchette liée dans le fil d’aujourd’hui.');
-    const en = `${nm[1][0].toUpperCase() + nm[1].slice(1)} ${dir[1]} (${pctEN(mv[a])}). ` + (rel.length ? `Related headlines: ${rel.map(n => `“${n.title}”`).join('; ')}.` : 'No related headline in today’s feed.');
+    const fr = `${nm[0][0].toUpperCase() + nm[0].slice(1)} ${dir[0]} (${pctFR(mv[a])}). ` + (rel.length ? `Manchettes liées : ${rel.map(n => `« ${n.fr || n.title} » (${hm(n.t)})`).join(' ; ')}.` : 'Aucune manchette liée dans le fil d’aujourd’hui.');
+    const en = `${nm[1][0].toUpperCase() + nm[1].slice(1)} ${dir[1]} (${pctEN(mv[a])}). ` + (rel.length ? `Related headlines: ${rel.map(n => `“${n.title}” (${hm(n.t)})`).join('; ')}.` : 'No related headline in today’s feed.');
     items[a] = {move: pctFR(mv[a]), fr, en, src: rel.map(n => [`${n.src} : ${(n.fr || n.title).slice(0, 70)}`, n.url]), auto: true};
   }
   const ranked = Object.keys(mv).filter(a => A16.includes(a) || a === 'sox').sort((x, y) => Math.abs(mv[y]) - Math.abs(mv[x])).slice(0, 4);
