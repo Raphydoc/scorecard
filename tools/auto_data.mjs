@@ -149,10 +149,10 @@ async function eurostat1(ds, q, pick) {
   const rows = Object.keys(tc).sort().map(t => { let idx = 0; ids.forEach((d, i) => { idx += (d === 'time' ? tc[t] : sel[d]) * stride[i]; }); const v = j.value[idx]; return v == null ? null : [isoP(t), +v]; }).filter(Boolean);
   return rows.length ? rows : null;
 }
-async function ons(uri) {
+async function ons(uri, mid) {  // mid : moyenne sur 3 mois étiquetée par le mois du milieu (ex. « SEP » = août à octobre) → on garde le dernier mois
   const t = await get('https://www.ons.gov.uk/generator?format=csv&uri=' + uri, 'text', 20000); if (!t) return null;
   const rows = t.split(/\r?\n/).map(l => l.match(/^"(\d{4}) ([A-Z]{3})(?:-([A-Z]{3}))?","(-?[\d.]+)"/)).filter(Boolean)
-    .map(m => { let y = +m[1], mo = MON[m[3] || m[2]]; if (m[3] && MON[m[3]] < MON[m[2]]) y += 0; return [`${y}-${String(mo).padStart(2, '0')}-01`, +m[4]]; });
+    .map(m => { let y = +m[1], mo = MON[m[3] || m[2]]; if (m[3] && MON[m[3]] < MON[m[2]]) y += 0; if (mid) { mo += 1; if (mo > 12) { mo = 1; y += 1; } } return [`${y}-${String(mo).padStart(2, '0')}-01`, +m[4]]; });
   return rows.length ? rows : null;
 }
 async function statcan(vec) {
@@ -168,7 +168,7 @@ const FX = [
   {k: 'eu_unemp', c: 'EUR', ff: {'Unemployment Rate': 'level'}, get: () => eurostat('une_rt_m', EA + '&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT'), d: 1, lag: [1, 2]},
   {k: 'eu_gdp', c: 'EUR', ff: {'Flash GDP q/q': 'level', 'Prelim Flash GDP q/q': 'level', 'Revised GDP q/q': 'level', 'GDP q/q': 'level'}, get: () => eurostat('namq_10_gdp', EA + '&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ'), d: 1, lag: [1, 6], rev: true},
   {k: 'gb_cpi', c: 'GBP', ff: {'CPI y/y': 'level'}, get: () => ons('/economy/inflationandpriceindices/timeseries/d7g7/mm23'), d: 1, lag: [1, 2]},
-  {k: 'gb_unemp', c: 'GBP', ff: {'Unemployment Rate': 'level'}, get: () => ons('/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms'), d: 1, lag: [1, 3]},
+  {k: 'gb_unemp', c: 'GBP', ff: {'Unemployment Rate': 'level'}, get: () => ons('/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms', true), d: 1, lag: [1, 3]},
   {k: 'ca_cpi', c: 'CAD', ff: {'CPI y/y': 'yoy', 'CPI m/m': 'mom'}, get: () => statcan(41690973), d: 1, lag: [1, 2], label: {mom: 'Inflation (CPI) MoM'}},
   {k: 'ca_jobs', c: 'CAD', ff: {'Employment Change': 'diff'}, get: () => statcan(2062811), d: 1, lag: [0, 2]},
   {k: 'ca_unemp', c: 'CAD', ff: {'Unemployment Rate': 'level'}, get: () => statcan(2062815), d: 1, lag: [0, 2]},
