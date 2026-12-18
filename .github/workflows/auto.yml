@@ -1,0 +1,33 @@
+name: Mises à jour automatiques (sans Claude)
+on:
+  schedule:
+    - cron: '5,35 * * * 1-5'   # toutes les 30 minutes en semaine
+    - cron: '5 */4 * * 0,6'    # toutes les 4 heures la fin de semaine
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: auto-data
+  cancel-in-progress: false
+jobs:
+  auto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Données US, COT, Fed, foule IG, pourquoi ça bouge, recap
+        run: node tools/auto_data.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "scorecard-auto"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json intl.json auto_state.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Mise à jour automatique du $(TZ=America/Toronto date '+%F %H:%M')"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main || { git rebase --abort; git reset -q --hard origin/main; node tools/auto_data.mjs; git add data.json intl.json auto_state.json; git commit -q -m "Mise à jour automatique (reprise)" || exit 0; }; done
+          exit 1

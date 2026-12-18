@@ -1,0 +1,206 @@
+// Mises à jour automatiques du Scorecard macro, sans Claude (GitHub Actions, toutes les 30 minutes)
+//  · données américaines du score : réel = FRED (ou DBnomics pour l'ISM), prévision = ForexFactory (ff.json)
+//  · taux 10 ans, COT, taux de la Fed, foule IG (si les pages d'IG répondent)
+//  · « Pourquoi ça bouge » et recap du jour construits avec les prix et les manchettes du fil en direct
+// Règle : on n'écrit une donnée que si sa source a vraiment publié une nouvelle valeur. Sinon on ne touche à rien.
+import fs from 'node:fs';
+
+const UA = {'User-Agent': 'Mozilla/5.0 (compatible; scorecard-bot; +https://raphydoc.github.io/scorecard/)'};
+const NOW = new Date(), NOWISO = NOW.toISOString().replace(/\.\d+Z$/, 'Z');
+const read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
+const D = read('data.json'); if (!D) { console.log('data.json illisible'); process.exit(1); }
+const FF = read('ff.json') || {items: []}, MK = read('markets.json') || {};
+const INTL = read('intl.json') || {values: {}, crowd: {}, calendar: []};
+const ST = read('auto_state.json') || {};
+let dataChanged = false, intlChanged = false; const log = [];
+const etDate = t => new Date(t).toLocaleDateString('en-CA', {timeZone: 'America/Toronto'});
+const etHour = t => { const p = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).formatToParts(new Date(t)); return +p.find(x => x.type === 'hour').value + (+p.find(x => x.type === 'minute').value) / 60; };
+const TODAY = etDate(NOW);
+const r1 = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
+
+async function get(url, type = 'text', ms = 15000) {
+  try { const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(ms)}); if (!r.ok) { console.log('HTTP', r.status, url.slice(0, 100)); return null; } return type === 'json' ? r.json() : r.text(); }
+  catch (e) { console.log('erreur', e.message, url.slice(0, 100)); return null; }
+}
+// FRED sans clé : CSV public
+async function fred(id, start) {
+  const t = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`); if (!t) return null;
+  const rows = t.trim().split('\n').slice(1).map(l => l.split(',')).filter(r => r[1] && r[1] !== '.' && !isNaN(+r[1])).map(r => [r[0], +r[1]]);
+  return rows.length ? rows : null;
+}
+// DBnomics (ISM) : dernière valeur
+async function dbn(code) {
+  const j = await get(`https://api.db.nomics.world/v22/series/${code}?observations=1&format=json`, 'json'); const s = j && j.series && j.series.docs && j.series.docs[0];
+  if (!s || !s.period) return null; return s.period.map((p, i) => [p.length === 7 ? p + '-01' : p, +s.value[i]]).filter(r => !isNaN(r[1]));
+}
+const ffNum = v => { const m = String(v || '').replace(/[<>,]/g, '').match(/^\s*(-?\d+(?:\.\d+)?)/); return m ? +m[1] : null; };
+
+// ---------- 1. données américaines du score ----------
+// calc : yoy (12 mois), mom (1 période), diff (variation), level
+const US = [
+  {id: 'cpi', ff: {'CPI y/y': 'yoy'}, src: ['fred', 'CPIAUCNS'], d: 1, lag: [0, 2]},
+  {id: 'ppi', ff: {'PPI m/m': 'mom'}, src: ['fred', 'PPIFIS'], d: 1, lag: [0, 2], label: {mom: 'PPI MoM'}},
+  {id: 'pce', ff: {'PCE Price Index y/y': 'yoy', 'PCE Price Index m/m': 'mom'}, src: ['fred', 'PCEPI'], d: 1, lag: [0, 3], label: {mom: 'PCE MoM'}},
+  {id: 'retail', ff: {'Retail Sales m/m': 'mom'}, src: ['fred', 'RSAFS'], d: 1, lag: [0, 2]},
+  {id: 'nfp', ff: {'Non-Farm Employment Change': 'diff'}, src: ['fred', 'PAYEMS'], d: 0, lag: [0, 2]},
+  {id: 'unemp', ff: {'Unemployment Rate': 'level'}, src: ['fred', 'UNRATE'], d: 1, lag: [0, 2]},
+  {id: 'claims', ff: {'Unemployment Claims': 'level'}, src: ['fred', 'ICSA'], d: 0, k: 1 / 1000, weekly: true},
+  {id: 'jolts', ff: {'JOLTS Job Openings': 'level'}, src: ['fred', 'JTSJOL'], d: 2, k: 1 / 1000, lag: [1, 3]},
+  {id: 'gdp', ff: {'Advance GDP q/q': 'level', 'Prelim GDP q/q': 'level', 'Final GDP q/q': 'level', 'GDP q/q': 'level'}, src: ['fred', 'A191RL1Q225SBEA'], d: 1, lag: [1, 9], rev: true},
+  {id: 'adp', ff: {'ADP Non-Farm Employment Change': 'diff'}, src: ['fred', 'ADPMNUSNERSA'], d: 0, k: 1 / 1000, lag: [0, 2]},
+  {id: 'pmi_mfg', ff: {'ISM Manufacturing PMI': 'level'}, src: ['dbn', 'ISM/pmi/pm'], d: 1, lag: [0, 2]},
+  {id: 'pmi_srv', ff: {'ISM Services PMI': 'level'}, src: ['dbn', 'ISM/nm-pmi/pm'], d: 1, lag: [0, 2]},
+];
+const monthsGap = (p, d) => (+d.slice(0, 4) - +p.slice(0, 4)) * 12 + (+d.slice(5, 7) - +p.slice(5, 7));
+const ffUSD = (FF.items || []).filter(x => x.country === 'USD').map(x => ({...x, t: Date.parse(x.date)})).filter(x => !isNaN(x.t));
+ST.us = ST.us || {};
+for (const S of US) {
+  try {
+    // dernière publication passée de ForexFactory pour cette donnée (4 derniers jours)
+    const ev = ffUSD.filter(x => S.ff[x.title] && x.t <= NOW.getTime() && NOW - x.t < 4 * 864e5).sort((a, b) => b.t - a.t)[0];
+    const rows = S.src[0] === 'fred' ? await fred(S.src[1], '2023-01-01') : await dbn(S.src[1]);
+    if (!rows || rows.length < 14) { log.push(`${S.id} : source muette`); continue; }
+    const calc = ev ? S.ff[ev.title] : 'level';
+    const val = i => { const v = rows[i][1], k = S.k || 1;
+      if (calc === 'yoy') { const j = rows.findIndex(r => r[0] === (+rows[i][0].slice(0, 4) - 1) + rows[i][0].slice(4)); return j < 0 ? null : (v / rows[j][1] - 1) * 100; }
+      if (calc === 'mom') return (v / rows[i - 1][1] - 1) * 100;
+      if (calc === 'diff') return (v - rows[i - 1][1]) * k;
+      return v * k; };
+    const n = rows.length - 1, P = rows[n][0], A0 = val(n); if (A0 == null) continue;
+    const A = r1(A0, S.d);
+    ST.us[S.id] = {p: P, v: A};
+    if (!ev) continue;
+    const d = etDate(ev.t), cur = (D.econ.values || {})[S.id] || {};
+    if (cur.d === d && cur.a === A) continue;               // déjà inscrit
+    if (cur.d && cur.d > d) continue;                        // plus récent déjà inscrit
+    // la source doit montrer une NOUVELLE période (ou une révision pour le PIB) par rapport à la valeur inscrite;
+    // si la valeur inscrite ne dit pas sa période (inscrite à la main avant), on attend 3 h après la publication
+    const ok = cur.p ? (cur.p !== P || (S.rev && cur.a !== A && cur.d !== d)) : (NOW - ev.t > 3 * 36e5);
+    if (!ok) { log.push(`${S.id} : en attente de la source (${S.src[1]})`); continue; }
+    // garde-fou : la période publiée doit correspondre à la date de l'événement
+    if (S.weekly) { if ((Date.parse(d) - Date.parse(P)) / 864e5 > 14) { log.push(`${S.id} : période ${P} trop vieille`); continue; } }
+    else { const g = monthsGap(P, d); if (g < S.lag[0] || g > S.lag[1]) { log.push(`${S.id} : période ${P} hors délai (${g} mois)`); continue; } }
+    const v = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: S.src[1]};
+    if (S.label && S.label[calc]) { v.label = `${S.label[calc]}`; v.note = 'Version mensuelle : ForexFactory ne publie pas de prévision annuelle'; }
+    D.econ.values[S.id] = v; dataChanged = true;
+    log.push(`${S.id} : ${A} (prévu ${v.f}) le ${d}, période ${P}`);
+  } catch (e) { log.push(`${S.id} : erreur ${e.message}`); }
+}
+
+// ---------- 2. taux 10 ans (direction sur 5 séances, calculée chaque heure dans markets.json) ----------
+if (MK.y10 && MK.y10.dir && MK.asOf && NOW - Date.parse(MK.asOf) < 3 * 36e5 && D.econ.yield10y !== MK.y10.dir) { D.econ.yield10y = MK.y10.dir; dataChanged = true; log.push('taux 10 ans : ' + MK.y10.dir); }
+
+// ---------- 3. COT (copie officielle CFTC dans live.cot) ----------
+const A16 = ['xauusd', 'xagusd', 'nasdaq', 'spx500', 'us30', 'rut', 'usd', 'usoil', 'btcusd', 'eurusd', 'usdjpy', 'usdcad', 'gbpusd', 'audusd', 'usdchf', 'nzdusd'];
+const COT = (D.live || {}).cot || {};
+for (const a of A16) {
+  const r = COT[a]; if (!Array.isArray(r) || r.length < 2) continue;
+  const pc = x => x[1] / (x[1] + x[2]) * 100, l = r1(pc(r[r.length - 1]), 2), c = r1(pc(r[r.length - 1]) - pc(r[r.length - 2]), 2);
+  const A = D.assets[a] = D.assets[a] || {};
+  if (A.cotLong !== l || A.cotChange !== c) { A.cotLong = l; A.cotChange = c; A.uCot = NOWISO; dataChanged = true; log.push(`COT ${a} : ${l} %`); }
+}
+
+// ---------- 4. foule IG (pages publiques d'IG; si IG bloque, on garde les anciennes valeurs) ----------
+const IG = {xauusd: 'commodities/markets-commodities/gold', xagusd: 'commodities/markets-commodities/silver', nasdaq: 'indices/markets-indices/us-tech-100', spx500: 'indices/markets-indices/us-spx-500',
+  us30: 'indices/markets-indices/wall-street', rut: 'indices/markets-indices/russell-2000', usoil: 'commodities/markets-commodities/us-light-crude', btcusd: 'cryptocurrency/markets-cryptocurrency/bitcoin',
+  eurusd: 'forex/markets-forex/eur-usd', usdjpy: 'forex/markets-forex/usd-jpy', usdcad: 'forex/markets-forex/usd-cad', gbpusd: 'forex/markets-forex/gbp-usd', audusd: 'forex/markets-forex/aud-usd',
+  usdchf: 'forex/markets-forex/usd-chf', nzdusd: 'forex/markets-forex/nzd-usd', eurgbp: 'forex/markets-forex/eur-gbp', eurjpy: 'forex/markets-forex/eur-jpy', eurchf: 'forex/markets-forex/eur-chf',
+  eurcad: 'forex/markets-forex/eur-cad', euraud: 'forex/markets-forex/eur-aud', gbpaud: 'forex/markets-forex/gbp-aud',
+  sox: 'shares/markets-shares/ishares-phlx-semiconductor-etf', gdx: 'shares/markets-shares/market-vectors-gold-miners-etf-GDX-US'};
+const igH = etHour(NOW), igDue = !ST.igAt || NOW - Date.parse(ST.igAt) > 3 * 36e5; // au plus toutes les 3 heures
+if (igDue) {
+  ST.igAt = NOWISO; let got = 0;
+  for (const [a, path] of Object.entries(IG)) {
+    let pct = null;
+    for (const ed of ['en', 'uk', 'en-ch']) {
+      const h = await get(`https://www.ig.com/${ed}/${path}`, 'text', 12000); if (!h) continue;
+      const m = h.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').match(/(\d{1,3})\s*%\s*of client accounts are\s*(long|short)/i);
+      if (m) { pct = m[2].toLowerCase() === 'long' ? +m[1] : 100 - +m[1]; break; }
+    }
+    if (pct == null || pct < 0 || pct > 100) continue; got++;
+    if (A16.includes(a)) { const A = D.assets[a] = D.assets[a] || {}; if (A.crowdLong !== pct) { A.crowdLong = pct; A.uCrowd = NOWISO; dataChanged = true; } }
+    else { INTL.crowd = INTL.crowd || {}; if (!INTL.crowd[a] || INTL.crowd[a].long !== pct) { INTL.crowd[a] = {long: pct, u: NOWISO}; intlChanged = true; } }
+  }
+  if (D.assets.eurusd && D.assets.eurusd.crowdLong != null) { const v = 100 - D.assets.eurusd.crowdLong, U = D.assets.usd = D.assets.usd || {}; if (U.crowdLong !== v) { U.crowdLong = v; U.uCrowd = NOWISO; dataChanged = true; } }
+  log.push(`foule IG : ${got}/${Object.keys(IG).length} pages lues`);
+}
+
+// ---------- 5. Fed : fourchette cible (FRED) et calendrier officiel ----------
+const FOMC = ['2027-01-27', '2027-03-17', '2027-04-28', '2027-06-09', '2027-07-28', '2027-09-15', '2027-11-17', '2028-01-26'];
+try {
+  const lo = await fred('DFEDTARL', '2026-06-01'), hi = await fred('DFEDTARU', '2026-06-01');
+  if (lo && hi) {
+    const F = D.fed = D.fed || {}, L = lo[lo.length - 1], H = hi[hi.length - 1];
+    const fr = v => v.toFixed(2).replace('.', ',') + ' %', rate = `${fr(L[1])} – ${fr(H[1])}`;
+    if (F.rate !== rate) {
+      const prevHi = hi.filter(r => r[0] < H[0] && r[1] !== H[1]).pop(), chg = prevHi ? Math.round((H[1] - prevHi[1]) * 100) : 0;
+      const day = hi.find(r => r[1] === H[1] && r[0] > (prevHi ? prevHi[0] : '0'));
+      F.rate = rate; F.last = {date: day ? day[0] : H[0], text: chg > 0 ? `Hausse de ${chg} pb` : chg < 0 ? `Baisse de ${-chg} pb` : 'Taux inchangé'};
+      F.probs = null; F.prevProbs = null; F.source = 'Fed (FRED)'; dataChanged = true; log.push('Fed : ' + rate);
+    }
+    const nx = FOMC.find(d => d >= TODAY);
+    if (nx && F.next !== nx) { F.next = nx; F.events = FOMC.filter(d => d >= TODAY).slice(0, 3).map(d => ({date: d, name: 'Décision + conférence de presse'})); if (F.probs && F.asOf && F.asOf < (F.last || {}).date) F.probs = null; dataChanged = true; }
+  }
+} catch (e) { log.push('Fed : erreur ' + e.message); }
+
+// ---------- 6. Pourquoi ça bouge et recap du jour (prix + manchettes du fil en direct) ----------
+const LV = await get('https://raw.githubusercontent.com/Raphydoc/scorecard/direct/live.json', 'json');
+const SYM = {xauusd: 'GC=F', xagusd: 'SI=F', nasdaq: '^NDX', spx500: '^GSPC', us30: '^DJI', rut: '^RUT', usd: 'DX-Y.NYB', usoil: 'CL=F', btcusd: 'BTC-USD', eurusd: 'EURUSD=X', usdjpy: 'JPY=X', usdcad: 'CAD=X',
+  gbpusd: 'GBPUSD=X', audusd: 'AUDUSD=X', usdchf: 'CHF=X', nzdusd: 'NZDUSD=X', sox: '^SOX', gdx: 'GDX', eurcad: 'EURCAD=X', eurgbp: 'EURGBP=X', eurjpy: 'EURJPY=X', eurchf: 'EURCHF=X', euraud: 'EURAUD=X', gbpaud: 'GBPAUD=X'};
+const NAME = {xauusd: ['l’or', 'gold'], xagusd: ['l’argent', 'silver'], nasdaq: ['le Nasdaq 100', 'the Nasdaq 100'], spx500: ['le S&P 500', 'the S&P 500'], us30: ['le Dow Jones', 'the Dow'], rut: ['le Russell 2000', 'the Russell 2000'],
+  usd: ['le dollar (DXY)', 'the dollar (DXY)'], usoil: ['le pétrole WTI', 'WTI oil'], btcusd: ['le bitcoin', 'bitcoin'], eurusd: ['EUR/USD', 'EUR/USD'], usdjpy: ['USD/JPY', 'USD/JPY'], usdcad: ['USD/CAD', 'USD/CAD'],
+  gbpusd: ['GBP/USD', 'GBP/USD'], audusd: ['AUD/USD', 'AUD/USD'], usdchf: ['USD/CHF', 'USD/CHF'], nzdusd: ['NZD/USD', 'NZD/USD'], sox: ['le SOX (semi-conducteurs)', 'the SOX (chips)'], gdx: ['le GDX (mines d’or)', 'GDX (gold miners)'],
+  eurcad: ['EUR/CAD', 'EUR/CAD'], eurgbp: ['EUR/GBP', 'EUR/GBP'], eurjpy: ['EUR/JPY', 'EUR/JPY'], eurchf: ['EUR/CHF', 'EUR/CHF'], euraud: ['EUR/AUD', 'EUR/AUD'], gbpaud: ['GBP/AUD', 'GBP/AUD']};
+const KW = {xauusd: /\bgold\b/i, xagusd: /\bsilver\b/i, usoil: /\boil\b|crude|opec|brent|\bwti\b/i, btcusd: /bitcoin|crypto|\bbtc\b/i, nasdaq: /nasdaq|tech stock|nvidia|apple|microsoft|alphabet|google|meta\b|amazon|tesla/i,
+  spx500: /s&p|wall street|stock market|stocks? (rise|fall|rall|slip|drop|gain|climb)/i, us30: /\bdow\b/i, rut: /russell|small.?cap/i, usd: /dollar|\bfed\b|federal reserve|fomc|powell|treasur|yields?\b/i,
+  eurusd: /\beuro\b|\becb\b|eurozone|euro zone|lagarde/i, usdjpy: /\byen\b|\bboj\b|bank of japan|japan/i, gbpusd: /sterling|\bpound\b|\bboe\b|bank of england|\buk\b|britain|british/i, usdcad: /canad|loonie|bank of canada/i,
+  audusd: /australia|aussie|\brba\b/i, nzdusd: /new zealand|kiwi|rbnz/i, usdchf: /swiss|\bfranc\b|\bsnb\b/i, sox: /chip|semiconductor|nvidia|\bamd\b|broadcom|tsmc|micron|intel/i, gdx: /gold miner|newmont|barrick|miners|\bgold\b/i};
+KW.eurcad = new RegExp(KW.eurusd.source + '|' + KW.usdcad.source, 'i'); KW.eurgbp = new RegExp(KW.eurusd.source + '|' + KW.gbpusd.source, 'i'); KW.eurjpy = new RegExp(KW.eurusd.source + '|' + KW.usdjpy.source, 'i');
+KW.eurchf = new RegExp(KW.eurusd.source + '|' + KW.usdchf.source, 'i'); KW.euraud = new RegExp(KW.eurusd.source + '|' + KW.audusd.source, 'i'); KW.gbpaud = new RegExp(KW.gbpusd.source + '|' + KW.audusd.source, 'i');
+const HI = /\bfed\b|federal reserve|fomc|powell|\bcpi\b|inflation|payroll|jobs report|nonfarm|rate (cut|hike|decision)|\becb\b|\bboj\b|tariff|recession/i;
+const pctFR = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2).replace('.', ',') + ' %', pctEN = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%';
+if (LV && LV.q) {
+  const news = (LV.news || []).filter(n => n.t && NOW - n.t < 20 * 36e5 && n.title && n.url);
+  const mv = {}; for (const [a, s] of Object.entries(SYM)) { const q = LV.q[s]; if (q && q[1] != null && !isNaN(q[1])) mv[a] = +q[1]; }
+  const items = {};
+  for (const a of Object.keys(SYM)) {
+    if (mv[a] == null) continue;
+    const rel = news.filter(n => KW[a].test(n.title)).sort((x, y) => (HI.test(y.title) - HI.test(x.title)) || (y.t - x.t)).slice(0, 2);
+    const nm = NAME[a], dir = mv[a] > 0.05 ? ['monte', 'is up'] : mv[a] < -0.05 ? ['recule', 'is down'] : ['est stable', 'is flat'];
+    const fr = `${nm[0][0].toUpperCase() + nm[0].slice(1)} ${dir[0]} (${pctFR(mv[a])}). ` + (rel.length ? `Manchettes liées : ${rel.map(n => `« ${n.fr || n.title} »`).join(' ; ')}.` : 'Aucune manchette liée dans le fil d’aujourd’hui.');
+    const en = `${nm[1][0].toUpperCase() + nm[1].slice(1)} ${dir[1]} (${pctEN(mv[a])}). ` + (rel.length ? `Related headlines: ${rel.map(n => `“${n.title}”`).join('; ')}.` : 'No related headline in today’s feed.');
+    items[a] = {move: pctFR(mv[a]), fr, en, src: rel.map(n => [`${n.src} : ${(n.fr || n.title).slice(0, 70)}`, n.url]), auto: true};
+  }
+  const ranked = Object.keys(mv).filter(a => A16.includes(a) || a === 'sox').sort((x, y) => Math.abs(mv[y]) - Math.abs(mv[x])).slice(0, 4);
+  const top = news.filter(n => HI.test(n.title)).slice(0, 2);
+  const summary = {fr: `Plus fortes variations du jour : ${ranked.map(a => `${NAME[a][0]} ${pctFR(mv[a])}`).join(', ')}.` + (top.length ? ` À surveiller : ${top.map(n => `« ${n.fr || n.title} »`).join(' ; ')}.` : ''),
+    en: `Biggest moves today: ${ranked.map(a => `${NAME[a][1]} ${pctEN(mv[a])}`).join(', ')}.` + (top.length ? ` Watch: ${top.map(n => `“${n.title}”`).join('; ')}.` : ''), src: top.map(n => [n.src, n.url])};
+  const lastWhy = (D.why || {}).asOf ? Date.parse(D.why.asOf) : 0;
+  if (Object.keys(items).length && NOW - lastWhy > 50 * 6e4) { D.why = {asOf: NOWISO, auto: true, summary, items}; dataChanged = true; log.push(`pourquoi ça bouge : ${Object.keys(items).length} actifs`); }
+
+  // recap du jour : une fois, après la fermeture de New York (16 h 15 à 23 h), en semaine
+  const wd = new Date(NOW.toLocaleString('en-US', {timeZone: 'America/Toronto'})).getDay();
+  const ts = D.ts = D.ts || {}; ts.recaps = ts.recaps || [];
+  if (wd >= 1 && wd <= 5 && igH >= 16.25 && igH < 23 && !ts.recaps.some(r => r.date === TODAY && r.session === 'ny')) {
+    const sec = (keys) => keys.filter(a => mv[a] != null);
+    const line = (keys, l) => sec(keys).map(a => `${NAME[a][l]} ${l ? pctEN(mv[a]) : pctFR(mv[a])}`).join(', ');
+    const S = {indices: ['nasdaq', 'spx500', 'us30', 'rut', 'sox'], metals: ['xauusd', 'xagusd', 'gdx'], forex: ['usd', 'eurusd', 'usdjpy', 'gbpusd', 'usdcad', 'audusd'], crypto: ['btcusd'], energy: ['usoil']};
+    const best = ranked[0], hl = news.filter(n => HI.test(n.title)).slice(0, 3).concat(news.slice(0, 3)).filter((n, i, arr) => arr.indexOf(n) === i).slice(0, 3);
+    const sections = {}; for (const [k, keys] of Object.entries(S)) { if (sec(keys).length) sections[k] = {fr: line(keys, 0)[0].toUpperCase() + line(keys, 0).slice(1) + '.', en: line(keys, 1)[0].toUpperCase() + line(keys, 1).slice(1) + '.'}; }
+    if (best) {
+      ts.recaps.unshift({date: TODAY, session: 'ny', auto: true,
+        title: `Journée du ${new Date(TODAY + 'T12:00:00').toLocaleDateString('fr-CA', {day: 'numeric', month: 'long'})} : ${NAME[best][0]} ${pctFR(mv[best])}`,
+        title_en: `${new Date(TODAY + 'T12:00:00').toLocaleDateString('en-CA', {month: 'long', day: 'numeric'})}: ${NAME[best][1]} ${pctEN(mv[best])}`,
+        body: `Bilan automatique de la journée (variations depuis la clôture d’hier). ${summary.fr}` + (hl.length ? ` Grosses manchettes : ${hl.map(n => `« ${n.fr || n.title} » (${n.src})`).join(' ; ')}.` : ''),
+        body_en: `Automatic daily summary (changes since yesterday’s close). ${summary.en}` + (hl.length ? ` Top headlines: ${hl.map(n => `“${n.title}” (${n.src})`).join('; ')}.` : ''),
+        sections, sources: hl.map(n => n.url)});
+      ts.recaps = ts.recaps.slice(0, 40); ts.asOf = NOWISO; dataChanged = true; log.push('recap du jour écrit');
+    }
+  }
+}
+
+// ---------- écriture ----------
+if (dataChanged) { D.updatedAt = NOWISO; fs.writeFileSync('data.json', JSON.stringify(D, null, 1)); }
+if (intlChanged) { INTL.asOf = NOWISO; fs.writeFileSync('intl.json', JSON.stringify(INTL, null, 1)); }
+fs.writeFileSync('auto_state.json', JSON.stringify(ST, null, 1));
+console.log(log.join('\n') || 'rien de nouveau');
