@@ -18,9 +18,10 @@ const etHour = t => { const p = new Intl.DateTimeFormat('en-CA', {timeZone: 'Ame
 const TODAY = etDate(NOW);
 const r1 = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
 
+const DBG = [];
 async function get(url, type = 'text', ms = 15000) {
-  try { const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(ms)}); if (!r.ok) { console.log('HTTP', r.status, url.slice(0, 100)); return null; } return type === 'json' ? r.json() : r.text(); }
-  catch (e) { console.log('erreur', e.message, url.slice(0, 100)); return null; }
+  try { const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(ms)}); if (!r.ok) { DBG.push('HTTP ' + r.status + ' ' + url.slice(0, 90)); return null; } return type === 'json' ? r.json() : r.text(); }
+  catch (e) { DBG.push('erreur ' + e.message + ' ' + url.slice(0, 90)); return null; }
 }
 // FRED sans clé : CSV public
 async function fred(id, start) {
@@ -40,7 +41,7 @@ async function ism(kind) {
   const h = await get(url); if (!h) return null;
   const t = h.replace(/<[^>]+>/g, ' ').replace(/&reg;|®/g, '').replace(/\s+/g, ' ');
   const m = t.match(new RegExp((kind === 'mfg' ? 'Manufacturing' : 'Services') + ' PMI\\s*(?:at|registered)\\s*(\\d{2}(?:\\.\\d)?)\\s*(?:%|percent)[;,.]?\\s*(?:in\\s*)?(\\w+)?', 'i'));
-  if (!m) { console.log('ISM ' + kind + ' : texte introuvable'); return null; }
+  if (!m) { DBG.push('ISM ' + kind + ' : texte introuvable · ' + t.slice(t.search(/PMI/), t.search(/PMI/) + 160)); return null; }
   const mi = m[2] ? MOIS_EN.indexOf(m[2].toLowerCase()) : -1; if (mi < 0) return null;
   const y = mi > NOW.getUTCMonth() ? NOW.getUTCFullYear() - 1 : NOW.getUTCFullYear();
   const P = `${y}-${String(mi + 1).padStart(2, '0')}-01`;
@@ -231,5 +232,6 @@ if (LV && LV.q) {
 // ---------- écriture ----------
 if (dataChanged) { D.updatedAt = NOWISO; fs.writeFileSync('data.json', JSON.stringify(D, null, 1)); }
 if (intlChanged) { INTL.asOf = NOWISO; fs.writeFileSync('intl.json', JSON.stringify(INTL, null, 1)); }
+ST.lastRun = NOWISO; ST.lastLog = log.concat(DBG);
 fs.writeFileSync('auto_state.json', JSON.stringify(ST, null, 1));
 console.log(log.join('\n') || 'rien de nouveau');
