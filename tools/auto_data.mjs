@@ -213,7 +213,7 @@ for (const a of A16) {
 
 // ---------- 4. foule IG (pages publiques d'IG; si IG bloque, on garde les anciennes valeurs) ----------
 const IG = {xauusd: 'commodities/markets-commodities/gold', xagusd: 'commodities/markets-commodities/silver', nasdaq: 'indices/markets-indices/us-tech-100', spx500: 'indices/markets-indices/us-spx-500',
-  us30: 'indices/markets-indices/wall-street', rut: 'indices/markets-indices/russell-2000', usoil: 'commodities/markets-commodities/us-light-crude', btcusd: 'cryptocurrency/markets-cryptocurrency/bitcoin',
+  us30: 'indices/markets-indices/wall-street', rut: 'indices/markets-indices/russell-2000', usoil: 'commodities/markets-commodities/us-light-crude', btcusd: 'forex/markets-forex/bitcoin-1',
   eurusd: 'forex/markets-forex/eur-usd', usdjpy: 'forex/markets-forex/usd-jpy', usdcad: 'forex/markets-forex/usd-cad', gbpusd: 'forex/markets-forex/gbp-usd', audusd: 'forex/markets-forex/aud-usd',
   usdchf: 'forex/markets-forex/usd-chf', nzdusd: 'forex/markets-forex/nzd-usd', eurgbp: 'forex/markets-forex/eur-gbp', eurjpy: 'forex/markets-forex/eur-jpy', eurchf: 'forex/markets-forex/eur-chf',
   eurcad: 'forex/markets-forex/eur-cad', euraud: 'forex/markets-forex/eur-aud', gbpaud: 'forex/markets-forex/gbp-aud',
