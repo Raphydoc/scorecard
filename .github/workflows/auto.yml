@@ -4,6 +4,9 @@ on:
     - cron: '5,35 * * * 1-5'   # toutes les 30 minutes en semaine
     - cron: '5 */4 * * 0,6'    # toutes les 4 heures la fin de semaine
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/auto_data.mjs', '.github/workflows/auto.yml']
 permissions:
   contents: write
 concurrency:
