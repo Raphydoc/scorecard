@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:31:00Z",
+ "updatedAt": "2026-12-18T16:43:50Z",
  "econ": {
   "values": {
    "adp": {
@@ -1846,62 +1846,6 @@
     "spx500": 1,
     "us30": 1
    },
-   "date": "2026-11-17",
-   "epsA": 1.77,
-   "epsF": 1.67,
-   "id": null,
-   "kind": "earn",
-   "move": 2.2,
-   "name": "Résultats Disney (DIS)",
-   "note": "Avant l’ouverture",
-   "revA": 25.9,
-   "revF": 25.2,
-   "time": "07:00"
-  },
-  {
-   "ai": false,
-   "assets": {
-    "spx500": 1,
-    "us30": 2
-   },
-   "date": "2026-11-17",
-   "epsA": 3.86,
-   "epsF": 3.84,
-   "id": null,
-   "kind": "earn",
-   "move": -2.4,
-   "name": "Résultats Home Depot (HD)",
-   "note": "Avant l’ouverture",
-   "revA": 43.4,
-   "revF": 42.8,
-   "time": "07:00"
-  },
-  {
-   "ai": true,
-   "assets": {
-    "btcusd": 1,
-    "nasdaq": 2,
-    "spx500": 2,
-    "us30": 1
-   },
-   "date": "2026-11-17",
-   "epsA": 2.68,
-   "epsF": 2.48,
-   "id": null,
-   "kind": "earn",
-   "move": 2.2,
-   "name": "Résultats Nvidia (NVDA)",
-   "note": "Après la clôture",
-   "revA": 115.8,
-   "revF": 109.1,
-   "time": "16:20"
-  },
-  {
-   "ai": false,
-   "assets": {
-    "spx500": 1,
-    "us30": 1
-   },
    "date": "2026-11-18",
    "epsA": 3.1,
    "epsF": 2.89,
@@ -2291,11 +2235,11 @@
     "spx500": 1
    },
    "date": "2026-12-17",
-   "epsA": null,
+   "epsA": 4.06,
    "epsF": 3.94,
    "id": null,
    "kind": "earn",
-   "move": null,
+   "move": -3.1,
    "name": "Résultats Accenture (ACN)",
    "note": "Avant l’ouverture · Date à confirmer",
    "revA": null,
@@ -2318,7 +2262,7 @@
     "spx500": 1
    },
    "date": "2026-12-17",
-   "epsA": null,
+   "epsA": 39.65,
    "epsF": 38.28,
    "id": null,
    "kind": "earn",
@@ -22034,7 +21978,7 @@
     "rsi": 39.7,
     "mom": "bear",
     "macd": "bear",
-    "macdHist": -4e-05,
+    "macdHist": -0.00004,
     "vol": "normal",
     "volAnn": 9.8,
     "volPct": 69,
