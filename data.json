@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:32:33Z",
+ "updatedAt": "2026-12-18T21:36:37Z",
  "econ": {
   "values": {
    "adp": {
@@ -21982,7 +21982,7 @@
     "rsi": 39.4,
     "mom": "bear",
     "macd": "bear",
-    "macdHist": -5.4e-05,
+    "macdHist": -0.000054,
     "vol": "normal",
     "volAnn": 9.7,
     "volPct": 69,
@@ -36899,7 +36899,7 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-18T01:29:21Z",
+  "asOf": "2026-12-18T21:36:37Z",
   "bankcalls": [
    {
     "bank": "ING",
@@ -38267,6 +38267,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2026-12-18",
+    "session": "ny",
+    "auto": true,
+    "title": "Journée du 18 décembre : le bitcoin +1,82 %",
+    "title_en": "December 18: bitcoin +1.82%",
+    "body": "Bilan automatique de la journée (variations depuis la clôture d’hier). Plus fortes variations du jour : le bitcoin +1,82 %, l’or −1,75 %, l’argent −1,73 %, le Nasdaq 100 +1,53 %. À surveiller : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » ; « Les États-Unis acceptent d’étendre les remboursements de droits de douane de Trump aux petits importateurs ». Grosses manchettes : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (Investing.com) ; « Les États-Unis acceptent d’étendre les remboursements de droits de douane de Trump aux petits importateurs » (Investing.com) ; « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » (Investing.com).",
+    "body_en": "Automatic daily summary (changes since yesterday’s close). Biggest moves today: bitcoin +1.82%, gold −1.75%, silver −1.73%, the Nasdaq 100 +1.53%. Watch: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027”; “US agrees to extend Trump tariff refunds for smaller importers”. Top headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (Investing.com); “US agrees to extend Trump tariff refunds for smaller importers” (Investing.com); “Chicago Fed activity index and Treasury bill auctions due Monday” (Investing.com).",
+    "sections": {
+     "indices": {
+      "fr": "Le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %, le Russell 2000 +0,72 %, le SOX (semi-conducteurs) +0,14 %.",
+      "en": "The Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%, the Russell 2000 +0.72%, the SOX (chips) +0.14%."
+     },
+     "metals": {
+      "fr": "L’or −1,75 %, l’argent −1,73 %, le GDX (mines d’or) −0,25 %.",
+      "en": "Gold −1.75%, silver −1.73%, GDX (gold miners) −0.25%."
+     },
+     "forex": {
+      "fr": "Le dollar (DXY) +0,35 %, EUR/USD −0,49 %, USD/JPY +0,17 %, GBP/USD −0,21 %, USD/CAD −0,15 %, AUD/USD +0,31 %.",
+      "en": "The dollar (DXY) +0.35%, EUR/USD −0.49%, USD/JPY +0.17%, GBP/USD −0.21%, USD/CAD −0.15%, AUD/USD +0.31%."
+     },
+     "crypto": {
+      "fr": "Le bitcoin +1,82 %.",
+      "en": "Bitcoin +1.82%."
+     },
+     "energy": {
+      "fr": "Le pétrole WTI +0,05 %.",
+      "en": "WTI oil +0.05%."
+     }
+    },
+    "sources": [
+     "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579",
+     "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
+     "https://www.investing.com/news/stock-market-news/chicago-fed-activity-index-and-treasury-bill-auctions-due-monday-93CH-5095476"
+    ]
+   },
    {
     "date": "2026-12-17",
     "session": "ny",
@@ -40271,27 +40307,27 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-18T20:32:33Z",
+  "asOf": "2026-12-18T21:36:37Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +1,83 %, l’or −1,69 %, l’argent −1,57 %, le S&P 500 +1,43 %. À surveiller : « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » ; « Les actions bancaires semblent intégrer une récession, créant ainsi un commerce potentiellement lucratif ».",
-   "en": "Biggest moves today: bitcoin +1.83%, gold −1.69%, silver −1.57%, the S&P 500 +1.43%. Watch: “Chicago Fed activity index and Treasury bill auctions due Monday”; “Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade”.",
+   "fr": "Plus fortes variations du jour : le bitcoin +1,82 %, l’or −1,75 %, l’argent −1,73 %, le Nasdaq 100 +1,53 %. À surveiller : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » ; « Les États-Unis acceptent d’étendre les remboursements de droits de douane de Trump aux petits importateurs ».",
+   "en": "Biggest moves today: bitcoin +1.82%, gold −1.75%, silver −1.73%, the Nasdaq 100 +1.53%. Watch: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027”; “US agrees to extend Trump tariff refunds for smaller importers”.",
    "src": [
     [
      "Investing.com",
-     "https://www.investing.com/news/stock-market-news/chicago-fed-activity-index-and-treasury-bill-auctions-due-monday-93CH-5095476"
+     "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
     ],
     [
-     "CNBC",
-     "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html"
+     "Investing.com",
+     "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−1,69 %",
-    "fr": "L’or recule (−1,69 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
-    "en": "Gold is down (−1.69%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
+    "move": "−1,75 %",
+    "fr": "L’or recule (−1,75 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
+    "en": "Gold is down (−1.75%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
     "src": [
      [
       "Investing.com : L'or se dirige vers une deuxième perte hebdomadaire consécutive dans u",
@@ -40301,16 +40337,16 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−1,57 %",
-    "fr": "L’argent recule (−1,57 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.57%). No related headline in today’s feed.",
+    "move": "−1,73 %",
+    "fr": "L’argent recule (−1,73 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.73%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+1,37 %",
-    "fr": "Le Nasdaq 100 monte (+1,37 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58) ; « Une autre introduction en bourse à chaud est accélérée dans le Nasdaq 100 – et Micron gravit les échelons de la chaîne alimentaire de l’IA » (14 h 31).",
-    "en": "The Nasdaq 100 is up (+1.37%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58); “Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain” (14 h 31).",
+    "move": "+1,53 %",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58) ; « Une autre introduction en bourse à chaud est accélérée dans le Nasdaq 100 – et Micron gravit les échelons de la chaîne alimentaire de l’IA » (14 h 31).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58); “Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain” (14 h 31).",
     "src": [
      [
       "CNBC : Microsoft accélère la préparation à la cryptographie post-quantique ju",
@@ -40324,55 +40360,60 @@
     "auto": true
    },
    "spx500": {
-    "move": "+1,43 %",
-    "fr": "Le S&P 500 monte (+1,43 %). Manchettes liées : « Pourquoi les actions Apple rebondissent-elles aujourd’hui ? » (14 h 01) ; « FTSE 100 aujourd'hui : les actions grimpent alors que les ventes au détail battent et que les marchés européens augmentent » (12 h 19).",
-    "en": "The S&P 500 is up (+1.43%). Related headlines: “Why is Apple stock rallying today?” (14 h 01); “FTSE 100 today: Stocks climb as retail sales beat, European markets rise” (12 h 19).",
+    "move": "+1,46 %",
+    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/BMV IPC en hausse de 2,29% » (16 h 30) ; « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,72 % » (16 h 30).",
+    "en": "The S&P 500 is up (+1.46%). Related headlines: “Mexico stocks higher at close of trade; S&P/BMV IPC up 2.29%” (16 h 30); “Canada stocks higher at close of trade; S&P/TSX Composite up 0.72%” (16 h 30).",
     "src": [
      [
-      "Investing.com : Pourquoi les actions Apple rebondissent-elles aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-apple-stock-rallying-today-93CH-5095480"
+      "Investing.com : Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/",
+      "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-229-5095676"
      ],
      [
-      "Investing.com : FTSE 100 aujourd'hui : les actions grimpent alors que les ventes au dé",
-      "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-open-higher-as-boe-holds-rates-retail-sales-beat-5094453"
+      "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
+      "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5095664"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "+1,37 %",
-    "fr": "Le Dow Jones monte (+1,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is up (+1.37%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+1,23 %",
+    "fr": "Le Dow Jones monte (+1,23 %). Manchettes liées : « Les actions américaines sont en hausse à la clôture des échanges ; Dow Jones Industrial Average en hausse de 1,23% » (16 h 30).",
+    "en": "The Dow is up (+1.23%). Related headlines: “U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23%” (16 h 30).",
+    "src": [
+     [
+      "Investing.com : Les actions américaines sont en hausse à la clôture des échanges ; Dow",
+      "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679"
+     ]
+    ],
     "auto": true
    },
    "rut": {
-    "move": "+0,82 %",
-    "fr": "Le Russell 2000 monte (+0,82 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is up (+0.82%). No related headline in today’s feed.",
+    "move": "+0,72 %",
+    "fr": "Le Russell 2000 monte (+0,72 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is up (+0.72%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,23 %",
-    "fr": "Le dollar (DXY) monte (+0,23 %). Manchettes liées : « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » (14 h 00) ; « La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est-ce qui pourrait remplacer le « dot plot » ? » (10 h 02).",
-    "en": "The dollar (DXY) is up (+0.23%). Related headlines: “Chicago Fed activity index and Treasury bill auctions due Monday” (14 h 00); “The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?” (10 h 02).",
+    "move": "+0,35 %",
+    "fr": "Le dollar (DXY) monte (+0,35 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50) ; « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » (14 h 00).",
+    "en": "The dollar (DXY) is up (+0.35%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50); “Chicago Fed activity index and Treasury bill auctions due Monday” (14 h 00).",
     "src": [
+     [
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
+     ],
      [
       "Investing.com : L'indice d'activité de la Fed de Chicago et les adjudications de bons ",
       "https://www.investing.com/news/stock-market-news/chicago-fed-activity-index-and-treasury-bill-auctions-due-monday-93CH-5095476"
-     ],
-     [
-      "CNBC : La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est",
-      "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "−0,07 %",
-    "fr": "Le pétrole WTI recule (−0,07 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12) ; « Le pétrole Brent s'élève à près de 90 dollars alors que les attaques contre les pétroliers iraniens se propagent au-delà du détroit d'Ormuz » (11 h 57).",
-    "en": "WTI oil is down (−0.07%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12); “Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz” (11 h 57).",
+    "move": "+0,05 %",
+    "fr": "Le pétrole WTI est stable (+0,05 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12) ; « Le pétrole Brent s'élève à près de 90 dollars alors que les attaques contre les pétroliers iraniens se propagent au-delà du détroit d'Ormuz » (11 h 57).",
+    "en": "WTI oil is flat (+0.05%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12); “Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz” (11 h 57).",
     "src": [
      [
       "Investing.com : Les fusions et acquisitions pétrolières et gazières canadiennes augmen",
@@ -40386,9 +40427,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+1,83 %",
-    "fr": "Le bitcoin monte (+1,83 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58) ; « Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ? » (08 h 20).",
-    "en": "Bitcoin is up (+1.83%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58); “Why is iShares Bitcoin Trust sliding today?” (08 h 20).",
+    "move": "+1,82 %",
+    "fr": "Le bitcoin monte (+1,82 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58) ; « Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ? » (08 h 20).",
+    "en": "Bitcoin is up (+1.82%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58); “Why is iShares Bitcoin Trust sliding today?” (08 h 20).",
     "src": [
      [
       "CNBC : Microsoft accélère la préparation à la cryptographie post-quantique ju",
@@ -40402,89 +40443,98 @@
     "auto": true
    },
    "eurusd": {
-    "move": "−0,36 %",
-    "fr": "EUR/USD recule (−0,36 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is down (−0.36%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−0,49 %",
+    "fr": "EUR/USD recule (−0,49 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "EUR/USD is down (−0.49%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
+    "src": [
+     [
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
+     ]
+    ],
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,11 %",
-    "fr": "USD/JPY monte (+0,11 %). Manchettes liées : « Le yen recule, le dollar reste stable après une nouvelle hausse des taux de la BoJ » (06 h 19).",
-    "en": "USD/JPY is up (+0.11%). Related headlines: “Yen pares gains, dollar stable after fresh BOJ rate hike” (06 h 19).",
+    "move": "+0,17 %",
+    "fr": "USD/JPY monte (+0,17 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "USD/JPY is up (+0.17%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
     "src": [
      [
-      "Investing.com : Le yen recule, le dollar reste stable après une nouvelle hausse des ta",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
      ]
     ],
     "auto": true
    },
    "usdcad": {
     "move": "−0,15 %",
-    "fr": "USD/CAD recule (−0,15 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12).",
-    "en": "USD/CAD is down (−0.15%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12).",
+    "fr": "USD/CAD recule (−0,15 %). Manchettes liées : « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,72 % » (16 h 30) ; « Les rendements canadiens augmentent, attendus pour des gains hebdomadaires alors que les traders se tournent vers les actions plutôt que vers les obligations » (15 h 32).",
+    "en": "USD/CAD is down (−0.15%). Related headlines: “Canada stocks higher at close of trade; S&P/TSX Composite up 0.72%” (16 h 30); “Canadian yields rise, set for weekly gains as traders move into stocks from bonds” (15 h 32).",
     "src": [
      [
-      "Investing.com : Les fusions et acquisitions pétrolières et gazières canadiennes augmen",
-      "https://www.investing.com/news/stock-market-news/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts-5095448"
+      "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
+      "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5095664"
+     ],
+     [
+      "Investing.com : Les rendements canadiens augmentent, attendus pour des gains hebdomada",
+      "https://www.investing.com/news/stock-market-news/canadian-yields-rise-set-for-weekly-gains-as-traders-move-into-stocks-from-bonds-5095564"
      ]
     ],
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,12 %",
-    "fr": "GBP/USD recule (−0,12 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "GBP/USD is down (−0.12%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,21 %",
+    "fr": "GBP/USD recule (−0,21 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "GBP/USD is down (−0.21%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
     "src": [
      [
-      "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
-      "https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663"
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
      ]
     ],
     "auto": true
    },
    "audusd": {
-    "move": "+0,44 %",
-    "fr": "AUD/USD monte (+0,44 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.44%). No related headline in today’s feed.",
+    "move": "+0,31 %",
+    "fr": "AUD/USD monte (+0,31 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.31%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,12 %",
-    "fr": "USD/CHF monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.12%). No related headline in today’s feed.",
+    "move": "+0,22 %",
+    "fr": "USD/CHF monte (+0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.22%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,26 %",
-    "fr": "NZD/USD monte (+0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.26%). No related headline in today’s feed.",
+    "move": "+0,14 %",
+    "fr": "NZD/USD monte (+0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.14%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−0,03 %",
-    "fr": "Le SOX (semi-conducteurs) est stable (−0,03 %). Manchettes liées : « Les actions grimpent lors d'un large rallye mais l'avertissement de Micron pèse sur les demi-finales » (15 h 12) ; « Une autre introduction en bourse à chaud est accélérée dans le Nasdaq 100 – et Micron gravit les échelons de la chaîne alimentaire de l’IA » (14 h 31).",
-    "en": "The SOX (chips) is flat (−0.03%). Related headlines: “Equities climb in broad rally but Micron warning weighs on semis” (15 h 12); “Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain” (14 h 31).",
+    "move": "+0,14 %",
+    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « Résultats hebdomadaires : Jabil progresse selon ses prévisions tandis que Micron, Nike et Accenture déçoivent » (15 h 49) ; « Analyse des bénéfices de Micron : réponses aux questions et prochains catalyseurs » (15 h 44).",
+    "en": "The SOX (chips) is up (+0.14%). Related headlines: “Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint” (15 h 49); “Micron earnings analysis: questions answered and next catalysts” (15 h 44).",
     "src": [
      [
-      "Investing.com : Les actions grimpent lors d'un large rallye mais l'avertissement de Mi",
-      "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+      "Investing.com : Résultats hebdomadaires : Jabil progresse selon ses prévisions tandis ",
+      "https://www.investing.com/news/stock-market-news/weekly-earnings-results-jabil-surges-on-guidance-while-micron-nike-and-accenture-disappoint-93CH-5095578"
      ],
      [
-      "CNBC : Une autre introduction en bourse à chaud est accélérée dans le Nasdaq ",
-      "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+      "Investing.com : Analyse des bénéfices de Micron : réponses aux questions et prochains ",
+      "https://www.investing.com/news/stock-market-news/micron-earnings-analysis-questions-answered-and-next-catalysts-93CH-5095569"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "+0,10 %",
-    "fr": "Le GDX (mines d’or) monte (+0,10 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
-    "en": "GDX (gold miners) is up (+0.10%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
+    "move": "−0,25 %",
+    "fr": "Le GDX (mines d’or) recule (−0,25 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
+    "en": "GDX (gold miners) is down (−0.25%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
     "src": [
      [
       "Investing.com : L'or se dirige vers une deuxième perte hebdomadaire consécutive dans u",
@@ -40494,63 +40544,77 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,54 %",
-    "fr": "EUR/CAD recule (−0,54 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12).",
-    "en": "EUR/CAD is down (−0.54%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12).",
+    "move": "−0,68 %",
+    "fr": "EUR/CAD recule (−0,68 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50) ; « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,72 % » (16 h 30).",
+    "en": "EUR/CAD is down (−0.68%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50); “Canada stocks higher at close of trade; S&P/TSX Composite up 0.72%” (16 h 30).",
     "src": [
      [
-      "Investing.com : Les fusions et acquisitions pétrolières et gazières canadiennes augmen",
-      "https://www.investing.com/news/stock-market-news/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts-5095448"
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
+     ],
+     [
+      "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
+      "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5095664"
      ]
     ],
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,33 %",
-    "fr": "EUR/GBP recule (−0,33 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "EUR/GBP is down (−0.33%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,37 %",
+    "fr": "EUR/GBP recule (−0,37 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "EUR/GBP is down (−0.37%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
     "src": [
      [
-      "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
-      "https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663"
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
      ]
     ],
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,29 %",
-    "fr": "EUR/JPY recule (−0,29 %). Manchettes liées : « Le yen recule, le dollar reste stable après une nouvelle hausse des taux de la BoJ » (06 h 19).",
-    "en": "EUR/JPY is down (−0.29%). Related headlines: “Yen pares gains, dollar stable after fresh BOJ rate hike” (06 h 19).",
+    "move": "−0,38 %",
+    "fr": "EUR/JPY recule (−0,38 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "EUR/JPY is down (−0.38%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
     "src": [
      [
-      "Investing.com : Le yen recule, le dollar reste stable après une nouvelle hausse des ta",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
      ]
     ],
     "auto": true
    },
    "eurchf": {
-    "move": "−0,22 %",
-    "fr": "EUR/CHF recule (−0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is down (−0.22%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−0,25 %",
+    "fr": "EUR/CHF recule (−0,25 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "EUR/CHF is down (−0.25%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
+    "src": [
+     [
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
+     ]
+    ],
     "auto": true
    },
    "euraud": {
-    "move": "−0,73 %",
-    "fr": "EUR/AUD recule (−0,73 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.73%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−0,74 %",
+    "fr": "EUR/AUD recule (−0,74 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "EUR/AUD is down (−0.74%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
+    "src": [
+     [
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
+     ]
+    ],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,37 %",
-    "fr": "GBP/AUD recule (−0,37 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "GBP/AUD is down (−0.37%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,34 %",
+    "fr": "GBP/AUD recule (−0,34 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
+    "en": "GBP/AUD is down (−0.34%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
     "src": [
      [
-      "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
-      "https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663"
+      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
+      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
      ]
     ],
     "auto": true
