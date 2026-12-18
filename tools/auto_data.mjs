@@ -110,24 +110,18 @@ try {
     // rapport hebdomadaire de l'EIA (Weekly Petroleum Status Report, tableau 1 en CSV)
     const d = etDate(ev.t), cur = (INTL.values || {}).us_eia || {};
     let rows = null, csv = null;
-    // 1) série hebdomadaire de l'EIA (page d'historique publique) : dernières semaines du tableau
-    for (const u of ['https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W']) {
-      const h = await get(u); if (!h) continue;
-      const cells = [...h.matchAll(/<td class=['"]?B\d['"]?[^>]*>\s*([\d\-\/,\s]+?)\s*<\/td>/gi)].map(m => m[1].trim());
-      const i = h.lastIndexOf('<td'); DBG.push('EIA page : ' + h.length + ' · ' + h.slice(Math.max(0, i - 900), i + 200).replace(/\s+/g, ' '));
-    }
-    csv = await get('https://ir.eia.gov/wpsr/table1.csv');
-    if (csv) {
-      const L = csv.split(/\r?\n/), hd = L.slice(0, 6).join(' '), dm = hd.match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);
-      const ln = L.find(l => /Commercial \(Excluding SPR\)/i.test(l)) || '';
-      const nums = (ln.match(/-?[\d,]+\.?\d*/g) || []).map(x => +x.replace(/,/g, '')).filter(x => !isNaN(x));
-      DBG.push('EIA csv : ' + (dm ? dm[0] : 'date ?') + ' · ' + ln.slice(0, 120));
-      if (dm && nums.length >= 3) { const y = dm[3].length === 2 ? '20' + dm[3] : dm[3]; rows = [[`${y}-${dm[1].padStart(2, '0')}-${dm[2].padStart(2, '0')}`, nums[0], nums[1]]]; }
+    // page d'historique publique de l'EIA (WCESTUS1 = stocks commerciaux de brut, hors réserve stratégique, milliers de barils)
+    const h = await get('https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W');
+    if (h) {
+      const vals = [...h.matchAll(/<td class='B3'>\s*([\d,]{5,})/g)].map(m => +m[1].replace(/,/g, ''));
+      const rd = h.match(/Release Date:\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+      if (vals.length >= 2 && rd) rows = [[`${rd[3]}-${rd[1].padStart(2, '0')}-${rd[2].padStart(2, '0')}`, vals[vals.length - 1], vals[vals.length - 2]]];
+      DBG.push('EIA : ' + (rd ? rd[0] : 'date ?') + ' · ' + vals.slice(-2).join(' → '));
     }
     if (rows) {
-      const P = rows[0][0], A = r1((rows[0][1] - rows[0][2]) / 1000, 1);
-      const gap = (Date.parse(d) - Date.parse(P)) / 864e5;
-      if (cur.d !== d && gap >= 0 && gap <= 9 && (cur.p ? cur.p !== P : NOW - ev.t > 3 * 36e5)) {
+      const P = rows[0][0], A = r1((rows[0][1] - rows[0][2]) / 1000, 1);   // P = date de publication de l'EIA
+      const gap = Math.abs(Date.parse(d) - Date.parse(P)) / 864e5;
+      if (cur.d !== d && gap <= 1) {
         INTL.values = INTL.values || {}; INTL.values.us_eia = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: 'EIA WPSR'}; intlChanged = true; log.push(`EIA : ${A} M (prévu ${ffNum(ev.forecast)})`);
       }
     }
