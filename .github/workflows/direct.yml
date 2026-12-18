@@ -11,6 +11,7 @@ concurrency:
   cancel-in-progress: true
 permissions:
   contents: write
+  actions: write   # pour lancer les autres mises à jour à l'heure (l'horaire de GitHub a souvent des heures de retard)
 jobs:
   direct:
     runs-on: ubuntu-latest
@@ -32,11 +33,37 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git fetch -q --depth 1 origin direct && git checkout -q origin/direct -- live.json || true
+          git checkout -q origin/direct -- sent.txt 2>/dev/null || touch sent.txt
           mkdir -p m
           cd ..
+          # chef d'orchestre : l'horaire intégré de GitHub (cron) prend souvent plusieurs heures de retard,
+          # alors cette boucle lance elle-même les autres mises à jour au bon moment (une fois par créneau, noté dans sent.txt)
+          dispatch(){ local code; code=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/$1/dispatches" -d '{"ref":"main"}'); echo "lancé $1 ($code)"; return 0; }
+          slot(){ grep -qx "$1" pub/sent.txt && return 0; dispatch "$2" || true; echo "$1" >> pub/sent.txt; tail -n 400 pub/sent.txt > pub/sent.tmp && mv pub/sent.tmp pub/sent.txt; return 0; }
+          orchestre(){
+            D=$(date -u +%Y%m%d); H=$((10#$(date -u +%H))); M=$((10#$(date -u +%M))); W=$(date -u +%u)   # W : 1 = lundi … 7 = dimanche
+            if [ $W -le 5 ]; then
+              slot "auto-$D-$H-$((M / 30))" auto.yml
+              slot "ff-$D-$H-$((M / 30))" forexfactory.yml
+              [ $M -ge 20 ] && slot "mk-$D-$H" marches.yml
+              [ $H -ge 13 ] && [ $H -le 21 ] && [ $M -ge 41 ] && slot "prix-$D-$H" prix.yml
+              [ $H -eq 22 ] && [ $M -ge 17 ] && slot "prix-$D-22" prix.yml
+              [ $H -eq 14 ] && [ $M -ge 47 ] && slot "live-$D" copie-live.yml
+              [ $W -eq 5 ] && [ $H -eq 21 ] && [ $M -ge 47 ] && slot "cot-$D" copie-live.yml
+              [ $H -eq 22 ] && [ $M -ge 12 ] && slot "bul-$D" bulletin.yml
+              [ $H -eq 22 ] && [ $M -ge 27 ] && slot "monde-$D" monde.yml
+            else
+              slot "auto-$D-$((H / 4))" auto.yml
+              slot "ff-$D-$((H / 6))" forexfactory.yml
+              [ $M -ge 20 ] && slot "mk-$D-$((H / 6))" marches.yml
+              [ $W -eq 6 ] && [ $H -eq 13 ] && [ $M -ge 37 ] && slot "bt-$D" backtest.yml
+            fi
+            return 0
+          }
           end=$((SECONDS + 20700)); i=0; step=15; fails=0
           while [ $SECONDS -lt $end ]; do
             start=$SECONDS
+            if [ $((i % 4)) -eq 0 ]; then orchestre || true; fi
             news=$(( i % 8 == 0 ? 1 : 0 )); mode=$([ $((i % 4)) -eq 0 ] && echo full || echo fast)
             node tools/snap_live.mjs pub/live.json $news $mode || true
             if [ -f pub/live.json ]; then
@@ -44,7 +71,7 @@ jobs:
               # un fichier par tranche de 15 secondes (m/AAAAMMJJHHMMSS.json, SS = 00/15/30/45) : le cache de raw.githubusercontent.com garde un même chemin 5 minutes
               sec=$(date -u +%S); key=$(date -u +%Y%m%d%H%M)$(printf %02d $(( 10#$sec / 15 * 15 ))); cp live.json "m/$key.json"
               ls m/*.json | sort | head -n -30 | xargs -r rm -f
-              git add -A live.json m
+              git add -A live.json m sent.txt
               if [ $i -eq 0 ]; then git commit -q -m "Cours et manchettes en direct" || true; else git commit -q --amend -m "Cours et manchettes en direct" || true; fi
               if git push -q -f origin HEAD:direct; then fails=0; else fails=$((fails + 1)); echo "push refusé ($fails)"; fi
               # plan B : après 3 refus de suite (GitHub limite), on ralentit à une fois par minute
@@ -54,3 +81,5 @@ jobs:
             i=$((i + 1))
             wait=$((step - (SECONDS - start))); [ $wait -gt 0 ] && sleep $wait
           done
+          # relance la boucle elle-même pour ne jamais s'arrêter (le nouveau passage remplace celui-ci)
+          dispatch direct.yml

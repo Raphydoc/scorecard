@@ -5692,7 +5692,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const ny = new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})), wd = ny.getDay()>=1 && ny.getDay()<=5, h = ny.getHours()+ny.getMinutes()/60;
     if(src==='live') return 4*60e3;
     if(src==='mk' || src==='ohlc') return (wd ? 150 : 8*60)*60e3;
-    if(src==='data') return (wd ? 26 : 74)*3600e3; // tâches Claude : 8 h 40, 10 h 40, 16 h 37 et 17 h 35 en semaine
+    if(src==='data') return (wd ? 3 : 10)*3600e3; // mise à jour automatique GitHub : toutes les 30 min en semaine, aux 4 h la fin de semaine
     if(src==='tech') return (wd && h>=10 && h<=18 ? 3 : wd ? 20 : 74)*3600e3;
     return null;
   }
