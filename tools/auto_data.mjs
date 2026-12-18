@@ -133,6 +133,11 @@ try {
 const MON = {JAN:1, FEB:2, MAR:3, APR:4, MAY:5, JUN:6, JUL:7, AUG:8, SEP:9, OCT:10, NOV:11, DEC:12};
 const isoP = p => /^\d{4}-\d{2}$/.test(p) ? p + '-01' : /^\d{4}-Q\d$/.test(p) ? `${p.slice(0, 4)}-${String((+p.slice(6) - 1) * 3 + 1).padStart(2, '0')}-01` : p.slice(0, 10);
 async function eurostat(ds, q, pick) {
+  // zone euro : code EA (composition changeante), sinon EA21 / EA20
+  for (const g of ['EA', 'EA21', 'EA20']) { const r = await eurostat1(ds, q.replace('geo=EA', 'geo=' + g), pick); if (r) return r; }
+  return null;
+}
+async function eurostat1(ds, q, pick) {
   const j = await get(`https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/${ds}?format=JSON&lang=EN&sinceTimePeriod=2024-01&${q}`, 'json', 25000);
   if (!j || !j.id || !j.dimension) { DBG.push('Eurostat ' + ds + ' : vide'); return null; }
   const ids = j.id, size = j.size, stride = ids.map((_, i) => size.slice(i + 1).reduce((a, b) => a * b, 1));
@@ -158,8 +163,8 @@ async function statcan(vec) {
 }
 const EA = 'geo=EA';
 const FX = [
-  {k: 'eu_cpi', c: 'EUR', ff: {'CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA, {coicop18: /^all-items/i, coicop: /^all-items/i}), d: 1, lag: [0, 1]},
-  {k: 'eu_core', c: 'EUR', ff: {'Core CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA, {coicop18: /excluding energy, food, alcohol/i, coicop: /excluding energy, food, alcohol/i}), d: 1, lag: [0, 1]},
+  {k: 'eu_cpi', c: 'EUR', ff: {'CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA + '&unit=RCH_A', {coicop18: /^(all-items( hicp)?|total)$/i, coicop: /^(all-items( hicp)?|total)$/i}), d: 1, lag: [0, 1]},
+  {k: 'eu_core', c: 'EUR', ff: {'Core CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA + '&unit=RCH_A', {coicop18: /excluding energy,? food,? alcohol/i, coicop: /excluding energy,? food,? alcohol/i}), d: 1, lag: [0, 1]},
   {k: 'eu_unemp', c: 'EUR', ff: {'Unemployment Rate': 'level'}, get: () => eurostat('une_rt_m', EA + '&s_adj=SA&age=TOTAL&sex=T&unit=PC_ACT'), d: 1, lag: [1, 2]},
   {k: 'eu_gdp', c: 'EUR', ff: {'Flash GDP q/q': 'level', 'Prelim Flash GDP q/q': 'level', 'Revised GDP q/q': 'level', 'GDP q/q': 'level'}, get: () => eurostat('namq_10_gdp', EA + '&unit=CLV_PCH_PRE&s_adj=SCA&na_item=B1GQ'), d: 1, lag: [1, 6], rev: true},
   {k: 'gb_cpi', c: 'GBP', ff: {'CPI y/y': 'level'}, get: () => ons('/economy/inflationandpriceindices/timeseries/d7g7/mm23'), d: 1, lag: [1, 2]},
