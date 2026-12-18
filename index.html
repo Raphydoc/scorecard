@@ -4256,16 +4256,31 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       ${n.url?`<a class="nt" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(t||'')}</a>`:`<span class="nt">${esc(t||'')}</span>`}
       ${s?`<p class="ns">${esc(s)}</p>`:''}</article>`;
   }
+  // manchettes collectées chaque minute par GitHub (branche direct, live.json) : actifs et impact devinés par mots-clés du titre anglais
+  const NEWS_KW = {xauusd:/\bgold\b/i, xagusd:/\bsilver\b/i, usoil:/\boil\b|crude|opec|brent|\bwti\b/i, btcusd:/bitcoin|crypto|\bbtc\b|ether/i,
+    nasdaq:/nasdaq|tech stock|nvidia|apple|microsoft|alphabet|google|meta\b|amazon|tesla/i, spx500:/s&p|stocks?\b|wall street|equit/i, us30:/\bdow\b/i, rut:/russell|small.?cap/i,
+    usd:/dollar|\bfed\b|federal reserve|fomc|powell|treasur|yields?\b/i, eurusd:/\beuro\b|\becb\b|eurozone|euro zone|lagarde/i, usdjpy:/\byen\b|\bboj\b|bank of japan|japan/i,
+    gbpusd:/sterling|\bpound\b|\bboe\b|bank of england|\buk\b|britain|british/i, usdcad:/canad|loonie|bank of canada/i, audusd:/australia|aussie|\brba\b/i, nzdusd:/new zealand|kiwi|rbnz/i,
+    usdchf:/swiss|\bfranc\b|\bsnb\b/i, sox:/chip|semiconductor|nvidia|\bamd\b|broadcom|tsmc|micron|intel/i, gdx:/gold miner|newmont|barrick|miners/i};
+  const NEWS_HI = /\bfed\b|federal reserve|fomc|powell|\bcpi\b|inflation|payroll|jobs report|nonfarm|rate (cut|hike|decision)|\becb\b|\bboj\b|tariff|recession/i;
+  function liveNews(){
+    return ((state.live2 && state.live2.news) || []).filter(n=>n && n.url && n.title).map(n=>{ const d = new Date(n.t);
+      const date = d.toLocaleDateString('en-CA',{timeZone:'America/Toronto'}), time = d.toLocaleTimeString('fr-CA',{timeZone:'America/Toronto', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).replace(' h ',':').replace(/\s/g,'');
+      const assets = Object.keys(NEWS_KW).filter(k=>ASSETS[k] && NEWS_KW[k].test(n.title));
+      return {date, time, source:n.src, title:n.fr||n.title, title_en:n.title, url:n.url, assets, impact: NEWS_HI.test(n.title) ? 'high' : 'med', _t:n.t}; });
+  }
   function renderNews(){
     const box = $('p2news'); if(!box) return;
-    const all = (state.news||[]).slice().sort((a,b)=>(b.date+(b.time||'')).localeCompare(a.date+(a.time||'')));
+    const seenU = new Set(), cut = new Date(Date.now()-3*864e5).toLocaleDateString('en-CA',{timeZone:'America/Toronto'});
+    const all = liveNews().concat((state.news||[]).filter(n=>n.date && n.date>=cut)).filter(n=>{ if(n.url && seenU.has(n.url)) return false; if(n.url) seenU.add(n.url); return true; })
+      .sort((a,b)=>(b.date+(b.time||'')).localeCompare(a.date+(a.time||'')));
     const list = all.filter(n=>state.newsA==='all' || (state.newsA==='high' ? n.impact==='high' : (n.assets||[]).includes(state.newsA)));
     const chips = [['all',L('Toutes','All')],['high',L('Impact élevé','High impact')]].concat(Object.keys(ASSETS).map(a=>[a,TOP_NAMES[a]]));
     if(!box.dataset.built){
       box.dataset.built = '1';
-      box.innerHTML = `<div class="g2"><div class="panel"><div class="ph"><div><h3>${L('Nouvelles des marchés','Market news')}</h3><p>${L('Sélection des nouvelles qui font bouger tes actifs · sources reconnues','Curated news moving your assets · trusted sources')}</p></div></div><div class="pb"><div class="chips" id="newsChips"></div></div><div class="news" id="newsList"></div></div>
+      box.innerHTML = `<div class="g2"><div class="panel"><div class="ph"><div><h3>${L('Nouvelles des marchés','Market news')}</h3><p>${L('Manchettes en direct qui font bouger tes actifs · Investing.com, CNBC, MarketWatch, Fed','Live headlines moving your assets · Investing.com, CNBC, MarketWatch, Fed')}</p></div></div><div class="pb"><div class="chips" id="newsChips"></div></div><div class="news" id="newsList"></div></div>
         <div class="panel"><div class="ph"><div><h3>${L('Fil en direct','Live feed')}</h3><p>${L('Manchettes en temps réel (TradingView)','Real-time headlines (TradingView)')}</p></div></div><div class="tvbox" id="tvNews"></div></div></div>
-        <p class="src">${L('Les manchettes sont choisies et résumées automatiquement à partir de sources reconnues (CNBC, Yahoo Finance, Reuters, Kitco, CoinDesk…). Clique sur une manchette pour lire l’article original.','Headlines are picked and summarized automatically from trusted sources (CNBC, Yahoo Finance, Reuters, Kitco, CoinDesk…). Click a headline to read the original article.')}</p>`;
+        <p class="src">${L('Les manchettes sont collectées automatiquement chaque minute (Investing.com, CNBC, MarketWatch, Federal Reserve) et leur titre est traduit automatiquement. Les actifs et l’impact sont devinés à partir des mots du titre. Clique sur une manchette pour lire l’article original.','Headlines are collected automatically every minute (Investing.com, CNBC, MarketWatch, Federal Reserve). Assets and impact are guessed from the words in the title. Click a headline to read the original article.')}</p>`;
     }
     $('newsChips').innerHTML = chips.map(([k,l])=>`<button class="chip" data-n="${k}" aria-pressed="${k===state.newsA}">${esc(l)}</button>`).join('');
     $('newsChips').querySelectorAll('.chip').forEach(b=>b.addEventListener('click', ()=>{ state.newsA = b.dataset.n; renderNews(); }));
@@ -4328,6 +4343,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       if((state.page==='watch' || state.page==='squawk') && !(ae && ae.id==='mwQ') && !document.querySelector('.dd.open, .chfs')){ state.noAnim = true; renderP2(); }
       if(state.page==='plan' && !document.querySelector('.dd.open, .chfs')) planTick();
       if(state.page==='why') whyTick();
+      if(state.page==='news' && $('newsList') && !document.querySelector('.dd.open, .chfs')) renderNews();
       if(state.page==='score') ficheTick();
       staleCheck();
       // Sentiment : le VIX se met à jour sans relancer les animations des graphiques
@@ -4918,7 +4934,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       const title = isEN() && n.title_en ? n.title_en : n.title; seenU.add(n.url); seenT.add(norm(n.title)); seenT.add(norm(n.title_en));
       it.push({k:'news', t, src:n.source, title, sum:isEN() && n.summary_en ? n.summary_en : n.summary, url:n.url, hi:n.impact==='high', assets:n.assets||[]}); });
     ((state.live2 && state.live2.news) || []).forEach(n=>{ if(!n.url || n.t < cut || seenU.has(n.url) || seenT.has(norm(n.fr)) || seenT.has(norm(n.title))) return; seenU.add(n.url);
-      it.push({k:'live', t:n.t, src:n.src, title:isEN() ? n.title : (n.fr||n.title), url:n.url, hi:false, assets:[]}); });
+      it.push({k:'live', t:n.t, src:n.src, title:isEN() ? n.title : (n.fr||n.title), url:n.url, hi:NEWS_HI.test(n.title), assets:Object.keys(NEWS_KW).filter(k=>ASSETS[k] && NEWS_KW[k].test(n.title))}); });
     (state.calendar||[]).forEach(x=>{ if(!x.date || x.a==null || x.kind==='earn') return; const t = etEpoch(x.date, x.time||'12:00'); if(t < cut || t > Date.now()) return;
       const u = x.unit!==undefined ? x.unit : ((INDICATORS.find(i=>i.id===x.id)||{}).unit||'');
       it.push({k:'data', t, src:L('Donnée publiée','Data release'), title:`${FLAG(x.cc||'US')+' '}${esc(x.name||'')} : ${fmt(x.a,u)}${x.f!=null ? ` (${L('prévu','fcst')} ${fmt(x.f,u)})` : ''}`,
@@ -5675,7 +5691,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const ny = new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'})), wd = ny.getDay()>=1 && ny.getDay()<=5, h = ny.getHours()+ny.getMinutes()/60;
     if(src==='live') return 4*60e3;
     if(src==='mk' || src==='ohlc') return (wd ? 150 : 8*60)*60e3;
-    if(src==='data') return 3*3600e3;
+    if(src==='data') return (wd ? 26 : 74)*3600e3; // tâches Claude : 8 h 40, 10 h 40, 16 h 37 et 17 h 35 en semaine
     if(src==='tech') return (wd && h>=10 && h<=18 ? 3 : wd ? 20 : 74)*3600e3;
     return null;
   }

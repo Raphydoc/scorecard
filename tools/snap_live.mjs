@@ -166,7 +166,7 @@ if (NEWS === '1') {
   const dec = s => (s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&#8217;/g, '’').replace(/&#8216;/g, '‘').replace(/&#822[01];/g, '"').replace(/&#8211;/g, '–').replace(/&#8212;/g, '—').replace(/\s+/g, ' ').trim();
   const tag = (x, t) => { const m = x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`, 'i')); return m ? dec(m[1]) : ''; };
   const texts = await pool(FEEDS, f => getText(f[1]), 6);
-  const cut = Date.now() - 36 * 3600e3, seen = new Set(news.map(n => n.url));
+  const cut = Date.now() - 48 * 3600e3, seen = new Set(news.map(n => n.url));
   FEEDS.forEach(([src, , filt], i) => {
     const xml = texts[i]; if (!xml) return;
     (xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || []).slice(0, 30).forEach(it => {
@@ -179,7 +179,7 @@ if (NEWS === '1') {
   // une même manchette reprise par deux fils : on garde la première
   const norm = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const byTitle = new Set();
-  news = news.filter(n => n.t >= cut).sort((a, b) => b.t - a.t).filter(n => { const k = norm(n.title); if (byTitle.has(k)) return false; byTitle.add(k); return true; }).slice(0, 80);
+  news = news.filter(n => n.t >= cut).sort((a, b) => b.t - a.t).filter(n => { const k = norm(n.title); if (byTitle.has(k)) return false; byTitle.add(k); return true; }).slice(0, 150);
   // traduction française des nouvelles manchettes
   await pool(news.filter(n => !n.fr), async n => {
     const j = await getJSON(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=fr&dt=t&q=${encodeURIComponent(n.title)}`);
