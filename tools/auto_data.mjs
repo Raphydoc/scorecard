@@ -108,8 +108,15 @@ try {
   const ev = ffUSD.filter(x => x.title === 'Crude Oil Inventories' && x.t <= NOW.getTime() && NOW - x.t < 6 * 864e5).sort((a, b) => b.t - a.t)[0];
   if (ev) {
     // rapport hebdomadaire de l'EIA (Weekly Petroleum Status Report, tableau 1 en CSV)
-    const csv = await get('https://ir.eia.gov/wpsr/table1.csv'), d = etDate(ev.t), cur = (INTL.values || {}).us_eia || {};
-    let rows = null;
+    const d = etDate(ev.t), cur = (INTL.values || {}).us_eia || {};
+    let rows = null, csv = null;
+    // 1) série hebdomadaire de l'EIA (page d'historique publique) : dernières semaines du tableau
+    for (const u of ['https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W']) {
+      const h = await get(u); if (!h) continue;
+      const cells = [...h.matchAll(/<td class=['"]?B\d['"]?[^>]*>\s*([\d\-\/,\s]+?)\s*<\/td>/gi)].map(m => m[1].trim());
+      DBG.push('EIA page : ' + cells.slice(-8).join(' | '));
+    }
+    csv = await get('https://ir.eia.gov/wpsr/table1.csv');
     if (csv) {
       const L = csv.split(/\r?\n/), hd = L.slice(0, 6).join(' '), dm = hd.match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);
       const ln = L.find(l => /Commercial \(Excluding SPR\)/i.test(l)) || '';
