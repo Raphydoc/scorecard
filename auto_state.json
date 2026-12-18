@@ -41,21 +41,17 @@
    "v": 133028
   },
   "pmi_mfg": {
-   "p": "2025-12-01",
-   "v": 10.3
+   "p": "2026-11-01",
+   "v": 55.4
   },
   "pmi_srv": {
-   "p": "2025-08-01",
-   "v": 52
+   "p": "2026-11-01",
+   "v": 55.8
   }
  },
  "igAt": "2026-12-18T01:29:21Z",
- "lastRun": "2026-12-18T01:36:02Z",
+ "lastRun": "2026-12-18T01:39:05Z",
  "lastLog": [
-  "pmi_mfg : source muette",
-  "pmi_srv : source muette",
-  "HTTP 404 https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business",
-  "HTTP 404 https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business",
-  "HTTP 404 https://fred.stlouisfed.org/graph/fredgraph.csv?id=WCESTUS1&cosd=2026-01-01"
+  "HTTP 403 https://ir.eia.gov/wpsr/table1.csv"
  ]
 }
