@@ -50,20 +50,14 @@
   }
  },
  "igAt": "2026-12-18T01:29:21Z",
- "lastRun": "2026-12-18T01:54:17Z",
+ "lastRun": "2026-12-18T01:57:30Z",
  "lastLog": [
-  "eu_cpi : source muette",
-  "eu_unemp : source muette",
-  "gb_cpi : 3.6 (prévu 3.7) le 2026-12-16, période 2026-11-01",
-  "gb_unemp : 4.7 (prévu 4.6) le 2026-12-15, période 2026-09-01",
-  "ca_cpi : -0.6 (prévu -0.4) le 2026-12-14, période 2026-11-01",
-  "EIA : Release Date: 12/16/2026 · 424555 → 422481",
-  "Eurostat prc_hicp_minr : coicop18 introuvable (Total / Food and non-alcoholic beverages / Food / Cereals and cereal products (ND) / Cereals (ND) / Flour of cereals (ND))"
+  "EIA : Release Date: 12/16/2026 · 424555 → 422481"
  ],
  "fx": {
   "eu_core": {
    "p": "2026-11-01",
-   "v": 102.9
+   "v": 2.4
   },
   "eu_gdp": {
    "p": "2026-07-01",
@@ -92,6 +86,14 @@
   "ca_gdp": {
    "p": "2026-09-01",
    "v": 2383264
+  },
+  "eu_cpi": {
+   "p": "2026-11-01",
+   "v": 3.7
+  },
+  "eu_unemp": {
+   "p": "2026-10-01",
+   "v": 6.6
   }
  }
 }
