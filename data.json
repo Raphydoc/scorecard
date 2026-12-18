@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:31:16Z",
+ "updatedAt": "2026-12-18T20:32:33Z",
  "econ": {
   "values": {
    "adp": {
@@ -100,8 +100,8 @@
    "cotLong": 81.54,
    "cotChange": 0.7,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 75,
-   "uCrowd": "2026-12-18T17:31:01Z"
+   "crowdLong": 74,
+   "uCrowd": "2026-12-18T20:32:33Z"
   },
   "nasdaq": {
    "season": "neutral",
@@ -110,8 +110,8 @@
    "cotLong": 56.82,
    "cotChange": -5.06,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 64,
-   "uCrowd": "2026-12-18T14:16:54Z"
+   "crowdLong": 63,
+   "uCrowd": "2026-12-18T20:32:33Z"
   },
   "spx500": {
    "season": "bull",
@@ -160,8 +160,8 @@
    "cotLong": 50.45,
    "cotChange": 0.9,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 80,
-   "uCrowd": "2026-12-18T17:31:01Z"
+   "crowdLong": 81,
+   "uCrowd": "2026-12-18T20:32:33Z"
   },
   "usoil": {
    "season": "bull",
@@ -220,8 +220,8 @@
    "cotLong": 46.7,
    "cotChange": -0.45,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 65,
-   "uCrowd": "2026-12-18T14:16:54Z"
+   "crowdLong": 66,
+   "uCrowd": "2026-12-18T20:32:33Z"
   },
   "audusd": {
    "season": "neutral",
@@ -240,8 +240,8 @@
    "cotLong": 81.61,
    "cotChange": 3.17,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 68,
-   "uCrowd": "2026-12-18T17:31:01Z"
+   "crowdLong": 69,
+   "uCrowd": "2026-12-18T20:32:33Z"
   },
   "nzdusd": {
    "season": "bear",
@@ -21982,7 +21982,7 @@
     "rsi": 39.9,
     "mom": "bear",
     "macd": "bear",
-    "macdHist": -3.2e-05,
+    "macdHist": -0.000032,
     "vol": "normal",
     "volAnn": 9.8,
     "volPct": 69,
@@ -40271,11 +40271,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-18T19:31:16Z",
+  "asOf": "2026-12-18T20:32:33Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +2,25 %, l’or −1,77 %, l’argent −1,72 %, le S&P 500 +1,32 %. À surveiller : « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » ; « Les actions bancaires semblent intégrer une récession, créant ainsi un commerce potentiellement lucratif ».",
-   "en": "Biggest moves today: bitcoin +2.25%, gold −1.77%, silver −1.72%, the S&P 500 +1.32%. Watch: “Chicago Fed activity index and Treasury bill auctions due Monday”; “Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade”.",
+   "fr": "Plus fortes variations du jour : le bitcoin +1,83 %, l’or −1,69 %, l’argent −1,57 %, le S&P 500 +1,43 %. À surveiller : « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » ; « Les actions bancaires semblent intégrer une récession, créant ainsi un commerce potentiellement lucratif ».",
+   "en": "Biggest moves today: bitcoin +1.83%, gold −1.69%, silver −1.57%, the S&P 500 +1.43%. Watch: “Chicago Fed activity index and Treasury bill auctions due Monday”; “Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade”.",
    "src": [
     [
      "Investing.com",
@@ -40289,9 +40289,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "−1,77 %",
-    "fr": "L’or recule (−1,77 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
-    "en": "Gold is down (−1.77%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
+    "move": "−1,69 %",
+    "fr": "L’or recule (−1,69 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
+    "en": "Gold is down (−1.69%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
     "src": [
      [
       "Investing.com : L'or se dirige vers une deuxième perte hebdomadaire consécutive dans u",
@@ -40301,32 +40301,32 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−1,72 %",
-    "fr": "L’argent recule (−1,72 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.72%). No related headline in today’s feed.",
+    "move": "−1,57 %",
+    "fr": "L’argent recule (−1,57 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.57%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+1,28 %",
-    "fr": "Le Nasdaq 100 monte (+1,28 %). Manchettes liées : « Tesla et Crowdstrike parmi les acteurs de la capitalisation boursière vendredi » (14 h 05) ; « Pourquoi les actions Apple rebondissent-elles aujourd’hui ? » (14 h 01).",
-    "en": "The Nasdaq 100 is up (+1.28%). Related headlines: “Tesla and Crowdstrike among market cap stock movers on Friday” (14 h 05); “Why is Apple stock rallying today?” (14 h 01).",
+    "move": "+1,37 %",
+    "fr": "Le Nasdaq 100 monte (+1,37 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58) ; « Une autre introduction en bourse à chaud est accélérée dans le Nasdaq 100 – et Micron gravit les échelons de la chaîne alimentaire de l’IA » (14 h 31).",
+    "en": "The Nasdaq 100 is up (+1.37%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58); “Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain” (14 h 31).",
     "src": [
      [
-      "Investing.com : Tesla et Crowdstrike parmi les acteurs de la capitalisation boursière ",
-      "https://www.investing.com/news/stock-market-news/tesla-and-crowdstrike-among-market-cap-stock-movers-on-friday-93CH-5095483"
+      "CNBC : Microsoft accélère la préparation à la cryptographie post-quantique ju",
+      "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
      ],
      [
-      "Investing.com : Pourquoi les actions Apple rebondissent-elles aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-apple-stock-rallying-today-93CH-5095480"
+      "CNBC : Une autre introduction en bourse à chaud est accélérée dans le Nasdaq ",
+      "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "+1,32 %",
-    "fr": "Le S&P 500 monte (+1,32 %). Manchettes liées : « Pourquoi les actions Apple rebondissent-elles aujourd’hui ? » (14 h 01) ; « FTSE 100 aujourd'hui : les actions grimpent alors que les ventes au détail battent et que les marchés européens augmentent » (12 h 19).",
-    "en": "The S&P 500 is up (+1.32%). Related headlines: “Why is Apple stock rallying today?” (14 h 01); “FTSE 100 today: Stocks climb as retail sales beat, European markets rise” (12 h 19).",
+    "move": "+1,43 %",
+    "fr": "Le S&P 500 monte (+1,43 %). Manchettes liées : « Pourquoi les actions Apple rebondissent-elles aujourd’hui ? » (14 h 01) ; « FTSE 100 aujourd'hui : les actions grimpent alors que les ventes au détail battent et que les marchés européens augmentent » (12 h 19).",
+    "en": "The S&P 500 is up (+1.43%). Related headlines: “Why is Apple stock rallying today?” (14 h 01); “FTSE 100 today: Stocks climb as retail sales beat, European markets rise” (12 h 19).",
     "src": [
      [
       "Investing.com : Pourquoi les actions Apple rebondissent-elles aujourd’hui ?",
@@ -40340,23 +40340,23 @@
     "auto": true
    },
    "us30": {
-    "move": "+1,28 %",
-    "fr": "Le Dow Jones monte (+1,28 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is up (+1.28%). No related headline in today’s feed.",
+    "move": "+1,37 %",
+    "fr": "Le Dow Jones monte (+1,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is up (+1.37%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "+0,72 %",
-    "fr": "Le Russell 2000 monte (+0,72 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is up (+0.72%). No related headline in today’s feed.",
+    "move": "+0,82 %",
+    "fr": "Le Russell 2000 monte (+0,82 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is up (+0.82%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,22 %",
-    "fr": "Le dollar (DXY) monte (+0,22 %). Manchettes liées : « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » (14 h 00) ; « La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est-ce qui pourrait remplacer le « dot plot » ? » (10 h 02).",
-    "en": "The dollar (DXY) is up (+0.22%). Related headlines: “Chicago Fed activity index and Treasury bill auctions due Monday” (14 h 00); “The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?” (10 h 02).",
+    "move": "+0,23 %",
+    "fr": "Le dollar (DXY) monte (+0,23 %). Manchettes liées : « L'indice d'activité de la Fed de Chicago et les adjudications de bons du Trésor attendues lundi » (14 h 00) ; « La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est-ce qui pourrait remplacer le « dot plot » ? » (10 h 02).",
+    "en": "The dollar (DXY) is up (+0.23%). Related headlines: “Chicago Fed activity index and Treasury bill auctions due Monday” (14 h 00); “The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?” (10 h 02).",
     "src": [
      [
       "Investing.com : L'indice d'activité de la Fed de Chicago et les adjudications de bons ",
@@ -40370,48 +40370,48 @@
     "auto": true
    },
    "usoil": {
-    "move": "−0,09 %",
-    "fr": "Le pétrole WTI recule (−0,09 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12) ; « Mizuho présente ses actions pétrolières et gazières préférées pour 2027 » (10 h 30).",
-    "en": "WTI oil is down (−0.09%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12); “Mizuho outlines its preferred oil and gas stocks for 2027” (10 h 30).",
+    "move": "−0,07 %",
+    "fr": "Le pétrole WTI recule (−0,07 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12) ; « Le pétrole Brent s'élève à près de 90 dollars alors que les attaques contre les pétroliers iraniens se propagent au-delà du détroit d'Ormuz » (11 h 57).",
+    "en": "WTI oil is down (−0.07%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12); “Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz” (11 h 57).",
     "src": [
      [
       "Investing.com : Les fusions et acquisitions pétrolières et gazières canadiennes augmen",
       "https://www.investing.com/news/stock-market-news/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts-5095448"
      ],
      [
-      "Investing.com : Mizuho présente ses actions pétrolières et gazières préférées pour 202",
-      "https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305"
+      "CNBC : Le pétrole Brent s'élève à près de 90 dollars alors que les attaques c",
+      "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
      ]
     ],
     "auto": true
    },
    "btcusd": {
-    "move": "+2,25 %",
-    "fr": "Le bitcoin monte (+2,25 %). Manchettes liées : « Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ? » (08 h 20) ; « Micron, Nike et les actions exposées à la cryptographie glissent avant la commercialisation ; L'accenture augmente » (07 h 02).",
-    "en": "Bitcoin is up (+2.25%). Related headlines: “Why is iShares Bitcoin Trust sliding today?” (08 h 20); “Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises” (07 h 02).",
+    "move": "+1,83 %",
+    "fr": "Le bitcoin monte (+1,83 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58) ; « Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ? » (08 h 20).",
+    "en": "Bitcoin is up (+1.83%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58); “Why is iShares Bitcoin Trust sliding today?” (08 h 20).",
     "src": [
+     [
+      "CNBC : Microsoft accélère la préparation à la cryptographie post-quantique ju",
+      "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+     ],
      [
       "Investing.com : Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ?",
       "https://www.investing.com/news/stock-market-news/why-is-ishares-bitcoin-trust-stock-sliding-today-93CH-5095007"
-     ],
-     [
-      "Investing.com : Micron, Nike et les actions exposées à la cryptographie glissent avant",
-      "https://www.investing.com/news/stock-market-news/micron-nike-cryptoexposed-stocks-slip-premarket-accenture-rises-5094871"
      ]
     ],
     "auto": true
    },
    "eurusd": {
-    "move": "−0,31 %",
-    "fr": "EUR/USD recule (−0,31 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is down (−0.31%). No related headline in today’s feed.",
+    "move": "−0,36 %",
+    "fr": "EUR/USD recule (−0,36 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is down (−0.36%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,07 %",
-    "fr": "USD/JPY monte (+0,07 %). Manchettes liées : « Le yen recule, le dollar reste stable après une nouvelle hausse des taux de la BoJ » (06 h 19).",
-    "en": "USD/JPY is up (+0.07%). Related headlines: “Yen pares gains, dollar stable after fresh BOJ rate hike” (06 h 19).",
+    "move": "+0,11 %",
+    "fr": "USD/JPY monte (+0,11 %). Manchettes liées : « Le yen recule, le dollar reste stable après une nouvelle hausse des taux de la BoJ » (06 h 19).",
+    "en": "USD/JPY is up (+0.11%). Related headlines: “Yen pares gains, dollar stable after fresh BOJ rate hike” (06 h 19).",
     "src": [
      [
       "Investing.com : Le yen recule, le dollar reste stable après une nouvelle hausse des ta",
@@ -40421,9 +40421,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "−0,17 %",
-    "fr": "USD/CAD recule (−0,17 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12).",
-    "en": "USD/CAD is down (−0.17%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12).",
+    "move": "−0,15 %",
+    "fr": "USD/CAD recule (−0,15 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12).",
+    "en": "USD/CAD is down (−0.15%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12).",
     "src": [
      [
       "Investing.com : Les fusions et acquisitions pétrolières et gazières canadiennes augmen",
@@ -40433,9 +40433,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,07 %",
-    "fr": "GBP/USD recule (−0,07 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "GBP/USD is down (−0.07%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,12 %",
+    "fr": "GBP/USD recule (−0,12 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
+    "en": "GBP/USD is down (−0.12%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
     "src": [
      [
       "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
@@ -40445,46 +40445,46 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,45 %",
-    "fr": "AUD/USD monte (+0,45 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.45%). No related headline in today’s feed.",
+    "move": "+0,44 %",
+    "fr": "AUD/USD monte (+0,44 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.44%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,07 %",
-    "fr": "USD/CHF monte (+0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.07%). No related headline in today’s feed.",
+    "move": "+0,12 %",
+    "fr": "USD/CHF monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.12%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,29 %",
-    "fr": "NZD/USD monte (+0,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.29%). No related headline in today’s feed.",
+    "move": "+0,26 %",
+    "fr": "NZD/USD monte (+0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.26%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−0,13 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,13 %). Manchettes liées : « Nvidia pourrait gagner plus d'argent en louant ses puces IA qu'en les vendant (analyste) » (11 h 17) ; « Wall Street bondit, reprenant son élan alors même que Micron fait baisser les stocks de puces » (11 h 15).",
-    "en": "The SOX (chips) is down (−0.13%). Related headlines: “Nvidia could make more money renting out its AI chips than selling them - analyst” (11 h 17); “Wall Street surges, picking up momentum even as Micron drags down chip stocks” (11 h 15).",
+    "move": "−0,03 %",
+    "fr": "Le SOX (semi-conducteurs) est stable (−0,03 %). Manchettes liées : « Les actions grimpent lors d'un large rallye mais l'avertissement de Micron pèse sur les demi-finales » (15 h 12) ; « Une autre introduction en bourse à chaud est accélérée dans le Nasdaq 100 – et Micron gravit les échelons de la chaîne alimentaire de l’IA » (14 h 31).",
+    "en": "The SOX (chips) is flat (−0.03%). Related headlines: “Equities climb in broad rally but Micron warning weighs on semis” (15 h 12); “Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain” (14 h 31).",
     "src": [
      [
-      "Investing.com : Nvidia pourrait gagner plus d'argent en louant ses puces IA qu'en les ",
-      "https://www.investing.com/news/stock-market-news/nvidia-could-make-more-money-renting-out-its-ai-chips-than-selling-them--analyst-5095359"
+      "Investing.com : Les actions grimpent lors d'un large rallye mais l'avertissement de Mi",
+      "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
      ],
      [
-      "Investing.com : Wall Street bondit, reprenant son élan alors même que Micron fait bais",
-      "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+      "CNBC : Une autre introduction en bourse à chaud est accélérée dans le Nasdaq ",
+      "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "+0,16 %",
-    "fr": "Le GDX (mines d’or) monte (+0,16 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
-    "en": "GDX (gold miners) is up (+0.16%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
+    "move": "+0,10 %",
+    "fr": "Le GDX (mines d’or) monte (+0,10 %). Manchettes liées : « L'or se dirige vers une deuxième perte hebdomadaire consécutive dans un contexte de hausse des taux de la Fed et de stabilité du dollar » (07 h 40).",
+    "en": "GDX (gold miners) is up (+0.10%). Related headlines: “Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar” (07 h 40).",
     "src": [
      [
       "Investing.com : L'or se dirige vers une deuxième perte hebdomadaire consécutive dans u",
@@ -40494,9 +40494,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,51 %",
-    "fr": "EUR/CAD recule (−0,51 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12).",
-    "en": "EUR/CAD is down (−0.51%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12).",
+    "move": "−0,54 %",
+    "fr": "EUR/CAD recule (−0,54 %). Manchettes liées : « Les fusions et acquisitions pétrolières et gazières canadiennes augmentent en 2026, stimulées par les prix élevés du brut et les changements de politique » (13 h 12).",
+    "en": "EUR/CAD is down (−0.54%). Related headlines: “Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts” (13 h 12).",
     "src": [
      [
       "Investing.com : Les fusions et acquisitions pétrolières et gazières canadiennes augmen",
@@ -40506,9 +40506,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,31 %",
-    "fr": "EUR/GBP recule (−0,31 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "EUR/GBP is down (−0.31%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,33 %",
+    "fr": "EUR/GBP recule (−0,33 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
+    "en": "EUR/GBP is down (−0.33%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
     "src": [
      [
       "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
@@ -40537,16 +40537,16 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,70 %",
-    "fr": "EUR/AUD recule (−0,70 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.70%). No related headline in today’s feed.",
+    "move": "−0,73 %",
+    "fr": "EUR/AUD recule (−0,73 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.73%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,35 %",
-    "fr": "GBP/AUD recule (−0,35 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "GBP/AUD is down (−0.35%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,37 %",
+    "fr": "GBP/AUD recule (−0,37 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
+    "en": "GBP/AUD is down (−0.37%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
     "src": [
      [
       "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
