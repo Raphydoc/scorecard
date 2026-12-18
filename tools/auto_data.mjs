@@ -114,7 +114,7 @@ try {
     for (const u of ['https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W']) {
       const h = await get(u); if (!h) continue;
       const cells = [...h.matchAll(/<td class=['"]?B\d['"]?[^>]*>\s*([\d\-\/,\s]+?)\s*<\/td>/gi)].map(m => m[1].trim());
-      DBG.push('EIA page : ' + cells.slice(-8).join(' | '));
+      const i = h.lastIndexOf('<td'); DBG.push('EIA page : ' + h.length + ' · ' + h.slice(Math.max(0, i - 900), i + 200).replace(/\s+/g, ' '));
     }
     csv = await get('https://ir.eia.gov/wpsr/table1.csv');
     if (csv) {
