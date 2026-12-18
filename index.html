@@ -2588,6 +2588,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
         <div><span>Dernière décision</span><b>${F.last?esc(fmtDate(F.last.date)+' : '+(F.last.text||'')):'—'}</b></div>
         ${ev}
       </div>`;
+    if(!F.probs){ R.innerHTML = `<div class="fedtxt"><p><strong>Probabilités du marché non disponibles.</strong> Les probabilités de CME FedWatch ne peuvent pas être lues automatiquement par GitHub. Consulte-les directement sur <a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" target="_blank" rel="noopener">CME FedWatch</a>.</p><p>Le taux actuel et la date de la prochaine décision, à gauche, se mettent à jour tout seuls (source : Fed, via FRED).</p></div>`; return; }
     const p = F.probs||{}, pp = F.prevProbs||null, step = F.step ? ' de '+F.step : '';
     const rows = [['hike','Hausse'+step,'bear'],['hold','Statu quo','neu'],['cut','Baisse'+step,'bull']];
     const bars = rows.map(([k,l,c])=>{

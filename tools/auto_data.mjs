@@ -179,6 +179,8 @@ try {
       F.rate = rate; F.last = {date: day ? day[0] : H[0], text: chg > 0 ? `Hausse de ${chg} pb` : chg < 0 ? `Baisse de ${-chg} pb` : 'Taux inchangé'};
       F.probs = null; F.prevProbs = null; F.source = 'Fed (FRED)'; dataChanged = true; log.push('Fed : ' + rate);
     }
+    // probabilités CME FedWatch : plus lues automatiquement; on les retire quand elles ont plus de 3 jours (elles induiraient en erreur)
+    if (F.probs && (!F.asOf || (Date.parse(TODAY) - Date.parse(F.asOf)) / 864e5 > 3)) { F.probs = null; F.prevProbs = null; dataChanged = true; log.push('Fed : anciennes probabilités retirées'); }
     const nx = FOMC.find(d => d >= TODAY);
     if (nx && F.next !== nx) { F.next = nx; F.events = FOMC.filter(d => d >= TODAY).slice(0, 3).map(d => ({date: d, name: 'Décision + conférence de presse'})); if (F.probs && F.asOf && F.asOf < (F.last || {}).date) F.probs = null; dataChanged = true; }
   }
