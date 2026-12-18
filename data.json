@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T14:53:17Z",
+ "updatedAt": "2026-12-18T15:31:01Z",
  "econ": {
   "values": {
    "adp": {
@@ -40323,27 +40323,27 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-18T14:16:54Z",
+  "asOf": "2026-12-18T15:31:01Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) +8,65 %, le Nasdaq 100 +4,39 %, le S&P 500 +3,19 %, l’argent −2,89 %. À surveiller : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » ; « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire ».",
-   "en": "Biggest moves today: the SOX (chips) +8.65%, the Nasdaq 100 +4.39%, the S&P 500 +3.19%, silver −2.89%. Watch: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision”; “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance”.",
+   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −2,97 %, l’argent −2,33 %, l’or −2,13 %, le Dow Jones +0,94 %. À surveiller : « La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est-ce qui pourrait remplacer le « dot plot » ? » ; « Le président de la Fed de New York, Williams, affirme que l'inflation induite par l'IA nécessitera probablement des taux d'intérêt plus élevés. ».",
+   "en": "Biggest moves today: the SOX (chips) −2.97%, silver −2.33%, gold −2.13%, the Dow +0.94%. Watch: “The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?”; “New York Fed President Williams says AI-driven inflation likely will require higher interest rates”.",
    "src": [
     [
-     "Investing.com",
-     "https://www.investing.com/news/stock-market-news/european-stocks-stable-amid-us-approval-of-novo-obesity-shot-ecb-decision-5094588"
+     "CNBC",
+     "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
     ],
     [
-     "Investing.com",
-     "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+     "CNBC",
+     "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−2,16 %",
-    "fr": "L’or recule (−2,16 %). Manchettes liées : « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39).",
-    "en": "Gold is down (−2.16%). Related headlines: “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39).",
+    "move": "−2,13 %",
+    "fr": "L’or recule (−2,13 %). Manchettes liées : « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39).",
+    "en": "Gold is down (−2.13%). Related headlines: “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39).",
     "src": [
      [
       "Investing.com : Les prix de l'or maintiennent leurs gains alors que la hausse du dolla",
@@ -40353,78 +40353,78 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−2,89 %",
-    "fr": "L’argent recule (−2,89 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−2.89%). No related headline in today’s feed.",
+    "move": "−2,33 %",
+    "fr": "L’argent recule (−2,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−2.33%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+4,39 %",
-    "fr": "Le Nasdaq 100 monte (+4,39 %). Manchettes liées : « Anthropic est sur le point de rejoindre le Nasdaq-100. Les actions devraient être demandées » (08 h 39) ; « Nvidia oblige les fournisseurs de cloud IA à surveiller les clients de leurs clients, selon des documents » (08 h 21).",
-    "en": "The Nasdaq 100 is up (+4.39%). Related headlines: “Anthropic is set to join the Nasdaq-100. The shares should be in demand” (08 h 39); “Nvidia is making AI cloud providers police their customers’ customer, documents show” (08 h 21).",
+    "move": "+0,05 %",
+    "fr": "Le Nasdaq 100 est stable (+0,05 %). Manchettes liées : « Pourquoi les actions de Tesla rebondissent-elles aujourd’hui ? » (09 h 51) ; « Le S&P 500 et le Nasdaq ouvrent en demi-teinte alors que les résultats de Micron stoppent le rallye de l'IA » (09 h 36).",
+    "en": "The Nasdaq 100 is flat (+0.05%). Related headlines: “Why is Tesla stock rallying today?” (09 h 51); “S&P 500, Nasdaq open subdued as Micron results halt AI rally” (09 h 36).",
     "src": [
      [
-      "CNBC : Anthropic est sur le point de rejoindre le Nasdaq-100. Les actions dev",
-      "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
+      "Investing.com : Pourquoi les actions de Tesla rebondissent-elles aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5095247"
      ],
      [
-      "CNBC : Nvidia oblige les fournisseurs de cloud IA à surveiller les clients de",
-      "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+      "Investing.com : Le S&P 500 et le Nasdaq ouvrent en demi-teinte alors que les résultats",
+      "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "+3,19 %",
-    "fr": "Le S&P 500 monte (+3,19 %). Manchettes liées : « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42) ; « Wall Street fait face à une expiration record d’options de 7,6 milliards de dollars vendredi lors d’une « triple sorcellerie » » (09 h 12).",
-    "en": "The S&P 500 is up (+3.19%). Related headlines: “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42); “Wall Street faces record $7.6T options expiration on ’triple witching’ Friday” (09 h 12).",
+    "move": "+0,59 %",
+    "fr": "Le S&P 500 monte (+0,59 %). Manchettes liées : « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42) ; « Pourquoi les actions de Mission Produce rebondissent-elles aujourd’hui ? » (10 h 08).",
+    "en": "The S&P 500 is up (+0.59%). Related headlines: “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42); “Why is Mission Produce stock rallying today?” (10 h 08).",
     "src": [
      [
       "Investing.com : Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ ",
       "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141"
      ],
      [
-      "Investing.com : Wall Street fait face à une expiration record d’options de 7,6 milliar",
-      "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165"
+      "Investing.com : Pourquoi les actions de Mission Produce rebondissent-elles aujourd’hui",
+      "https://www.investing.com/news/stock-market-news/why-is-mission-produce-stock-rallying-today-93CH-5095266"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "+2,21 %",
-    "fr": "Le Dow Jones monte (+2,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is up (+2.21%). No related headline in today’s feed.",
+    "move": "+0,94 %",
+    "fr": "Le Dow Jones monte (+0,94 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is up (+0.94%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "+2,34 %",
-    "fr": "Le Russell 2000 monte (+2,34 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is up (+2.34%). No related headline in today’s feed.",
+    "move": "+0,55 %",
+    "fr": "Le Russell 2000 monte (+0,55 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is up (+0.55%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,18 %",
-    "fr": "Le dollar (DXY) monte (+0,18 %). Manchettes liées : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06) ; « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39).",
-    "en": "The dollar (DXY) is up (+0.18%). Related headlines: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06); “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39).",
+    "move": "+0,25 %",
+    "fr": "Le dollar (DXY) monte (+0,25 %). Manchettes liées : « La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est-ce qui pourrait remplacer le « dot plot » ? » (10 h 02) ; « Le président de la Fed de New York, Williams, affirme que l'inflation induite par l'IA nécessitera probablement des taux d'intérêt plus élevés. » (09 h 32).",
+    "en": "The dollar (DXY) is up (+0.25%). Related headlines: “The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?” (10 h 02); “New York Fed President Williams says AI-driven inflation likely will require higher interest rates” (09 h 32).",
     "src": [
      [
-      "Investing.com : Change Asie : le yen maintient ses gains après la hausse de la BoJ alo",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+      "CNBC : La Fed repense la manière dont elle signale les taux d’intérêt. Qu’est",
+      "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
      ],
      [
-      "Investing.com : Les prix de l'or maintiennent leurs gains alors que la hausse du dolla",
-      "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
+      "CNBC : Le président de la Fed de New York, Williams, affirme que l'inflation ",
+      "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "+0,14 %",
-    "fr": "Le pétrole WTI monte (+0,14 %). Manchettes liées : « Le pétrole Brent s'élève à près de 90 dollars alors que les attaques contre les pétroliers iraniens se propagent au-delà du détroit d'Ormuz » (04 h 54) ; « Truist nomme six actions énergétiques à acheter pour 2027 alors que la volatilité du pétrole persiste » (21 h 42).",
-    "en": "WTI oil is up (+0.14%). Related headlines: “Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz” (04 h 54); “Truist names six energy stocks to buy for 2027 as oil volatility persists” (21 h 42).",
+    "move": "+0,66 %",
+    "fr": "Le pétrole WTI monte (+0,66 %). Manchettes liées : « Le pétrole Brent s'élève à près de 90 dollars alors que les attaques contre les pétroliers iraniens se propagent au-delà du détroit d'Ormuz » (04 h 54) ; « Truist nomme six actions énergétiques à acheter pour 2027 alors que la volatilité du pétrole persiste » (21 h 42).",
+    "en": "WTI oil is up (+0.66%). Related headlines: “Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz” (04 h 54); “Truist names six energy stocks to buy for 2027 as oil volatility persists” (21 h 42).",
     "src": [
      [
       "CNBC : Le pétrole Brent s'élève à près de 90 dollars alors que les attaques c",
@@ -40438,9 +40438,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,52 %",
-    "fr": "Le bitcoin recule (−1,52 %). Manchettes liées : « Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ? » (08 h 20) ; « Micron, Nike et les actions exposées à la cryptographie glissent avant la commercialisation ; L'accenture augmente » (07 h 02).",
-    "en": "Bitcoin is down (−1.52%). Related headlines: “Why is iShares Bitcoin Trust sliding today?” (08 h 20); “Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises” (07 h 02).",
+    "move": "+0,36 %",
+    "fr": "Le bitcoin monte (+0,36 %). Manchettes liées : « Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ? » (08 h 20) ; « Micron, Nike et les actions exposées à la cryptographie glissent avant la commercialisation ; L'accenture augmente » (07 h 02).",
+    "en": "Bitcoin is up (+0.36%). Related headlines: “Why is iShares Bitcoin Trust sliding today?” (08 h 20); “Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises” (07 h 02).",
     "src": [
      [
       "Investing.com : Pourquoi iShares Bitcoin Trust baisse-t-il aujourd’hui ?",
@@ -40454,9 +40454,9 @@
     "auto": true
    },
    "eurusd": {
-    "move": "−0,28 %",
-    "fr": "EUR/USD recule (−0,28 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45).",
-    "en": "EUR/USD is down (−0.28%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45).",
+    "move": "−0,40 %",
+    "fr": "EUR/USD recule (−0,40 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45).",
+    "en": "EUR/USD is down (−0.40%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45).",
     "src": [
      [
       "Investing.com : Les actions européennes sont stables malgré l'approbation par les État",
@@ -40466,9 +40466,9 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,10 %",
-    "fr": "USD/JPY monte (+0,10 %). Manchettes liées : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06) ; « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42).",
-    "en": "USD/JPY is up (+0.10%). Related headlines: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06); “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42).",
+    "move": "+0,12 %",
+    "fr": "USD/JPY monte (+0,12 %). Manchettes liées : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06) ; « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42).",
+    "en": "USD/JPY is up (+0.12%). Related headlines: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06); “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42).",
     "src": [
      [
       "Investing.com : Change Asie : le yen maintient ses gains après la hausse de la BoJ alo",
@@ -40482,16 +40482,16 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,04 %",
-    "fr": "USD/CAD est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is flat (+0.04%). No related headline in today’s feed.",
+    "move": "−0,06 %",
+    "fr": "USD/CAD recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is down (−0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,04 %",
-    "fr": "GBP/USD est stable (−0,04 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "GBP/USD is flat (−0.04%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,21 %",
+    "fr": "GBP/USD recule (−0,21 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
+    "en": "GBP/USD is down (−0.21%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42).",
     "src": [
      [
       "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
@@ -40501,9 +40501,9 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,31 %",
-    "fr": "AUD/USD monte (+0,31 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
-    "en": "AUD/USD is up (+0.31%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
+    "move": "+0,25 %",
+    "fr": "AUD/USD monte (+0,25 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
+    "en": "AUD/USD is up (+0.25%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
@@ -40513,39 +40513,39 @@
     "auto": true
    },
    "usdchf": {
-    "move": "+0,20 %",
-    "fr": "USD/CHF monte (+0,20 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.20%). No related headline in today’s feed.",
+    "move": "+0,24 %",
+    "fr": "USD/CHF monte (+0,24 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.24%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,09 %",
-    "fr": "NZD/USD monte (+0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.09%). No related headline in today’s feed.",
+    "move": "−0,01 %",
+    "fr": "NZD/USD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is flat (−0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "+8,65 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+8,65 %). Manchettes liées : « La vente de Micron après les bénéfices est-elle justifiée ou constitue-t-elle une opportunité d’achat ? » (08 h 47) ; « Nvidia oblige les fournisseurs de cloud IA à surveiller les clients de leurs clients, selon des documents » (08 h 21).",
-    "en": "The SOX (chips) is up (+8.65%). Related headlines: “Is Micron’s post-earnings selloff justified or a buying opportunity?” (08 h 47); “Nvidia is making AI cloud providers police their customers’ customer, documents show” (08 h 21).",
+    "move": "−2,97 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−2,97 %). Manchettes liées : « Les actions de Micron chutent malgré un trimestre record et de solides perspectives » (09 h 41) ; « Le S&P 500 et le Nasdaq ouvrent en demi-teinte alors que les résultats de Micron stoppent le rallye de l'IA » (09 h 36).",
+    "en": "The SOX (chips) is down (−2.97%). Related headlines: “Micron shares drop despite record quarter, strong outlook” (09 h 41); “S&P 500, Nasdaq open subdued as Micron results halt AI rally” (09 h 36).",
     "src": [
      [
-      "Investing.com : La vente de Micron après les bénéfices est-elle justifiée ou constitue",
-      "https://www.investing.com/news/stock-market-news/is-microns-postearnings-selloff-justified-or-a-buying-opportunity-93CH-5095096"
+      "Investing.com : Les actions de Micron chutent malgré un trimestre record et de solides",
+      "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
      ],
      [
-      "CNBC : Nvidia oblige les fournisseurs de cloud IA à surveiller les clients de",
-      "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+      "Investing.com : Le S&P 500 et le Nasdaq ouvrent en demi-teinte alors que les résultats",
+      "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "+1,95 %",
-    "fr": "Le GDX (mines d’or) monte (+1,95 %). Manchettes liées : « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39).",
-    "en": "GDX (gold miners) is up (+1.95%). Related headlines: “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39).",
+    "move": "−1,11 %",
+    "fr": "Le GDX (mines d’or) recule (−1,11 %). Manchettes liées : « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39).",
+    "en": "GDX (gold miners) is down (−1.11%). Related headlines: “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39).",
     "src": [
      [
       "Investing.com : Les prix de l'or maintiennent leurs gains alors que la hausse du dolla",
@@ -40555,9 +40555,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,26 %",
-    "fr": "EUR/CAD recule (−0,26 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45).",
-    "en": "EUR/CAD is down (−0.26%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45).",
+    "move": "−0,48 %",
+    "fr": "EUR/CAD recule (−0,48 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45).",
+    "en": "EUR/CAD is down (−0.48%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45).",
     "src": [
      [
       "Investing.com : Les actions européennes sont stables malgré l'approbation par les État",
@@ -40567,9 +40567,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,34 %",
-    "fr": "EUR/GBP recule (−0,34 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45) ; « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
-    "en": "EUR/GBP is down (−0.34%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45); “Meta legal challenge against UK media regulator fails” (05 h 42).",
+    "move": "−0,28 %",
+    "fr": "EUR/GBP recule (−0,28 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45) ; « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42).",
+    "en": "EUR/GBP is down (−0.28%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45); “Meta legal challenge against UK media regulator fails” (05 h 42).",
     "src": [
      [
       "Investing.com : Les actions européennes sont stables malgré l'approbation par les État",
@@ -40583,9 +40583,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,23 %",
-    "fr": "EUR/JPY recule (−0,23 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45) ; « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06).",
-    "en": "EUR/JPY is down (−0.23%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45); “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06).",
+    "move": "−0,33 %",
+    "fr": "EUR/JPY recule (−0,33 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45) ; « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06).",
+    "en": "EUR/JPY is down (−0.33%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45); “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06).",
     "src": [
      [
       "Investing.com : Les actions européennes sont stables malgré l'approbation par les État",
@@ -40599,9 +40599,9 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,06 %",
-    "fr": "EUR/CHF recule (−0,06 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45).",
-    "en": "EUR/CHF is down (−0.06%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45).",
+    "move": "−0,15 %",
+    "fr": "EUR/CHF recule (−0,15 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45).",
+    "en": "EUR/CHF is down (−0.15%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45).",
     "src": [
      [
       "Investing.com : Les actions européennes sont stables malgré l'approbation par les État",
@@ -40611,9 +40611,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,53 %",
-    "fr": "EUR/AUD recule (−0,53 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
-    "en": "EUR/AUD is down (−0.53%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
+    "move": "−0,55 %",
+    "fr": "EUR/AUD recule (−0,55 %). Manchettes liées : « Les actions européennes sont stables malgré l'approbation par les États-Unis du vaccin contre l'obésité Novo, décision de la BCE » (04 h 45) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
+    "en": "EUR/AUD is down (−0.55%). Related headlines: “European stocks stable amid U.S. approval of Novo obesity shot, ECB decision” (04 h 45); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
     "src": [
      [
       "Investing.com : Les actions européennes sont stables malgré l'approbation par les État",
@@ -40627,9 +40627,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,18 %",
-    "fr": "GBP/AUD recule (−0,18 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
-    "en": "GBP/AUD is down (−0.18%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
+    "move": "−0,26 %",
+    "fr": "GBP/AUD recule (−0,26 %). Manchettes liées : « La méta-protestation judiciaire contre le régulateur britannique des médias échoue » (05 h 42) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
+    "en": "GBP/AUD is down (−0.26%). Related headlines: “Meta legal challenge against UK media regulator fails” (05 h 42); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
     "src": [
      [
       "Investing.com : La méta-protestation judiciaire contre le régulateur britannique des m",
