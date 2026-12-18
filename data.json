@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T01:29:21Z",
+ "updatedAt": "2026-12-18T07:06:20Z",
  "econ": {
   "values": {
    "adp": {
@@ -100,8 +100,8 @@
    "cotLong": 81.54,
    "cotChange": 0.7,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 74,
-   "uCrowd": "2026-12-18T01:29:21Z"
+   "crowdLong": 75,
+   "uCrowd": "2026-12-18T07:06:20Z"
   },
   "nasdaq": {
    "season": "neutral",
@@ -170,8 +170,8 @@
    "cotLong": 48.67,
    "cotChange": -0.3,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 64,
-   "uCrowd": "2026-12-18T01:29:21Z"
+   "crowdLong": 65,
+   "uCrowd": "2026-12-18T07:06:20Z"
   },
   "rut": {
    "season": "bear",
@@ -200,8 +200,8 @@
    "cotLong": 47.62,
    "cotChange": 4.35,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 31,
-   "uCrowd": "2026-12-18T01:29:21Z"
+   "crowdLong": 30,
+   "uCrowd": "2026-12-18T07:06:20Z"
   },
   "usdcad": {
    "season": "neutral",
@@ -210,8 +210,8 @@
    "cotLong": 82.01,
    "cotChange": 0.54,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 48,
-   "uCrowd": "2026-12-18T01:29:21Z"
+   "crowdLong": 47,
+   "uCrowd": "2026-12-18T07:06:20Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -220,8 +220,8 @@
    "cotLong": 46.7,
    "cotChange": -0.45,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 67,
-   "uCrowd": "2026-12-18T01:29:21Z"
+   "crowdLong": 66,
+   "uCrowd": "2026-12-18T07:06:20Z"
   },
   "audusd": {
    "season": "neutral",
@@ -240,8 +240,8 @@
    "cotLong": 81.61,
    "cotChange": 3.17,
    "uCot": "2026-12-18T01:29:21Z",
-   "crowdLong": 69,
-   "uCrowd": "2026-12-14T15:45:00Z"
+   "crowdLong": 68,
+   "uCrowd": "2026-12-18T07:06:20Z"
   },
   "nzdusd": {
    "season": "bear",
@@ -2426,16 +2426,8 @@
   },
   "next": "2027-01-27",
   "prevDate": "2026-12-11",
-  "prevProbs": {
-   "hike": 78.1,
-   "hold": 21.9,
-   "cut": 0
-  },
-  "probs": {
-   "hike": 85,
-   "hold": 15,
-   "cut": 0
-  },
+  "prevProbs": null,
+  "probs": null,
   "rate": "4,00 % – 4,25 %",
   "source": "CME FedWatch",
   "step": "25 pb",
@@ -22042,7 +22034,7 @@
     "rsi": 38.6,
     "mom": "bear",
     "macd": "bear",
-    "macdHist": -8.9e-05,
+    "macdHist": -0.000089,
     "vol": "normal",
     "volAnn": 9.6,
     "volPct": 69,
@@ -40331,28 +40323,32 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-18T01:29:21Z",
+  "asOf": "2026-12-18T07:06:20Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) +8,65 %, le Nasdaq 100 +4,39 %, le S&P 500 +3,19 %, le Russell 2000 +2,34 %. À surveiller : « L'inflation sous-jacente au Japon atteint son plus haut niveau depuis un an alors que les marchés se préparent à la décision de la BoJ » ; « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux ».",
-   "en": "Biggest moves today: the SOX (chips) +8.65%, the Nasdaq 100 +4.39%, the S&P 500 +3.19%, the Russell 2000 +2.34%. Watch: “Japan core inflation surges to highest in a year as markets brace for BOJ decision”; “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”.",
+   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) +8,65 %, le Nasdaq 100 +4,39 %, le S&P 500 +3,19 %, le Russell 2000 +2,34 %. À surveiller : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » ; « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans ».",
+   "en": "Biggest moves today: the SOX (chips) +8.65%, the Nasdaq 100 +4.39%, the S&P 500 +3.19%, the Russell 2000 +2.34%. Watch: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance”; “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high”.",
    "src": [
     [
-     "CNBC",
-     "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+     "Investing.com",
+     "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
     ],
     [
      "Investing.com",
-     "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
+     "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−0,34 %",
-    "fr": "L’or recule (−0,34 %). Manchettes liées : « L'or augmente, les contrats à terme grimpent de plus de 2% dans un contexte de dollar plus faible et de reprise des actions alimentée par la technologie ».",
-    "en": "Gold is down (−0.34%). Related headlines: “Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally”.",
+    "move": "−1,15 %",
+    "fr": "L’or recule (−1,15 %). Manchettes liées : « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39) ; « L'or augmente, les contrats à terme grimpent de plus de 2% dans un contexte de dollar plus faible et de reprise des actions alimentée par la technologie » (16 h 00).",
+    "en": "Gold is down (−1.15%). Related headlines: “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39); “Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally” (16 h 00).",
     "src": [
+     [
+      "Investing.com : Les prix de l'or maintiennent leurs gains alors que la hausse du dolla",
+      "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
+     ],
      [
       "Investing.com : L'or augmente, les contrats à terme grimpent de plus de 2% dans un con",
       "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443"
@@ -40361,48 +40357,48 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−0,78 %",
-    "fr": "L’argent recule (−0,78 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−0.78%). No related headline in today’s feed.",
+    "move": "−1,95 %",
+    "fr": "L’argent recule (−1,95 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.95%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
     "move": "+4,39 %",
-    "fr": "Le Nasdaq 100 monte (+4,39 %). Manchettes liées : « Fairmount Biotech SPAC envisage une introduction en bourse de 75 millions de dollars au Nasdaq » ; « La H200 de Nvidia est la puce la plus avancée que les États-Unis vendront à la Chine, mais la limite augmentera, selon Bessent ».",
-    "en": "The Nasdaq 100 is up (+4.39%). Related headlines: “Fairmount Biotech SPAC prices $75M IPO on Nasdaq”; “Nvidia’s H200 is most advanced chip US will sell to China but limit will rise, Bessent says”.",
+    "fr": "Le Nasdaq 100 monte (+4,39 %). Manchettes liées : « Le risque Google de Reddit expliqué alors que l'accord sur les données entre dans la phase finale de 120 jours » (21 h 02) ; « Les actions de Reddit chutent alors que l'accord avec Google entre dans la dernière période de 120 jours, le renouvellement n'est pas clair » (20 h 59).",
+    "en": "The Nasdaq 100 is up (+4.39%). Related headlines: “Reddit’s Google risk explained as data deal enters final 120-day stage” (21 h 02); “Reddit shares slip as Google deal enters final 120-day period, renewal unclear” (20 h 59).",
     "src": [
      [
-      "Investing.com : Fairmount Biotech SPAC envisage une introduction en bourse de 75 milli",
-      "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967"
+      "Investing.com : Le risque Google de Reddit expliqué alors que l'accord sur les données",
+      "https://www.investing.com/news/stock-market-news/reddits-google-risk-explained-as-data-deal-enters-final-120day-stage-93CH-5094051"
      ],
      [
-      "Investing.com : La H200 de Nvidia est la puce la plus avancée que les États-Unis vendr",
-      "https://www.investing.com/news/stock-market-news/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says-5091953"
+      "Investing.com : Les actions de Reddit chutent alors que l'accord avec Google entre dan",
+      "https://www.investing.com/news/stock-market-news/reddit-shares-slip-as-google-deal-enters-final-120day-period-renewal-unclear-5094039"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "+3,19 %",
-    "fr": "Le S&P 500 monte (+3,19 %). Manchettes liées : « Pourquoi le stock de Reddit baisse-t-il après les heures d'ouverture aujourd'hui ? » ; « Pourquoi l’action Electro Optic Systems gagne-t-elle aujourd’hui ? ».",
-    "en": "The S&P 500 is up (+3.19%). Related headlines: “Why is Reddit stock falling after-hours today?”; “Why is Electro Optic Systems stock gaining today?”.",
+    "fr": "Le S&P 500 monte (+3,19 %). Manchettes liées : « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42) ; « Pourquoi le titre CSPC Pharmaceutical grimpe-t-il aujourd’hui ? » (00 h 35).",
+    "en": "The S&P 500 is up (+3.19%). Related headlines: “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42); “Why is CSPC Pharmaceutical stock climbing today?” (00 h 35).",
     "src": [
      [
-      "Investing.com : Pourquoi le stock de Reddit baisse-t-il après les heures d'ouverture a",
-      "https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982"
+      "Investing.com : Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ ",
+      "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141"
      ],
      [
-      "Investing.com : Pourquoi l’action Electro Optic Systems gagne-t-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-electro-optic-systems-stock-gaining-today-93CH-5093922"
+      "Investing.com : Pourquoi le titre CSPC Pharmaceutical grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265"
      ]
     ],
     "auto": true
    },
    "us30": {
     "move": "+2,21 %",
-    "fr": "Le Dow Jones monte (+2,21 %). Manchettes liées : « Les actions américaines sont en hausse à la clôture des échanges ; Dow Jones Industrial Average en hausse de 2,21% ».",
-    "en": "The Dow is up (+2.21%). Related headlines: “U.S. stocks higher at close of trade; Dow Jones Industrial Average up 2.21%”.",
+    "fr": "Le Dow Jones monte (+2,21 %). Manchettes liées : « Les actions américaines sont en hausse à la clôture des échanges ; Dow Jones Industrial Average en hausse de 2,21% » (16 h 30).",
+    "en": "The Dow is up (+2.21%). Related headlines: “U.S. stocks higher at close of trade; Dow Jones Industrial Average up 2.21%” (16 h 30).",
     "src": [
      [
       "Investing.com : Les actions américaines sont en hausse à la clôture des échanges ; Dow",
@@ -40419,81 +40415,76 @@
     "auto": true
    },
    "usd": {
-    "move": "−0,10 %",
-    "fr": "Le dollar (DXY) recule (−0,10 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « La Réserve fédérale sollicite des commentaires sur la proposition visant à mettre à jour plus de 20 seuils fixes en dollars dans sa réglementation bancaire pour refléter les changements dans l'économie ».",
-    "en": "The dollar (DXY) is down (−0.10%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy”.",
+    "move": "−0,22 %",
+    "fr": "Le dollar (DXY) recule (−0,22 %). Manchettes liées : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06) ; « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00).",
+    "en": "The dollar (DXY) is down (−0.22%). Related headlines: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06); “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00).",
     "src": [
+     [
+      "Investing.com : Change Asie : le yen maintient ses gains après la hausse de la BoJ alo",
+      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+     ],
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
-     ],
-     [
-      "Federal Reserve : La Réserve fédérale sollicite des commentaires sur la proposition visa",
-      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "−0,63 %",
-    "fr": "Le pétrole WTI recule (−0,63 %). Manchettes liées : « Le pétrole gagne près de 4% et s'établit à son plus haut niveau depuis une semaine dans un contexte de recrudescence des attaques de navires » ; « Les prix du pétrole s'établissent en hausse de 4 % alors qu'un pétrolier du Moyen-Orient s'attaque aux problèmes d'approvisionnement des fans ».",
-    "en": "WTI oil is down (−0.63%). Related headlines: “Oil gains nearly 4%, settles at highest level in a week amid surge in ship attacks”; “Oil prices settle up 4% as Middle East tanker attacks fan supply concerns”.",
+    "move": "−0,23 %",
+    "fr": "Le pétrole WTI recule (−0,23 %). Manchettes liées : « Truist nomme six actions énergétiques à acheter pour 2027 alors que la volatilité du pétrole persiste » (21 h 42) ; « Le pétrole reste stable après deux jours de hausse alors que les attaques de pétroliers iraniens menacent l'approvisionnement » (21 h 04).",
+    "en": "WTI oil is down (−0.23%). Related headlines: “Truist names six energy stocks to buy for 2027 as oil volatility persists” (21 h 42); “Oil steady after two-day rally as Iran tanker attacks threaten supply” (21 h 04).",
     "src": [
      [
-      "Investing.com : Le pétrole gagne près de 4% et s'établit à son plus haut niveau depuis",
-      "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350"
+      "Investing.com : Truist nomme six actions énergétiques à acheter pour 2027 alors que la",
+      "https://www.investing.com/news/stock-market-news/truist-names-six-energy-stocks-to-buy-for-2027-as-oil-volatility-persists-5094082"
      ],
      [
-      "Investing.com : Les prix du pétrole s'établissent en hausse de 4 % alors qu'un pétroli",
-      "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+      "Investing.com : Le pétrole reste stable après deux jours de hausse alors que les attaq",
+      "https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053"
      ]
     ],
     "auto": true
    },
    "btcusd": {
-    "move": "+1,17 %",
-    "fr": "Le bitcoin monte (+1,17 %). Manchettes liées : « Les vols de cryptomonnaies doublent pour atteindre 10 milliards de dollars en 2026 après le braquage record de Binance, selon des chercheurs ».",
-    "en": "Bitcoin is up (+1.17%). Related headlines: “Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say”.",
-    "src": [
-     [
-      "Investing.com : Les vols de cryptomonnaies doublent pour atteindre 10 milliards de dol",
-      "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916"
-     ]
-    ],
+    "move": "+0,22 %",
+    "fr": "Le bitcoin monte (+0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is up (+0.22%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurusd": {
-    "move": "+0,16 %",
-    "fr": "EUR/USD monte (+0,16 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « Les rendements américains atteignent leur plus haut d'une semaine alors que les faucons de la Fed et la hausse de la BCE alimentent les craintes d'inflation prolongées ».",
-    "en": "EUR/USD is up (+0.16%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear”.",
+    "move": "+0,19 %",
+    "fr": "EUR/USD monte (+0,19 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00).",
+    "en": "EUR/USD is up (+0.19%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
-     ],
-     [
-      "Investing.com : Les rendements américains atteignent leur plus haut d'une semaine alor",
-      "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
      ]
     ],
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,15 %",
-    "fr": "USD/JPY recule (−0,15 %). Manchettes liées : « L'inflation sous-jacente au Japon atteint son plus haut niveau depuis un an alors que les marchés se préparent à la décision de la BoJ ».",
-    "en": "USD/JPY is down (−0.15%). Related headlines: “Japan core inflation surges to highest in a year as markets brace for BOJ decision”.",
+    "move": "−0,31 %",
+    "fr": "USD/JPY recule (−0,31 %). Manchettes liées : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06) ; « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42).",
+    "en": "USD/JPY is down (−0.31%). Related headlines: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06); “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42).",
     "src": [
      [
-      "CNBC : L'inflation sous-jacente au Japon atteint son plus haut niveau depuis ",
-      "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      "Investing.com : Change Asie : le yen maintient ses gains après la hausse de la BoJ alo",
+      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
+     ],
+     [
+      "Investing.com : Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ ",
+      "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141"
      ]
     ],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,11 %",
-    "fr": "USD/CAD recule (−0,11 %). Manchettes liées : « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,84 % » ; « Les rendements canadiens augmentent alors que les traders se débarrassent des obligations et se ruent sur les actions ».",
-    "en": "USD/CAD is down (−0.11%). Related headlines: “Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%”; “Canadian yields surge as traders dump bonds and flock to stocks”.",
+    "move": "−0,19 %",
+    "fr": "USD/CAD recule (−0,19 %). Manchettes liées : « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,84 % » (16 h 30) ; « Les rendements canadiens augmentent alors que les traders se débarrassent des obligations et se ruent sur les actions » (15 h 03).",
+    "en": "USD/CAD is down (−0.19%). Related headlines: “Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%” (16 h 30); “Canadian yields surge as traders dump bonds and flock to stocks” (15 h 03).",
     "src": [
      [
       "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
@@ -40507,63 +40498,68 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,02 %",
-    "fr": "GBP/USD est stable (+0,02 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « La Banque centrale européenne suit la Fed avec une hausse des taux après la décision surprise du Royaume-Uni ».",
-    "en": "GBP/USD is flat (+0.02%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “European Central Bank follows Fed with rate hike after surprise UK hold”.",
+    "move": "+0,13 %",
+    "fr": "GBP/USD monte (+0,13 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00).",
+    "en": "GBP/USD is up (+0.13%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
-     ],
-     [
-      "CNBC : La Banque centrale européenne suit la Fed avec une hausse des taux apr",
-      "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
      ]
     ],
     "auto": true
    },
    "audusd": {
-    "move": "+0,18 %",
-    "fr": "AUD/USD monte (+0,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.18%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,55 %",
+    "fr": "AUD/USD monte (+0,55 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
+    "en": "AUD/USD is up (+0.55%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
+    "src": [
+     [
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-073-5094248"
+     ]
+    ],
     "auto": true
    },
    "usdchf": {
-    "move": "−0,16 %",
-    "fr": "USD/CHF recule (−0,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.16%). No related headline in today’s feed.",
+    "move": "−0,23 %",
+    "fr": "USD/CHF recule (−0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.23%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,13 %",
-    "fr": "NZD/USD monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.13%). No related headline in today’s feed.",
+    "move": "+0,35 %",
+    "fr": "NZD/USD monte (+0,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.35%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
     "move": "+8,65 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+8,65 %). Manchettes liées : « Les contrats à terme sur actions américaines chutent ; Micron dépasse ses bénéfices optimistes » ; « L’époque des prévisions de bénéfices fulgurantes de Micron est peut-être révolue, et son action ressent la pression ».",
-    "en": "The SOX (chips) is up (+8.65%). Related headlines: “U.S. stock futures fall; Micron slides past upbeat earnings”; “Micron&#x2019;s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure”.",
+    "fr": "Le SOX (semi-conducteurs) monte (+8,65 %). Manchettes liées : « Huawei vise à doubler ses livraisons de puces IA en 2027, rapporte Reuters » (01 h 02) ; « Huawei vise plus de 2 millions de puces IA en 2027, mais le manque de mémoire menace son objectif, selon des sources » (00 h 42).",
+    "en": "The SOX (chips) is up (+8.65%). Related headlines: “Huawei targets doubling AI chip shipments in 2027, Reuters reports” (01 h 02); “Exclusive-Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say” (00 h 42).",
     "src": [
      [
-      "Investing.com : Les contrats à terme sur actions américaines chutent ; Micron dépasse ",
-      "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+      "Investing.com : Huawei vise à doubler ses livraisons de puces IA en 2027, rapporte Reu",
+      "https://www.investing.com/news/stock-market-news/huawei-targets-doubling-ai-chip-shipments-in-2027-reuters-reports-5094293"
      ],
      [
-      "MarketWatch : L’époque des prévisions de bénéfices fulgurantes de Micron est peut-êt",
-      "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
+      "Investing.com : Huawei vise plus de 2 millions de puces IA en 2027, mais le manque de ",
+      "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266"
      ]
     ],
     "auto": true
    },
    "gdx": {
     "move": "+1,95 %",
-    "fr": "Le GDX (mines d’or) monte (+1,95 %). Manchettes liées : « L'or augmente, les contrats à terme grimpent de plus de 2% dans un contexte de dollar plus faible et de reprise des actions alimentée par la technologie ».",
-    "en": "GDX (gold miners) is up (+1.95%). Related headlines: “Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally”.",
+    "fr": "Le GDX (mines d’or) monte (+1,95 %). Manchettes liées : « Les prix de l'or maintiennent leurs gains alors que la hausse du dollar s'arrête et que les valeurs technologiques ravivent l'appétit pour le risque » (20 h 39) ; « L'or augmente, les contrats à terme grimpent de plus de 2% dans un contexte de dollar plus faible et de reprise des actions alimentée par la technologie » (16 h 00).",
+    "en": "GDX (gold miners) is up (+1.95%). Related headlines: “Gold prices hold gains as dollar rally stalls, tech stocks revive risk appetite” (20 h 39); “Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally” (16 h 00).",
     "src": [
+     [
+      "Investing.com : Les prix de l'or maintiennent leurs gains alors que la hausse du dolla",
+      "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
+     ],
      [
       "Investing.com : L'or augmente, les contrats à terme grimpent de plus de 2% dans un con",
       "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443"
@@ -40572,97 +40568,89 @@
     "auto": true
    },
    "eurcad": {
-    "move": "+0,01 %",
-    "fr": "EUR/CAD est stable (+0,01 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « Les rendements américains atteignent leur plus haut d'une semaine alors que les faucons de la Fed et la hausse de la BCE alimentent les craintes d'inflation prolongées ».",
-    "en": "EUR/CAD is flat (+0.01%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear”.",
+    "move": "−0,03 %",
+    "fr": "EUR/CAD est stable (−0,03 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00) ; « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,84 % » (16 h 30).",
+    "en": "EUR/CAD is flat (−0.03%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00); “Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%” (16 h 30).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
      ],
      [
-      "Investing.com : Les rendements américains atteignent leur plus haut d'une semaine alor",
-      "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
+      "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
+      "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-084-5093622"
      ]
     ],
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,06 %",
-    "fr": "EUR/GBP monte (+0,06 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « La Banque centrale européenne suit la Fed avec une hausse des taux après la décision surprise du Royaume-Uni ».",
-    "en": "EUR/GBP is up (+0.06%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “European Central Bank follows Fed with rate hike after surprise UK hold”.",
+    "move": "−0,03 %",
+    "fr": "EUR/GBP est stable (−0,03 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00).",
+    "en": "EUR/GBP is flat (−0.03%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
-     ],
-     [
-      "CNBC : La Banque centrale européenne suit la Fed avec une hausse des taux apr",
-      "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
      ]
     ],
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,05 %",
-    "fr": "EUR/JPY est stable (−0,05 %). Manchettes liées : « L'inflation sous-jacente au Japon atteint son plus haut niveau depuis un an alors que les marchés se préparent à la décision de la BoJ » ; « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux ».",
-    "en": "EUR/JPY is flat (−0.05%). Related headlines: “Japan core inflation surges to highest in a year as markets brace for BOJ decision”; “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”.",
+    "move": "−0,18 %",
+    "fr": "EUR/JPY recule (−0,18 %). Manchettes liées : « Change Asie : le yen maintient ses gains après la hausse de la BoJ alors que le dollar envisage une huitième hausse hebdomadaire » (23 h 06) ; « Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ relève ses taux au plus haut depuis 31 ans » (22 h 42).",
+    "en": "EUR/JPY is down (−0.18%). Related headlines: “Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance” (23 h 06); “Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high” (22 h 42).",
     "src": [
      [
-      "CNBC : L'inflation sous-jacente au Japon atteint son plus haut niveau depuis ",
-      "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+      "Investing.com : Change Asie : le yen maintient ses gains après la hausse de la BoJ alo",
+      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
      ],
      [
-      "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
-      "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
+      "Investing.com : Les actions asiatiques augmentent suite au rallye de Wall St ; La BoJ ",
+      "https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141"
      ]
     ],
     "auto": true
    },
    "eurchf": {
-    "move": "+0,01 %",
-    "fr": "EUR/CHF est stable (+0,01 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « Les rendements américains atteignent leur plus haut d'une semaine alors que les faucons de la Fed et la hausse de la BCE alimentent les craintes d'inflation prolongées ».",
-    "en": "EUR/CHF is flat (+0.01%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear”.",
+    "move": "−0,02 %",
+    "fr": "EUR/CHF est stable (−0,02 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00).",
+    "en": "EUR/CHF is flat (−0.02%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
-     ],
-     [
-      "Investing.com : Les rendements américains atteignent leur plus haut d'une semaine alor",
-      "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
      ]
     ],
     "auto": true
    },
    "euraud": {
-    "move": "+0,05 %",
-    "fr": "EUR/AUD est stable (+0,05 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « Les rendements américains atteignent leur plus haut d'une semaine alors que les faucons de la Fed et la hausse de la BCE alimentent les craintes d'inflation prolongées ».",
-    "en": "EUR/AUD is flat (+0.05%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear”.",
+    "move": "−0,30 %",
+    "fr": "EUR/AUD recule (−0,30 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
+    "en": "EUR/AUD is down (−0.30%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
      ],
      [
-      "Investing.com : Les rendements américains atteignent leur plus haut d'une semaine alor",
-      "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906"
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-073-5094248"
      ]
     ],
     "auto": true
    },
    "gbpaud": {
-    "move": "+0,01 %",
-    "fr": "GBP/AUD est stable (+0,01 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » ; « La Banque centrale européenne suit la Fed avec une hausse des taux après la décision surprise du Royaume-Uni ».",
-    "en": "GBP/AUD is flat (+0.01%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions”; “European Central Bank follows Fed with rate hike after surprise UK hold”.",
+    "move": "−0,24 %",
+    "fr": "GBP/AUD recule (−0,24 %). Manchettes liées : « Le rallye du dollar s'arrête dans un contexte de hausse des actions ; l'euro et la livre augmentent après les décisions sur les taux » (17 h 00) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,73% » (00 h 30).",
+    "en": "GBP/AUD is down (−0.24%). Related headlines: “Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions” (17 h 00); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%” (00 h 30).",
     "src": [
      [
       "Investing.com : Le rallye du dollar s'arrête dans un contexte de hausse des actions ; ",
       "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601"
      ],
      [
-      "CNBC : La Banque centrale européenne suit la Fed avec une hausse des taux apr",
-      "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-073-5094248"
      ]
     ],
     "auto": true
