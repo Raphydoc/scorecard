@@ -100,8 +100,12 @@ async function bpr() {
     const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - k, 1));
     const code = MON[d.getUTCMonth()] + String(d.getUTCFullYear()).slice(2);
     let t = null;
-    try { const r = await fetch(`https://www.cftc.gov/MarketReports/BankParticipation/dea${code}f`, {headers: UA, signal: AbortSignal.timeout(20000)}); if (r.ok) t = await r.text(); } catch (e) {}
+    let st = '';
+    for (const url of [`https://www.cftc.gov/MarketReports/BankParticipation/dea${code}f`, `https://www.cftc.gov/files/dea/bank/dea${code}f.htm`]) {
+      try { const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(20000), redirect: 'follow'}); st += r.status + ' '; if (r.ok) { t = await r.text(); if (parseBpr(t)) break; } } catch (e) { st += 'err:' + e.message + ' '; }
+    }
     const p = t && parseBpr(t);
+    if (k < 3) { const i = t ? t.search(/GOLD/i) : -1; console.log('  BPR', code, st, t ? t.length : 0, p ? 'ok' : 'non lu', i >= 0 ? JSON.stringify(t.slice(Math.max(0, i - 150), i + 250)) : ''); }
     if (p) { if (!p.date) p.date = d.toISOString().slice(0, 10); rows.push(p); }
     await sleep(300);
   }
