@@ -184,6 +184,75 @@ async function statcan(vec) {
   } catch (e) { DBG.push('StatCan erreur ' + e.message); return null; }
 }
 const EA = 'geo=EA';
+// --- Australie, Suisse, Japon, Nouvelle-Zélande, Chine : pages et API officielles ---
+const BH = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'text/html,application/xhtml+xml,text/csv,*/*'};
+async function page(url, enc) {
+  try { const r = await fetch(url, {headers: BH, signal: AbortSignal.timeout(25000)}); if (!r.ok) { DBG.push('HTTP ' + r.status + ' ' + url.slice(0, 90)); return null; }
+    return enc ? new TextDecoder(enc).decode(await r.arrayBuffer()) : await r.text(); }
+  catch (e) { DBG.push('erreur ' + e.message + ' ' + url.slice(0, 90)); return null; }
+}
+const txt = s => s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+const ym = (y, m) => `${y}-${String(m).padStart(2, '0')}-01`;
+const MEN = {jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12};
+async function absLF(measure) {  // ABS, enquête sur la population active (désaisonnalisé)
+  const t = await page(`https://data.api.abs.gov.au/rest/data/ABS,LF/${measure}.3.1599.20.AUS.M?startPeriod=${NOW.getUTCFullYear() - 2}-01&format=csvfilewithlabels`); if (!t) return null;
+  const L = t.trim().split('\n'), h = L[0].split(','), iT = h.indexOf('TIME_PERIOD'), iV = h.indexOf('OBS_VALUE');
+  const rows = L.slice(1).map(l => l.split(',')).filter(c => c[iV] && !isNaN(+c[iV])).map(c => [c[iT] + '-01', +c[iV]]).sort((a, b) => a[0] < b[0] ? -1 : 1);
+  return rows.length ? rows : null;
+}
+async function absCPI() {  // ABS, IPC mensuel : variation annuelle
+  const t = await page('https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release'); if (!t) return null;
+  const x = txt(t), i = x.indexOf('Annual change (%)'); if (i < 0) { DBG.push('ABS IPC : tableau introuvable'); return null; }
+  const seg = x.slice(i, x.indexOf('All groups CPI', i + 20) > 0 ? x.indexOf('All groups CPI', i + 20) : i + 3000);
+  const rows = [...seg.matchAll(/([A-Z][a-z]{2})-(\d{2}) (-?\d+\.\d)(?: (-?\d+\.\d))?/g)].filter(m => m[4] != null).map(m => [ym(2000 + +m[2], MEN[m[1].toLowerCase()]), +m[4]]);
+  return rows.length ? rows : null;
+}
+const MDE = {januar: 1, februar: 2, 'märz': 3, april: 4, mai: 5, juni: 6, juli: 7, august: 8, september: 9, oktober: 10, november: 11, dezember: 12};
+async function bfsCPI(kind) {  // Office fédéral de la statistique (Suisse) : IPC
+  const t = await page('https://www.bfs.admin.ch/bfs/de/home/statistiken/preise/landesindex-konsumentenpreise.html'); if (!t) return null;
+  const m = txt(t).match(/\(LIK\) (stieg|sank|blieb) im (\S+) (\d{4}) im Vergleich zum Vormonat (?:um ([+-]?\d+,\d)\s?%|unver\S*)[\s\S]{0,200}?Teuerung ([+-]?\d+,\d)\s?%/);
+  if (!m) { DBG.push('OFS IPC : texte introuvable'); return null; }
+  const P = ym(m[3], MDE[m[2].toLowerCase()]); if (!MDE[m[2].toLowerCase()]) return null;
+  const mom = m[4] ? (m[1] === 'sank' ? -1 : 1) * Math.abs(+m[4].replace(',', '.')) : 0, yoy = +m[5].replace(',', '.');
+  return [[P, kind === 'mom' ? mom : yoy]];
+}
+async function nbsPMI() {  // Bureau national des statistiques de Chine : PMI manufacturier officiel
+  const L = await page('https://www.stats.gov.cn/english/PressRelease/'); if (!L) return null;
+  const a = [...L.matchAll(/href="([^"]+)"[^>]*>([^<]*Purchasing Managers[^<]*?for (\w+) (\d{4}))/g)][0]; if (!a) { DBG.push('NBS : lien PMI introuvable'); return null; }
+  const t = await page(new URL(a[1], 'https://www.stats.gov.cn/english/PressRelease/').href); if (!t) return null;
+  const m = txt(t).match(/manufacturing industry was (\d+(?:\.\d+)?)\s?%/); const mo = MEN[a[3].slice(0, 3).toLowerCase()];
+  return m && mo ? [[ym(a[4], mo), +m[1]]] : null;
+}
+async function jpPage(url, re) {  // Bureau des statistiques du Japon (pages en japonais, Shift-JIS)
+  const t = await page(url, 'shift_jis'); if (!t) return null; const x = txt(t);
+  const p = x.match(/(\d{4})年（令和\d+年）(\d{1,2})月分/), m = x.match(re);
+  if (!p || !m) { DBG.push('Japon : texte introuvable ' + url.slice(-30) + ' ' + (p ? '' : 'période ') + (m ? '' : 'valeur')); return null; }
+  return [[ym(p[1], +p[2]), (m[2] === '下落' ? -1 : 1) * +m[1]]];
+}
+async function esriGDP() {  // Cabinet Office du Japon : PIB réel désaisonnalisé, variation trimestrielle
+  const top = await page('https://www.esri.cao.go.jp/en/sna/sokuhou/sokuhou_top.html'); const a = top && top.match(/href="([^"]*gdemenuea\.html)"/); if (!a) { DBG.push('ESRI : menu introuvable'); return null; }
+  const menuUrl = new URL(a[1], 'https://www.esri.cao.go.jp/en/sna/sokuhou/sokuhou_top.html').href, menu = await page(menuUrl);
+  const c = menu && menu.match(/href="([^"]*ritu-jk\d+\.csv)"/); if (!c) { DBG.push('ESRI : fichier introuvable'); return null; }
+  const t = await page(new URL(c[1], menuUrl).href, 'shift_jis'); if (!t) return null;
+  let y = null; const rows = [];
+  for (const l of t.split(/\r?\n/)) { const f = l.split(','); const m = f[0].match(/^(?:(\d{4})\/)?\s*(\d{1,2})-\s*(\d{1,2})\.$/); if (!m) continue; if (m[1]) y = +m[1]; const v = parseFloat(f[1]); if (y && !isNaN(v)) rows.push([ym(y, +m[2]), v]); }
+  return rows.length ? rows : null;
+}
+async function nzRel(kind) {  // Stats NZ : communiqué trimestriel (IPC ou marché du travail)
+  const Q = [['march', 3], ['june', 6], ['september', 9], ['december', 12]], y0 = NOW.getUTCFullYear(), cand = [];
+  for (const y of [y0, y0 - 1]) for (const [q, m] of Q.slice().reverse()) if (Date.parse(ym(y, m)) < NOW.getTime() - 15 * 864e5) cand.push([q, y, m]);
+  for (const [q, y, m] of cand.slice(0, 3)) {
+    const slug = kind === 'cpi' ? 'consumers-price-index' : 'labour-market-statistics';
+    const t = await page(`https://www.stats.govt.nz/information-releases/${slug}-${q}-${y}-quarter/`); if (!t) continue;
+    const x = t.replace(/\\u2013/g, '-').replace(/&quot;/g, '"');
+    let v = null;
+    if (kind === 'cpi') { const d = (x.match(/<meta name="description" content="([^"]*)"/) || [])[1] || ''; const r = d.match(/(increased|decreased|rose|fell|was unchanged)(?: by)? (\d+(?:\.\d+)?) percent in the \w+ \d{4} quarter/) || (/unchanged/.test(d) ? [0, 'unchanged', '0'] : null); if (r) v = (/decreas|fell/.test(r[1]) ? -1 : 1) * +r[2]; }
+    else { const r = txt(x).match(/employment(?: rate)?[^.]{0,60}?(increased|decreased|rose|fell|was unchanged|grew|declined)[^.]{0,30}?(\d+(?:\.\d+)?) percent/i) || txt(x).match(/(?:number of )?employed (?:people|persons)[^.]{0,60}?(increased|decreased|rose|fell|grew|declined)[^.]{0,30}?(\d+(?:\.\d+)?) percent/i);
+      if (r && !/rate/.test(r[0].slice(0, 20))) v = (/decreas|fell|declin/.test(r[1]) ? -1 : 1) * +r[2]; else DBG.push('Stats NZ emploi : ' + (r ? r[0].slice(0, 120) : 'phrase introuvable')); }
+    if (v != null) return [[ym(y, m - 2), v]];
+  }
+  return null;
+}
 const FX = [
   {k: 'eu_cpi', c: 'EUR', ff: {'CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA + '&unit=RCH_A', {coicop18: /^(all-items( hicp)?|total)$/i, coicop: /^(all-items( hicp)?|total)$/i}), d: 1, lag: [0, 1]},
   {k: 'eu_core', c: 'EUR', ff: {'Core CPI Flash Estimate y/y': 'level'}, get: () => eurostat('prc_hicp_minr', EA + '&unit=RCH_A', {coicop18: /excluding energy,? food,? alcohol/i, coicop: /excluding energy,? food,? alcohol/i}), d: 1, lag: [0, 1]},
@@ -195,18 +264,34 @@ const FX = [
   {k: 'ca_jobs', c: 'CAD', ff: {'Employment Change': 'diff'}, get: () => statcan(2062811), d: 1, lag: [0, 2]},
   {k: 'ca_unemp', c: 'CAD', ff: {'Unemployment Rate': 'level'}, get: () => statcan(2062815), d: 1, lag: [0, 2]},
   {k: 'ca_gdp', c: 'CAD', ff: {'GDP m/m': 'mom'}, get: () => statcan(65201210), d: 1, lag: [1, 3]},
+  {k: 'gb_gdp', c: 'GBP', ff: {'GDP m/m': 'level'}, get: () => ons('/economy/grossdomesticproductgdp/timeseries/ecyx/mgdp'), d: 1, lag: [1, 3]},
+  {k: 'au_cpi', c: 'AUD', ff: {'CPI y/y': 'level', 'Monthly CPI Indicator y/y': 'level'}, re: /CPI y\/y/, get: () => absCPI(), d: 1, lag: [0, 2], src: 'ABS', one: true},
+  {k: 'au_jobs', c: 'AUD', ff: {'Employment Change': 'diff'}, get: () => absLF('M3'), d: 1, lag: [0, 2], src: 'ABS'},
+  {k: 'au_unemp', c: 'AUD', ff: {'Unemployment Rate': 'level'}, get: () => absLF('M13'), d: 1, lag: [0, 2], src: 'ABS'},
+  {k: 'ch_cpi', c: 'CHF', ff: {'CPI y/y': 'level', 'CPI m/m': 'mom'}, get: c => bfsCPI(c), d: 1, lag: [0, 2], src: 'OFS (Suisse)', one: true, label: {mom: 'Inflation (CPI) MoM'}},
+  {k: 'jp_cpi', c: 'JPY', ff: {'National Core CPI y/y': 'level'}, re: /National.*CPI y\/y/, get: () => jpPage('https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html', /生鮮食品を除く総合指数\s*は\s*[\d.]+\s*前年同月比は\s*(-?[\d.]+)\s*[％%]\s*の(上昇|下落)/), d: 1, lag: [0, 2], src: 'Bureau des statistiques du Japon', one: true},
+  {k: 'jp_tokyo', c: 'JPY', ff: {'Tokyo Core CPI y/y': 'level'}, re: /Tokyo.*CPI y\/y/, get: () => jpPage('https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html', /生鮮食品を除く総合指数\s*は\s*[\d.]+\s*前年同月比は\s*(-?[\d.]+)\s*[％%]\s*の(上昇|下落)/), d: 1, lag: [0, 1], src: 'Bureau des statistiques du Japon', one: true},
+  {k: 'jp_unemp', c: 'JPY', ff: {'Unemployment Rate': 'level'}, get: () => jpPage('https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html', /完全失業率（季節調整値）は\s*(\d+(?:\.\d+)?)\s*[％%]()/), d: 1, lag: [0, 2], src: 'Bureau des statistiques du Japon', one: true},
+  {k: 'jp_gdp', c: 'JPY', ff: {'Prelim GDP q/q': 'level', 'Final GDP q/q': 'level', 'GDP q/q': 'level'}, get: () => esriGDP(), d: 1, lag: [1, 6], rev: true, src: 'Cabinet Office (Japon)'},
+  {k: 'nz_cpi', c: 'NZD', ff: {'CPI q/q': 'level'}, get: () => nzRel('cpi'), d: 1, lag: [1, 6], src: 'Stats NZ', one: true},
+  {k: 'nz_jobs', c: 'NZD', ff: {'Employment Change q/q': 'level'}, get: () => nzRel('jobs'), d: 1, lag: [1, 6], src: 'Stats NZ', one: true},
+  {k: 'cn_pmi', c: 'CNY', ff: {'Manufacturing PMI': 'level'}, re: /^(NBS )?Manufacturing PMI/, get: () => nbsPMI(), d: 1, lag: [0, 1], src: 'NBS (Chine)', one: true},
 ];
 ST.fx = ST.fx || {};
 for (const S of FX) {
   try {
-    const ev = (FF.items || []).filter(x => x.country === S.c && S.ff[x.title]).map(x => ({...x, t: Date.parse(x.date)})).filter(x => x.t <= NOW.getTime() && NOW - x.t < 5 * 864e5).sort((a, b) => b.t - a.t)[0];
-    const rows = await S.get(); if (!rows || rows.length < 2) { log.push(`${S.k} : source muette`); continue; }
-    const calc = ev ? S.ff[ev.title] : 'level', n = rows.length - 1, P = rows[n][0];
+    const ev = (FF.items || []).filter(x => x.country === S.c && (S.ff[x.title] || (S.re && S.re.test(x.title)))).map(x => ({...x, t: Date.parse(x.date)})).filter(x => x.t <= NOW.getTime() && NOW - x.t < 5 * 864e5).sort((a, b) => b.t - a.t)[0];
+    // les sources lentes (pages) ne sont lues que s'il y a une publication récente, ou une fois aux 6 h pour le suivi
+    if ((S.one || S.src) && !ev && ST.fx[S.k] && ST.fx[S.k].at && NOW - ST.fx[S.k].at < 6 * 36e5) continue;
+    const calc = ev ? (S.ff[ev.title] || 'level') : 'level';
+    const rows = await S.get(calc); if (!rows || rows.length < (S.one ? 1 : 2)) { log.push(`${S.k} : source muette`); continue; }
+    const n = rows.length - 1, P = rows[n][0];
     let v = rows[n][1];
-    if (calc === 'yoy') { const j = rows.findIndex(r => r[0] === (+P.slice(0, 4) - 1) + P.slice(4)); v = j < 0 ? null : (v / rows[j][1] - 1) * 100; }
+    if (S.one) {}
+    else if (calc === 'yoy') { const j = rows.findIndex(r => r[0] === (+P.slice(0, 4) - 1) + P.slice(4)); v = j < 0 ? null : (v / rows[j][1] - 1) * 100; }
     else if (calc === 'mom') v = (v / rows[n - 1][1] - 1) * 100; else if (calc === 'diff') v = v - rows[n - 1][1];
     if (v == null) continue; const A = r1(v, S.d);
-    ST.fx[S.k] = {p: P, v: A};
+    ST.fx[S.k] = {p: P, v: A, at: NOW.getTime()};
     if (!ev) continue;
     const d = etDate(ev.t), cur = (INTL.values || {})[S.k] || {};
     if (cur.d === d && cur.a === A) continue; if (cur.d && cur.d > d) continue;
@@ -214,7 +299,7 @@ for (const S of FX) {
     const ok = curP ? (curP !== P || (S.rev && cur.a !== A && cur.d !== d)) : (NOW - ev.t > 3 * 36e5);
     if (!ok) { log.push(`${S.k} : en attente de la source`); continue; }
     const g = monthsGap(P, d); if (g < S.lag[0] || g > S.lag[1]) { log.push(`${S.k} : période ${P} hors délai (${g} mois)`); continue; }
-    const o = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: S.c === 'EUR' ? 'Eurostat' : S.c === 'GBP' ? 'ONS' : 'Statistique Canada'};
+    const o = {a: A, f: ffNum(ev.forecast), d, u: NOWISO, p: P, src: S.src || (S.c === 'EUR' ? 'Eurostat' : S.c === 'GBP' ? 'ONS' : 'Statistique Canada')};
     if (S.label && S.label[calc]) o.label = S.label[calc];
     INTL.values = INTL.values || {}; INTL.values[S.k] = o; intlChanged = true; log.push(`${S.k} : ${A} (prévu ${o.f}) le ${d}, période ${P}`);
   } catch (e) { log.push(`${S.k} : erreur ${e.message}`); }
