@@ -26,6 +26,8 @@ async function get(url, type = 'text', ms = 15000) {
 // FRED sans clé : CSV public
 const FRED_H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'text/csv,text/plain,*/*', 'Referer': 'https://fred.stlouisfed.org/'};
 let fredCalls = 0;
+// secours si FRED ne répond pas : mêmes séries, copiées des agences officielles par DBnomics
+const FRED_ALT = {CPIAUCNS: 'BLS/cu/CUUR0000SA0', PPIFIS: 'BLS/wp/WPSFD4', PAYEMS: 'BLS/ce/CES0000000001', UNRATE: 'BLS/ln/LNS14000000', JTSJOL: 'BLS/jt/JTS000000000000000JOL'};
 async function fred(id, start) {
   let t = null;
   for (let i = 0; i < 2 && !t; i++) {
@@ -35,7 +37,7 @@ async function fred(id, start) {
     catch (e) { DBG.push('FRED erreur ' + e.message + ' ' + id); }
     await new Promise(r => setTimeout(r, 800));
   }
-  if (!t) return null;
+  if (!t) { const alt = FRED_ALT[id]; if (alt) { const r = await dbn(alt); DBG.push(`secours DBnomics ${alt} : ${r ? r.length + ' valeurs, dernière ' + r[r.length - 1][0] : 'rien'}`); return r && r.length ? r : null; } return null; }
   const rows = t.trim().split('\n').slice(1).map(l => l.split(',')).filter(r => r[1] && r[1] !== '.' && !isNaN(+r[1])).map(r => [r[0], +r[1]]);
   return rows.length ? rows : null;
 }
@@ -80,6 +82,7 @@ const US = [
 const monthsGap = (p, d) => (+d.slice(0, 4) - +p.slice(0, 4)) * 12 + (+d.slice(5, 7) - +p.slice(5, 7));
 const ffUSD = (FF.items || []).filter(x => x.country === 'USD').map(x => ({...x, t: Date.parse(x.date)})).filter(x => !isNaN(x.t));
 ST.us = ST.us || {};
+if (!ST.altProbe) { ST.altProbe = NOWISO; for (const [k, c] of Object.entries(FRED_ALT)) { const r = await dbn(c); DBG.push(`test secours ${k} → ${c} : ${r ? r.length + ' valeurs, dernière ' + r[r.length - 1].join(' ') : 'rien'}`); } }
 for (const S of US) {
   try {
     // dernière publication passée de ForexFactory pour cette donnée (4 derniers jours)
@@ -256,7 +259,12 @@ const FOMC = ['2027-01-27', '2027-03-17', '2027-04-28', '2027-06-09', '2027-07-2
 const fedDue = FOMC.concat(['2026-12-09']).some(d => { const g = (Date.parse(TODAY) - Date.parse(d)) / 864e5; return g >= 0 && g <= 2; }) || !ST.fedT || NOW - ST.fedT > 6 * 36e5;
 if (fedDue) try {
   ST.fedT = NOW.getTime();
-  const lo = await fred('DFEDTARL', '2026-06-01'), hi = await fred('DFEDTARU', '2026-06-01');
+  let lo = await fred('DFEDTARL', '2026-06-01'), hi = lo && await fred('DFEDTARU', '2026-06-01');
+  if (!lo || !hi) { // secours : Fed de New York (taux effectif + fourchette cible)
+    const j = await get('https://markets.newyorkfed.org/api/rates/unsecured/effr/last/120.json', 'json'); const R = ((j || {}).refRates || []).filter(r => r.targetRateFrom != null).map(r => [r.effectiveDate, r.targetRateFrom, r.targetRateTo]).sort((a, b) => a[0] < b[0] ? -1 : 1);
+    DBG.push('secours Fed NY : ' + R.length + ' jours' + (R.length ? ', dernier ' + R[R.length - 1].join(' ') : ''));
+    if (R.length) { lo = R.map(r => [r[0], r[1]]); hi = R.map(r => [r[0], r[2]]); }
+  }
   if (lo && hi) {
     const F = D.fed = D.fed || {}, L = lo[lo.length - 1], H = hi[hi.length - 1];
     const fr = v => v.toFixed(2).replace('.', ',') + ' %', rate = `${fr(L[1])} – ${fr(H[1])}`;
