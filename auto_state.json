@@ -50,17 +50,14 @@
   }
  },
  "igAt": "2026-12-19T00:00:22Z",
- "lastRun": "2026-12-19T01:05:10Z",
+ "lastRun": "2026-12-19T01:09:07Z",
  "lastLog": [
-  "test secours CPIAUCNS → BLS/cu/CUUR0000SA0 : 1345 valeurs, dernière 2025-01-01 317.671",
-  "test secours PPIFIS → BLS/wp/WPSFD4 : 183 valeurs, dernière 2025-01-01 147.716",
-  "test secours PAYEMS → BLS/ce/CES0000000001 : 1033 valeurs, dernière 2025-01-01 159069",
-  "test secours UNRATE → BLS/ln/LNS14000000 : 925 valeurs, dernière 2025-01-01 4",
-  "test secours JTSJOL → BLS/jt/JTS000000000000000JOL : 289 valeurs, dernière 2024-12-01 7600",
-  "EIA : Release Date: 12/16/2026 · 424555 → 422481",
-  "FRED erreur The operation was aborted due to timeout DFEDTARL",
-  "FRED erreur The operation was aborted due to timeout DFEDTARL",
-  "secours Fed NY : 120 jours, dernier 2026-12-17 4 4.25"
+  "test secours CPIAUCNS → CUUR0000SA0 : 34 valeurs, dernière 2026-11-01 336.04",
+  "test secours PPIFIS → WPSFD4 : 35 valeurs, dernière 2026-11-01 159.731",
+  "test secours PAYEMS → CES0000000001 : 35 valeurs, dernière 2026-11-01 159209",
+  "test secours UNRATE → LNS14000000 : 34 valeurs, dernière 2026-11-01 4",
+  "test secours JTSJOL → JTS000000000000000JOL : 34 valeurs, dernière 2026-10-01 7739",
+  "EIA : Release Date: 12/16/2026 · 424555 → 422481"
  ],
  "fx": {
   "eu_core": {
@@ -107,5 +104,6 @@
  "earnAt": "2026-12-18T23:30:21Z",
  "fedT": 1797642310675,
  "altProbe": "2026-12-19T01:04:40Z",
- "altProbe2": "2026-12-19T01:05:10Z"
+ "altProbe2": "2026-12-19T01:05:10Z",
+ "altProbe3": "2026-12-19T01:09:07Z"
 }
