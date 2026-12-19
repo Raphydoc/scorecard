@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F3F4F7,#0D1016);--panel:light-dark(#FFFFFF,#151922);--panel2:light-dark(#ECEEF3,#1C212B);--line:light-dark(#D8DCE4,#2A303C);--fg:light-dark(#151922,#E6E8EE);--mu:light-dark(#5C6371,#949BA8);--gold:light-dark(#9A700C,#D8AC45);--pos:light-dark(#2E4CD6,#4D69F0);--neg:light-dark(#D3363C,#E1494F)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.mu{color:var(--mu)}.pos{color:var(--pos)}.neg{color:var(--neg)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{border-bottom:1px solid var(--line);background:var(--panel)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Barlow Condensed",sans-serif}
+.mark{display:grid;place-items:center;width:36px;height:36px;border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;font-size:16px}
+.bar nav{display:flex;flex-wrap:wrap;gap:4px}
+.bar nav a{text-decoration:none;padding:10px 14px;border-radius:6px;color:var(--mu);font-size:14px;font-weight:500;min-height:44px;display:flex;align-items:center}
+.bar nav a:hover{color:var(--fg);background:var(--panel2)}
+.bar nav a[aria-current]{color:var(--gold)}
+</style>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="../portail/"><span class="mark">Au</span>Gold Terminal</a>
+  <nav aria-label="Mes outils"><a href="../portail/">Portail</a><a href="../">Scorecard macro</a><a href="./" aria-current="page">Gold Terminal</a></nav>
+</div></header>
+
+<style>
+.hero{padding:28px 0;background:radial-gradient(110% 130% at 0% 0%,color-mix(in srgb,var(--gold) 16%,transparent),transparent 62%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:center}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.gauge{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
+.gauge svg{width:100%;max-width:340px;display:block;margin:0 auto}
+.gauge h1{font-size:clamp(34px,5vw,48px);margin-top:4px}
+.gauge p{margin:6px 0 0;color:var(--mu);font-size:14px}
+.fac{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.fac h2{font-size:24px;margin-bottom:12px}
+.fr{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.fr:last-of-type{border:0}
+.fr small{display:block;color:var(--mu);font-size:12px}
+.track{position:relative;height:12px;background:var(--panel2);border-radius:6px}
+.track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mu)}
+.track i{position:absolute;top:0;bottom:0;border-radius:6px}
+.fr .n{text-align:right}
+.method{font-size:13px;color:var(--mu);margin:10px 0 0}
+</style>
+<section class="hero"><div class="wrap hgrid">
+  <div class="gauge">
+    <svg viewBox="0 0 200 118" aria-hidden="true">
+      <path d="M20 105 A80 80 0 0 1 180 105" fill="none" stroke="var(--panel2)" stroke-width="16" stroke-linecap="round"/>
+      <path d="M20 105 A80 80 0 0 1 60 36" fill="none" stroke="var(--neg)" stroke-width="16" stroke-linecap="round" opacity=".85"/>
+      <path d="M140 36 A80 80 0 0 1 180 105" fill="none" stroke="var(--pos)" stroke-width="16" stroke-linecap="round" opacity=".85"/>
+      <line id="needle" x1="100" y1="105" x2="100" y2="38" stroke="var(--gold)" stroke-width="4" stroke-linecap="round" style="transform-origin:100px 105px;transition:transform .8s"/>
+      <circle cx="100" cy="105" r="7" fill="var(--gold)"/>
+      <text x="20" y="117" font-size="9" fill="var(--mu)" text-anchor="middle">Contraire</text>
+      <text x="180" y="117" font-size="9" fill="var(--mu)" text-anchor="middle">Favorable</text>
+    </svg>
+    <h1 id="verdict">Chargement…</h1>
+    <p><span class="n" id="gscore">—</span> sur une échelle de −100 à +100</p>
+    <p id="asof"></p>
+  </div>
+  <div class="fac">
+    <h2>Ce qui pousse l'or en ce moment</h2>
+    <div id="factors"></div>
+    <p class="method">Chaque facteur donne une note de −1 à +1 et la jauge en fait la moyenne. Taux réels, dollar et taux 2 ans en baisse : favorable. Spéculateurs déjà très acheteurs : contraire, parce que la position est chargée. Mines plus fortes que l'or : favorable.</p>
+  </div>
+</div></section>
+
+<style>
+section.blk{padding:22px 0;border-top:1px solid var(--line)}
+section.blk h2{font-size:clamp(24px,3vw,32px);margin-bottom:4px}
+.lead{margin:0 0 16px;color:var(--mu);max-width:70ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card h3{font-size:20px}
+.card .v{font:700 34px/1 "Barlow Condensed",sans-serif;margin:8px 0 2px}
+.card .d{font-size:14px}
+.card svg{display:block;width:100%;height:110px;margin-top:10px}
+.card .src{font-size:12px;color:var(--mu);margin-top:6px}
+</style>
+<section class="blk"><div class="wrap">
+  <h2>Les moteurs macro</h2>
+  <p class="lead">Les quatre séries qui comptent le plus pour l'or, sur un peu plus d'un an.</p>
+  <div class="cards" id="drivers"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.big svg{height:220px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:6px 14px;font-size:14px;margin-top:12px}
+</style>
+<section class="blk"><div class="wrap two">
+  <div class="card big">
+    <h3>Positionnement COT des spéculateurs</h3>
+    <div class="v n" id="cotV">—</div><div class="d mu">position nette en % de l'intérêt ouvert</div>
+    <svg id="cotC" aria-label="Position nette des spéculateurs sur 52 semaines"></svg>
+    <div class="kv n" id="cotKv"></div>
+    <div class="src" id="cotS"></div>
+  </div>
+  <div class="card big">
+    <h3>Ratio or/argent</h3>
+    <div class="v n" id="ratV">—</div><div class="d mu" id="ratD"></div>
+    <svg id="ratC" aria-label="Ratio or sur argent"></svg>
+    <div class="kv n" id="ratKv"></div>
+    <div class="src">Clôtures quotidiennes, mises à jour chaque heure</div>
+  </div>
+</div></section>
+
+<style>
+.seas{display:grid;gap:6px}
+.sr{display:grid;grid-template-columns:4em minmax(0,1fr) minmax(0,1fr) 10em;gap:0;align-items:center;font-size:13px}
+.sr .l{height:18px;display:flex;justify-content:flex-end}.sr .r{height:18px;display:flex}
+.sr i{display:block;height:100%;border-radius:3px}
+.sr.now{font-weight:600;color:var(--gold)}
+.sr .w{text-align:right;white-space:nowrap}
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px}
+.tech div{background:var(--panel2);border-radius:8px;padding:12px}
+.tech b{display:block;font:700 26px/1 "Barlow Condensed",sans-serif;margin-top:4px}
+footer{padding:24px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid var(--line)}
+</style>
+<section class="blk"><div class="wrap two">
+  <div class="card">
+    <h3>Saisonnalité de l'or</h3>
+    <p class="lead" id="seasL" style="margin:6px 0 12px"></p>
+    <div class="seas" id="seas"></div>
+  </div>
+  <div class="card">
+    <h3>Portrait technique</h3>
+    <p class="lead" style="margin:6px 0 12px">Écarts en %, sans prix.</p>
+    <div class="tech" id="tech"></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap" id="foot">Sources : FRED, CFTC, données de marché du Scorecard. Tout se met à jour avec les GitHub Actions du site.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cl=v=>Math.max(-1,Math.min(1,v));
+const sg=(v,d=2,u='')=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+u;
+const day=t=>new Date(t*1000).toISOString().slice(0,10);
+const MO=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+const fd=s=>{const d=new Date(s+'T12:00');return d.getDate()+' '+MO[d.getMonth()]+' '+d.getFullYear()};
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const charts=[];
+
+function chart(svg,pts,opt={}){
+  charts.push(()=>{
+    const w=svg.clientWidth,h=svg.clientHeight;if(!w||!pts.length)return;
+    const vs=pts.map(p=>p[1]),lo=Math.min(...vs,opt.zero?0:Infinity),hi=Math.max(...vs,opt.zero?0:-Infinity),pad=(hi-lo)*.08||1;
+    const L=4,R=w-48,T=8,B=h-18,X=i=>L+i/(pts.length-1)*(R-L),Y=v=>T+(hi+pad-v)/(hi-lo+2*pad)*(B-T);
+    const d=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('');
+    const col=opt.color||css('--gold'),last=vs[vs.length-1];
+    let g='';
+    if(opt.zero)g+=`<line x1="${L}" x2="${R}" y1="${Y(0)}" y2="${Y(0)}" stroke="${css('--mu')}" stroke-dasharray="3 4" stroke-width="1"/>`;
+    if(opt.band)g+=`<rect x="${L}" width="${R-L}" y="${Y(opt.band[1])}" height="${Math.max(0,Y(opt.band[0])-Y(opt.band[1]))}" fill="${css('--panel2')}"/>`;
+    g+=`<path d="${d} L${R} ${B} L${L} ${B}Z" fill="${col}" opacity=".10"/><path d="${d}" fill="none" stroke="${col}" stroke-width="2"/>`;
+    g+=`<circle cx="${X(pts.length-1)}" cy="${Y(last)}" r="3.5" fill="${col}"/><text x="${R+6}" y="${Y(last)+4}" font-size="12" fill="${col}" font-family="IBM Plex Mono">${(opt.fmt||(v=>v.toFixed(2)))(last)}</text>`;
+    const f=opt.fmt||(v=>v.toFixed(2)),yl=Y(last)+4;
+    if(Math.abs(Y(hi)+4-yl)>14)g+=`<text x="${R+6}" y="${Y(hi)+4}" font-size="10" fill="${css('--mu')}">${f(hi)}</text>`;
+    if(Math.abs(Y(lo)+4-yl)>14)g+=`<text x="${R+6}" y="${Y(lo)+4}" font-size="10" fill="${css('--mu')}">${f(lo)}</text>`;
+    g+=`<text x="${L}" y="${h-3}" font-size="10" fill="${css('--mu')}">${esc(fd(pts[0][0]))}</text><text x="${R}" y="${h-3}" font-size="10" fill="${css('--mu')}" text-anchor="end">${esc(fd(pts[pts.length-1][0]))}</text>`;
+    svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=g;
+  });
+}
+const redraw=()=>charts.forEach(f=>f());
+const ro=new ResizeObserver(redraw);ro.observe(document.body);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',redraw);
+
+Promise.all(['../data.json','../ohlc.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([D,O])=>{
+  const R=D.live.rates,cot=D.live.cot.xauusd,ta=D.tech.assets.xauusd,se=D.tech.seas.xauusd;
+  // séries
+  const be=new Map(R.be5.map(x=>[x[0],x[1]]));
+  const real=R.y5.filter(x=>be.has(x[0])).map(x=>[x[0],+(x[1]-be.get(x[0])).toFixed(2)]);
+  const close=k=>O.d1[k].map(b=>[day(b[0]),b[4]]);
+  const usd=close('usd'),xau=close('xauusd'),xag=new Map(close('xagusd')),gdx=new Map(close('gdx'));
+  const ratio=xau.filter(x=>xag.has(x[0])).map(x=>[x[0],x[1]/xag.get(x[0])]);
+  const mg=xau.filter(x=>gdx.has(x[0])).map(x=>[x[0],gdx.get(x[0])/x[1]*1000]);
+  const net=cot.map(r=>[r[0],(r[1]-r[2])/r[7]*100]);
+  const ch=(s,n)=>s[s.length-1][1]-s[Math.max(0,s.length-1-n)][1];
+  const pchg=(s,n)=>(s[s.length-1][1]/s[Math.max(0,s.length-1-n)][1]-1)*100;
+  const pct=(s,v)=>Math.round(s.filter(x=>x[1]<=v).length/s.length*100);
+
+  const dReal=ch(real,4),dUsd=pchg(usd,20),dY2=ch(R.y2,4),netNow=net[net.length-1][1],pNet=pct(net,netNow),dMg=pchg(mg,20);
+  const F=[
+    {n:'Taux réels',s:'5 ans, sur 4 semaines',v:sg(dReal,2,' pt'),sc:cl(-dReal/.25)},
+    {n:'Dollar (DXY)',s:'sur 20 jours',v:sg(dUsd,1,' %'),sc:cl(-dUsd/2)},
+    {n:'Taux 2 ans',s:'attentes de la Fed, 4 sem.',v:sg(dY2,2,' pt'),sc:cl(-dY2/.3)},
+    {n:'Positionnement COT',s:'rang sur 52 semaines',v:pNet+'e cent.',sc:cl((50-pNet)/40)},
+    {n:'Mines contre or',s:'GDX/or, sur 20 jours',v:sg(dMg,1,' %'),sc:cl(dMg/5)}];
+  const g=Math.round(F.reduce((a,f)=>a+f.sc,0)/F.length*100);
+  $('needle').style.transform=`rotate(${g*0.9}deg)`;
+  $('gscore').textContent=(g>0?'+':'')+g;
+  const vd=g>=25?['Vent favorable','pos']:g<=-25?['Vent contraire','neg']:['Neutre',''];
+  $('verdict').textContent=vd[0];$('verdict').className=vd[1];
+  $('asof').textContent='Données au '+fd(D.live.asOf)+' (taux et COT) et au '+fd(ta.date)+' (marché)';
+  $('factors').innerHTML=F.map(f=>{const c=f.sc>=0?'var(--pos)':'var(--neg)',w=Math.abs(f.sc)*50,l=f.sc>=0?50:50-w;
+    return`<div class="fr"><span>${f.n}<small>${f.s} : <span class="n">${esc(f.v)}</span></small></span><div class="track"><i style="left:${l}%;width:${w}%;background:${c}"></i></div><span class="n ${f.sc>0.05?'pos':f.sc<-0.05?'neg':'mu'}">${sg(f.sc,2)}</span></div>`}).join('');
+
+  // moteurs
+  const DR=[
+    {id:'cReal',t:'Taux réel 5 ans',v:real[real.length-1][1].toFixed(2)+' %',d:dReal,du:' pt sur 4 sem.',good:dReal<0,pts:real,src:'Approximation : taux 5 ans moins point mort d’inflation 5 ans (FRED), hebdomadaire'},
+    {id:'cUsd',t:'Dollar (DXY)',v:sg(dUsd,1,' %'),d:null,du:'sur 20 jours',good:dUsd<0,pts:usd.slice(-260),src:'Clôtures quotidiennes',fmt:v=>v.toFixed(1)},
+    {id:'cY2',t:'Taux 2 ans',v:R.y2[R.y2.length-1][1].toFixed(2)+' %',d:dY2,du:' pt sur 4 sem.',good:dY2<0,pts:R.y2,src:'FRED, hebdomadaire'},
+    {id:'cMg',t:'Mines contre or (GDX/or)',v:sg(dMg,1,' %'),d:null,du:'sur 20 jours',good:dMg>0,pts:mg.slice(-260),src:'Ratio GDX sur or, base 1000',fmt:v=>v.toFixed(1)}];
+  $('drivers').innerHTML=DR.map(x=>`<div class="card"><h3>${x.t}</h3><div class="v n">${esc(x.v)}</div><div class="d ${x.good?'pos':'neg'}">${x.d!=null?sg(x.d,2):''}${x.du} · ${x.good?'favorable':'défavorable'} à l’or</div><svg id="${x.id}"></svg><div class="src">${x.src}</div></div>`).join('');
+  DR.forEach(x=>chart($(x.id),x.pts,{fmt:x.fmt}));
+
+  // COT
+  const last=cot[cot.length-1],prev=cot[cot.length-2],nl=last[1]-last[2],np=prev[1]-prev[2];
+  $('cotV').textContent=sg(netNow,1,' %');
+  chart($('cotC'),net,{zero:true,fmt:v=>v.toFixed(0)+'%'});
+  const A=D.assets.xauusd||{};
+  $('cotKv').innerHTML=`<span class="mu">Contrats nets</span><span>${nl.toLocaleString('fr-CA')}</span><span class="mu">Variation de la semaine</span><span class="${nl-np>=0?'pos':'neg'}">${(nl-np>=0?'+':'−')+Math.abs(nl-np).toLocaleString('fr-CA')}</span><span class="mu">Rang sur 52 semaines</span><span>${pNet}e centile</span>${A.crowdLong!=null?`<span class="mu">Traders particuliers acheteurs</span><span>${A.crowdLong} %</span>`:''}`;
+  $('cotS').textContent='CFTC, rapport du '+fd(last[0])+' (publié le vendredi)';
+
+  // ratio
+  const rs=ratio.slice(-260),rNow=rs[rs.length-1][1],pR=pct(rs,rNow);
+  $('ratV').textContent=rNow.toFixed(1);
+  $('ratD').textContent=`onces d’argent pour une once d’or · ${sg(pchg(ratio,20),1,' %')} sur 20 jours`;
+  chart($('ratC'),rs,{fmt:v=>v.toFixed(1)});
+  $('ratKv').innerHTML=`<span class="mu">Rang sur un an</span><span>${pR}e centile</span><span class="mu">Lecture</span><span>${pR>=80?'argent bon marché contre l’or':pR<=20?'argent cher contre l’or':'dans la moyenne'}</span>`;
+
+  // saisonnalité
+  if(se&&se.month){const cm=new Date().getMonth(),mx=Math.max(...se.month.map(Math.abs));
+    $('seasL').textContent=`Rendement moyen par mois, ${se.from} à ${se.to}. Ce mois-ci, l’or a monté ${se.monthWin[cm]} % des années.`;
+    $('seas').innerHTML=se.month.map((v,i)=>{const w=Math.abs(v)/mx*100,c=v>=0?'var(--pos)':'var(--neg)';
+      return`<div class="sr ${i===cm?'now':''}"><span>${MO[i]}</span><span class="l">${v<0?`<i style="width:${w}%;background:${c}"></i>`:''}</span><span class="r">${v>=0?`<i style="width:${w}%;background:${c}"></i>`:''}</span><span class="w n">${sg(v,2,' %')} · ${se.monthWin[i]} %</span></div>`}).join('');}
+
+  // technique
+  if(ta){const T=[['Tendance',{bull:'Haussière',bear:'Baissière'}[ta.trend]||'Neutre',ta.trend],['RSI 14',ta.rsi.toFixed(1),ta.rsi>=70?'bear':ta.rsi<=30?'bull':''],['Écart à la 50 jours',sg(ta.d50,1,' %'),ta.d50>=0?'bull':'bear'],['Écart à la 200 jours',sg(ta.d200,1,' %'),ta.d200>=0?'bull':'bear'],['Variation 1 mois',sg(ta.chg1m,1,' %'),ta.chg1m>=0?'bull':'bear'],['Depuis le 1er janvier',sg(ta.chgYtd,1,' %'),ta.chgYtd>=0?'bull':'bear']];
+    $('tech').innerHTML=T.map(([l,v,c])=>`<div><span class="mu" style="font-size:13px">${l}</span><b class="n ${c==='bull'?'pos':c==='bear'?'neg':''}">${esc(v)}</b></div>`).join('');}
+  redraw();
+}).catch(()=>{$('verdict').textContent='Données indisponibles';$('asof').textContent='Réessaie dans quelques minutes.'});
+}
+</script>
+</body>
+</html>
