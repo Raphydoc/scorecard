@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:00:29Z",
+ "updatedAt": "2026-12-19T12:01:08Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 48.09,
    "cotChange": -2.36,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 87,
-   "uCrowd": "2026-12-19T04:00:36Z"
+   "crowdLong": 86,
+   "uCrowd": "2026-12-19T12:01:08Z"
   },
   "usoil": {
    "season": "bull",
@@ -40239,33 +40239,19 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-19T08:00:29Z",
+  "asOf": "2026-12-19T12:01:08Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +3,33 %, le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %. À surveiller : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » ; « L'or chute d'environ 2% sur la semaine alors que le dollar s'envole suite aux paris renforcés sur la hausse des taux de la Fed. ».",
-   "en": "Biggest moves today: bitcoin +3.33%, the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%. Watch: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions”; “Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets”.",
-   "src": [
-    [
-     "Investing.com",
-     "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-    ],
-    [
-     "Investing.com",
-     "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
-    ]
-   ]
+   "fr": "Plus fortes variations du jour : le bitcoin +3,09 %, le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %.",
+   "en": "Biggest moves today: bitcoin +3.09%, the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%.",
+   "src": []
   },
   "items": {
    "xauusd": {
     "move": "−1,52 %",
-    "fr": "L’or recule (−1,52 %). Manchettes liées : « L'or chute d'environ 2% sur la semaine alors que le dollar s'envole suite aux paris renforcés sur la hausse des taux de la Fed. » (15 h 55).",
-    "en": "Gold is down (−1.52%). Related headlines: “Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets” (15 h 55).",
-    "src": [
-     [
-      "Investing.com : L'or chute d'environ 2% sur la semaine alors que le dollar s'envole su",
-      "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
-     ]
-    ],
+    "fr": "L’or recule (−1,52 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Gold is down (−1.52%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "xagusd": {
@@ -40277,46 +40263,37 @@
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Le conseil d'administration de Nvidia a consulté les responsables américains de la sécurité nationale avant le retour de Huang » (18 h 30) ; « Diagonal Therapeutics dépose son introduction en bourse au Nasdaq sous le symbole DIAG » (17 h 00).",
-    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Nvidia board consulted US national security officials before Huang’s return” (18 h 30); “Diagonal Therapeutics files for Nasdaq IPO under symbol DIAG” (17 h 00).",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Quel est le potentiel de revenus et de bénéfices pour Tesla grâce à l'adoption du FSD par l'UE » (02 h 49) ; « Le conseil d'administration de Nvidia a consulté les responsables américains de la sécurité nationale avant le retour de Huang » (18 h 30).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “What is the revenue and earnings potential for Tesla from FSD EU adoption” (02 h 49); “Nvidia board consulted US national security officials before Huang’s return” (18 h 30).",
     "src": [
+     [
+      "Investing.com : Quel est le potentiel de revenus et de bénéfices pour Tesla grâce à l'",
+      "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313"
+     ],
      [
       "Investing.com : Le conseil d'administration de Nvidia a consulté les responsables amér",
       "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899"
-     ],
-     [
-      "Investing.com : Diagonal Therapeutics dépose son introduction en bourse au Nasdaq sous",
-      "https://www.investing.com/news/stock-market-news/diagonal-therapeutics-files-for-nasdaq-ipo-under-symbol-diag-5095743"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "+1,46 %",
-    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Les stocks de cannabis chutent alors que le juge de la DEA exhorte la marijuana récréative à rester dans la même classification » (18 h 30) ; « L'action LifeMD augmente après l'ajout de Glemway de Novo à sa plateforme » (16 h 56).",
-    "en": "The S&P 500 is up (+1.46%). Related headlines: “Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification” (18 h 30); “LifeMD stock rises after adding Novo’s Glemway to its platform” (16 h 56).",
+    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Les stocks de cannabis chutent alors que le juge de la DEA exhorte la marijuana récréative à rester dans la même classification » (18 h 30).",
+    "en": "The S&P 500 is up (+1.46%). Related headlines: “Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification” (18 h 30).",
     "src": [
      [
       "Investing.com : Les stocks de cannabis chutent alors que le juge de la DEA exhorte la ",
       "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897"
-     ],
-     [
-      "Investing.com : L'action LifeMD augmente après l'ajout de Glemway de Novo à sa platefo",
-      "https://www.investing.com/news/stock-market-news/lifemd-stock-rises-after-adding-novos-glemway-to-its-platform-5095735"
      ]
     ],
     "auto": true
    },
    "us30": {
     "move": "+1,23 %",
-    "fr": "Le Dow Jones monte (+1,23 %). Manchettes liées : « Les actions américaines sont en hausse à la clôture des échanges ; Dow Jones Industrial Average en hausse de 1,23% » (16 h 30).",
-    "en": "The Dow is up (+1.23%). Related headlines: “U.S. stocks higher at close of trade; Dow Jones Industrial Average up 1.23%” (16 h 30).",
-    "src": [
-     [
-      "Investing.com : Les actions américaines sont en hausse à la clôture des échanges ; Dow",
-      "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679"
-     ]
-    ],
+    "fr": "Le Dow Jones monte (+1,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is up (+1.23%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "rut": {
@@ -40328,18 +40305,9 @@
    },
    "usd": {
     "move": "+0,35 %",
-    "fr": "Le dollar (DXY) monte (+0,35 %). Manchettes liées : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » (16 h 56) ; « L'or chute d'environ 2% sur la semaine alors que le dollar s'envole suite aux paris renforcés sur la hausse des taux de la Fed. » (15 h 55).",
-    "en": "The dollar (DXY) is up (+0.35%). Related headlines: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions” (16 h 56); “Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets” (15 h 55).",
-    "src": [
-     [
-      "Investing.com : Le dollar règne en maître au cours d'une semaine marquée par les décis",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-     ],
-     [
-      "Investing.com : L'or chute d'environ 2% sur la semaine alors que le dollar s'envole su",
-      "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
-     ]
-    ],
+    "fr": "Le dollar (DXY) monte (+0,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The dollar (DXY) is up (+0.35%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usoil": {
@@ -40359,75 +40327,38 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+3,33 %",
-    "fr": "Le bitcoin monte (+3,33 %). Manchettes liées : « Microsoft accélère la préparation à la cryptographie post-quantique jusqu'en 2027 après l'avertissement de la NSA » (14 h 58).",
-    "en": "Bitcoin is up (+3.33%). Related headlines: “Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning” (14 h 58).",
-    "src": [
-     [
-      "CNBC : Microsoft accélère la préparation à la cryptographie post-quantique ju",
-      "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-     ]
-    ],
+    "move": "+3,09 %",
+    "fr": "Le bitcoin monte (+3,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is up (+3.09%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurusd": {
     "move": "−0,02 %",
-    "fr": "EUR/USD est stable (−0,02 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "EUR/USD is flat (−0.02%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "EUR/USD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is flat (−0.02%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdjpy": {
     "move": "+0,17 %",
-    "fr": "USD/JPY monte (+0,17 %). Manchettes liées : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » (16 h 56) ; « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "USD/JPY is up (+0.17%). Related headlines: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions” (16 h 56); “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Le dollar règne en maître au cours d'une semaine marquée par les décis",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-     ],
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "USD/JPY monte (+0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is up (+0.17%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdcad": {
     "move": "0,00 %",
-    "fr": "USD/CAD est stable (0,00 %). Manchettes liées : « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,72 % » (16 h 30) ; « Les rendements canadiens augmentent, attendus pour des gains hebdomadaires alors que les traders se tournent vers les actions plutôt que vers les obligations » (15 h 32).",
-    "en": "USD/CAD is flat (0.00%). Related headlines: “Canada stocks higher at close of trade; S&P/TSX Composite up 0.72%” (16 h 30); “Canadian yields rise, set for weekly gains as traders move into stocks from bonds” (15 h 32).",
-    "src": [
-     [
-      "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
-      "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5095664"
-     ],
-     [
-      "Investing.com : Les rendements canadiens augmentent, attendus pour des gains hebdomada",
-      "https://www.investing.com/news/stock-market-news/canadian-yields-rise-set-for-weekly-gains-as-traders-move-into-stocks-from-bonds-5095564"
-     ]
-    ],
+    "fr": "USD/CAD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is flat (0.00%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gbpusd": {
     "move": "+0,01 %",
-    "fr": "GBP/USD est stable (+0,01 %). Manchettes liées : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » (16 h 56) ; « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "GBP/USD is flat (+0.01%). Related headlines: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions” (16 h 56); “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Le dollar règne en maître au cours d'une semaine marquée par les décis",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-     ],
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "GBP/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is flat (+0.01%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "audusd": {
@@ -40469,102 +40400,51 @@
    },
    "gdx": {
     "move": "−0,25 %",
-    "fr": "Le GDX (mines d’or) recule (−0,25 %). Manchettes liées : « L'or chute d'environ 2% sur la semaine alors que le dollar s'envole suite aux paris renforcés sur la hausse des taux de la Fed. » (15 h 55).",
-    "en": "GDX (gold miners) is down (−0.25%). Related headlines: “Gold drops about 2% for the week as dollar surges on reinforced Fed rate hike bets” (15 h 55).",
-    "src": [
-     [
-      "Investing.com : L'or chute d'environ 2% sur la semaine alors que le dollar s'envole su",
-      "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
-     ]
-    ],
+    "fr": "Le GDX (mines d’or) recule (−0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GDX (gold miners) is down (−0.25%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurcad": {
     "move": "−0,01 %",
-    "fr": "EUR/CAD est stable (−0,01 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50) ; « Les actions du Canada sont en hausse à la clôture des échanges ; L'indice composé S&P/TSX en hausse de 0,72 % » (16 h 30).",
-    "en": "EUR/CAD is flat (−0.01%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50); “Canada stocks higher at close of trade; S&P/TSX Composite up 0.72%” (16 h 30).",
-    "src": [
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ],
-     [
-      "Investing.com : Les actions du Canada sont en hausse à la clôture des échanges ; L'ind",
-      "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5095664"
-     ]
-    ],
+    "fr": "EUR/CAD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is flat (−0.01%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurgbp": {
     "move": "+0,01 %",
-    "fr": "EUR/GBP est stable (+0,01 %). Manchettes liées : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » (16 h 56) ; « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "EUR/GBP is flat (+0.01%). Related headlines: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions” (16 h 56); “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Le dollar règne en maître au cours d'une semaine marquée par les décis",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-     ],
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "EUR/GBP est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (+0.01%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurjpy": {
     "move": "0,00 %",
-    "fr": "EUR/JPY est stable (0,00 %). Manchettes liées : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » (16 h 56) ; « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "EUR/JPY is flat (0.00%). Related headlines: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions” (16 h 56); “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Le dollar règne en maître au cours d'une semaine marquée par les décis",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-     ],
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "EUR/JPY est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is flat (0.00%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurchf": {
     "move": "0,00 %",
-    "fr": "EUR/CHF est stable (0,00 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "EUR/CHF is flat (0.00%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "EUR/CHF est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is flat (0.00%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "euraud": {
     "move": "−0,01 %",
-    "fr": "EUR/AUD est stable (−0,01 %). Manchettes liées : « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "EUR/AUD is flat (−0.01%). Related headlines: “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "EUR/AUD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is flat (−0.01%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gbpaud": {
     "move": "0,00 %",
-    "fr": "GBP/AUD est stable (0,00 %). Manchettes liées : « Le dollar règne en maître au cours d'une semaine marquée par les décisions sur les taux en Europe, au Royaume-Uni et au Japon » (16 h 56) ; « Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent les perspectives de taux mondiaux pour 2027 » (15 h 50).",
-    "en": "GBP/AUD is flat (0.00%). Related headlines: “Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions” (16 h 56); “Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027” (15 h 50).",
-    "src": [
-     [
-      "Investing.com : Le dollar règne en maître au cours d'une semaine marquée par les décis",
-      "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170"
-     ],
-     [
-      "Investing.com : Les décisions de la Fed, de la BCE, de la BoE et de la BoJ façonnent l",
-      "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579"
-     ]
-    ],
+    "fr": "GBP/AUD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is flat (0.00%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    }
   }
