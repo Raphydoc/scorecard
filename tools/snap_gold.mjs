@@ -74,6 +74,43 @@ async function cot() {
   } catch (e) { console.error('cot parse', e.message); return null; }
 }
 
+// ---------- CFTC : rapport mensuel de participation des banques (Bank Participation Report), or COMEX ----------
+const MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+export function parseBpr(html) {
+  const t = html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
+  const dm = t.match(/REPORT DATE:\s*(\d{1,2})\/(\d{1,2})\/(\d{4})/i);
+  const re = /(?:CMX|COMEX)\s+GOLD\b(?!\s*MICRO)/ig; let m;
+  while ((m = re.exec(t))) {
+    const before = t.slice(Math.max(0, m.index - 12), m.index);
+    if (/MICRO|E-MINI|MINI/i.test(before)) continue;
+    const nums = t.slice(m.index + m[0].length, m.index + m[0].length + 400).match(/-?\d[\d,]*\.?\d*/g);
+    if (!nums || nums.length < 11) continue;
+    const n = nums.map(x => +x.replace(/,/g, ''));
+    // U.S. : nombre, long, %, short, %, intérêt ouvert | non U.S. : nombre, long, %, short, %
+    const r = {usN: n[0], usL: n[1], usS: n[3], oi: n[5], nuN: n[6], nuL: n[7], nuS: n[9]};
+    if (![r.usN, r.nuN].every(v => Number.isInteger(v) && v >= 0 && v < 200) || !(r.oi > 1000)) continue;
+    r.date = dm ? `${dm[3]}-${dm[1].padStart(2, '0')}-${dm[2].padStart(2, '0')}` : null;
+    return r;
+  }
+  return null;
+}
+async function bpr() {
+  const rows = [], now = new Date();
+  for (let k = 0; k < 40; k++) {
+    const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - k, 1));
+    const code = MON[d.getUTCMonth()] + String(d.getUTCFullYear()).slice(2);
+    let t = null;
+    try { const r = await fetch(`https://www.cftc.gov/MarketReports/BankParticipation/dea${code}f`, {headers: UA, signal: AbortSignal.timeout(20000)}); if (r.ok) t = await r.text(); } catch (e) {}
+    const p = t && parseBpr(t);
+    if (p) { if (!p.date) p.date = d.toISOString().slice(0, 10); rows.push(p); }
+    await sleep(300);
+  }
+  if (rows.length < 3) return null;
+  rows.sort((a, b) => a.date < b.date ? -1 : 1);
+  const col = k => rows.map(r => r[k]);
+  return {dates: col('date'), usN: col('usN'), usL: col('usL'), usS: col('usS'), nuN: col('nuN'), nuL: col('nuL'), nuS: col('nuS'), oi: col('oi')};
+}
+
 // ---------- ancien fichier : repli si une source tombe ----------
 let old = null;
 try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) {}
@@ -104,8 +141,10 @@ for (const [k, m] of Object.entries(maps)) {
   });
 }
 const c = await cot();
-const out = {asOf: new Date().toISOString(), dates, s, cot: c || (old && old.cot) || null,
-  fresh: {...fresh, cot: !!c},
-  src: {yahoo: Y, tresor: 'U.S. Treasury, courbes quotidiennes réelle et nominale', cot: 'CFTC, rapport désagrégé, or COMEX (088691)'}};
+console.log('Banques (BPR)…');
+const b = await bpr();
+const out = {asOf: new Date().toISOString(), dates, s, cot: c || (old && old.cot) || null, bpr: b || (old && old.bpr) || null,
+  fresh: {...fresh, cot: !!c, bpr: !!b},
+  src: {yahoo: Y, tresor: 'U.S. Treasury, courbes quotidiennes réelle et nominale', cot: 'CFTC, rapport désagrégé, or COMEX (088691)', bpr: 'CFTC, Bank Participation Report (mensuel), or COMEX'}};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(OUT, dates.length, 'séances ;', Object.entries(out.fresh).filter(([, v]) => !v).map(([k]) => k).join(', ') || 'toutes les sources à jour');
