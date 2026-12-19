@@ -187,9 +187,22 @@ const EA = 'geo=EA';
 // --- Australie, Suisse, Japon, Nouvelle-Zélande, Chine : pages et API officielles ---
 const BH = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'text/html,application/xhtml+xml,text/csv,*/*'};
 async function page(url, enc) {
-  try { const r = await fetch(url, {headers: BH, signal: AbortSignal.timeout(25000)}); if (!r.ok) { DBG.push('HTTP ' + r.status + ' ' + url.slice(0, 90)); return null; }
-    return enc ? new TextDecoder(enc).decode(await r.arrayBuffer()) : await r.text(); }
-  catch (e) { DBG.push('erreur ' + e.message + ' ' + url.slice(0, 90)); return null; }
+  for (let i = 0; i < 2; i++) {
+    try { const r = await fetch(url, {headers: BH, signal: AbortSignal.timeout(25000)}); if (!r.ok) { DBG.push('HTTP ' + r.status + ' ' + url.slice(0, 90)); return null; }
+      return enc === 'buf' ? Buffer.from(await r.arrayBuffer()) : enc ? new TextDecoder(enc).decode(await r.arrayBuffer()) : await r.text(); }
+    catch (e) { if (i) DBG.push('erreur ' + e.message + ' ' + url.slice(0, 90)); else await new Promise(r => setTimeout(r, 5000)); }
+  }
+  return null;
+}
+import {createRequire} from 'node:module';
+const req = createRequire(import.meta.url);
+const lib = n => { try { return req(n); } catch (e) { DBG.push('module manquant : ' + n); return null; } };
+async function jpTokyo() {  // IPC de Tokyo : la période est sur la page, les chiffres dans le PDF du mois
+  const h = await page('https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html', 'shift_jis'); const p = h && txt(h).match(/(\d{4})年（令和\d+年）(\d{1,2})月分/); if (!p) { DBG.push('Tokyo : période introuvable'); return null; }
+  const pdf = lib('pdf-parse/lib/pdf-parse.js'), b = pdf && await page('https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf', 'buf'); if (!b) return null;
+  const x = (await pdf(b, {max: 2})).text.replace(/\s+/g, ' '), m = x.match(/生鮮食品を除く総合指数\s*は\s*[\d.]+\s*前年同月比は\s*(-?[\d.]+)\s*[％%]\s*の\s*(上昇|下落)/);
+  if (!m) { DBG.push('Tokyo : chiffre introuvable dans le PDF'); return null; }
+  return [[ym(p[1], +p[2]), (m[2] === '下落' ? -1 : 1) * +m[1]]];
 }
 const txt = s => s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
 const ym = (y, m) => `${y}-${String(m).padStart(2, '0')}-01`;
@@ -247,8 +260,13 @@ async function nzRel(kind) {  // Stats NZ : communiqué trimestriel (IPC ou marc
     const x = t.replace(/\\u2013/g, '-').replace(/&quot;/g, '"');
     let v = null;
     if (kind === 'cpi') { const d = (x.match(/<meta name="description" content="([^"]*)"/) || [])[1] || ''; const r = d.match(/(increased|decreased|rose|fell|was unchanged)(?: by)? (\d+(?:\.\d+)?) percent in the \w+ \d{4} quarter/) || (/unchanged/.test(d) ? [0, 'unchanged', '0'] : null); if (r) v = (/decreas|fell/.test(r[1]) ? -1 : 1) * +r[2]; }
-    else { const r = txt(x).match(/employment(?: rate)?[^.]{0,60}?(increased|decreased|rose|fell|was unchanged|grew|declined)[^.]{0,30}?(\d+(?:\.\d+)?) percent/i) || txt(x).match(/(?:number of )?employed (?:people|persons)[^.]{0,60}?(increased|decreased|rose|fell|grew|declined)[^.]{0,30}?(\d+(?:\.\d+)?) percent/i);
-      if (r && !/rate/.test(r[0].slice(0, 20))) v = (/decreas|fell|declin/.test(r[1]) ? -1 : 1) * +r[2]; else DBG.push('Stats NZ emploi : ' + (r ? r[0].slice(0, 120) : 'phrase introuvable')); }
+    else {  // emploi : fichier Excel de l'enquête (tableau 1, total désaisonnalisé), variation trimestrielle
+      const u = (x.replace(/\\\//g, '/').match(/\/assets\/[^"]*household-labour-force-survey-[a-z]+-\d{4}-quarter\.xlsx/) || [])[0];
+      const XLSX = lib('xlsx'), b = u && XLSX && await page('https://www.stats.govt.nz' + u, 'buf');
+      if (b) { const R = XLSX.utils.sheet_to_json(XLSX.read(b).Sheets['Table 1'], {header: 1}); const i0 = R.findIndex(r => String(r[0] || '').trim() === 'Total');
+        const E = R.slice(i0 + 1).filter(r => /^[A-Z][a-z]{2}$/.test(String(r[1] || '').trim()) && !isNaN(+r[2])).map(r => +r[2]);
+        if (i0 > 0 && E.length > 1) v = (E[E.length - 1] / E[E.length - 2] - 1) * 100; else DBG.push('Stats NZ emploi : tableau illisible'); }
+      else DBG.push('Stats NZ emploi : fichier introuvable'); }
     if (v != null) return [[ym(y, m - 2), v]];
   }
   return null;
@@ -270,7 +288,7 @@ const FX = [
   {k: 'au_unemp', c: 'AUD', ff: {'Unemployment Rate': 'level'}, get: () => absLF('M13'), d: 1, lag: [0, 2], src: 'ABS'},
   {k: 'ch_cpi', c: 'CHF', ff: {'CPI y/y': 'level', 'CPI m/m': 'mom'}, get: c => bfsCPI(c), d: 1, lag: [0, 2], src: 'OFS (Suisse)', one: true, label: {mom: 'Inflation (CPI) MoM'}},
   {k: 'jp_cpi', c: 'JPY', ff: {'National Core CPI y/y': 'level'}, re: /National.*CPI y\/y/, get: () => jpPage('https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html', /生鮮食品を除く総合指数\s*は\s*[\d.]+\s*前年同月比は\s*(-?[\d.]+)\s*[％%]\s*の(上昇|下落)/), d: 1, lag: [0, 2], src: 'Bureau des statistiques du Japon', one: true},
-  {k: 'jp_tokyo', c: 'JPY', ff: {'Tokyo Core CPI y/y': 'level'}, re: /Tokyo.*CPI y\/y/, get: () => jpPage('https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html', /生鮮食品を除く総合指数\s*は\s*[\d.]+\s*前年同月比は\s*(-?[\d.]+)\s*[％%]\s*の(上昇|下落)/), d: 1, lag: [0, 1], src: 'Bureau des statistiques du Japon', one: true},
+  {k: 'jp_tokyo', c: 'JPY', ff: {'Tokyo Core CPI y/y': 'level'}, re: /Tokyo.*CPI y\/y/, get: () => jpTokyo(), d: 1, lag: [0, 1], src: 'Bureau des statistiques du Japon', one: true},
   {k: 'jp_unemp', c: 'JPY', ff: {'Unemployment Rate': 'level'}, get: () => jpPage('https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html', /完全失業率（季節調整値）は\s*(\d+(?:\.\d+)?)\s*[％%]()/), d: 1, lag: [0, 2], src: 'Bureau des statistiques du Japon', one: true},
   {k: 'jp_gdp', c: 'JPY', ff: {'Prelim GDP q/q': 'level', 'Final GDP q/q': 'level', 'GDP q/q': 'level'}, get: () => esriGDP(), d: 1, lag: [1, 6], rev: true, src: 'Cabinet Office (Japon)'},
   {k: 'nz_cpi', c: 'NZD', ff: {'CPI q/q': 'level'}, get: () => nzRel('cpi'), d: 1, lag: [1, 6], src: 'Stats NZ', one: true},

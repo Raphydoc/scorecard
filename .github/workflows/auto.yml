@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Outils de lecture (PDF, Excel)
+        run: npm i --no-save --no-audit --no-fund pdf-parse@1.1.1 xlsx@0.18.5 || true
       - name: Données US, COT, Fed, foule IG, pourquoi ça bouge, recap
         run: node tools/auto_data.mjs
       - name: Enregistrer
