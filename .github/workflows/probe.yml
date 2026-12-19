@@ -11,6 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: '20'}
+      - run: npm i --no-save --no-audit --no-fund pdf-parse@1.1.1 xlsx@0.18.5
       - run: node tools/probe.mjs
       - run: |
           git config user.name scorecard-bot; git config user.email scorecard-bot@users.noreply.github.com
