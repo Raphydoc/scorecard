@@ -44,7 +44,7 @@ select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;m
 <header class="bar"><div class="wrap">
   <a class="logo" href="../portail/"><span class="mark">Au</span>Gold Terminal</a>
   <nav aria-label="Mes outils"><a href="../portail/">Portail</a><a href="../">Scorecard macro</a><a href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">Mes finances</a></nav>
-  <div class="jump"><a href="#jauge">Jauge</a><a href="#comparer">Comparer</a><a href="#correl">Corrélations</a><a href="#cot">COT</a><a href="#ratios">Ratios</a><a href="#perf">Performance</a><a href="#devises">Devises</a><a href="#vol">Volatilité et flux</a><a href="#saison">Saisonnalité</a><a href="#nouvelles">Nouvelles</a></div>
+  <div class="jump"><a href="#jauge">Jauge</a><a href="#filtre">Ton filtre</a><a href="#comparer">Comparer</a><a href="#histo">Jauge dans le temps</a><a href="#correl">Corrélations</a><a href="#cot">COT</a><a href="#ratios">Ratios</a><a href="#gdxu">GDXU</a><a href="#perf">Performance</a><a href="#devises">Devises</a><a href="#mois">Mois par mois</a><a href="#repli">Repli et distribution</a><a href="#vol">Volatilité et flux</a><a href="#saison">Saisonnalité</a><a href="#nouvelles">Nouvelles</a></div>
 </div></header>
 
 <style>
@@ -65,7 +65,7 @@ select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;m
 .track i{position:absolute;top:0;bottom:0;border-radius:6px;transition:all .4s}
 .fr input[type=range]{width:100%;accent-color:var(--gold)}
 .fr label{font-size:11px;color:var(--mu);display:grid;gap:0}
-@media(max-width:640px){.fr{grid-template-columns:minmax(0,1fr) 3.4em;}.fr .track{grid-column:1/-1;grid-row:2}.fr label{grid-column:1/-1}}
+@media(max-width:640px){.fr{grid-template-columns:minmax(0,1fr) 3.4em;gap:6px 10px}.fr .track{grid-column:1/-1;grid-row:2}.fr label{grid-column:1/-1;display:flex;align-items:center;gap:8px;white-space:nowrap}.fr label input{flex:1}}
 .synth{margin-top:14px;padding:14px 16px;border-left:3px solid var(--gold);background:var(--panel2);border-radius:0 8px 8px 0;font-size:15px}
 .synth p{margin:0 0 8px}.synth p:last-child{margin:0}
 .reset{background:none;border:1px solid var(--line);border-radius:8px;min-height:36px;padding:0 12px;cursor:pointer;color:var(--mu);font-size:13px}
@@ -109,6 +109,13 @@ section.blk h2{font-size:clamp(24px,3vw,32px)}
 label.chk{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mu);min-height:40px;cursor:pointer}
 label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 </style>
+<section class="blk" id="filtre"><div class="wrap"><div class="box">
+  <div class="shead"><div><h2>Ton filtre et les indicateurs du jour</h2><p class="lead">En unité quotidienne. Ta règle : acheter seulement au-dessus de la 10 DMA. Le tableau te dit d'un coup d'œil si le filtre est ouvert pour l'or, les mines et GDXU.</p></div></div>
+  <div class="stats" id="filtS" style="margin:0 0 12px"></div>
+  <div class="scroll"><table class="mx n"><thead><tr><th>Actif</th><th>Filtre 10 DMA</th><th>Écart à la 10 j</th><th>RSI 14</th><th>Stoch RSI</th><th>Écart à la 50 j</th><th>Écart à la 200 j</th><th>Tendance</th></tr></thead><tbody id="techB"></tbody></table></div>
+  <p class="lead" style="font-size:13px">RSI et Stoch RSI calculés sur les clôtures quotidiennes. Sur ton graphique de 2 minutes, les valeurs sont différentes.</p>
+</div></div></section>
+
 <section class="blk" id="comparer"><div class="wrap"><div class="box">
   <div class="shead"><div><h2>Comparer l'or à un moteur</h2><p class="lead">L'or en % depuis le début de la période (axe de gauche), comparé au moteur choisi (axe de droite). Coche « Même échelle » pour mettre les deux courbes en % sur un seul axe. Survole le graphique pour lire les valeurs d'une journée.</p></div></div>
   <div class="ctl">
@@ -123,6 +130,14 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
   <h3 style="font-size:20px;margin:22px 0 4px">Corrélation glissante</h3>
   <div class="ctl"><p class="lead" style="margin:0;flex:1 1 300px">Comment le lien entre l'or et ce moteur évolue dans le temps. Proche de −1 : ils bougent à l'opposé. Proche de +1 : ensemble.</p><div class="seg" id="rwin"><button data-v="20" aria-pressed="false">20 j</button><button data-v="60" aria-pressed="true">60 j</button><button data-v="120" aria-pressed="false">120 j</button></div></div>
   <div class="chartw" style="margin-top:8px"><svg id="rc" style="height:200px" aria-label="Corrélation glissante"></svg><div class="tip" id="tip2"></div></div>
+</div></div></section>
+
+<section class="blk" id="histo"><div class="wrap"><div class="box">
+  <div class="shead"><div><h2>La jauge dans le temps</h2><p class="lead">Le score de la jauge recalculé pour chaque journée passée, avec tes poids et ton horizon actuels, comparé à l'or. Le tableau montre ce que l'or a fait <b>après</b> chaque niveau de score.</p></div><div class="seg" id="hper"></div></div>
+  <div class="chartw"><svg id="hC" aria-label="Score de la jauge et or dans le temps"></svg><div class="tip" id="tip5"></div></div>
+  <div class="legend"><span><i style="background:var(--c3)"></i>Score de la jauge (axe de gauche)</span><span><i style="background:var(--gold)"></i>Or, % depuis le début (axe de droite)</span></div>
+  <div class="scroll" style="margin-top:14px"><table class="mx n"><thead><tr><th>Score ce jour-là</th><th>Jours</th><th>Or 20 jours après</th><th>Hausse après 20 j</th><th>Or 60 jours après</th><th>Hausse après 60 j</th></tr></thead><tbody id="hB"></tbody></table></div>
+  <p class="lead" id="hNote" style="font-size:13px"></p>
 </div></div></section>
 
 <style>
@@ -164,6 +179,13 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
   <div class="cards" id="ratC"></div>
 </div></section>
 
+<section class="blk" id="gdxu"><div class="wrap"><div class="box">
+  <div class="shead"><div><h2>GDXU face à 3 × GDX</h2><p class="lead">GDXU vise 3 fois le mouvement <b>quotidien</b> des mines, pas 3 fois le mouvement sur une longue période. Quand le marché zigzague, l'écart grandit : c'est l'érosion du levier. Garde-le en tête si tu gardes une position plusieurs jours.</p></div><div class="seg" id="gper"></div></div>
+  <div class="chartw"><svg id="gC" aria-label="GDXU comparé à 3 fois GDX"></svg><div class="tip" id="tip6"></div></div>
+  <div class="legend" id="gLeg"></div>
+  <div class="stats" id="gS"></div>
+</div></div></section>
+
 <style>
 .pt th[data-c]{cursor:pointer;user-select:none}.pt th[aria-sort]::after{content:" ▾";color:var(--gold)}.pt th[aria-sort=ascending]::after{content:" ▴"}
 .pt td.g{font-weight:600;color:var(--gold)}
@@ -177,6 +199,26 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
   <div class="shead"><div><h2>L'or dans ta devise</h2><p class="lead">Le rendement de l'or n'est pas le même selon la monnaie. Si le dollar américain baisse, l'or en dollars canadiens monte moins que l'or en dollars américains.</p></div></div>
   <div class="scroll"><table class="mx n"><thead><tr><th>Devise</th><th>1 sem.</th><th>1 mois</th><th>3 mois</th><th>Depuis janv.</th><th>1 an</th><th>3 ans</th></tr></thead><tbody id="fxB"></tbody></table></div>
 </div></div></section>
+
+<style>
+.heat td{padding:6px 4px;text-align:center;font-size:13px}.heat th{text-align:center}.heat td:first-child,.heat th:first-child{text-align:left}
+.heat .hc{display:block;border-radius:4px;padding:5px 2px;min-width:3.4em}
+.hist{display:flex;align-items:flex-end;gap:1px;height:170px;margin-top:10px}
+.hist i{flex:1;border-radius:2px 2px 0 0;min-height:1px}
+.hax{display:flex;justify-content:space-between;font-size:11px;color:var(--mu);margin-top:4px}
+</style>
+<section class="blk" id="mois"><div class="wrap"><div class="box">
+  <div class="shead"><div><h2>L'or mois par mois</h2><p class="lead">Rendement de chaque mois depuis 5 ans. Bleu : hausse, rouge : baisse. Plus la couleur est forte, plus le mouvement est gros.</p></div></div>
+  <div class="scroll"><table class="mx heat n"><thead><tr id="heatH"></tr></thead><tbody id="heatB"></tbody></table></div>
+</div></div></section>
+
+<section class="blk" id="repli"><div class="wrap two">
+  <div class="box"><h2 style="font-size:26px">Repli depuis le sommet</h2><p class="lead">De combien l'or est sous son plus haut des 5 dernières années, jour après jour.</p>
+    <div class="chartw" style="margin-top:8px"><svg id="ddC" style="height:220px" aria-label="Repli de l'or depuis son sommet"></svg><div class="tip" id="tip7"></div></div><div class="stats" id="ddS"></div></div>
+  <div class="box"><h2 style="font-size:26px">Taille des mouvements quotidiens</h2><p class="lead">Répartition des variations quotidiennes de l'or. La barre dorée est la dernière séance.</p>
+    <div class="seg" id="dper" style="margin-top:10px"><button data-v="252" aria-pressed="true">1 an</button><button data-v="756" aria-pressed="false">3 ans</button><button data-v="9999" aria-pressed="false">5 ans</button></div>
+    <div class="hist" id="dH" role="img" aria-label="Histogramme des rendements quotidiens"></div><div class="hax"><span>−4 % ou moins</span><span>0</span><span>+4 % ou plus</span></div><div class="stats" id="dS"></div></div>
+</div></section>
 
 <style>
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
@@ -277,11 +319,11 @@ function lineChart(svg,tip,get){
     const cfg=get();if(!cfg)return;const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
     const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1),fmtR=v=>v.toFixed(2)}=cfg,n=x.length;if(n<2)return;
     const pl=R.length?48:6,pr=58,pt=10,pb=22,X=i=>pl+i/(n-1)*(w-pl-pr);
-    const rng=ss=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band){lo=Math.min(lo,band[0]);hi=Math.max(hi,band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
-    const [l0,l1]=rng(L),[r0,r1]=R.length?rng(R):[0,1];
+    const rng=(ss,isL)=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band&&isL){lo=Math.max(Math.min(lo,0),band[0]);hi=Math.min(Math.max(hi,0),band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
+    const [l0,l1]=rng(L,1),[r0,r1]=R.length?rng(R,0):[0,1];
     const YL=v=>pt+(l1-v)/(l1-l0)*(h-pt-pb),YR=v=>pt+(r1-v)/(r1-r0)*(h-pt-pb);
     const mu=css('--mu'),ln=css('--line');let g='';
-    if(band)g+=`<rect x="${pl}" width="${w-pl-pr}" y="${YL(band[1])}" height="${YL(band[0])-YL(band[1])}" fill="${css('--panel2')}" opacity=".6"/>`;
+    if(band)g+=`<rect x="${pl}" width="${w-pl-pr}" y="${YL(Math.min(band[1],l1))}" height="${YL(Math.max(band[0],l0))-YL(Math.min(band[1],l1))}" fill="${css('--panel2')}" opacity=".6"/>`;
     for(let k=0;k<=4;k++){const v=l0+(l1-l0)*k/4,y=YL(v);g+=`<line x1="${pl}" x2="${w-pr}" y1="${y}" y2="${y}" stroke="${ln}" stroke-width="1"/><text x="${R.length?pl-6:w-pr+6}" y="${y+4}" font-size="10" text-anchor="${R.length?'end':'start'}" fill="${L[0]?L[0].c:mu}">${esc(fmtL(v))}</text>`}
     if(R.length)for(let k=0;k<=4;k++){const v=r0+(r1-r0)*k/4;g+=`<text x="${w-pr+6}" y="${YR(v)+4}" font-size="10" fill="${R[0].c}">${esc(fmtR(v))}</text>`}
     if(zero)g+=`<line x1="${pl}" x2="${w-pr}" y1="${YL(0)}" y2="${YL(0)}" stroke="${mu}" stroke-dasharray="3 4"/>`;
@@ -307,17 +349,22 @@ function segBind(el,on){el.onclick=e=>{const b=e.target.closest('button');if(!b)
 const stat=(l,v,c='')=>`<div><span>${esc(l)}</span><b class="n ${c}">${esc(v)}</b></div>`;
 
 /* ---------- jauge ---------- */
+function chgAt(a,i,n,t){const v=valAt(a,i),p=valAt(a,i-n);if(v==null||p==null||i-n<0)return null;return t==='rate'?v-p:(v/p-1)*100}
+let COTI=null;
+function cotIdx(){if(COTI)return COTI;const c=G.cot;COTI=[];if(!c)return COTI;const p=c.mmL.map((l,i)=>(l-c.mmS[i])/c.oi[i]*100);let j=-1;G.dates.forEach((d,i)=>{while(j+1<c.dates.length&&c.dates[j+1]<=d)j++;COTI[i]=j>=25?pctRank(p.slice(0,j+1),p[j]):null});return COTI}
+function sma(a,i,n){let s=0,k=0;for(let j=Math.max(0,i-n+1);j<=i;j++)if(a[j]!=null){s+=a[j];k++}return k>=n*.8?s/k:null}
 const FAC=[
-  {k:'ry',n:'Taux réel 10 ans',s:'baisse = favorable',calc:h=>{const c=chgN(G.s.ry10||[],h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.5:.25)),raw:c}}},
-  {k:'usd',n:'Dollar (DXY)',s:'baisse = favorable',calc:h=>{const c=chgN(G.s.dxy||[],h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(-c/(h>30?4:2)),raw:c}}},
-  {k:'fed',n:'Taux 2 ans (Fed)',s:'baisse = favorable',calc:h=>{const c=chgN(G.s.y2||[],h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.6:.3)),raw:c}}},
-  {k:'cot',n:'Fonds spéculatifs (COT)',s:'très acheteurs = contraire',calc:()=>{const c=G.cot;if(!c)return{v:'—',sc:0,raw:null};const p=c.mmL.map((l,i)=>(l-c.mmS[i])/c.oi[i]*100),r=pctRank(p,p[p.length-1]);return{v:r+'e centile',sc:cl((50-r)/40),raw:r}}},
-  {k:'mines',n:'Mines contre or',s:'mines plus fortes = favorable',calc:h=>{const c=chgN(ratio('mg'),h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(c/(h>30?10:5)),raw:c}}},
-  {k:'peur',n:'Peur (VIX)',s:'hausse = favorable (refuge)',calc:h=>{const c=chgN(G.s.vix||[],h,'rate');return{v:sg(c,1,' pt'),sc:c==null?0:cl(c/(h>30?8:5)),raw:c}}},
-  {k:'tend',n:'Tendance de l\u2019or',s:'écart à la moyenne de 50 jours',calc:()=>{const a=G.s.gold,i=lastIdx(a),w=a.slice(Math.max(0,i-49),i+1).filter(x=>x!=null),m=w.reduce((s,v)=>s+v,0)/w.length,c=(a[i]/m-1)*100;return{v:sg(c,1,' %'),sc:cl(c/5),raw:c}}}];
+  {k:'ry',n:'Taux réel 10 ans',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.ry10||[],i,h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.5:.25)),raw:c}}},
+  {k:'usd',n:'Dollar (DXY)',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.dxy||[],i,h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(-c/(h>30?4:2)),raw:c}}},
+  {k:'fed',n:'Taux 2 ans (Fed)',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.y2||[],i,h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.6:.3)),raw:c}}},
+  {k:'cot',n:'Fonds spéculatifs (COT)',s:'très acheteurs = contraire',calc:(h,i)=>{const r=cotIdx()[i];return r==null?{v:'—',sc:0,raw:null}:{v:r+'e centile',sc:cl((50-r)/40),raw:r}}},
+  {k:'mines',n:'Mines contre or',s:'mines plus fortes = favorable',calc:(h,i)=>{const c=chgAt(ratio('mg'),i,h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(c/(h>30?10:5)),raw:c}}},
+  {k:'peur',n:'Peur (VIX)',s:'hausse = favorable (refuge)',calc:(h,i)=>{const c=chgAt(G.s.vix||[],i,h,'rate');return{v:sg(c,1,' pt'),sc:c==null?0:cl(c/(h>30?8:5)),raw:c}}},
+  {k:'tend',n:'Tendance de l\u2019or',s:'écart à la moyenne de 50 jours',calc:(h,i)=>{const a=G.s.gold,m=sma(a,i,50),v=valAt(a,i);if(m==null||v==null)return{v:'—',sc:0,raw:null};const c=(v/m-1)*100;return{v:sg(c,1,' %'),sc:cl(c/5),raw:c}}}];
+function scoreAt(i){const tw=FAC.reduce((a,f)=>a+(W[f.k]??1),0)||1;return Math.round(FAC.reduce((a,f)=>a+f.calc(HZ,i).sc*(W[f.k]??1),0)/tw*100)}
 let HZ=+store.get('hz',20),W=store.get('w',{});
 function gauge(){
-  const R=FAC.map(f=>({...f,...f.calc(HZ),w:W[f.k]??1}));const tw=R.reduce((a,f)=>a+f.w,0)||1;
+  const R=FAC.map(f=>({...f,...f.calc(HZ,N()-1),w:W[f.k]??1}));const tw=R.reduce((a,f)=>a+f.w,0)||1;
   const g=Math.round(R.reduce((a,f)=>a+f.sc*f.w,0)/tw*100);
   $('needle').style.transform=`rotate(${g*.9}deg)`;$('gscore').textContent=(g>0?'+':'')+g;
   const vd=g>=40?['Vent très favorable','pos']:g>=15?['Vent favorable','pos']:g<=-40?['Vent très contraire','neg']:g<=-15?['Vent contraire','neg']:['Neutre',''];
@@ -326,6 +373,7 @@ function gauge(){
   R.forEach(f=>{const el=$('f-'+f.k),w=Math.abs(f.sc)*50;el.querySelector('[data-v]').textContent=f.v;const i=el.querySelector('i');i.style.left=(f.sc>=0?50:50-w)+'%';i.style.width=w+'%';i.style.background=f.sc>=0?'var(--pos)':'var(--neg)';
     const s=el.querySelector('[data-s]');s.textContent=sg(f.sc,2);s.className='n '+(f.sc>.05?'pos':f.sc<-.05?'neg':'mu');el.querySelector('[data-w]').value=f.w;el.querySelector('[data-wl]').textContent='×'+f.w;el.style.opacity=f.w?1:.45});
   synth(R,g);
+  if(typeof histo==='function'){clearTimeout(gauge.t);gauge.t=setTimeout(histo,250)}
 }
 function synth(R,g){
   const f=k=>R.find(x=>x.k===k).raw,out=[],h=HZ+' jours';
@@ -337,6 +385,7 @@ function synth(R,g){
   if(mi!=null)out.push(`Les mines (GDX) ${mi>=0?'font mieux':'font moins bien'} que l\u2019or de ${Math.abs(mi).toFixed(1)} % : ${mi>=0?'elles confirment le mouvement':'elles ne le confirment pas'}.`);
   if(vi!=null)out.push(`Le VIX a ${vi>=0?'monté':'baissé'} de ${Math.abs(vi).toFixed(1)} pt : ${vi>=0?'la nervosité peut ramener des achats de refuge':'les marchés sont calmes, peu de demande de refuge'}.`);
   if(te!=null)out.push(`L\u2019or est ${te>=0?'au-dessus':'en dessous'} de sa moyenne de 50 jours (${sg(te,1,' %')}).`);
+  {const a=G.s.gold,i=lastIdx(a),m=sma(a,i,10);if(m)out.push(`Côté filtre : l\u2019or est ${a[i]>=m?'au-dessus':'en dessous'} de sa 10 DMA quotidienne (${sg((a[i]/m-1)*100,1,' %')}), donc ton filtre est ${a[i]>=m?'ouvert':'fermé'}.`)}
   const act=R.filter(x=>x.w),top=act.length?[...act].sort((a,b)=>Math.abs(b.sc*b.w)-Math.abs(a.sc*a.w))[0]:null;
   $('synth').innerHTML=`<p><b>Synthèse automatique :</b> ${g>=15?'le contexte est porteur pour l\u2019or':g<=-15?'le contexte joue contre l\u2019or':'les forces s\u2019équilibrent'} (score ${g>0?'+':''}${g}).${top?` La force la plus marquée en ce moment : <b>${esc(top.n)}</b>.`:''}</p><p>${out.map(esc).join(' ')}</p><p class="mu" style="font-size:13px">Texte généré à partir des données. Ce n\u2019est pas un conseil financier.</p>`;
 }
@@ -470,6 +519,82 @@ function news(){
   $('evts').innerHTML=ev.length?ev.map(e=>`<span>${esc(new Date(e.date).toLocaleString('fr-CA',{weekday:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}))}</span><span>${esc(e.title)}${e.forecast?` <span class="mu">(prévu ${esc(e.forecast)})</span>`:''}</span>`).join(''):'<span></span><span class="mu">Plus rien de majeur d\u2019ici la fin de la semaine.</span>';
 }
 
+
+/* ---------- filtre 10 DMA et indicateurs ---------- */
+function rsiArr(a,n=14){const r=Array(a.length).fill(null);let g=0,l=0,k=0,prev=null,st=false;for(let i=0;i<a.length;i++){const v=a[i];if(v==null)continue;if(prev==null){prev=v;continue}const ch=v-prev;prev=v;if(!st){g+=Math.max(ch,0);l+=Math.max(-ch,0);if(++k===n){g/=n;l/=n;st=true;r[i]=l===0?100:100-100/(1+g/l)}continue}g=(g*(n-1)+Math.max(ch,0))/n;l=(l*(n-1)+Math.max(-ch,0))/n;r[i]=l===0?100:100-100/(1+g/l)}return r}
+function stochK(r,n=14,s=3){const raw=r.map((v,i)=>{if(v==null)return null;const w=r.slice(Math.max(0,i-n+1),i+1).filter(x=>x!=null);if(w.length<n)return null;const mn=Math.min(...w),mx=Math.max(...w);return mx===mn?50:(v-mn)/(mx-mn)*100});return raw.map((v,i)=>{const w=raw.slice(Math.max(0,i-s+1),i+1);return w.length===s&&w.every(x=>x!=null)?w.reduce((a,b)=>a+b,0)/s:null})}
+function tech(){
+  const A=[['gold','Or'],['silver','Argent'],['gdx','Mines (GDX)'],['gdxj','Petites mines (GDXJ)'],['gdxu','GDXU (×3)'],['dxy','Dollar (DXY)']].filter(([k])=>G.s[k]);
+  const rows=A.map(([k,n])=>{const a=G.s[k],i=lastIdx(a),v=a[i],m10=sma(a,i,10),m50=sma(a,i,50),m200=sma(a,i,200),r=rsiArr(a),K=stochK(r);
+    const d=m=>m?(v/m-1)*100:null,t=m50&&m200?(v>m50&&m50>m200?['Haussière','pos']:v<m50&&m50<m200?['Baissière','neg']:['Mixte','mu']):['—','mu'];
+    return{k,n,d10:d(m10),rsi:r[i],k:K[i],d50:d(m50),d200:d(m200),t}});
+  $('techB').innerHTML=rows.map(x=>`<tr><td>${esc(x.n)}</td><td class="${x.d10>=0?'pos':'neg'}">${x.d10==null?'—':x.d10>=0?'✓ au-dessus':'✗ en dessous'}</td><td>${sg(x.d10,1,' %')}</td><td class="${x.rsi>=70?'neg':x.rsi<=30?'pos':''}">${x.rsi==null?'—':x.rsi.toFixed(1)}</td><td class="${x.k>=80?'neg':x.k<=20?'pos':''}">${x.k==null?'—':x.k.toFixed(0)}</td><td class="${x.d50>=0?'pos':'neg'}">${sg(x.d50,1,' %')}</td><td class="${x.d200>=0?'pos':'neg'}">${sg(x.d200,1,' %')}</td><td class="${x.t[1]}">${x.t[0]}</td></tr>`).join('');
+  const g=rows.find(x=>x.n==='Or'),u=rows.find(x=>x.n==='GDXU (×3)'),open=rows.filter(x=>x.d10>=0).length;
+  $('filtS').innerHTML=(g?stat('Or : filtre 10 DMA',g.d10>=0?'Ouvert':'Fermé',g.d10>=0?'pos':'neg'):'')+(u?stat('GDXU : filtre 10 DMA',u.d10>=0?'Ouvert':'Fermé',u.d10>=0?'pos':'neg'):'')+stat('Actifs au-dessus de leur 10 DMA',open+' sur '+rows.length)+(g?stat('RSI 14 quotidien de l\u2019or',g.rsi==null?'—':g.rsi.toFixed(1)):'');
+}
+
+/* ---------- la jauge dans le temps ---------- */
+let HP=+store.get('hp',756),HS=null;
+const BK=[['Très contraire (−40 ou moins)',s=>s<=-40],['Contraire (−39 à −15)',s=>s>-40&&s<=-15],['Neutre (−14 à +14)',s=>s>-15&&s<15],['Favorable (+15 à +39)',s=>s>=15&&s<40],['Très favorable (+40 ou plus)',s=>s>=40]];
+function histo(){
+  if(!G)return;const n=N(),a=G.s.gold;HS=G.dates.map((_,i)=>i<60?null:scoreAt(i));
+  const fw=k=>a.map((v,i)=>i+k<n&&v!=null&&a[i+k]!=null?(a[i+k]/v-1)*100:null),f20=fw(20),f60=fw(60);
+  const avg=x=>x.length?x.reduce((s,v)=>s+v,0)/x.length:null;
+  $('hB').innerHTML=BK.map(([l,t])=>{const ix=HS.map((s,i)=>s!=null&&t(s)?i:-1).filter(i=>i>=0),a20=ix.map(i=>f20[i]).filter(v=>v!=null),a60=ix.map(i=>f60[i]).filter(v=>v!=null),m20=avg(a20),m60=avg(a60);
+    return`<tr><td>${l}</td><td>${ix.length}</td><td class="${m20==null?'mu':m20>=0?'pos':'neg'}">${sg(m20,2,' %')}</td><td>${a20.length?Math.round(a20.filter(v=>v>0).length/a20.length*100)+' %':'—'}</td><td class="${m60==null?'mu':m60>=0?'pos':'neg'}">${sg(m60,2,' %')}</td><td>${a60.length?Math.round(a60.filter(v=>v>0).length/a60.length*100)+' %':'—'}</td></tr>`}).join('');
+  const all20=f20.filter((v,i)=>v!=null&&HS[i]!=null);
+  $('hNote').textContent=`Pour comparer : sur toute la période, l\u2019or a fait ${sg(avg(all20),2,' %')} en moyenne sur 20 jours, et a monté ${all20.length?Math.round(all20.filter(v=>v>0).length/all20.length*100):'—'} % du temps. Les journées se chevauchent et la période ne couvre que 5 ans : c\u2019est un indice, pas une preuve. Le COT n\u2019entre dans le score qu\u2019à partir de 26 semaines d\u2019historique.`;
+  hC();
+}
+const hC=lineChart($('hC'),$('tip5'),()=>{
+  if(!G||!HS)return null;const n=N(),i0=Math.max(60,n-1-HP),a=G.s.gold,b=valAt(a,i0);
+  return{x:G.dates.slice(i0),L:[{n:'Score',v:HS.slice(i0),c:css('--c3'),f:v=>(v>0?'+':'')+v}],R:[{n:'Or',v:a.slice(i0).map(v=>v==null?null:(v/b-1)*100),c:css('--gold'),f:v=>sg(v,1,' %')}],zero:true,band:[-100,100],fmtL:v=>Math.round(v)+'',fmtR:v=>v.toFixed(0)+' %'};
+});
+
+/* ---------- GDXU contre 3 × GDX ---------- */
+let GP=+store.get('gp',252);
+const gC=lineChart($('gC'),$('tip6'),()=>{
+  if(!G||!G.s.gdxu||!G.s.gdx)return null;const n=N(),u=G.s.gdxu,x=G.s.gdx;let i0=Math.max(0,n-1-GP);while(i0<n&&(u[i0]==null||x[i0]==null))i0++;
+  const bu=u[i0],bx=x[i0],U=[],X3=[],T=[];let th=1;
+  for(let i=i0;i<n;i++){if(i>i0&&x[i]!=null&&valAt(x,i-1))th*=1+3*(x[i]/valAt(x,i-1)-1);U.push(u[i]==null?null:(u[i]/bu-1)*100);X3.push(x[i]==null?null:3*(x[i]/bx-1)*100);T.push((th-1)*100)}
+  gC.last={U,X3,T,i0};
+  return{x:G.dates.slice(i0),L:[{n:'GDXU (réel)',v:U,c:css('--gold'),f:v=>sg(v,1,' %'),w:2.4},{n:'3 × le rendement de GDX sur la période',v:X3,c:css('--c2'),f:v=>sg(v,1,' %')},{n:'3 × GDX chaque jour (théorique)',v:T,c:css('--c3'),f:v=>sg(v,1,' %')}],zero:true,fmtL:v=>v.toFixed(0)+' %'};
+});
+function gdxu(){
+  if(!G.s.gdxu){$('gS').innerHTML='<p class="mu">GDXU indisponible.</p>';return}
+  gC();const L=gC.last;if(!L)return;const u=L.U[lastIdx(L.U)],x3=L.X3[lastIdx(L.X3)],t=L.T[L.T.length-1];
+  $('gLeg').innerHTML=`<span><i style="background:${css('--gold')}"></i>GDXU (réel)</span><span><i style="background:${css('--c2')}"></i>3 × le rendement de GDX sur la période</span><span><i style="background:${css('--c3')}"></i>3 × GDX chaque jour (théorique)</span>`;
+  $('gS').innerHTML=stat('GDXU sur la période',sg(u,1,' %'),u>=0?'pos':'neg')+stat('3 × GDX sur la période',sg(x3,1,' %'))+stat('Érosion du levier',sg(u-x3,1,' pt'),u-x3>=0?'pos':'neg')+stat('Écart avec le 3× quotidien',sg(u-t,1,' pt')+' (frais, financement)');
+}
+
+/* ---------- mois par mois ---------- */
+function heat(){
+  const a=G.s.gold,last={};G.dates.forEach((d,i)=>{if(a[i]!=null)last[d.slice(0,7)]=a[i]});
+  const ks=Object.keys(last).sort(),R={};ks.forEach((k,j)=>{if(j)R[k]=(last[k]/last[ks[j-1]]-1)*100});
+  const ys=[...new Set(Object.keys(R).map(k=>k.slice(0,4)))].sort().reverse(),mx=Math.max(...Object.values(R).map(Math.abs))||1;
+  const cell=v=>v==null?'<td><span class="hc mu">·</span></td>':`<td><span class="hc" style="background:color-mix(in srgb,${v>=0?'var(--pos)':'var(--neg)'} ${Math.round(12+Math.abs(v)/mx*58)}%,transparent)">${sg(v,1,'')}</span></td>`;
+  $('heatH').innerHTML='<th>Année</th>'+MO.map(m=>`<th>${m}</th>`).join('')+'<th>Année</th>';
+  $('heatB').innerHTML=ys.map(y=>{const ms=MO.map((_,m)=>R[y+'-'+String(m+1).padStart(2,'0')]??null),f=ms.filter(v=>v!=null),yr=f.length?(f.reduce((p,v)=>p*(1+v/100),1)-1)*100:null;
+    return`<tr><td>${y}</td>${ms.map(cell).join('')}<td><b class="${yr>=0?'pos':'neg'}">${sg(yr,1,' %')}</b></td></tr>`}).join('');
+}
+
+/* ---------- repli et distribution ---------- */
+function repli(){
+  const a=G.s.gold;let mx=-Infinity,mxI=0,worst=0,wI=0;const dd=a.map((v,i)=>{if(v==null)return null;if(v>mx){mx=v;mxI=i}const d=(v/mx-1)*100;if(d<worst){worst=d;wI=i}return d});
+  lineChart($('ddC'),$('tip7'),()=>({x:G.dates,L:[{n:'Repli',v:dd,c:css('--neg'),f:v=>sg(v,1,' %'),fill:1}],zero:true,fmtL:v=>v.toFixed(0)+' %'}))();
+  const cur=dd[lastIdx(dd)];
+  $('ddS').innerHTML=stat('Repli actuel',sg(cur,1,' %'),cur<-.5?'neg':'pos')+stat('Sommet des 5 ans',fd(G.dates[mxI]))+stat('Séances depuis le sommet',String(N()-1-mxI))+stat('Pire repli des 5 ans',sg(worst,1,' %')+' ('+fd(G.dates[wI])+')');
+}
+let DP=252;
+function distrib(){
+  const a=G.s.gold,n=N(),i0=Math.max(1,n-DP),r=[],ds=[];for(let i=i0;i<n;i++)if(a[i]!=null&&a[i-1]!=null){r.push((a[i]/a[i-1]-1)*100);ds.push(G.dates[i])}
+  const B=32,lo=-4,st=.25,cnt=Array(B).fill(0),bin=v=>Math.max(0,Math.min(B-1,Math.floor((v-lo)/st)));r.forEach(v=>cnt[bin(v)]++);
+  const last=r[r.length-1],lb=bin(last),mx=Math.max(...cnt)||1;
+  $('dH').innerHTML=cnt.map((c,j)=>{const x0=lo+j*st;return`<i style="height:${c/mx*100}%;background:${j===lb?'var(--gold)':x0<0?'var(--neg)':'var(--pos)'};opacity:${j===lb?1:.7}" title="${sg(x0,2)} à ${sg(x0+st,2)} % : ${c} jours"></i>`}).join('');
+  const m=r.reduce((s,v)=>s+v,0)/r.length,sd=Math.sqrt(r.reduce((s,v)=>s+(v-m)**2,0)/(r.length-1)),up=Math.max(...r),dn=Math.min(...r),big=Math.round(r.filter(v=>Math.abs(v)<=Math.abs(last)).length/r.length*100);
+  $('dS').innerHTML=stat('Dernière séance',sg(last,2,' %'),last>=0?'pos':'neg')+stat('Plus gros que',big+' % des journées')+stat('Écart-type quotidien',sd.toFixed(2)+' %')+stat('Journées à plus de ±1 %',Math.round(r.filter(v=>Math.abs(v)>1).length/r.length*100)+' %')+stat('Plus forte hausse',sg(up,2,' %')+' ('+fd(ds[r.indexOf(up)])+')','pos')+stat('Plus forte baisse',sg(dn,2,' %')+' ('+fd(ds[r.indexOf(dn)])+')','neg');
+}
+
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
@@ -480,7 +605,7 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f]
   $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
   $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('jauge',gauge);run('cmp',initCmp);run('mx',matrix);run('cot',initCot);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('cot',initCot);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Sources : Yahoo Finance (marchés), FRED (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });
