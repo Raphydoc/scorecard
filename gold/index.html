@@ -287,6 +287,17 @@ footer{padding:24px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid v
 </div></div>
 
 <style>
+.zoom{position:absolute;top:0;right:0;z-index:4;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--panel2);color:var(--mu);font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.zoom:hover{color:var(--gold);border-color:var(--gold)}
+.zt{display:none}
+.chartw.big{position:fixed;inset:0;z-index:200;background:var(--panel);padding:58px 20px 20px;margin:0!important}
+.chartw.big svg{height:calc(100vh - 84px)!important}
+.chartw.big .zoom{top:14px;right:20px;min-height:36px}
+.chartw.big .zt{display:block;position:absolute;top:22px;left:20px;font:700 12px/1.3 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--fg);max-width:calc(100% - 180px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chartw.big .tip{top:66px}
+body.zoomed{overflow:hidden}
+</style>
+<style>
 section.blk{padding:12px 0 0!important;border-top:0!important}
 .box,.rc{border-radius:6px!important;background:var(--panel)!important;border-color:var(--line)!important}
 .box h2,.box>h2,section .shead h2{font:700 11.5px/1.3 Inter,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:8px;color:var(--fg)}
@@ -357,7 +368,7 @@ function lineChart(svg,tip,get){
   const draw=()=>{
     const cfg=get();if(!cfg)return;const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
     const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1),fmtR=v=>v.toFixed(2)}=cfg,n=x.length;if(n<2)return;
-    const pl=R.length?48:6,pr=58,pt=10,pb=22,X=i=>pl+i/(n-1)*(w-pl-pr);
+    const pl=R.length?48:6,pr=58,pt=34,pb=22,X=i=>pl+i/(n-1)*(w-pl-pr);
     const rng=(ss,isL)=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band&&isL){lo=Math.max(Math.min(lo,0),band[0]);hi=Math.min(Math.max(hi,0),band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
     const [l0,l1]=rng(L,1),[r0,r1]=R.length?rng(R,0):[0,1];
     const YL=v=>pt+(l1-v)/(l1-l0)*(h-pt-pb),YR=v=>pt+(r1-v)/(r1-r0)*(h-pt-pb);
@@ -376,7 +387,7 @@ function lineChart(svg,tip,get){
     const mv=e=>{const p=e.touches?e.touches[0]:e,r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((p.clientX-r.left-pl)/(w-pl-pr)*(n-1))));
       cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.setAttribute('visibility','visible');
       tip.innerHTML=`<div class="mu">${esc(fd(x[i]))}</div>`+all.map(s=>`<div><span style="color:${s.c}">●</span> ${esc(s.n)} : <b>${s.v[i]==null?'—':esc((s.f||(v=>v.toFixed(2)))(s.v[i]))}</b></div>`).join('');
-      tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top='8px'};
+      tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top='36px'};
     const out=()=>{tip.style.display='none';cx.setAttribute('visibility','hidden')};
     hit.addEventListener('mousemove',mv);hit.addEventListener('touchstart',mv,{passive:true});hit.addEventListener('touchmove',mv,{passive:true});hit.addEventListener('mouseleave',out);hit.addEventListener('touchend',()=>setTimeout(out,1500));
   };
@@ -646,14 +657,27 @@ const PG=[
 const PGI={};PG.forEach(([,ps])=>ps.forEach(p=>PGI[p[0]]=p));
 const SEC2PG={};PG.forEach(([,ps])=>ps.forEach(p=>p[3].forEach(s=>SEC2PG[s]=p[0])));
 $('pages').innerHTML=PG.map(([g,ps])=>`<span class="navgrp">${esc(g)}</span>`+ps.map(p=>`<button type="button" data-p="${p[0]}">${esc(p[1])}</button>`).join('')).join('')+'<span class="navgrp">Mes outils</span><a href="../portail/">Portail</a><a href="../">Scorecard macro</a><a href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">Mes finances</a>';
-function go(id,push=true){const p=PGI[id]||PGI[SEC2PG[id]]||PGI.vue;document.querySelectorAll('section[data-sec]').forEach(s=>s.classList.toggle('on',p[3].includes(s.id)));
+function go(id,push=true){{const z=document.querySelector('.chartw.big');if(z)z.querySelector('.zoom').click()}const p=PGI[id]||PGI[SEC2PG[id]]||PGI.vue;document.querySelectorAll('section[data-sec]').forEach(s=>s.classList.toggle('on',p[3].includes(s.id)));
   document.querySelectorAll('#pages button').forEach(b=>b.setAttribute('aria-current',b.dataset.p===p[0]?'page':'false'));
   $('pgT').textContent=p[1];$('pgD').textContent=p[2];if(push&&location.hash!=='#'+p[0])history.replaceState(null,'','#'+p[0]);window.scrollTo(0,0);requestAnimationFrame(redraw)}
 $('pages').onclick=e=>{const b=e.target.closest('button[data-p]');if(b)go(b.dataset.p)};
 addEventListener('hashchange',()=>go(location.hash.slice(1),false));
 go(location.hash.slice(1)||'vue',false);
+addEventListener('load',()=>setTimeout(()=>scrollTo(0,0),0));
 {const btn=$('themeBtn'),cur=()=>document.documentElement.dataset.theme==='light'?'light':'dark',lab=()=>{btn.textContent=cur()==='dark'?'☀':'☾'};lab();
  btn.onclick=()=>{const n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('sc-theme2',n)}catch(e){}lab();redraw();if(G)ratios&&document.querySelectorAll('[data-sp]').length&&redraw()}}
+
+
+/* ---------- agrandir les graphiques ---------- */
+document.querySelectorAll('.chartw').forEach(w=>{
+  const box=w.closest('.box'),t=(w.previousElementSibling&&/H3/.test(w.previousElementSibling.tagName)?w.previousElementSibling:null)||(box&&box.querySelector('h2,h3'));
+  const zt=document.createElement('div');zt.className='zt';zt.textContent=t?t.textContent:'Graphique';
+  const b=document.createElement('button');b.type='button';b.className='zoom';b.textContent='⤢ Agrandir';b.setAttribute('aria-label','Agrandir le graphique');
+  b.onclick=()=>{const on=!w.classList.contains('big');document.querySelectorAll('.chartw.big').forEach(x=>{x.classList.remove('big');x.querySelector('.zoom').textContent='⤢ Agrandir'});
+    if(on){w.classList.add('big');b.textContent='✕ Fermer'}document.body.classList.toggle('zoomed',on);requestAnimationFrame(redraw)};
+  w.prepend(zt);w.appendChild(b);
+});
+addEventListener('keydown',e=>{if(e.key==='Escape'){const w=document.querySelector('.chartw.big');if(w)w.querySelector('.zoom').click()}});
 
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
