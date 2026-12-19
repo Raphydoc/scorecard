@@ -9,7 +9,7 @@ const rnd = v => v == null || !isFinite(v) ? null : +(+v).toPrecision(6);
 
 async function fetchText(url) {
   for (let i = 0; i < 3; i++) {
-    try { const r = await fetch(url, {headers: UA}); if (r.ok) return r.text(); console.error('HTTP', r.status, url); }
+    try { const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(20000)}); if (r.ok) return await r.text(); console.error('HTTP', r.status, url); }
     catch (e) { console.error('err', e.message, url); }
     await sleep(2000 * (i + 1));
   }
