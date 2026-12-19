@@ -6,15 +6,17 @@
 <title>Gold Terminal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<script>try{var s=localStorage.getItem("sc-theme2");document.documentElement.dataset.theme=(s==="light"||s==="dark")?s:"dark";}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F3F4F7,#0D1016);--panel:light-dark(#FFFFFF,#151922);--panel2:light-dark(#ECEEF3,#1C212B);--line:light-dark(#D8DCE4,#2A303C);--fg:light-dark(#151922,#E6E8EE);--mu:light-dark(#5C6371,#949BA8);--gold:light-dark(#9A700C,#D8AC45);--pos:light-dark(#2E4CD6,#4D69F0);--neg:light-dark(#D3363C,#E1494F);--c2:light-dark(#0E8A7B,#3CC7B4);--c3:light-dark(#8A4FD0,#A982EE);--c4:light-dark(#C2620E,#F08A3E)}
+:root{color-scheme:dark;--bg:#060708;--panel:#0D0E10;--panel2:#15161A;--line:#22242A;--fg:#ECEDEF;--mu:#8A8F98;--gold:#F2B43A;--pos:#14A3AE;--neg:#E0383E;--c2:#5B8DEF;--c3:#A982EE;--c4:#F08A3E}
+:root[data-theme=light]{color-scheme:light;--bg:#F3F4F7;--panel:#FFFFFF;--panel2:#ECEEF3;--line:#D8DCE4;--fg:#151922;--mu:#5C6371;--gold:#A9740A;--pos:#0E8C96;--neg:#D3363C;--c2:#2E5BD6;--c3:#8A4FD0;--c4:#C2620E}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Inter,system-ui,sans-serif;line-height:1.05;margin:0}
 a{color:inherit}
 button,select,input{font:inherit;color:inherit}
-.n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.n{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
 .mu{color:var(--mu)}.pos{color:var(--pos)}.neg{color:var(--neg)}
 .scroll{overflow-x:auto}
@@ -29,30 +31,47 @@ select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;m
 <body>
 
 <style>
-.bar{border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:20}
-.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;min-height:56px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Barlow Condensed",sans-serif}
-.mark{display:grid;place-items:center;width:34px;height:34px;border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;font-size:15px}
-.bar nav{display:flex;flex-wrap:wrap;gap:2px}
-.bar nav a{text-decoration:none;padding:8px 12px;border-radius:6px;color:var(--mu);font-size:14px;font-weight:500;min-height:44px;display:flex;align-items:center}
-.bar nav a:hover{color:var(--fg);background:var(--panel2)}
-.jump{display:flex;gap:4px;overflow-x:auto;padding:6px 0 8px;border-top:1px solid var(--line);width:100%}
-.jump a{flex:none;text-decoration:none;font-size:13px;color:var(--mu);padding:6px 10px;border-radius:6px}
-.jump a:hover{background:var(--panel2);color:var(--fg)}
-@media(max-width:900px){.bar{position:static}}
+body{font-size:14px}
+:root[data-theme=dark] body{background:radial-gradient(1200px 600px at 50% -200px,rgba(242,180,58,.07),transparent 60%) var(--bg) fixed}
+.shell{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);background:var(--panel);padding:16px 0 24px}
+.sidebrand{display:block;padding:4px 18px 10px;font:700 11px/1 Inter,sans-serif;letter-spacing:.16em;color:var(--gold)}
+.navgrp{display:block;padding:14px 18px 4px;font:600 9.5px/1.2 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);opacity:.85}
+.pages button,.pages a{display:block;width:100%;text-align:left;border:0;border-left:3px solid transparent;background:none;padding:9px 18px;font:500 13px/1.25 Inter,sans-serif;color:var(--mu);cursor:pointer;text-decoration:none}
+.pages button:hover,.pages a:hover{color:var(--fg);background:var(--panel2)}
+.pages button[aria-current=page]{color:var(--gold);border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.main{min-width:0;padding:0 20px 40px}
+header.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 -20px;padding:10px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--gold);border-radius:6px;color:var(--gold);font:800 17px/1 Inter,sans-serif;background:linear-gradient(160deg,color-mix(in srgb,var(--gold) 18%,transparent),transparent)}
+.mark sup{display:block;font-size:9px;font-weight:600;margin-top:2px}
+.brand h1{font:700 22px/1.1 Inter,sans-serif;letter-spacing:-.01em}
+.brand p{margin:2px 0 0;font-size:12px;color:var(--mu)}
+.topbtns{display:flex;flex-wrap:wrap;gap:6px}
+.tb{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--mu);font:600 12px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.tb:hover{color:var(--gold);border-color:var(--gold)}
+.pghead{margin:16px 0 4px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px}
+.pghead h2{font:700 20px/1.15 Inter,sans-serif}
+.pghead p{margin:4px 0 0;color:var(--mu);font-size:13px}
+.pghead .upd{float:right;font:500 11px/1.6 "JetBrains Mono",monospace;color:var(--gold);border:1px solid var(--gold);border-radius:4px;padding:2px 8px;margin-left:10px;letter-spacing:.06em;text-transform:uppercase}
+section[data-sec]{display:none}section[data-sec].on{display:block}
+@media(max-width:900px){.shell{display:block}.side{position:static;height:auto;display:flex;overflow-x:auto;padding:8px;border-right:0;border-bottom:1px solid var(--line)}.sidebrand,.navgrp{display:none}.pages{display:flex;gap:4px}.pages button,.pages a{width:auto;flex:none;border-left:0;border-bottom:2px solid transparent;padding:8px 10px;white-space:nowrap}.pages button[aria-current=page]{border-bottom-color:var(--gold)}.main{padding:0 12px 32px}header.top{position:static;margin:0 -12px;padding:10px 12px}.tb{min-height:38px;padding:0 10px;font-size:11px}}
 </style>
-<header class="bar"><div class="wrap">
-  <a class="logo" href="../portail/"><span class="mark">Au</span>Gold Terminal</a>
-  <nav aria-label="Mes outils"><a href="../portail/">Portail</a><a href="../">Scorecard macro</a><a href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">Mes finances</a></nav>
-  <div class="jump"><a href="#jauge">Jauge</a><a href="#filtre">Ton filtre</a><a href="#comparer">Comparer</a><a href="#histo">Jauge dans le temps</a><a href="#correl">Corrélations</a><a href="#cot">COT</a><a href="#ratios">Ratios</a><a href="#gdxu">GDXU</a><a href="#perf">Performance</a><a href="#devises">Devises</a><a href="#mois">Mois par mois</a><a href="#repli">Repli et distribution</a><a href="#vol">Volatilité et flux</a><a href="#saison">Saisonnalité</a><a href="#nouvelles">Nouvelles</a></div>
-</div></header>
+<div class="shell">
+<aside class="side"><span class="sidebrand">PAGES</span><nav class="pages" id="pages" aria-label="Pages"></nav></aside>
+<div class="main">
+<header class="top">
+  <div class="brand"><div class="mark" aria-hidden="true"><span>Au<sup>79</sup></span></div><div><h1>Gold Terminal</h1><p>Tout ce qui fait bouger l'or · mis à jour automatiquement</p></div></div>
+  <div class="topbtns"><a class="tb" href="../portail/">Portail</a><a class="tb" href="../">Scorecard macro</a><a class="tb" href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">Mes finances</a><button class="tb" id="themeBtn" type="button" aria-label="Changer de thème">☾</button></div>
+</header>
+<div class="pghead"><span class="upd" id="pgUpd"></span><h2 id="pgT"></h2><p id="pgD"></p></div>
 
 <style>
 .hero{padding:24px 0;background:radial-gradient(110% 130% at 0% 0%,color-mix(in srgb,var(--gold) 16%,transparent),transparent 62%)}
 .hgrid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
-.gauge{text-align:center;display:flex;flex-direction:column;justify-content:center}
+.gauge{text-align:center;display:flex;flex-direction:column;justify-content:center;align-self:start;padding:28px 18px!important}
 .gauge svg{width:100%;max-width:320px;display:block;margin:0 auto}
 .gauge h1{font-size:clamp(34px,5vw,46px);margin-top:4px}
 .gauge p{margin:6px 0 0;color:var(--mu);font-size:14px}
@@ -70,7 +89,7 @@ select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;m
 .synth p{margin:0 0 8px}.synth p:last-child{margin:0}
 .reset{background:none;border:1px solid var(--line);border-radius:8px;min-height:36px;padding:0 12px;cursor:pointer;color:var(--mu);font-size:13px}
 </style>
-<section class="hero" id="jauge"><div class="wrap hgrid">
+<section class="blk" data-sec id="jauge"><div class="hgrid">
   <div class="box gauge">
     <svg viewBox="0 0 200 118" aria-hidden="true">
       <path d="M20 105 A80 80 0 0 1 180 105" fill="none" stroke="var(--panel2)" stroke-width="16" stroke-linecap="round"/>
@@ -104,19 +123,19 @@ section.blk h2{font-size:clamp(24px,3vw,32px)}
 .legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin-top:12px}
 .stats div{background:var(--panel2);border-radius:8px;padding:10px 12px}
-.stats b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;margin-top:2px}
+.stats b{display:block;font:700 24px/1.1 Inter,system-ui,sans-serif;margin-top:2px}
 .stats span{font-size:12px;color:var(--mu)}
 label.chk{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mu);min-height:40px;cursor:pointer}
 label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 </style>
-<section class="blk" id="filtre"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="filtre"><div class="one"><div class="box">
   <div class="shead"><div><h2>Ton filtre et les indicateurs du jour</h2><p class="lead">En unité quotidienne. Ta règle : acheter seulement au-dessus de la 10 DMA. Le tableau te dit d'un coup d'œil si le filtre est ouvert pour l'or, les mines et GDXU.</p></div></div>
   <div class="stats" id="filtS" style="margin:0 0 12px"></div>
   <div class="scroll"><table class="mx n"><thead><tr><th>Actif</th><th>Filtre 10 DMA</th><th>Écart à la 10 j</th><th>RSI 14</th><th>Stoch RSI</th><th>Écart à la 50 j</th><th>Écart à la 200 j</th><th>Tendance</th></tr></thead><tbody id="techB"></tbody></table></div>
   <p class="lead" style="font-size:13px">RSI et Stoch RSI calculés sur les clôtures quotidiennes. Sur ton graphique de 2 minutes, les valeurs sont différentes.</p>
 </div></div></section>
 
-<section class="blk" id="comparer"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="comparer"><div class="one"><div class="box">
   <div class="shead"><div><h2>Comparer l'or à un moteur</h2><p class="lead">L'or en % depuis le début de la période (axe de gauche), comparé au moteur choisi (axe de droite). Coche « Même échelle » pour mettre les deux courbes en % sur un seul axe. Survole le graphique pour lire les valeurs d'une journée.</p></div></div>
   <div class="ctl">
     <select id="drv" aria-label="Moteur à comparer"></select>
@@ -132,7 +151,7 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
   <div class="chartw" style="margin-top:8px"><svg id="rc" style="height:200px" aria-label="Corrélation glissante"></svg><div class="tip" id="tip2"></div></div>
 </div></div></section>
 
-<section class="blk" id="histo"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="histo"><div class="one"><div class="box">
   <div class="shead"><div><h2>La jauge dans le temps</h2><p class="lead">Le score de la jauge recalculé pour chaque journée passée, avec tes poids et ton horizon actuels, comparé à l'or. Le tableau montre ce que l'or a fait <b>après</b> chaque niveau de score.</p></div><div class="seg" id="hper"></div></div>
   <div class="chartw"><svg id="hC" aria-label="Score de la jauge et or dans le temps"></svg><div class="tip" id="tip5"></div></div>
   <div class="legend"><span><i style="background:var(--c3)"></i>Score de la jauge (axe de gauche)</span><span><i style="background:var(--gold)"></i>Or, % depuis le début (axe de droite)</span></div>
@@ -148,12 +167,12 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 .mx.click tbody tr{cursor:pointer}.mx.click tbody tr:hover{background:var(--panel2)}
 .cell{display:inline-block;min-width:4.2em;padding:3px 6px;border-radius:5px;text-align:center}
 </style>
-<section class="blk" id="correl"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="correl"><div class="one"><div class="box">
   <div class="shead"><div><h2>Corrélations de l'or</h2><p class="lead">Sur les rendements quotidiens (variations pour les taux). Clique sur une ligne pour l'afficher dans le graphique de comparaison.</p></div></div>
   <div class="scroll"><table class="mx click n"><thead><tr><th>Moteur</th><th>1 mois</th><th>3 mois</th><th>6 mois</th><th>1 an</th><th>3 ans</th></tr></thead><tbody id="mxb"></tbody></table></div>
 </div></div></section>
 
-<section class="blk" id="cot"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="cot"><div class="one"><div class="box">
   <div class="shead"><div><h2>Qui détient l'or à terme (COT désagrégé)</h2><p class="lead">Positions nettes (acheteurs moins vendeurs) sur l'or COMEX, chaque semaine depuis 3 ans. Les fonds spéculatifs (managed money) suivent la tendance. Les producteurs et les banques (swap dealers) se couvrent, donc ils sont presque toujours vendeurs.</p></div>
   <div class="seg" id="cotU"><button data-v="c" aria-pressed="true">Contrats</button><button data-v="p" aria-pressed="false">% intérêt ouvert</button></div></div>
   <div class="ctl" id="cotT"></div>
@@ -168,18 +187,18 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 .rc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
 .rc:hover,.rc[aria-pressed=true]{border-color:var(--gold)}
 .rc h3{font-size:20px}
-.rc .v{font:700 30px/1 "Barlow Condensed",sans-serif;margin:6px 0 2px}
+.rc .v{font:700 30px/1 Inter,system-ui,sans-serif;margin:6px 0 2px}
 .rc svg{display:block;width:100%;height:60px;margin-top:8px}
 .pbar{position:relative;height:8px;background:var(--panel2);border-radius:4px;margin-top:8px}
 .pbar i{position:absolute;top:-3px;width:3px;height:14px;background:var(--gold);border-radius:2px}
 .rc small{font-size:12px;color:var(--mu)}
 </style>
-<section class="blk" id="ratios"><div class="wrap">
+<section class="blk" data-sec id="ratios"><div class="one">
   <div class="shead"><div><h2>Ratios de l'or</h2><p class="lead">Chaque ratio est situé dans sa fourchette des 3 dernières années (le trait doré). Clique sur une carte pour l'afficher en grand dans le graphique de comparaison.</p></div></div>
   <div class="cards" id="ratC"></div>
 </div></section>
 
-<section class="blk" id="gdxu"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="gdxu"><div class="one"><div class="box">
   <div class="shead"><div><h2>GDXU face à 3 × GDX</h2><p class="lead">GDXU vise 3 fois le mouvement <b>quotidien</b> des mines, pas 3 fois le mouvement sur une longue période. Quand le marché zigzague, l'écart grandit : c'est l'érosion du levier. Garde-le en tête si tu gardes une position plusieurs jours.</p></div><div class="seg" id="gper"></div></div>
   <div class="chartw"><svg id="gC" aria-label="GDXU comparé à 3 fois GDX"></svg><div class="tip" id="tip6"></div></div>
   <div class="legend" id="gLeg"></div>
@@ -190,12 +209,12 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 .pt th[data-c]{cursor:pointer;user-select:none}.pt th[aria-sort]::after{content:" ▾";color:var(--gold)}.pt th[aria-sort=ascending]::after{content:" ▴"}
 .pt td.g{font-weight:600;color:var(--gold)}
 </style>
-<section class="blk" id="perf"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="perf"><div class="one"><div class="box">
   <div class="shead"><div><h2>Performance comparée</h2><p class="lead">L'or, les métaux, les mines (dont GDXU) et les grands marchés. Clique sur un en-tête de colonne pour trier.</p></div></div>
   <div class="scroll"><table class="mx pt n"><thead><tr id="ptH"></tr></thead><tbody id="ptB"></tbody></table></div>
 </div></div></section>
 
-<section class="blk" id="devises"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="devises"><div class="one"><div class="box">
   <div class="shead"><div><h2>L'or dans ta devise</h2><p class="lead">Le rendement de l'or n'est pas le même selon la monnaie. Si le dollar américain baisse, l'or en dollars canadiens monte moins que l'or en dollars américains.</p></div></div>
   <div class="scroll"><table class="mx n"><thead><tr><th>Devise</th><th>1 sem.</th><th>1 mois</th><th>3 mois</th><th>Depuis janv.</th><th>1 an</th><th>3 ans</th></tr></thead><tbody id="fxB"></tbody></table></div>
 </div></div></section>
@@ -207,12 +226,12 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 .hist i{flex:1;border-radius:2px 2px 0 0;min-height:1px}
 .hax{display:flex;justify-content:space-between;font-size:11px;color:var(--mu);margin-top:4px}
 </style>
-<section class="blk" id="mois"><div class="wrap"><div class="box">
+<section class="blk" data-sec id="mois"><div class="one"><div class="box">
   <div class="shead"><div><h2>L'or mois par mois</h2><p class="lead">Rendement de chaque mois depuis 5 ans. Bleu : hausse, rouge : baisse. Plus la couleur est forte, plus le mouvement est gros.</p></div></div>
   <div class="scroll"><table class="mx heat n"><thead><tr id="heatH"></tr></thead><tbody id="heatB"></tbody></table></div>
 </div></div></section>
 
-<section class="blk" id="repli"><div class="wrap two">
+<section class="blk" data-sec id="repli"><div class="two">
   <div class="box"><h2 style="font-size:26px">Repli depuis le sommet</h2><p class="lead">De combien l'or est sous son plus haut des 5 dernières années, jour après jour.</p>
     <div class="chartw" style="margin-top:8px"><svg id="ddC" style="height:220px" aria-label="Repli de l'or depuis son sommet"></svg><div class="tip" id="tip7"></div></div><div class="stats" id="ddS"></div></div>
   <div class="box"><h2 style="font-size:26px">Taille des mouvements quotidiens</h2><p class="lead">Répartition des variations quotidiennes de l'or. La barre dorée est la dernière séance.</p>
@@ -227,7 +246,7 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 .bars i{flex:1;background:var(--gold);opacity:.75;border-radius:2px 2px 0 0;min-height:1px}
 .bars i.hi{opacity:1;background:var(--pos)}
 </style>
-<section class="blk" id="vol"><div class="wrap two">
+<section class="blk" data-sec id="vol"><div class="two">
   <div class="box"><h2 style="font-size:26px">Volatilité de l'or</h2><p class="lead">Volatilité réalisée sur 20 jours, annualisée. Une volatilité élevée veut dire des mouvements plus gros et des stops plus larges.</p>
     <div class="chartw" style="margin-top:8px"><svg id="volC" style="height:220px" aria-label="Volatilité réalisée de l'or"></svg><div class="tip" id="tip4"></div></div><div class="stats" id="volS"></div></div>
   <div class="box"><h2 style="font-size:26px">Flux dans GLD</h2><p class="lead">Volume quotidien du plus gros ETF d'or comparé à sa moyenne de 50 jours, sur les 60 dernières séances. Les barres bleues sont plus de 1,5 fois la moyenne : des journées de gros flux.</p>
@@ -251,21 +270,41 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 .ev>span:nth-child(odd){color:var(--gold)}
 footer{padding:24px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid var(--line)}
 </style>
-<section class="blk" id="saison"><div class="wrap two">
+<section class="blk" data-sec id="saison"><div class="two">
   <div class="box"><h2 style="font-size:26px">Saisonnalité par mois</h2><p class="lead" id="seasL"></p><div class="seas" id="seas" style="margin-top:10px"></div></div>
   <div class="box"><h2 style="font-size:26px">Par jour de la semaine</h2><p class="lead">Rendement moyen et % de journées positives de l'or, calculés sur la période choisie.</p>
     <div class="seg" id="wper" style="margin-top:10px"><button data-v="252" aria-pressed="false">1 an</button><button data-v="756" aria-pressed="true">3 ans</button><button data-v="9999" aria-pressed="false">5 ans</button></div>
     <div class="seas" id="wk" style="margin-top:12px"></div></div>
 </div></section>
 
-<section class="blk" id="nouvelles"><div class="wrap two">
+<section class="blk" data-sec id="nouvelles"><div class="two">
   <div class="box"><h2 style="font-size:26px">Nouvelles qui touchent l'or</h2><ul class="news" id="news"></ul></div>
   <div class="box"><h2 style="font-size:26px">À surveiller cette semaine</h2><p class="lead">Annonces USD à fort impact, celles qui font le plus bouger l'or.</p><div class="ev n" id="evts" style="margin-top:10px"></div>
     <p style="margin-top:14px"><a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" style="color:var(--gold);font-weight:600">Probabilités de la Fed sur CME FedWatch →</a></p></div>
 </div></section>
 
-<footer><div class="wrap" id="foot">Sources : Yahoo Finance, FRED, CFTC. Mis à jour automatiquement par GitHub Actions.</div></footer>
+<footer><div id="foot">Sources : Yahoo Finance, Trésor américain, CFTC. Mis à jour automatiquement par GitHub Actions.</div></footer>
+</div></div>
 
+<style>
+section.blk{padding:12px 0 0!important;border-top:0!important}
+.box,.rc{border-radius:6px!important;background:var(--panel)!important;border-color:var(--line)!important}
+.box h2,.box>h2,section .shead h2{font:700 11.5px/1.3 Inter,sans-serif!important;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:8px;color:var(--fg)}
+.box h2::before,section .shead h2::before{content:"";width:7px;height:7px;background:var(--gold);border-radius:1px;flex:none}
+#ratios>.one>.shead{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px}
+.box h3{font:700 11px/1.3 Inter,sans-serif!important;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.rc h3{font:700 12px/1.3 Inter,sans-serif!important;letter-spacing:.1em;text-transform:uppercase;color:var(--fg)}
+.gauge h1{font:800 34px/1.1 Inter,sans-serif!important;letter-spacing:.02em;text-transform:uppercase}
+.stats b,.rc .v,.card .v,.tech b{font-family:Inter,sans-serif!important;font-weight:700!important;letter-spacing:-.02em}
+.stats div{background:linear-gradient(180deg,var(--panel2),var(--panel))!important;border:1px solid var(--line);border-radius:6px!important}
+.stats span{font-size:9.5px!important;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.mx th{font-size:10px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.seg{border-radius:4px!important;padding:2px!important}.seg button{font-size:12px!important;letter-spacing:.06em;font-weight:600!important;border-radius:3px!important}
+.seg button[aria-pressed=true]{background:color-mix(in srgb,var(--gold) 16%,transparent)!important;color:var(--gold)!important;box-shadow:none!important}
+.lead{font-size:12.5px!important}
+.synth{border-radius:0 6px 6px 0!important}
+footer{margin-top:24px;padding:18px 0 0!important;border-top:1px solid var(--line)}
+</style>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -435,7 +474,7 @@ const rcC=lineChart($('rc'),$('tip2'),()=>{
 function matrix(){
   const P=[21,63,126,252,756],cell=v=>{if(v==null)return'<span class="cell mu">—</span>';const a=Math.min(1,Math.abs(v)),c=v>=0?'var(--pos)':'var(--neg)';return`<span class="cell" style="background:color-mix(in srgb,${c} ${Math.round(a*55)}%,transparent)">${sg(v,2)}</span>`};
   $('mxb').innerHTML=Object.entries(DRV).filter(([k])=>G.s[k]).map(([k,d])=>`<tr data-k="${k}"><td>${esc(d.n)}</td>${P.map(p=>`<td>${cell(corrPer(k,p))}</td>`).join('')}</tr>`).join('');
-  $('mxb').onclick=e=>{const tr=e.target.closest('tr');if(!tr)return;CK=tr.dataset.k;CI=null;store.set('drv',CK);updCmp();$('comparer').scrollIntoView({behavior:'smooth'})};
+  $('mxb').onclick=e=>{const tr=e.target.closest('tr');if(!tr)return;CK=tr.dataset.k;CI=null;store.set('drv',CK);updCmp();go('comparer')};
 }
 
 /* ---------- COT ---------- */
@@ -463,7 +502,7 @@ function ratios(){
   $('ratC').innerHTML=Object.entries(RAT).map(([k,r])=>{const a=ratio(k),i=lastIdx(a);if(i<0)return'';const w=a.slice(Math.max(0,i-756),i+1).filter(x=>x!=null),v=a[i],lo=Math.min(...w),hi=Math.max(...w),p=pctRank(w,v),c20=chgN(a,20,'px');
     return`<button class="rc" data-k="${k}" aria-pressed="false"><h3>${esc(r.n)}</h3><div class="v n">${v.toFixed(r.f)}</div><small>${esc(r.d)} · ${sg(c20,1,' %')} sur 20 jours</small><svg data-sp="${k}"></svg><div class="pbar"><i style="left:calc(${(v-lo)/(hi-lo||1)*100}% - 1px)"></i></div><small style="display:flex;justify-content:space-between;gap:6px"><span class="n">${lo.toFixed(r.f)}</span><span>${p}e centile sur 3 ans</span><span class="n">${hi.toFixed(r.f)}</span></small></button>`}).join('');
   const sp=()=>document.querySelectorAll('[data-sp]').forEach(s=>spark(s,ratio(s.dataset.sp).slice(-252)));sp();draws.push(sp);
-  $('ratC').onclick=e=>{const b=e.target.closest('.rc');if(!b)return;CK=b.dataset.k;CI=null;store.set('drv',CK);updCmp();$('comparer').scrollIntoView({behavior:'smooth'})};
+  $('ratC').onclick=e=>{const b=e.target.closest('.rc');if(!b)return;CK=b.dataset.k;CI=null;store.set('drv',CK);updCmp();go('comparer')};
 }
 
 /* ---------- performance et devises ---------- */
@@ -595,19 +634,40 @@ function distrib(){
   $('dS').innerHTML=stat('Dernière séance',sg(last,2,' %'),last>=0?'pos':'neg')+stat('Plus gros que',big+' % des journées')+stat('Écart-type quotidien',sd.toFixed(2)+' %')+stat('Journées à plus de ±1 %',Math.round(r.filter(v=>Math.abs(v)>1).length/r.length*100)+' %')+stat('Plus forte hausse',sg(up,2,' %')+' ('+fd(ds[r.indexOf(up)])+')','pos')+stat('Plus forte baisse',sg(dn,2,' %')+' ('+fd(ds[r.indexOf(dn)])+')','neg');
 }
 
+
+/* ---------- pages ---------- */
+const PG=[
+ ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces qui poussent l\u2019or, la synthèse du jour et ton filtre 10 DMA.',['jauge','filtre']]]],
+ ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Jauge dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']]]],
+ ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']]]],
+ ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
+ ['Statistiques',[['mois','Mois par mois','Le rendement de l\u2019or pour chaque mois depuis 5 ans.',['mois']],['repli','Repli et mouvements','La distance au sommet et la taille des mouvements quotidiens.',['repli']],['vol','Volatilité et flux','La volatilité réalisée de l\u2019or et les gros volumes dans GLD.',['vol']],['saison','Saisonnalité','Les mois et les jours de la semaine les plus forts pour l\u2019or.',['saison']]]],
+ ['Nouvelles',[['nouvelles','Nouvelles et calendrier','Les nouvelles qui touchent l\u2019or et les annonces de la semaine.',['nouvelles']]]]];
+const PGI={};PG.forEach(([,ps])=>ps.forEach(p=>PGI[p[0]]=p));
+const SEC2PG={};PG.forEach(([,ps])=>ps.forEach(p=>p[3].forEach(s=>SEC2PG[s]=p[0])));
+$('pages').innerHTML=PG.map(([g,ps])=>`<span class="navgrp">${esc(g)}</span>`+ps.map(p=>`<button type="button" data-p="${p[0]}">${esc(p[1])}</button>`).join('')).join('')+'<span class="navgrp">Mes outils</span><a href="../portail/">Portail</a><a href="../">Scorecard macro</a><a href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">Mes finances</a>';
+function go(id,push=true){const p=PGI[id]||PGI[SEC2PG[id]]||PGI.vue;document.querySelectorAll('section[data-sec]').forEach(s=>s.classList.toggle('on',p[3].includes(s.id)));
+  document.querySelectorAll('#pages button').forEach(b=>b.setAttribute('aria-current',b.dataset.p===p[0]?'page':'false'));
+  $('pgT').textContent=p[1];$('pgD').textContent=p[2];if(push&&location.hash!=='#'+p[0])history.replaceState(null,'','#'+p[0]);window.scrollTo(0,0);requestAnimationFrame(redraw)}
+$('pages').onclick=e=>{const b=e.target.closest('button[data-p]');if(b)go(b.dataset.p)};
+addEventListener('hashchange',()=>go(location.hash.slice(1),false));
+go(location.hash.slice(1)||'vue',false);
+{const btn=$('themeBtn'),cur=()=>document.documentElement.dataset.theme==='light'?'light':'dark',lab=()=>{btn.textContent=cur()==='dark'?'☀':'☾'};lab();
+ btn.onclick=()=>{const n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('sc-theme2',n)}catch(e){}lab();redraw();if(G)ratios&&document.querySelectorAll('[data-sp]').length&&redraw()}}
+
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
   if(!g||!g.dates||!g.s||!g.s.gold){$('verdict').textContent='Données en préparation';$('asof').textContent='La première collecte automatique n\u2019a pas encore fini. Reviens dans quelques minutes.';return}
   G=g;D.data=d;FF=f;
-  $('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
+  $('pgUpd').textContent='Données du '+fd(G.dates[N()-1]);$('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
   seg($('hz'),[['20 jours',20],['60 jours',60]],HZ,v=>{HZ=+v;store.set('hz',HZ);gauge()});
   $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
   $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
   run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('cot',initCot);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
-  $('foot').textContent=`Sources : Yahoo Finance (marchés), FRED (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
+  $('foot').textContent=`Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });
 }
 </script>
