@@ -182,6 +182,19 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
   <p class="lead" id="cotSrc" style="font-size:13px"></p>
 </div></div></section>
 
+<section class="blk" data-sec id="banques"><div class="one" style="display:grid;gap:16px">
+  <div class="box"><h2>Positionnement des banques sur l'or</h2><p class="lead">Dans le COT de la CFTC, les « swap dealers » sont surtout les grandes banques (JPMorgan, HSBC, UBS, etc.). Elles sont presque toujours vendeuses nettes, parce qu'elles couvrent les producteurs, les ETF et leurs clients hors bourse. Ce qui compte, c'est la <b>variation</b> : quand elles rachètent beaucoup de positions vendeuses, elles parient moins sur une baisse. Données de chaque semaine, mises à jour le vendredi.</p><div class="stats" id="swS"></div></div>
+  <div class="box"><div class="shead" style="margin:0"><h2>Banques contre fonds spéculatifs</h2><div class="seg" id="bkU"><button data-v="c" aria-pressed="true">Contrats</button><button data-v="p" aria-pressed="false">% intérêt ouvert</button></div></div>
+    <p class="lead">Position nette des deux groupes. Elles sont souvent le miroir l'une de l'autre : quand les fonds achètent, les banques prennent l'autre côté.</p>
+    <div class="chartw" style="margin-top:8px"><svg id="swC" aria-label="Banques contre fonds spéculatifs"></svg><div class="tip" id="tip9"></div></div>
+    <div class="legend"><span><i style="background:var(--c3)"></i>Banques (swap dealers)</span><span><i style="background:var(--au)"></i>Fonds spéculatifs</span></div></div>
+  <div class="box"><h2>Positions acheteuses et vendeuses des banques</h2><p class="lead">La position nette cache deux mouvements. Si la ligne vendeuse baisse, les banques rachètent leurs ventes. Si la ligne acheteuse monte, elles achètent davantage.</p>
+    <div class="chartw" style="margin-top:8px"><svg id="bkC" aria-label="Positions acheteuses et vendeuses des banques"></svg><div class="tip" id="tip8"></div></div>
+    <div class="legend"><span><i style="background:var(--pos)"></i>Acheteuses</span><span><i style="background:var(--neg)"></i>Vendeuses</span></div></div>
+  <div class="box"><h2>Les 12 dernières semaines</h2><div class="scroll"><table class="mx n"><thead><tr><th>Semaine</th><th>Acheteuses</th><th>Vendeuses</th><th>Nettes</th><th>Var.</th><th>Nettes, % intérêt ouvert</th><th>Fonds spéculatifs nets</th></tr></thead><tbody id="bkT"></tbody></table></div>
+    <p class="lead" id="bkSrc" style="font-size:13px"></p></div>
+</div></section>
+
 <style>
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}@media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}}
 .rc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
@@ -653,7 +666,7 @@ function distrib(){
 const PG=[
  ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces qui poussent l\u2019or, la synthèse du jour et ton filtre 10 DMA.',['jauge','filtre']]]],
  ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Jauge dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']]]],
- ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']]]],
+ ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']],['banques','Banques','Les positions des grandes banques sur l\u2019or (swap dealers du COT), chaque semaine.',['banques']]]],
  ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
  ['Statistiques',[['mois','Mois par mois','Le rendement de l\u2019or pour chaque mois depuis 5 ans.',['mois']],['repli','Repli et mouvements','La distance au sommet et la taille des mouvements quotidiens.',['repli']],['vol','Volatilité et flux','La volatilité réalisée de l\u2019or et les gros volumes dans GLD.',['vol']],['saison','Saisonnalité','Les mois et les jours de la semaine les plus forts pour l\u2019or.',['saison']]]],
  ['Nouvelles',[['nouvelles','Nouvelles et calendrier','Les nouvelles qui touchent l\u2019or et les annonces de la semaine.',['nouvelles']]]]];
@@ -682,6 +695,24 @@ document.querySelectorAll('.chartw').forEach(w=>{
 });
 addEventListener('keydown',e=>{if(e.key==='Escape'){const w=document.querySelector('.chartw.big');if(w)w.querySelector('.zoom').click()}});
 
+
+/* ---------- banques ---------- */
+let BU='c';
+const swC=lineChart($('swC'),$('tip9'),()=>{if(!G||!G.cot)return null;const c=G.cot,u=(v,i)=>BU==='p'?v/c.oi[i]*100:v,f=BU==='p'?(v=>sg(v,1,' %')):nf;
+  return{x:c.dates,L:[{n:'Banques (swap dealers)',c:css('--c3'),w:2.4,f,v:c.swL.map((l,i)=>u(l-c.swS[i],i))},{n:'Fonds spéculatifs',c:css('--au'),w:1.8,f,v:c.mmL.map((l,i)=>u(l-c.mmS[i],i))}],zero:true,fmtL:BU==='p'?(v=>v.toFixed(0)+' %'):(v=>Math.round(v/1000)+' k')}});
+const bkC=lineChart($('bkC'),$('tip8'),()=>{if(!G||!G.cot)return null;const c=G.cot;
+  return{x:c.dates,L:[{n:'Acheteuses',c:css('--pos'),w:2,f:nf,v:c.swL},{n:'Vendeuses',c:css('--neg'),w:2,f:nf,v:c.swS}],fmtL:v=>Math.round(v/1000)+' k'}});
+function banks(){
+  segBind($('bkU'),v=>{BU=v;swC()});
+  const c=G.cot;if(!c){$('swS').innerHTML='<p class="mu">COT indisponible pour le moment.</p>';return}
+  const n=c.dates.length,sw=c.swL.map((l,i)=>l-c.swS[i]),mm=c.mmL.map((l,i)=>l-c.mmS[i]),d1=sw[n-1]-sw[n-2],d4=sw[n-1]-sw[Math.max(0,n-5)],r=pctRank(sw,sw[n-1]),pc=sw[n-1]/c.oi[n-1]*100;
+  const dsw=sw.slice(1).map((v,i)=>v-sw[i]),dmm=mm.slice(1).map((v,i)=>v-mm[i]),cc=corr(dsw,dmm),s4=c.swS[n-1]-c.swS[Math.max(0,n-5)];
+  $('swS').innerHTML=stat('Position nette des banques',nf(sw[n-1])+' contrats',sw[n-1]>=0?'pos':'neg')+stat('En % de l\u2019intérêt ouvert',sg(pc,1,' %'))+stat('Variation 4 semaines',(d4>=0?'+':'−')+nf(Math.abs(d4)),d4>=0?'pos':'neg')+stat('Ventes, variation 4 semaines',(s4>=0?'+':'−')+nf(Math.abs(s4)),s4<=0?'pos':'neg')+stat('Rang sur 3 ans',r+'e centile'+(r>=70?' (peu vendeuses)':r<=30?' (très vendeuses)':''))+stat('Effet miroir avec les fonds',cc==null?'—':sg(cc,2)+(cc<-.5?' (fort)':cc<-.2?' (modéré)':' (faible)'));
+  $('bkT').innerHTML=c.dates.map((_,k)=>k).slice(-12).reverse().map(k=>{const d=k>0?sw[k]-sw[k-1]:0;return`<tr><td>${esc(fd(c.dates[k]))}</td><td>${nf(c.swL[k])}</td><td>${nf(c.swS[k])}</td><td>${nf(sw[k])}</td><td class="${d>=0?'pos':'neg'}">${(d>=0?'+':'−')+nf(Math.abs(d))}</td><td>${sg(sw[k]/c.oi[k]*100,1,' %')}</td><td>${nf(mm[k])}</td></tr>`}).join('');
+  $('bkSrc').textContent='CFTC, COT désagrégé (catégorie swap dealers) du '+fd(c.dates[n-1])+'. En vert dans la colonne Var. : les banques sont moins vendeuses que la semaine d\u2019avant.';
+  swC();bkC();
+}
+
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
@@ -692,7 +723,7 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f]
   $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
   $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('cot',initCot);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });
