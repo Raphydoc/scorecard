@@ -17,6 +17,7 @@ jobs:
         with:
           node-version: '20'
       - name: FRED (économie et taux)
+        continue-on-error: true   # si FRED bloque, on garde les anciens graphiques et on copie quand même le COT
         run: node tools/run_snap.mjs tools/snap_fred.js https://fred.stlouisfed.org/ out fred_out.json
       - name: CFTC (COT)
         run: node tools/run_snap.mjs tools/snap_cot.js https://publicreporting.cftc.gov/ '{cot}' cot_out.json
@@ -26,7 +27,7 @@ jobs:
           git config user.email "scorecard-bot@users.noreply.github.com"
           for i in 1 2 3; do
             git pull --rebase -q origin main
-            python3 tools/apply_live.py fred_out.json cot_out.json
+            python3 tools/apply_live.py $( [ -s fred_out.json ] && echo fred_out.json || echo - ) cot_out.json
             git add data.json macro_long.json 2>/dev/null || git add data.json
             git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
             git commit -q -m "Copie des données des graphiques du $(date -u +%F)"
