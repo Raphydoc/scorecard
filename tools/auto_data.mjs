@@ -263,9 +263,10 @@ async function nzRel(kind) {  // Stats NZ : communiqué trimestriel (IPC ou marc
     else {  // emploi : fichier Excel de l'enquête (tableau 1, total désaisonnalisé), variation trimestrielle
       const u = (x.replace(/\\\//g, '/').match(/\/assets\/[^"]*household-labour-force-survey-[a-z]+-\d{4}-quarter\.xlsx/) || [])[0];
       const XLSX = lib('xlsx'), b = u && XLSX && await page('https://www.stats.govt.nz' + u, 'buf');
-      if (b) { const R = XLSX.utils.sheet_to_json(XLSX.read(b).Sheets['Table 1'], {header: 1}); const i0 = R.findIndex(r => String(r[0] || '').trim() === 'Total');
-        const E = R.slice(i0 + 1).filter(r => /^[A-Z][a-z]{2}$/.test(String(r[1] || '').trim()) && !isNaN(+r[2])).map(r => +r[2]);
-        if (i0 > 0 && E.length > 1) v = (E[E.length - 1] / E[E.length - 2] - 1) * 100; else DBG.push('Stats NZ emploi : tableau illisible'); }
+      if (b) { const R = XLSX.utils.sheet_to_json(XLSX.read(b).Sheets['Table 7'], {header: 1});  // tableau 7 : variation trimestrielle officielle (%, colonne S1A3SPC)
+        const ref = R.find(r => String(r[0] || '').startsWith('Series ref')) || [], c = ref.findIndex(x => String(x || '').trim() === 'S1A3SPC');
+        const E = R.filter(r => /^[A-Z][a-z]{2}$/.test(String(r[1] || '').trim()) && r[c] !== '' && r[c] != null && !isNaN(+r[c])).map(r => +r[c]);
+        if (c > 0 && E.length) v = E[E.length - 1]; else DBG.push('Stats NZ emploi : tableau illisible'); }
       else DBG.push('Stats NZ emploi : fichier introuvable'); }
     if (v != null) return [[ym(y, m - 2), v]];
   }
