@@ -20,7 +20,7 @@ async function fetchText(url) {
 const NYD = new Intl.DateTimeFormat('en-CA', {timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'});
 
 // ---------- Yahoo : clôtures quotidiennes sur 5 ans ----------
-const Y = {gold: 'GC=F', silver: 'SI=F', copper: 'HG=F', plat: 'PL=F', oil: 'CL=F', dxy: 'DX-Y.NYB', gdx: 'GDX', gdxj: 'GDXJ', gdxu: 'GDXU', gld: 'GLD', spx: '^GSPC', ndx: '^NDX', vix: '^VIX', btc: 'BTC-USD', tlt: 'TLT', cad: 'CAD=X', eur: 'EURUSD=X', jpy: 'JPY=X'};
+const Y = {gold: 'GC=F', silver: 'SI=F', copper: 'HG=F', plat: 'PL=F', oil: 'CL=F', dxy: 'DX-Y.NYB', gdx: 'GDX', gdxj: 'GDXJ', gdxu: 'GDXU', gld: 'GLD', spx: '^GSPC', ndx: '^NDX', vix: '^VIX', btc: 'BTC-USD', tlt: 'TLT', cad: 'CAD=X', eur: 'EURUSD=X', jpy: 'JPY=X', gvz: '^GVZ'};
 async function yahoo(sym) {
   for (const host of ['query1', 'query2']) {
     const t = await fetchText(`https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sym)}?range=5y&interval=1d&includePrePost=false`);
