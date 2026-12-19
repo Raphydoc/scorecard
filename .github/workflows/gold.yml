@@ -1,0 +1,38 @@
+name: Gold Terminal
+on:
+  schedule:
+    - cron: '41 21 * * 1-5'   # du lundi au vendredi vers 16 h 41 (heure de Toronto), après la clôture
+    - cron: '53 20 * * 5'     # vendredi vers 15 h 53, après la publication du COT de 15 h 30
+    - cron: '19 13 * * 1-5'   # du lundi au vendredi vers 8 h 19, pour avoir les taux de la veille avant l'ouverture
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gold
+jobs:
+  gold:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Données de l'or (Yahoo, FRED, CFTC)
+        run: node tools/snap_gold.mjs gold.json
+      - name: Mise à jour de gold.json
+        run: |
+          git config user.name "scorecard-bot"
+          git config user.email "scorecard-bot@users.noreply.github.com"
+          cp gold.json /tmp/gold.json
+          for i in 1 2 3; do
+            git checkout -q -- gold.json 2>/dev/null || rm -f gold.json
+            git pull --rebase -q origin main || { git rebase --abort; git reset -q --hard origin/main; }
+            cp /tmp/gold.json gold.json
+            git add gold.json
+            git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
+            git commit -q -m "Gold Terminal : données du $(date -u +%F)"
+            git push -q origin main && exit 0
+            git reset -q --hard origin/main
+            sleep 10
+          done
+          exit 1
