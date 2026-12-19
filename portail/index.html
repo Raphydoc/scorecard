@@ -6,122 +6,31 @@
 <title>Portail Raphydoc</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=IBM+Plex+Sans:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F3F4F7,#0D1016);--panel:light-dark(#FFFFFF,#151922);--panel2:light-dark(#ECEEF3,#1C212B);--line:light-dark(#D8DCE4,#2A303C);--fg:light-dark(#151922,#E6E8EE);--mu:light-dark(#5C6371,#949BA8);--gold:light-dark(#9A700C,#D8AC45);--bull:light-dark(#2E4CD6,#4D69F0);--bear:light-dark(#D3363C,#E1494F);--neu:light-dark(#7B818D,#5A616E)}
+:root{color-scheme:light dark;--bg:light-dark(#F3F4F7,#0D1016);--panel:light-dark(#FFFFFF,#151922);--line:light-dark(#D8DCE4,#2A303C);--fg:light-dark(#151922,#E6E8EE);--mu:light-dark(#5C6371,#949BA8);--gold:light-dark(#9A700C,#D8AC45)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.05;margin:0}
-a{color:inherit}
-.n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
-.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--fg);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif;padding:24px 16px}
+main{width:100%;max-width:720px}
+.logo{display:flex;align-items:center;gap:12px;margin-bottom:24px;font:700 32px/1 "Barlow Condensed",sans-serif}
+.mark{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid var(--gold);color:var(--gold);border-radius:8px;font-size:19px}
+.pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;color:inherit;text-decoration:none;transition:border-color .15s}
+a:hover{border-color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+a b{display:block;font:700 28px/1.05 "Barlow Condensed",sans-serif}
+a span{color:var(--mu);font-size:14px}
+a i{display:block;margin-top:14px;color:var(--gold);font-style:normal;font-weight:600;font-size:15px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-
-<style>
-.bar{border-bottom:1px solid var(--line);background:var(--panel)}
-.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;min-height:60px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 22px "Barlow Condensed",sans-serif}
-.mark{display:grid;place-items:center;width:36px;height:36px;border:1.5px solid var(--gold);color:var(--gold);border-radius:6px;font-size:16px}
-.bar nav{display:flex;flex-wrap:wrap;gap:4px}
-.bar nav a{text-decoration:none;padding:10px 14px;border-radius:6px;color:var(--mu);font-size:14px;font-weight:500;min-height:44px;display:flex;align-items:center}
-.bar nav a:hover{color:var(--fg);background:var(--panel2)}
-.bar nav a[aria-current]{color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,transparent)}
-</style>
-<header class="bar"><div class="wrap">
-  <a class="logo" href="./"><span class="mark">Au</span>Raphydoc</a>
-  <nav aria-label="Mes outils">
-    <a href="./" aria-current="page">Portail</a>
-    <a href="../">Scorecard macro</a>
-    <a href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">Mes finances</a>
+<main>
+  <div class="logo"><span class="mark">Au</span>Raphydoc</div>
+  <nav class="pages" aria-label="Mes pages">
+    <a href="../"><b>Scorecard macro</b><span>Macro, technique et sentiment de tes marchés</span><i>Ouvrir →</i></a>
+    <a href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau"><b>Mes finances</b><span>Valeur nette, CELI et trading · privé</span><i>Ouvrir →</i></a>
   </nav>
-</div></header>
-
-<style>
-.hero{padding:36px 0 28px;background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--gold) 14%,transparent),transparent 60%)}
-.hero h1{font-size:clamp(34px,5vw,52px)}
-.hero p{color:var(--mu);margin:8px 0 24px}
-.bias{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
-.bx{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--neu);border-radius:10px;padding:20px}
-.bx.bull{border-left-color:var(--bull)}.bx.bear{border-left-color:var(--bear)}
-.bx small{color:var(--mu);font-size:13px}
-.bx b{display:block;font:700 clamp(38px,5vw,52px)/1 "Barlow Condensed",sans-serif;margin:6px 0}
-.bull .tone{color:var(--bull)}.bear .tone{color:var(--bear)}.neu .tone{color:var(--mu)}
-.bx .row{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mu)}
-</style>
-<section class="hero"><div class="wrap">
-  <h1 id="hello">Tes outils de trading</h1>
-  <p id="asof">Chargement du dernier bulletin…</p>
-  <div class="bias" id="bias"></div>
-</div></section>
-
-<style>
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;padding:8px 16px 40px}
-.tile{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;text-decoration:none;transition:border-color .15s}
-a.tile:hover{border-color:var(--gold)}
-.tile h2{font-size:28px}
-.tile p{margin:0;color:var(--mu);font-size:15px}
-.tag{align-self:flex-start;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--panel2);color:var(--mu)}
-.tag.live{color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent)}
-.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.chip{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:6px;background:var(--panel2);font-size:14px}
-.go{margin-top:auto;color:var(--gold);font-weight:600;font-size:15px}
-.ev{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
-.ev span:nth-child(odd){color:var(--gold)}
-</style>
-<main class="wrap tiles">
-  <a class="tile" href="../">
-    <span class="tag live">Mis à jour automatiquement</span>
-    <h2>Scorecard macro</h2>
-    <p>Plan du jour, fiche actif, top setups, calendrier, positionnement et corrélations.</p>
-    <div class="chips" id="chips"></div>
-    <span class="go">Ouvrir le Scorecard →</span>
-  </a>
-  <a class="tile" href="https://claude.ai/artifact/4xTtwrik8k4pHCBPT8Jvau">
-    <span class="tag">Privé</span>
-    <h2>Mes finances</h2>
-    <p>Valeur nette, CELI, investissements et trading, dont le challenge FTMO.</p>
-    <p>Ouvre seulement quand tu es connecté à Claude. Aucun chiffre n'est affiché ici, puisque ce portail est public.</p>
-    <span class="go">Ouvrir mes finances →</span>
-  </a>
-  <div class="tile">
-    <span class="tag live">Cette semaine</span>
-    <h2>Annonces USD à fort impact</h2>
-    <div class="ev n" id="events"><span>…</span><span></span></div>
-    <a class="go" href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html">Probabilités de la Fed sur CME FedWatch →</a>
-  </div>
-  <div class="tile">
-    <span class="tag">Bientôt</span>
-    <h2>Gold Terminal</h2>
-    <p>Tout ce qui fait bouger l'or sur une page : taux réels, DXY, COT de l'or, ratio or/argent et une jauge vent favorable ou contraire.</p>
-  </div>
 </main>
-
-<script>
-{
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const B={bull:'Haussier',bear:'Baissier',neu:'Neutre'};
-const NAMES={xauusd:'XAUUSD',nasdaq:'Nasdaq',spx500:'S&P 500',us30:'Dow Jones'};
-const fmtD=d=>new Date(d).toLocaleString('fr-CA',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
-const h=new Date().getHours();$('hello').textContent=(h<12?'Bon matin':h<18?'Bon après-midi':'Bonsoir')+' Raph';
-
-fetch('../bulletin.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
-  const d=j.days[j.days.length-1],a=d.a;
-  $('asof').textContent='Biais du bulletin du '+new Date(d.date+'T12:00').toLocaleDateString('fr-CA',{weekday:'long',day:'numeric',month:'long'})+' · calculé '+fmtD(d.asOf);
-  $('bias').innerHTML=['xauusd','nasdaq'].filter(k=>a[k]).map(k=>{const x=a[k],b=B[x.b]?x.b:'neu';
-    return`<div class="bx ${b}"><small>${NAMES[k]}</small><b class="tone">${B[b]}</b><div class="row"><span>Score</span><span class="n">${x.s>0?'+':''}${esc(x.s)}</span></div></div>`}).join('');
-  $('chips').innerHTML=Object.keys(NAMES).filter(k=>a[k]).map(k=>{const b=B[a[k].b]?a[k].b:'neu';return`<span class="chip ${b}"><span>${NAMES[k]}</span><span class="tone n">${a[k].s>0?'+':''}${esc(a[k].s)}</span></span>`}).join('');
-}).catch(()=>{$('asof').textContent='Bulletin indisponible pour le moment.'});
-
-fetch('../ff.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
-  const now=Date.now(),ev=j.items.filter(e=>e.country==='USD'&&e.impact==='High'&&new Date(e.date).getTime()>now).slice(0,6);
-  $('events').innerHTML=ev.length?ev.map(e=>`<span>${esc(new Date(e.date).toLocaleString('fr-CA',{weekday:'short',hour:'2-digit',minute:'2-digit'}))}</span><span>${esc(e.title)}</span>`).join(''):'<span></span><span style="color:var(--mu)">Plus rien de majeur d\u2019ici la fin de la semaine.</span>';
-}).catch(()=>{$('events').innerHTML='<span></span><span>Calendrier indisponible.</span>'});
-}
-</script>
 </body>
 </html>
