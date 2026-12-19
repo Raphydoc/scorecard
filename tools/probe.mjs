@@ -18,6 +18,6 @@ try { const XLSX = require('xlsx'); const pg = (await (await fetch('https://www.
   const u = (pg.match(/(?:https:\/\/www\.stats\.govt\.nz)?\/assets\/[^"]*household-labour-force-survey-[a-z]+-\d{4}-quarter\.xlsx/) || [])[0]; out.push('### NZ url ' + u);
   if (u) { const b = Buffer.from(await (await fetch(new URL(u, 'https://www.stats.govt.nz/'), {headers: H})).arrayBuffer()); const wb = XLSX.read(b);
   out.push('feuilles : ' + wb.SheetNames.join(' | '));
-  for (const n of wb.SheetNames.slice(0, 5)) { const rows = XLSX.utils.sheet_to_json(wb.Sheets[n], {header: 1}); out.push('--- ' + n + '\n' + rows.slice(0, 45).map(r => r.slice(0, 10).join(' ; ')).join('\n')); } }
+  for (const n of ['Table 7', 'Table 11']) { const rows = XLSX.utils.sheet_to_json(wb.Sheets[n], {header: 1}); out.push('--- ' + n + '\n' + rows.slice(0, 60).map(r => r.slice(0, 12).join(' ; ')).join('\n')); } }
 } catch (e) { out.push('### NZ ERR ' + e.message); }
 fs.writeFileSync('probe_out.txt', out.join('\n'));
