@@ -1,5 +1,5 @@
 // node tools/snap_gold.mjs gold.json
-// Données du Gold Terminal : marchés (Yahoo Finance), taux réels et dollar (FRED), COT désagrégé de l'or (CFTC).
+// Données du Gold Terminal : marchés (Yahoo Finance), taux réels et nominaux (Trésor américain), COT désagrégé de l'or (CFTC).
 // Fait pour GitHub Actions : aucune clé, données publiques. Si une série échoue, on garde l'ancienne valeur (gold.json précédent).
 import fs from 'node:fs';
 const [OUT = 'gold.json'] = process.argv.slice(2);
@@ -34,14 +34,25 @@ async function yahoo(sym) {
   return null;
 }
 
-// ---------- FRED : séries quotidiennes ----------
-const F = {ry10: 'DFII10', ry5: 'DFII5', be10: 'T10YIE', y10: 'DGS10', y2: 'DGS2', broad: 'DTWEXBGS', ff: 'DFEDTARU'};
-async function fred(id, start) {
-  const t = await fetchText(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`);
-  if (!t) return null;
-  const m = new Map();
-  t.trim().split('\n').slice(1).forEach(l => { const [d, v] = l.split(','); if (v && v !== '.' && isFinite(+v)) m.set(d, +v); });
-  return m.size > 50 ? m : null;
+// ---------- Trésor américain : courbes quotidiennes (réelle = TIPS, nominale) ----------
+// Source officielle des taux que FRED republie ; FRED bloque souvent les serveurs de GitHub.
+async function treasury(type, cols) {
+  const out = {}; Object.keys(cols).forEach(k => out[k] = new Map());
+  const y1 = new Date().getUTCFullYear();
+  for (let y = y1 - 5; y <= y1; y++) {
+    const t = await fetchText(`https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/${y}/all?type=${type}&field_tdr_date_value=${y}&page&_format=csv`);
+    if (!t) continue;
+    const lines = t.trim().split(/\r?\n/), head = lines[0].split(',').map(s => s.replace(/"/g, '').trim());
+    const idx = {}; for (const [k, re] of Object.entries(cols)) idx[k] = head.findIndex(x => re.test(x));
+    for (const l of lines.slice(1)) {
+      const c = l.split(',').map(s => s.replace(/"/g, '').trim()), m = c[0].match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+      if (!m) continue; const d = `${m[3]}-${m[1]}-${m[2]}`;
+      for (const k of Object.keys(cols)) { const v = +c[idx[k]]; if (idx[k] > 0 && c[idx[k]] !== '' && isFinite(v)) out[k].set(d, v); }
+    }
+    await sleep(500);
+  }
+  for (const k of Object.keys(out)) if (out[k].size < 50) out[k] = null;
+  return out;
 }
 
 // ---------- CFTC : rapport désagrégé de l'or (COMEX 088691), 3 ans ----------
@@ -68,12 +79,15 @@ let old = null;
 try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) {}
 const oldMap = k => { if (!old || !old.s || !old.s[k]) return null; const m = new Map(); old.dates.forEach((d, i) => { if (old.s[k][i] != null) m.set(d, old.s[k][i]); }); return m.size ? m : null; };
 
-const start = new Date(Date.now() - 5 * 366 * 864e5).toISOString().slice(0, 10);
 const maps = {}, fresh = {}, vol = {};
 console.log('Yahoo…');
 for (const [k, sym] of Object.entries(Y)) { console.log(' ', sym); const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; } await sleep(400); }
-console.log('FRED…');
-for (const [k, id] of Object.entries(F)) { console.log(' ', id); const r = await fred(id, start); maps[k] = r || oldMap(k); fresh[k] = !!r; await sleep(400); }
+console.log('Trésor…');
+const real = await treasury('daily_treasury_real_yield_curve', {ry5: /^5 ?yr$/i, ry10: /^10 ?yr$/i});
+const nom = await treasury('daily_treasury_yield_curve', {y2: /^2 ?yr$/i, y10: /^10 ?yr$/i});
+for (const [k, m] of Object.entries({...real, ...nom})) { maps[k] = m || oldMap(k); fresh[k] = !!m; }
+if (real.ry10 && nom.y10) { const m = new Map(); nom.y10.forEach((v, d) => { if (real.ry10.has(d)) m.set(d, +(v - real.ry10.get(d)).toFixed(3)); }); maps.be10 = m; fresh.be10 = true; }
+else { maps.be10 = oldMap('be10'); fresh.be10 = false; }
 maps.gldv = vol.gldv || oldMap('gldv'); fresh.gldv = !!vol.gldv;
 
 if (!maps.gold) { console.error('Or introuvable : on garde le fichier précédent.'); process.exit(1); }
@@ -92,6 +106,6 @@ for (const [k, m] of Object.entries(maps)) {
 const c = await cot();
 const out = {asOf: new Date().toISOString(), dates, s, cot: c || (old && old.cot) || null,
   fresh: {...fresh, cot: !!c},
-  src: {yahoo: Y, fred: F, cot: 'CFTC, rapport désagrégé, or COMEX (088691)'}};
+  src: {yahoo: Y, tresor: 'U.S. Treasury, courbes quotidiennes réelle et nominale', cot: 'CFTC, rapport désagrégé, or COMEX (088691)'}};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(OUT, dates.length, 'séances ;', Object.entries(out.fresh).filter(([, v]) => !v).map(([k]) => k).join(', ') || 'toutes les sources à jour');
