@@ -159,6 +159,18 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
   <p class="lead" id="hNote" style="font-size:13px"></p>
 </div></div></section>
 
+<section class="blk" data-sec id="analog"><div class="one" style="display:grid;gap:16px">
+  <div class="box"><h2>Les périodes qui ressemblent le plus à aujourd'hui</h2><p class="lead">Pour chaque journée des 5 dernières années, la page compare la situation à celle d'aujourd'hui : taux réels, dollar, élan de l'or, tendance, peur et positionnement des fonds. Elle garde les journées les plus proches, puis regarde ce que l'or a fait <b>ensuite</b>. Choisis les critères à comparer.</p>
+    <div class="ctl" id="anF" style="margin-top:10px"></div>
+    <div class="ctl" style="margin-top:6px"><span class="mu" style="font-size:13px">Nombre de périodes</span><div class="seg" id="anN"></div><span class="mu" style="font-size:13px;margin-left:8px">Horizon du graphique</span><div class="seg" id="anH"></div></div>
+    <div class="stats" id="anS"></div></div>
+  <div class="box"><h2>Ce que l'or a fait après ces périodes</h2><p class="lead">Chaque ligne fine est une période semblable, la ligne épaisse est la moyenne. Jour 0 = la journée semblable.</p>
+    <div class="chartw" style="margin-top:8px"><svg id="anC" aria-label="Trajectoires de l'or après les périodes semblables"></svg><div class="tip" id="tip10"></div></div>
+    <div class="legend"><span><i style="background:var(--au)"></i>Moyenne</span><span><i style="background:var(--c2)"></i>Chaque période semblable</span></div></div>
+  <div class="box"><h2>Le détail</h2><div class="scroll"><table class="mx n"><thead><tr><th>Journée</th><th>Ressemblance</th><th>Taux réel 20 j</th><th>Dollar 20 j</th><th>Or 20 j</th><th>Or vs 50 j</th><th>VIX</th><th>COT fonds</th><th>Or 20 j après</th><th>Or 60 j après</th></tr></thead><tbody id="anT"></tbody></table></div>
+    <p class="lead" style="font-size:13px">Les périodes sont espacées d'au moins 15 séances pour ne pas compter deux fois le même épisode, et les 40 dernières séances sont exclues. Avec seulement 5 ans de données, c'est une piste de réflexion, pas une prévision.</p></div>
+</div></section>
+
 <style>
 .mx{width:100%;border-collapse:collapse;font-size:14px}
 .mx th,.mx td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}
@@ -381,7 +393,7 @@ const ytdIdx=()=>{const y=G.dates[N()-1].slice(0,4);return Math.max(0,G.dates.fi
 function lineChart(svg,tip,get){
   const draw=()=>{
     const cfg=get();if(!cfg)return;const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
-    const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1),fmtR=v=>v.toFixed(2)}=cfg,n=x.length;if(n<2)return;
+    const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1),fmtR=v=>v.toFixed(2),xf=fd}=cfg,n=x.length;if(n<2)return;
     const pl=R.length?48:6,pr=58,pt=34,pb=22,X=i=>pl+i/(n-1)*(w-pl-pr);
     const rng=(ss,isL)=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band&&isL){lo=Math.max(Math.min(lo,0),band[0]);hi=Math.min(Math.max(hi,0),band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
     const [l0,l1]=rng(L,1),[r0,r1]=R.length?rng(R,0):[0,1];
@@ -394,13 +406,13 @@ function lineChart(svg,tip,get){
     const path=(s,Y)=>{let d='',m=false;s.v.forEach((v,i)=>{if(v==null||!isFinite(v)){m=false;return}d+=(m?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);m=true});return d};
     L.forEach(s=>{const p=path(s,L===L?YL:YL);if(s.fill&&p){const b=YL(Math.max(l0,Math.min(l1,0)));g+=`<path d="${p} L${X(n-1)} ${b} L${X(0)} ${b}Z" fill="${s.c}" opacity=".08"/>`}g+=`<path d="${p}" fill="none" stroke="${s.c}" stroke-width="${s.w||2}"/>`});
     R.forEach(s=>g+=`<path d="${path(s,YR)}" fill="none" stroke="${s.c}" stroke-width="1.6" opacity=".9"/>`);
-    const tk=Math.min(6,Math.max(2,Math.floor(w/130)));for(let k=0;k<tk;k++){const i=Math.round(k*(n-1)/(tk-1));g+=`<text x="${X(i)}" y="${h-6}" font-size="10" fill="${mu}" text-anchor="${k===0?'start':k===tk-1?'end':'middle'}">${esc(fd(x[i]))}</text>`}
+    const tk=Math.min(6,Math.max(2,Math.floor(w/130)));for(let k=0;k<tk;k++){const i=Math.round(k*(n-1)/(tk-1));g+=`<text x="${X(i)}" y="${h-6}" font-size="10" fill="${mu}" text-anchor="${k===0?'start':k===tk-1?'end':'middle'}">${esc(xf(x[i]))}</text>`}
     g+=`<line data-cx y1="${pt}" y2="${h-pb}" stroke="${mu}" stroke-dasharray="2 3" visibility="hidden"/><rect data-hit x="${pl}" y="0" width="${w-pl-pr}" height="${h}" fill="transparent"/>`;
     svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=g;
     const hit=svg.querySelector('[data-hit]'),cx=svg.querySelector('[data-cx]'),all=[...L,...R];
     const mv=e=>{const p=e.touches?e.touches[0]:e,r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((p.clientX-r.left-pl)/(w-pl-pr)*(n-1))));
       cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.setAttribute('visibility','visible');
-      tip.innerHTML=`<div class="mu">${esc(fd(x[i]))}</div>`+all.map(s=>`<div><span style="color:${s.c}">●</span> ${esc(s.n)} : <b>${s.v[i]==null?'—':esc((s.f||(v=>v.toFixed(2)))(s.v[i]))}</b></div>`).join('');
+      tip.innerHTML=`<div class="mu">${esc(xf(x[i]))}</div>`+all.filter(s=>!s.hideTip).map(s=>`<div><span style="color:${s.c}">●</span> ${esc(s.n)} : <b>${s.v[i]==null?'—':esc((s.f||(v=>v.toFixed(2)))(s.v[i]))}</b></div>`).join('');
       tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top='36px'};
     const out=()=>{tip.style.display='none';cx.setAttribute('visibility','hidden')};
     hit.addEventListener('mousemove',mv);hit.addEventListener('touchstart',mv,{passive:true});hit.addEventListener('touchmove',mv,{passive:true});hit.addEventListener('mouseleave',out);hit.addEventListener('touchend',()=>setTimeout(out,1500));
@@ -665,7 +677,7 @@ function distrib(){
 /* ---------- pages ---------- */
 const PG=[
  ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces qui poussent l\u2019or, la synthèse du jour et ton filtre 10 DMA.',['jauge','filtre']]]],
- ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Jauge dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']]]],
+ ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Jauge dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
  ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']],['banques','Banques','Les positions des grandes banques sur l\u2019or (swap dealers du COT), chaque semaine.',['banques']]]],
  ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
  ['Statistiques',[['mois','Mois par mois','Le rendement de l\u2019or pour chaque mois depuis 5 ans.',['mois']],['repli','Repli et mouvements','La distance au sommet et la taille des mouvements quotidiens.',['repli']],['vol','Volatilité et flux','La volatilité réalisée de l\u2019or et les gros volumes dans GLD.',['vol']],['saison','Saisonnalité','Les mois et les jours de la semaine les plus forts pour l\u2019or.',['saison']]]],
@@ -713,6 +725,48 @@ function banks(){
   swC();bkC();
 }
 
+
+/* ---------- périodes semblables ---------- */
+const ANF=[
+  {k:'ry',n:'Taux réel (20 j)',f:i=>chgAt(G.s.ry10||[],i,20,'rate'),fmt:v=>sg(v,2,' pt')},
+  {k:'usd',n:'Dollar (20 j)',f:i=>chgAt(G.s.dxy||[],i,20,'px'),fmt:v=>sg(v,1,' %')},
+  {k:'mom',n:'Élan de l\u2019or (20 j)',f:i=>chgAt(G.s.gold,i,20,'px'),fmt:v=>sg(v,1,' %')},
+  {k:'tend',n:'Or vs moyenne 50 j',f:i=>{const m=sma(G.s.gold,i,50),v=valAt(G.s.gold,i);return m&&v?(v/m-1)*100:null},fmt:v=>sg(v,1,' %')},
+  {k:'vix',n:'Peur (VIX)',f:i=>valAt(G.s.vix||[],i),fmt:v=>v.toFixed(1)},
+  {k:'cot',n:'Positionnement des fonds',f:i=>cotIdx()[i],fmt:v=>Math.round(v)+'e'}];
+let ANON=store.get('anon',{ry:1,usd:1,mom:1,tend:1,vix:1,cot:1}),ANK=+store.get('ank',10),ANH=+store.get('anh',60),AN=null;
+function analog(){
+  const n=N(),a=G.s.gold,act=ANF.filter(f=>ANON[f.k]);
+  if(!act.length){$('anS').innerHTML='<p class="mu">Choisis au moins un critère.</p>';$('anT').innerHTML='';AN=null;anC();return}
+  const V=act.map(f=>G.dates.map((_,i)=>i<60?null:f.f(i)));
+  const st=V.map(v=>{const x=v.filter(y=>y!=null&&isFinite(y)),m=x.reduce((s,y)=>s+y,0)/x.length,sd=Math.sqrt(x.reduce((s,y)=>s+(y-m)**2,0)/x.length)||1;return{m,sd}});
+  const T=n-1,tv=V.map(v=>v[T]);if(tv.some(v=>v==null)){$('anS').innerHTML='<p class="mu">Il manque une donnée pour aujourd\u2019hui sur un des critères.</p>';return}
+  const cand=[];for(let i=60;i<=T-40;i++){let s=0,ok=true;for(let j=0;j<V.length;j++){const v=V[j][i];if(v==null||!isFinite(v)){ok=false;break}s+=((v-tv[j])/st[j].sd)**2}if(ok&&a[i]!=null)cand.push({i,d:Math.sqrt(s/V.length)})}
+  cand.sort((x,y)=>x.d-y.d);const pick=[];for(const c of cand){if(pick.every(p=>Math.abs(p.i-c.i)>=15))pick.push(c);if(pick.length>=ANK)break}
+  const fwd=(i,k)=>i+k<n&&a[i+k]!=null?(a[i+k]/a[i]-1)*100:null;
+  pick.forEach(p=>{p.sim=Math.round(100*Math.exp(-p.d));p.f20=fwd(p.i,20);p.f60=fwd(p.i,60)});
+  AN=pick;
+  const avg=x=>{const y=x.filter(v=>v!=null);return y.length?y.reduce((s,v)=>s+v,0)/y.length:null},up=x=>{const y=x.filter(v=>v!=null);return y.length?Math.round(y.filter(v=>v>0).length/y.length*100)+' %':'—'};
+  const f20=pick.map(p=>p.f20),f60=pick.map(p=>p.f60),m20=avg(f20),m60=avg(f60),best=Math.max(...f60.filter(v=>v!=null)),worst=Math.min(...f60.filter(v=>v!=null));
+  $('anS').innerHTML=stat('Or 20 jours après, en moyenne',sg(m20,1,' %'),m20>=0?'pos':'neg')+stat('A monté après 20 jours',up(f20))+stat('Or 60 jours après, en moyenne',sg(m60,1,' %'),m60>=0?'pos':'neg')+stat('A monté après 60 jours',up(f60))+stat('Meilleur résultat à 60 jours',sg(best,1,' %'),'pos')+stat('Pire résultat à 60 jours',sg(worst,1,' %'),'neg');
+  const row=(lab,i,sim,f2,f6,cls='')=>`<tr class="${cls}"><td>${lab}</td><td>${sim}</td>${ANF.map(f=>{const v=f.f(i);return`<td class="${ANON[f.k]?'':'mu'}">${v==null?'—':esc(f.fmt(v))}</td>`}).join('')}<td class="${f2==null?'mu':f2>=0?'pos':'neg'}">${f2==null?'—':sg(f2,1,' %')}</td><td class="${f6==null?'mu':f6>=0?'pos':'neg'}">${f6==null?'—':sg(f6,1,' %')}</td></tr>`;
+  $('anT').innerHTML=row('<b style="color:var(--gold)">Aujourd\u2019hui</b>',T,'—',null,null)+pick.map(p=>row(esc(fd(G.dates[p.i])),p.i,p.sim+' %',p.f20,p.f60)).join('');
+  anC();
+}
+const anC=lineChart($('anC'),$('tip10'),()=>{
+  if(!G||!AN||!AN.length)return null;const n=N(),a=G.s.gold,H=ANH,x=Array.from({length:H+1},(_,k)=>k);
+  const paths=AN.map(p=>x.map(k=>p.i+k<n&&a[p.i+k]!=null?(a[p.i+k]/a[p.i]-1)*100:null));
+  const mean=x.map(k=>{const v=paths.map(q=>q[k]).filter(y=>y!=null);return v.length?v.reduce((s,y)=>s+y,0)/v.length:null});
+  return{x,xf:k=>'Jour '+k,zero:true,fmtL:v=>v.toFixed(0)+' %',L:[...paths.map((v,j)=>({n:fd(G.dates[AN[j].i]),v,c:css('--c2'),w:1,f:v=>sg(v,1,' %'),hideTip:true})),{n:'Moyenne',v:mean,c:css('--au'),w:3,f:v=>sg(v,1,' %')}]};
+});
+function initAnalog(){
+  $('anF').innerHTML=ANF.map(f=>`<label class="chk"><input type="checkbox" data-af="${f.k}" ${ANON[f.k]?'checked':''}> ${esc(f.n)}</label>`).join('');
+  $('anF').onchange=e=>{const k=e.target.dataset.af;if(!k)return;ANON[k]=e.target.checked?1:0;store.set('anon',ANON);analog()};
+  seg($('anN'),[['5',5],['10',10],['15',15]],ANK,v=>{ANK=+v;store.set('ank',ANK);analog()});
+  seg($('anH'),[['20 jours',20],['60 jours',60]],ANH,v=>{ANH=+v;store.set('anh',ANH);anC()});
+  analog();
+}
+
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
@@ -723,7 +777,7 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f]
   $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
   $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });
