@@ -7,11 +7,13 @@ const UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const rnd = v => v == null || !isFinite(v) ? null : +(+v).toPrecision(6);
 
+const UAY = {'User-Agent': 'Mozilla/5.0 (scorecard-macro; GitHub Actions)', 'Accept': '*/*'};
 async function fetchText(url) {
+  const h = url.includes('yahoo.com') ? UAY : UA;
   for (let i = 0; i < 3; i++) {
-    try { const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(20000)}); if (r.ok) return await r.text(); console.error('HTTP', r.status, url); }
+    try { const r = await fetch(url, {headers: h, signal: AbortSignal.timeout(20000)}); if (r.ok) return await r.text(); console.error('HTTP', r.status, url); if (r.status === 404) return null; }
     catch (e) { console.error('err', e.message, url); }
-    await sleep(2000 * (i + 1));
+    await sleep(1500 * (i + 1));
   }
   return null;
 }
@@ -68,8 +70,10 @@ const oldMap = k => { if (!old || !old.s || !old.s[k]) return null; const m = ne
 
 const start = new Date(Date.now() - 5 * 366 * 864e5).toISOString().slice(0, 10);
 const maps = {}, fresh = {}, vol = {};
-for (const [k, sym] of Object.entries(Y)) { const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; } await sleep(400); }
-for (const [k, id] of Object.entries(F)) { const r = await fred(id, start); maps[k] = r || oldMap(k); fresh[k] = !!r; await sleep(400); }
+console.log('Yahoo…');
+for (const [k, sym] of Object.entries(Y)) { console.log(' ', sym); const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; } await sleep(400); }
+console.log('FRED…');
+for (const [k, id] of Object.entries(F)) { console.log(' ', id); const r = await fred(id, start); maps[k] = r || oldMap(k); fresh[k] = !!r; await sleep(400); }
 maps.gldv = vol.gldv || oldMap('gldv'); fresh.gldv = !!vol.gldv;
 
 if (!maps.gold) { console.error('Or introuvable : on garde le fichier précédent.'); process.exit(1); }
