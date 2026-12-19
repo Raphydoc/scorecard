@@ -337,7 +337,7 @@ function synth(R,g){
   if(vi!=null)out.push(`Le VIX a ${vi>=0?'monté':'baissé'} de ${Math.abs(vi).toFixed(1)} pt : ${vi>=0?'la nervosité peut ramener des achats de refuge':'les marchés sont calmes, peu de demande de refuge'}.`);
   if(te!=null)out.push(`L\u2019or est ${te>=0?'au-dessus':'en dessous'} de sa moyenne de 50 jours (${sg(te,1,' %')}).`);
   const act=R.filter(x=>x.w),top=act.length?[...act].sort((a,b)=>Math.abs(b.sc*b.w)-Math.abs(a.sc*a.w))[0]:null;
-  $('synth').innerHTML=`<p><b>Synthèse automatique :</b> ${g>=15?'le contexte est porteur pour l\u2019or':g<=-15?'le contexte joue contre l\u2019or':'les forces s\u2019équilibrent'} (score ${g>0?'+':''}${g}).${top?` La force la plus marquée en ce moment : <b>${esc(top.n.toLowerCase())}</b>.`:''}</p><p>${out.map(esc).join(' ')}</p><p class="mu" style="font-size:13px">Texte généré à partir des données. Ce n\u2019est pas un conseil financier.</p>`;
+  $('synth').innerHTML=`<p><b>Synthèse automatique :</b> ${g>=15?'le contexte est porteur pour l\u2019or':g<=-15?'le contexte joue contre l\u2019or':'les forces s\u2019équilibrent'} (score ${g>0?'+':''}${g}).${top?` La force la plus marquée en ce moment : <b>${esc(top.n)}</b>.`:''}</p><p>${out.map(esc).join(' ')}</p><p class="mu" style="font-size:13px">Texte généré à partir des données. Ce n\u2019est pas un conseil financier.</p>`;
 }
 
 /* ---------- comparaison ---------- */
