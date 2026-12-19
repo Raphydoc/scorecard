@@ -82,7 +82,7 @@ const US = [
 const monthsGap = (p, d) => (+d.slice(0, 4) - +p.slice(0, 4)) * 12 + (+d.slice(5, 7) - +p.slice(5, 7));
 const ffUSD = (FF.items || []).filter(x => x.country === 'USD').map(x => ({...x, t: Date.parse(x.date)})).filter(x => !isNaN(x.t));
 ST.us = ST.us || {};
-if (!ST.altProbe) { ST.altProbe = NOWISO; for (const [k, c] of Object.entries(FRED_ALT)) { const r = await dbn(c); DBG.push(`test secours ${k} → ${c} : ${r ? r.length + ' valeurs, dernière ' + r[r.length - 1].join(' ') : 'rien'}`); } }
+if (!ST.altProbe2) { ST.fedT = 0; ST.altProbe2 = NOWISO; for (const [k, c] of Object.entries(FRED_ALT)) { const r = await dbn(c); DBG.push(`test secours ${k} → ${c} : ${r ? r.length + ' valeurs, dernière ' + r[r.length - 1].join(' ') : 'rien'}`); } }
 for (const S of US) {
   try {
     // dernière publication passée de ForexFactory pour cette donnée (4 derniers jours)
