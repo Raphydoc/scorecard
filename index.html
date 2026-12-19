@@ -1551,15 +1551,11 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   <button type="button" data-page="earn">Résultats</button>
   <button type="button" data-page="squawk">Nouvelles</button>
   <button type="button" data-page="why">Pourquoi ça bouge</button>
-  <button type="button" data-page="recap">Récap des sessions</button>
   <span class="navgrp">Macro et taux</span>
   <button type="button" data-page="eco">Économie US</button>
-  <button type="button" data-page="fed">Taux</button>
-  <button type="button" data-page="cbg">Or · banques centrales</button>
   <span class="navgrp">Sentiment et positionnement</span>
   <button type="button" data-page="risk">Appétit pour le risque</button>
   <button type="button" data-page="sent">Positionnement</button>
-  <button type="button" data-page="bankpos">Banques</button>
   <span class="navgrp">Graphiques et outils</span>
   <button type="button" data-page="charts">Graphiques</button>
   <button type="button" data-page="seas">Saisonnalité</button>
@@ -5807,7 +5803,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     if(pg==='fund') pg = 'top';
     if(pg==='news') pg = 'squawk';
     if(pg==='cot') pg = 'sent';
-    if(pg==='research') pg = 'bankpos';
+    // pages retirées (plus mises à jour automatiquement) → plan du jour
+    if(['research','bankpos','fed','cbg','recap'].includes(pg)) pg = 'plan';
     if(pg==='watch') pg = 'plan';
     state.page = pg;
     document.querySelectorAll('[data-pg]').forEach(el=>{ el.hidden = el.dataset.pg!==pg; });
