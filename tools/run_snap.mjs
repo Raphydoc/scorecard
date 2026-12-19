@@ -10,7 +10,7 @@ const fetch = async (u, o) => {
   const url = new URL(u, base);
   for (let i = 0; i < 4; i++) {
     try {
-      const r = await realFetch(url, { ...o, headers: { 'User-Agent': 'scorecard-macro (GitHub Actions)', 'Accept': '*/*' } });
+      const r = await realFetch(url, { ...o, headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': '*/*' } });
       if (r.ok) return r;
       console.error('HTTP', r.status, url.href);
     } catch (e) { console.error('err', e.message, url.href); }

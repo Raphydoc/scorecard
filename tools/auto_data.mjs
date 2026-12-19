@@ -24,8 +24,18 @@ async function get(url, type = 'text', ms = 15000) {
   catch (e) { DBG.push('erreur ' + e.message + ' ' + url.slice(0, 90)); return null; }
 }
 // FRED sans clé : CSV public
+const FRED_H = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'text/csv,text/plain,*/*', 'Referer': 'https://fred.stlouisfed.org/'};
+let fredCalls = 0;
 async function fred(id, start) {
-  const t = await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`); if (!t) return null;
+  let t = null;
+  for (let i = 0; i < 2 && !t; i++) {
+    if (i) await new Promise(r => setTimeout(r, 4000));
+    fredCalls++;
+    try { const r = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${start}`, {headers: FRED_H, signal: AbortSignal.timeout(20000)}); if (r.ok) t = await r.text(); else DBG.push('FRED HTTP ' + r.status + ' ' + id); }
+    catch (e) { DBG.push('FRED erreur ' + e.message + ' ' + id); }
+    await new Promise(r => setTimeout(r, 800));
+  }
+  if (!t) return null;
   const rows = t.trim().split('\n').slice(1).map(l => l.split(',')).filter(r => r[1] && r[1] !== '.' && !isNaN(+r[1])).map(r => [r[0], +r[1]]);
   return rows.length ? rows : null;
 }
@@ -74,6 +84,11 @@ for (const S of US) {
   try {
     // dernière publication passée de ForexFactory pour cette donnée (4 derniers jours)
     const ev = ffUSD.filter(x => S.ff[x.title] && x.t <= NOW.getTime() && NOW - x.t < 4 * 864e5).sort((a, b) => b.t - a.t)[0];
+    // on n'interroge la source que s'il y a une publication récente pas encore inscrite (moins d'appels = pas de blocage)
+    if (S.src[0] === 'fred') {
+      const cur0 = (D.econ.values || {})[S.id] || {};
+      if (!ev || (cur0.d === etDate(ev.t) && cur0.p)) continue;
+    }
     const rows = S.src[0] === 'fred' ? await fred(S.src[1], '2023-01-01') : S.src[0] === 'ism' ? await ism(S.src[1]) : await dbn(S.src[1]);
     if (!rows || rows.length < 14) { log.push(`${S.id} : source muette`); continue; }
     const calc = ev ? S.ff[ev.title] : 'level';
@@ -238,7 +253,9 @@ if (igDue) {
 
 // ---------- 5. Fed : fourchette cible (FRED) et calendrier officiel ----------
 const FOMC = ['2027-01-27', '2027-03-17', '2027-04-28', '2027-06-09', '2027-07-28', '2027-09-15', '2027-11-17', '2028-01-26'];
-try {
+const fedDue = FOMC.concat(['2026-12-09']).some(d => { const g = (Date.parse(TODAY) - Date.parse(d)) / 864e5; return g >= 0 && g <= 2; }) || !ST.fedT || NOW - ST.fedT > 6 * 36e5;
+if (fedDue) try {
+  ST.fedT = NOW.getTime();
   const lo = await fred('DFEDTARL', '2026-06-01'), hi = await fred('DFEDTARU', '2026-06-01');
   if (lo && hi) {
     const F = D.fed = D.fed || {}, L = lo[lo.length - 1], H = hi[hi.length - 1];
