@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T00:01:11Z",
+ "updatedAt": "2026-12-20T04:00:31Z",
  "econ": {
   "values": {
    "adp": {
@@ -40239,17 +40239,12 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-20T00:01:11Z",
+  "asOf": "2026-12-20T04:00:31Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %. À surveiller : « L’économie est confrontée à une inflation élevée et à une réaction négative de l’IA. La nouvelle année sera-t-elle meilleure ? ».",
-   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, silver −1.33%. Watch: “The economy is beset by high inflation and an AI backlash. Will the new year be better?”.",
-   "src": [
-    [
-     "MarketWatch",
-     "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
-    ]
-   ]
+   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %.",
+   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, silver −1.33%.",
+   "src": []
   },
   "items": {
    "xauusd": {
@@ -40275,16 +40270,16 @@
    },
    "spx500": {
     "move": "+1,46 %",
-    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « De la déroute du marché au rallye : comment nous avons traversé la semaine folle des actions à Wall Street » (13 h 19) ; « Pourquoi cet indicateur du marché obligataire suggère que la liquidation du marché boursier est encore loin » (08 h 31).",
-    "en": "The S&P 500 is up (+1.46%). Related headlines: “From market rout to rally: How we navigated Wall Street's wild week in stocks” (13 h 19); “Why this bond-market indicator suggests the stock market&#x2019;s selloff has further to go” (08 h 31).",
+    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Wall Street parie sur la reprise du marché boursier chinois après la vente brutale de 2026 » (20 h 45) ; « De la déroute du marché au rallye : comment nous avons traversé la semaine folle des actions à Wall Street » (13 h 19).",
+    "en": "The S&P 500 is up (+1.46%). Related headlines: “Wall Street bets on Chinese stock market recovery after bruising 2026 selloff” (20 h 45); “From market rout to rally: How we navigated Wall Street's wild week in stocks” (13 h 19).",
     "src": [
+     [
+      "Investing.com : Wall Street parie sur la reprise du marché boursier chinois après la v",
+      "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706"
+     ],
      [
       "CNBC : De la déroute du marché au rallye : comment nous avons traversé la sem",
       "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-     ],
-     [
-      "MarketWatch : Pourquoi cet indicateur du marché obligataire suggère que la liquidati",
-      "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
@@ -40305,14 +40300,9 @@
    },
    "usd": {
     "move": "+0,35 %",
-    "fr": "Le dollar (DXY) monte (+0,35 %). Manchettes liées : « La nouvelle théorie du « chipdollar » de Wall Street – selon laquelle l’IA alimente le dollar – présente un défaut fatal » (08 h 20).",
-    "en": "The dollar (DXY) is up (+0.35%). Related headlines: “Wall Street&#x2019;s new &#x2018;chipdollar&#x2019; theory &#x2014; that AI is fueling the dollar &#x2014; has one fatal flaw” (08 h 20).",
-    "src": [
-     [
-      "MarketWatch : La nouvelle théorie du « chipdollar » de Wall Street – selon laquelle ",
-      "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories"
-     ]
-    ],
+    "fr": "Le dollar (DXY) monte (+0,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The dollar (DXY) is up (+0.35%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usoil": {
@@ -40328,9 +40318,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,04 %",
-    "fr": "Le bitcoin est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is flat (−0.04%). No related headline in today’s feed.",
+    "move": "−1,25 %",
+    "fr": "Le bitcoin recule (−1,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.25%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40343,9 +40333,14 @@
    },
    "usdjpy": {
     "move": "+0,17 %",
-    "fr": "USD/JPY monte (+0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is up (+0.17%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "USD/JPY monte (+0,17 %). Manchettes liées : « Le Japon s'apprête à relancer le marché des options alors que les échanges d'actions uniques doublent presque » (19 h 56).",
+    "en": "USD/JPY is up (+0.17%). Related headlines: “Japan moves to revive options market as single-stock trading nearly doubles” (19 h 56).",
+    "src": [
+     [
+      "Investing.com : Le Japon s'apprête à relancer le marché des options alors que les écha",
+      "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680"
+     ]
+    ],
     "auto": true
    },
    "usdcad": {
@@ -40385,14 +40380,9 @@
    },
    "sox": {
     "move": "+0,14 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « La nouvelle théorie du « chipdollar » de Wall Street – selon laquelle l’IA alimente le dollar – présente un défaut fatal » (08 h 20).",
-    "en": "The SOX (chips) is up (+0.14%). Related headlines: “Wall Street&#x2019;s new &#x2018;chipdollar&#x2019; theory &#x2014; that AI is fueling the dollar &#x2014; has one fatal flaw” (08 h 20).",
-    "src": [
-     [
-      "MarketWatch : La nouvelle théorie du « chipdollar » de Wall Street – selon laquelle ",
-      "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories"
-     ]
-    ],
+    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The SOX (chips) is up (+0.14%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gdx": {
@@ -40418,9 +40408,14 @@
    },
    "eurjpy": {
     "move": "0,00 %",
-    "fr": "EUR/JPY est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is flat (0.00%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "EUR/JPY est stable (0,00 %). Manchettes liées : « Le Japon s'apprête à relancer le marché des options alors que les échanges d'actions uniques doublent presque » (19 h 56).",
+    "en": "EUR/JPY is flat (0.00%). Related headlines: “Japan moves to revive options market as single-stock trading nearly doubles” (19 h 56).",
+    "src": [
+     [
+      "Investing.com : Le Japon s'apprête à relancer le marché des options alors que les écha",
+      "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680"
+     ]
+    ],
     "auto": true
    },
    "eurchf": {
