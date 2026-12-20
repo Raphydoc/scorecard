@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:55:35Z",
+ "updatedAt": "2026-12-20T23:21:04Z",
  "econ": {
   "values": {
    "adp": {
@@ -220,8 +220,8 @@
    "cotLong": 47.46,
    "cotChange": 0.76,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 72,
-   "uCrowd": "2026-12-19T04:00:36Z"
+   "crowdLong": 71,
+   "uCrowd": "2026-12-20T23:21:04Z"
   },
   "audusd": {
    "season": "neutral",
@@ -40202,40 +40202,40 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-20T19:55:35Z",
+  "asOf": "2026-12-20T23:21:04Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %.",
-   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, silver −1.33%.",
+   "fr": "Plus fortes variations du jour : le bitcoin −1,78 %, le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %.",
+   "en": "Biggest moves today: bitcoin −1.78%, the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%.",
    "src": []
   },
   "items": {
    "xauusd": {
-    "move": "−1,52 %",
-    "fr": "L’or recule (−1,52 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Gold is down (−1.52%). No related headline in today’s feed.",
+    "move": "+0,20 %",
+    "fr": "L’or monte (+0,20 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Gold is up (+0.20%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "xagusd": {
-    "move": "−1,33 %",
-    "fr": "L’argent recule (−1,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.33%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "L’argent est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Nvidia va aider à développer un centre de recherche avec le centre médical israélien Sheba » (13 h 36) ; « Le Sénat approuve les projets de loi sur le contrôle des exportations de puces au milieu du scandale Nvidia et les envoie à la Chambre » (12 h 39).",
-    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Nvidia to help develop research centre with Israel’s Sheba medical center” (13 h 36); “Senate approves chip export control bills amid Nvidia scandal, sends to House” (12 h 39).",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Le Sénat américain adopte une loi sur le contrôle des exportations face aux inquiétudes de Nvidia » (15 h 00) ; « Nvidia va aider à développer un centre de recherche avec le centre médical israélien Sheba » (13 h 36).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “US Senate passes export-control legislation amid Nvidia concerns” (15 h 00); “Nvidia to help develop research centre with Israel’s Sheba medical center” (13 h 36).",
     "src": [
+     [
+      "Investing.com : Le Sénat américain adopte une loi sur le contrôle des exportations fac",
+      "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+     ],
      [
       "Investing.com : Nvidia va aider à développer un centre de recherche avec le centre méd",
       "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
-     ],
-     [
-      "CNBC : Le Sénat approuve les projets de loi sur le contrôle des exportations ",
-      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
      ]
     ],
     "auto": true
@@ -40271,87 +40271,87 @@
     "auto": true
    },
    "usd": {
-    "move": "+0,35 %",
-    "fr": "Le dollar (DXY) monte (+0,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The dollar (DXY) is up (+0.35%). No related headline in today’s feed.",
+    "move": "−0,04 %",
+    "fr": "Le dollar (DXY) est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The dollar (DXY) is flat (−0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usoil": {
-    "move": "−0,27 %",
-    "fr": "Le pétrole WTI recule (−0,27 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "WTI oil is down (−0.27%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "Le pétrole WTI est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "WTI oil is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "btcusd": {
-    "move": "−0,32 %",
-    "fr": "Le bitcoin recule (−0,32 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−0.32%). No related headline in today’s feed.",
+    "move": "−1,78 %",
+    "fr": "Le bitcoin recule (−1,78 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.78%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurusd": {
-    "move": "−0,02 %",
-    "fr": "EUR/USD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is flat (−0.02%). No related headline in today’s feed.",
+    "move": "−0,55 %",
+    "fr": "EUR/USD recule (−0,55 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is down (−0.55%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,17 %",
-    "fr": "USD/JPY monte (+0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is up (+0.17%). No related headline in today’s feed.",
+    "move": "+0,19 %",
+    "fr": "USD/JPY monte (+0,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is up (+0.19%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,08 %",
-    "fr": "USD/CAD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,12 %",
+    "fr": "USD/CAD recule (−0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is down (−0.12%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,01 %",
-    "fr": "GBP/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is flat (+0.01%). No related headline in today’s feed.",
+    "move": "−0,15 %",
+    "fr": "GBP/USD recule (−0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is down (−0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "audusd": {
-    "move": "+0,22 %",
-    "fr": "AUD/USD monte (+0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.22%). No related headline in today’s feed.",
+    "move": "+0,26 %",
+    "fr": "AUD/USD monte (+0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.26%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,21 %",
-    "fr": "USD/CHF monte (+0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.21%). No related headline in today’s feed.",
+    "move": "+0,29 %",
+    "fr": "USD/CHF monte (+0,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.29%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,02 %",
-    "fr": "NZD/USD est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is flat (+0.02%). No related headline in today’s feed.",
+    "move": "+0,11 %",
+    "fr": "NZD/USD monte (+0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.11%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
     "move": "+0,14 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « Nvidia va aider à développer un centre de recherche avec le centre médical israélien Sheba » (13 h 36) ; « Le Sénat approuve les projets de loi sur le contrôle des exportations de puces au milieu du scandale Nvidia et les envoie à la Chambre » (12 h 39).",
-    "en": "The SOX (chips) is up (+0.14%). Related headlines: “Nvidia to help develop research centre with Israel’s Sheba medical center” (13 h 36); “Senate approves chip export control bills amid Nvidia scandal, sends to House” (12 h 39).",
+    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « Le Sénat américain adopte une loi sur le contrôle des exportations face aux inquiétudes de Nvidia » (15 h 00) ; « Nvidia va aider à développer un centre de recherche avec le centre médical israélien Sheba » (13 h 36).",
+    "en": "The SOX (chips) is up (+0.14%). Related headlines: “US Senate passes export-control legislation amid Nvidia concerns” (15 h 00); “Nvidia to help develop research centre with Israel’s Sheba medical center” (13 h 36).",
     "src": [
+     [
+      "Investing.com : Le Sénat américain adopte une loi sur le contrôle des exportations fac",
+      "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+     ],
      [
       "Investing.com : Nvidia va aider à développer un centre de recherche avec le centre méd",
       "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
-     ],
-     [
-      "CNBC : Le Sénat approuve les projets de loi sur le contrôle des exportations ",
-      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
      ]
     ],
     "auto": true
@@ -40364,44 +40364,44 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,63 %",
-    "fr": "EUR/CAD recule (−0,63 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is down (−0.63%). No related headline in today’s feed.",
+    "move": "−0,62 %",
+    "fr": "EUR/CAD recule (−0,62 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is down (−0.62%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,37 %",
-    "fr": "EUR/GBP recule (−0,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is down (−0.37%). No related headline in today’s feed.",
+    "move": "−0,33 %",
+    "fr": "EUR/GBP recule (−0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is down (−0.33%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,47 %",
-    "fr": "EUR/JPY recule (−0,47 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is down (−0.47%). No related headline in today’s feed.",
+    "move": "−0,31 %",
+    "fr": "EUR/JPY recule (−0,31 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is down (−0.31%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurchf": {
-    "move": "−0,04 %",
-    "fr": "EUR/CHF est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (−0.04%). No related headline in today’s feed.",
+    "move": "−0,26 %",
+    "fr": "EUR/CHF recule (−0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.26%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,75 %",
-    "fr": "EUR/AUD recule (−0,75 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.75%). No related headline in today’s feed.",
+    "move": "−0,72 %",
+    "fr": "EUR/AUD recule (−0,72 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.72%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,30 %",
-    "fr": "GBP/AUD recule (−0,30 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is down (−0.30%). No related headline in today’s feed.",
+    "move": "−0,33 %",
+    "fr": "GBP/AUD recule (−0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is down (−0.33%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
