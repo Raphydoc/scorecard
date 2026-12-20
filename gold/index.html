@@ -136,12 +136,12 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 </div></div></section>
 
 <section class="blk" data-sec id="comparer"><div class="one"><div class="box">
-  <div class="shead"><div><h2>Comparer l'or à un moteur</h2><p class="lead">L'or en % depuis le début de la période (axe de gauche), comparé au moteur choisi (axe de droite). Coche « Même échelle » pour mettre les deux courbes en % sur un seul axe. Survole le graphique pour lire les valeurs d'une journée.</p></div></div>
+  <div class="shead"><div><h2>Comparer l'or à un moteur</h2><p class="lead">L'or en % depuis le début de la période (axe de gauche), comparé au moteur choisi (axe de droite). « Même échelle » met les deux courbes en % sur un seul axe. « Ajustée » divise chaque courbe par sa volatilité : un moteur calme comme le dollar devient aussi lisible que l’or. Survole le graphique pour lire les valeurs d'une journée.</p></div></div>
   <div class="ctl">
     <select id="drv" aria-label="Moteur à comparer"></select>
     <div class="seg" id="per"></div>
     <label class="chk"><input type="checkbox" id="inv"> Inverser le moteur</label>
-    <label class="chk"><input type="checkbox" id="same"> Même échelle (% depuis le début)</label>
+    <span class="mu" style="font-size:13px">Échelle</span><div class="seg" id="scm"></div>
   </div>
   <div class="chartw" style="margin-top:12px"><svg id="cmp" aria-label="Or comparé au moteur choisi"></svg><div class="tip" id="tip"></div></div>
   <div class="legend" id="cmpLeg"></div>
@@ -395,7 +395,7 @@ function lineChart(svg,tip,get){
     const cfg=get();if(!cfg)return;const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
     const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1),fmtR=v=>v.toFixed(2),xf=fd}=cfg,n=x.length;if(n<2)return;
     const pl=R.length?48:6,pr=58,pt=34,pb=22,X=i=>pl+i/(n-1)*(w-pl-pr);
-    const rng=(ss,isL)=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band&&isL){lo=Math.max(Math.min(lo,0),band[0]);hi=Math.min(Math.max(hi,0),band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
+    const rng=(ss,isL)=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero&&isL){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band&&isL){lo=Math.max(Math.min(lo,0),band[0]);hi=Math.min(Math.max(hi,0),band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
     const [l0,l1]=rng(L,1),[r0,r1]=R.length?rng(R,0):[0,1];
     const YL=v=>pt+(l1-v)/(l1-l0)*(h-pt-pb),YR=v=>pt+(r1-v)/(r1-r0)*(h-pt-pb);
     const mu=css('--mu'),ln=css('--line');let g='';
@@ -467,18 +467,28 @@ function synth(R,g){
 }
 
 /* ---------- comparaison ---------- */
-let CK=store.get('drv','ry10'),CP=+store.get('per',252),CI=store.get('inv',null),CS=!!store.get('same',false),RW=60;
+let CK=store.get('drv','ry10'),CP=+store.get('per',252),CI=store.get('inv',null),CM=store.get('scm',store.get('same',false)?'same':'dual'),RW=60;
 function cmpData(){
   const n=N(),i0=Math.max(0,n-1-CP),x=G.dates.slice(i0),gold=G.s.gold,base=valAt(gold,i0)||gold.find(v=>v!=null);
-  const gv=gold.slice(i0).map(v=>v==null?null:(v/base-1)*100);
-  const isR=!!RAT[CK],meta=isR?{n:RAT[CK].n,t:'px'}:DRV[CK],raw=S(CK).slice(i0);
-  const native=!isR&&!!meta.pct,pct=native||CS,b2=raw.find(v=>v!=null);
-  let dv=pct?raw.map(v=>v==null||!b2?null:(v/b2-1)*100):raw.slice();
+  let gv=gold.slice(i0).map(v=>v==null?null:(v/base-1)*100);
+  const isR=!!RAT[CK],meta=isR?{n:RAT[CK].n,t:'px'}:DRV[CK],raw=S(CK).slice(i0),t=meta.t;
+  const native=!isR&&!!meta.pct,mode=native&&CM==='dual'?'same':CM,b2=raw.find(v=>v!=null);
   const inv=native?false:(CI!=null?CI:!!meta.inv);
-  if(inv)dv=dv.map(v=>v==null?null:-v);
-  const u=meta.u||'',dec=isR?RAT[CK].f:(CK==='vix'||CK==='dxy'?1:2);
-  const f=pct?(v=>sg(v,1,' %')):(v=>(inv?-v:v).toFixed(dec)+u);
-  return{x,gv,dv,meta,inv,f,pct,native};
+  let dv,f,gf=v=>sg(v,1,' %');
+  if(mode==='vol'){
+    const sd=r=>{const y=r.filter(v=>v!=null&&isFinite(v));const m=y.reduce((s,v)=>s+v,0)/y.length;return Math.sqrt(y.reduce((s,v)=>s+(v-m)**2,0)/(y.length-1))||1};
+    const sg0=sd(rets(gold,'px',i0,n-1))*100,sd0=t==='rate'?sd(rets(S(CK),'rate',i0,n-1)):sd(rets(S(CK),'px',i0,n-1))*100;
+    gv=gv.map(v=>v==null?null:v/sg0);
+    dv=raw.map(v=>v==null||b2==null?null:(t==='rate'?(v-b2):(v/b2-1)*100)/sd0);
+    if(inv)dv=dv.map(v=>v==null?null:-v);
+    gf=v=>sg(v,1,' σ');f=v=>sg(v,1,' σ');
+  }else if(mode==='same'){
+    dv=raw.map(v=>v==null||!b2?null:(v/b2-1)*100);if(inv)dv=dv.map(v=>v==null?null:-v);f=v=>sg(v,1,' %');
+  }else{
+    dv=raw.slice();if(inv)dv=dv.map(v=>v==null?null:-v);
+    const u=meta.u||'',dec=isR?RAT[CK].f:(CK==='vix'||CK==='dxy'?1:2);f=v=>(inv?-v:v).toFixed(dec)+u;
+  }
+  return{x,gv,dv,meta,inv,f,gf,mode,native,pct:mode!=='dual'};
 }
 let cmpC;
 function initCmp(){
@@ -487,17 +497,17 @@ function initCmp(){
   seg($('per'),PER,CP,v=>{CP=+v;store.set('per',CP);updCmp()});
   $('drv').onchange=e=>{CK=e.target.value;CI=null;store.set('drv',CK);store.set('inv',null);updCmp()};
   $('inv').onchange=e=>{CI=e.target.checked;store.set('inv',CI);updCmp()};
-  $('same').onchange=e=>{CS=e.target.checked;store.set('same',CS);updCmp()};
+  seg($('scm'),[['Deux axes','dual'],['Même échelle','same'],['Ajustée','vol']],CM,v=>{CM=v;store.set('scm',CM);updCmp()});
   segBind($('rwin'),v=>{RW=+v;rcC()});
-  cmpC=lineChart($('cmp'),$('tip'),()=>{const c=cmpData();$('inv').checked=c.inv;$('inv').disabled=c.native;$('same').checked=CS||c.native;$('same').disabled=c.native;
-    const gold={n:'Or',v:c.gv,c:css('--au'),f:v=>sg(v,1,' %'),fill:1},d={n:c.meta.n+(c.inv?' (inversé)':''),v:c.dv,c:css('--c2'),f:c.f};
-    return c.pct?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0)+' %'}:{x:c.x,L:[gold],R:[d],zero:true,fmtL:v=>v.toFixed(0)+' %',fmtR:c.f};});
+  cmpC=lineChart($('cmp'),$('tip'),()=>{const c=cmpData();$('inv').checked=c.inv;$('inv').disabled=c.native;
+    const gold={n:'Or',v:c.gv,c:css('--au'),f:c.gf,fill:1},d={n:c.meta.n+(c.inv?' (inversé)':''),v:c.dv,c:css('--c2'),f:c.f};
+    return c.mode==='vol'?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0)+' σ'}:c.pct?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0)+' %'}:{x:c.x,L:[gold],R:[d],zero:true,fmtL:v=>v.toFixed(0)+' %',fmtR:c.f};});
 }
 function updCmp(){
   $('drv').value=CK;cmpC();rcC();
   const c=cmpData();
-  $('cmpLeg').innerHTML=`<span><i style="background:${css('--au')}"></i>Or (% depuis le début)</span><span><i style="background:${css('--c2')}"></i>${esc(c.meta.n)}${c.pct?' (% depuis le début'+(c.inv?', inversé':'')+')':c.inv?' (inversé : en haut = baisse)':''}</span>`;
-  const r=corrPer(CK,CP),gch=c.gv[c.gv.length-1],dch=chgN(S(CK),Math.min(CP,N()-1),typ(CK));
+  $('cmpLeg').innerHTML=`<span><i style="background:${css('--au')}"></i>Or (${c.mode==='vol'?'en écarts-types':'% depuis le début'})</span><span><i style="background:${css('--c2')}"></i>${esc(c.meta.n)}${c.mode==='vol'?' (en écarts-types'+(c.inv?', inversé':'')+')':c.pct?' (% depuis le début'+(c.inv?', inversé':'')+')':c.inv?' (inversé : en haut = baisse)':''}</span>`;
+  const r=corrPer(CK,CP),gch=(()=>{const a=G.s.gold,i=lastIdx(a),b=valAt(a,Math.max(0,N()-1-CP));return b?(a[i]/b-1)*100:null})(),dch=chgN(S(CK),Math.min(CP,N()-1),typ(CK));
   $('cmpStats').innerHTML=stat('Or sur la période',sg(gch,1,' %'),gch>=0?'pos':'neg')+stat(c.meta.n+' sur la période',typ(CK)==='rate'?sg(dch,2,DRV[CK]&&DRV[CK].u?' pt':''):sg(dch,1,' %'))+stat('Corrélation (rendements quotidiens)',r==null?'—':sg(r,2))+stat('Lecture',r==null?'—':Math.abs(r)<.2?'lien faible':r<0?'ils bougent à l\u2019opposé':'ils bougent ensemble');
   document.querySelectorAll('#ratC .rc').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===CK));
 }
