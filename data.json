@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T08:00:48Z",
+ "updatedAt": "2026-12-20T12:01:05Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 48.09,
    "cotChange": -2.36,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 85,
-   "uCrowd": "2026-12-20T08:00:48Z"
+   "crowdLong": 86,
+   "uCrowd": "2026-12-20T12:01:05Z"
   },
   "usoil": {
    "season": "bull",
@@ -40202,7 +40202,7 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-20T08:00:48Z",
+  "asOf": "2026-12-20T12:01:05Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %.",
@@ -40226,23 +40226,24 @@
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Nasdaq 100 is up (+1.53%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé premier choix, Microsoft considéré comme un achat en baisse » (04 h 00).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy” (04 h 00).",
+    "src": [
+     [
+      "Investing.com : 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé prem",
+      "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524"
+     ]
+    ],
     "auto": true
    },
    "spx500": {
     "move": "+1,46 %",
-    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Wall Street parie sur la reprise du marché boursier chinois après la vente brutale de 2026 » (20 h 45) ; « De la déroute du marché au rallye : comment nous avons traversé la semaine folle des actions à Wall Street » (13 h 19).",
-    "en": "The S&P 500 is up (+1.46%). Related headlines: “Wall Street bets on Chinese stock market recovery after bruising 2026 selloff” (20 h 45); “From market rout to rally: How we navigated Wall Street's wild week in stocks” (13 h 19).",
+    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Wall Street parie sur la reprise du marché boursier chinois après la vente brutale de 2026 » (20 h 45).",
+    "en": "The S&P 500 is up (+1.46%). Related headlines: “Wall Street bets on Chinese stock market recovery after bruising 2026 selloff” (20 h 45).",
     "src": [
      [
       "Investing.com : Wall Street parie sur la reprise du marché boursier chinois après la v",
       "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706"
-     ],
-     [
-      "CNBC : De la déroute du marché au rallye : comment nous avons traversé la sem",
-      "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
      ]
     ],
     "auto": true
@@ -40276,9 +40277,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,07 %",
-    "fr": "Le bitcoin recule (−1,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.07%). No related headline in today’s feed.",
+    "move": "−1,23 %",
+    "fr": "Le bitcoin recule (−1,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.23%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
