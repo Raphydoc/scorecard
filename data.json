@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:00:19Z",
+ "updatedAt": "2026-12-20T19:55:35Z",
  "econ": {
   "values": {
    "adp": {
@@ -40202,11 +40202,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-20T16:00:19Z",
+  "asOf": "2026-12-20T19:55:35Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, le bitcoin −1,46 %.",
-   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, bitcoin −1.46%.",
+   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %.",
+   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, silver −1.33%.",
    "src": []
   },
   "items": {
@@ -40226,16 +40226,16 @@
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Alphabet paie 362 millions de dollars d'impôts européens en dehors de l'Irlande malgré 100 milliards de dollars de ventes européennes » (09 h 18) ; « 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé premier choix, Microsoft considéré comme un achat en baisse » (04 h 00).",
-    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales” (09 h 18); “5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy” (04 h 00).",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Nvidia va aider à développer un centre de recherche avec le centre médical israélien Sheba » (13 h 36) ; « Le Sénat approuve les projets de loi sur le contrôle des exportations de puces au milieu du scandale Nvidia et les envoie à la Chambre » (12 h 39).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Nvidia to help develop research centre with Israel’s Sheba medical center” (13 h 36); “Senate approves chip export control bills amid Nvidia scandal, sends to House” (12 h 39).",
     "src": [
      [
-      "Investing.com : Alphabet paie 362 millions de dollars d'impôts européens en dehors de ",
-      "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104"
+      "Investing.com : Nvidia va aider à développer un centre de recherche avec le centre méd",
+      "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
      ],
      [
-      "Investing.com : 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé prem",
-      "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524"
+      "CNBC : Le Sénat approuve les projets de loi sur le contrôle des exportations ",
+      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
      ]
     ],
     "auto": true
@@ -40285,9 +40285,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,46 %",
-    "fr": "Le bitcoin recule (−1,46 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.46%). No related headline in today’s feed.",
+    "move": "−0,32 %",
+    "fr": "Le bitcoin recule (−0,32 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.32%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40306,9 +40306,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "−0,09 %",
-    "fr": "USD/CAD recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is down (−0.09%). No related headline in today’s feed.",
+    "move": "−0,08 %",
+    "fr": "USD/CAD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is down (−0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40327,9 +40327,9 @@
     "auto": true
    },
    "usdchf": {
-    "move": "+0,22 %",
-    "fr": "USD/CHF monte (+0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.22%). No related headline in today’s feed.",
+    "move": "+0,21 %",
+    "fr": "USD/CHF monte (+0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.21%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40342,9 +40342,18 @@
    },
    "sox": {
     "move": "+0,14 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The SOX (chips) is up (+0.14%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « Nvidia va aider à développer un centre de recherche avec le centre médical israélien Sheba » (13 h 36) ; « Le Sénat approuve les projets de loi sur le contrôle des exportations de puces au milieu du scandale Nvidia et les envoie à la Chambre » (12 h 39).",
+    "en": "The SOX (chips) is up (+0.14%). Related headlines: “Nvidia to help develop research centre with Israel’s Sheba medical center” (13 h 36); “Senate approves chip export control bills amid Nvidia scandal, sends to House” (12 h 39).",
+    "src": [
+     [
+      "Investing.com : Nvidia va aider à développer un centre de recherche avec le centre méd",
+      "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202"
+     ],
+     [
+      "CNBC : Le Sénat approuve les projets de loi sur le contrôle des exportations ",
+      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+     ]
+    ],
     "auto": true
    },
    "gdx": {
@@ -40355,9 +40364,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,65 %",
-    "fr": "EUR/CAD recule (−0,65 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is down (−0.65%). No related headline in today’s feed.",
+    "move": "−0,63 %",
+    "fr": "EUR/CAD recule (−0,63 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is down (−0.63%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40369,23 +40378,23 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,50 %",
-    "fr": "EUR/JPY recule (−0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is down (−0.50%). No related headline in today’s feed.",
+    "move": "−0,47 %",
+    "fr": "EUR/JPY recule (−0,47 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is down (−0.47%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurchf": {
-    "move": "0,00 %",
-    "fr": "EUR/CHF est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (0.00%). No related headline in today’s feed.",
+    "move": "−0,04 %",
+    "fr": "EUR/CHF est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is flat (−0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,76 %",
-    "fr": "EUR/AUD recule (−0,76 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.76%). No related headline in today’s feed.",
+    "move": "−0,75 %",
+    "fr": "EUR/AUD recule (−0,75 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.75%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
