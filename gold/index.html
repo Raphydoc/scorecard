@@ -77,7 +77,7 @@ section[data-sec]{display:none}section[data-sec].on{display:block}
 .gauge p{margin:6px 0 0;color:var(--mu);font-size:14px}
 .ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
 .ghead h2{font-size:24px}
-.fr{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 3.6em minmax(0,7em);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.fr{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 6.6em minmax(0,7em);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 .fr small{display:block;color:var(--mu);font-size:12px}
 .track{position:relative;height:12px;background:var(--panel2);border-radius:6px}
 .track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mu)}
@@ -128,10 +128,16 @@ section.blk h2{font-size:clamp(24px,3vw,32px)}
 label.chk{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mu);min-height:40px;cursor:pointer}
 label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 </style>
+<section class="blk" data-sec id="signaux"><div class="one"><div class="box">
+  <div class="shead"><div><h2>Haussier ou baissier pour l'or ?</h2><p class="lead">Chaque signal du Gold Terminal traduit en une seule réponse, avec la raison. Les signaux qui ne penchent pas assez d'un côté sont classés Neutre.</p></div></div>
+  <div class="sigsum" id="sigSum"></div>
+  <div class="scroll"><table class="mx n"><thead><tr><th>Signal</th><th>Valeur</th><th>Pour l'or</th><th style="text-align:left">Pourquoi</th></tr></thead><tbody id="sigB"></tbody></table></div>
+</div></div></section>
+
 <section class="blk" data-sec id="filtre"><div class="one"><div class="box">
   <div class="shead"><div><h2>Ton filtre et les indicateurs du jour</h2><p class="lead">En unité quotidienne. Ta règle : acheter seulement au-dessus de la 10 DMA. Le tableau te dit d'un coup d'œil si le filtre est ouvert pour l'or, les mines et GDXU.</p></div></div>
   <div class="stats" id="filtS" style="margin:0 0 12px"></div>
-  <div class="scroll"><table class="mx n"><thead><tr><th>Actif</th><th>Filtre 10 DMA</th><th>Écart à la 10 j</th><th>RSI 14</th><th>Stoch RSI</th><th>Écart à la 50 j</th><th>Écart à la 200 j</th><th>Tendance</th></tr></thead><tbody id="techB"></tbody></table></div>
+  <div class="scroll"><table class="mx n"><thead><tr><th>Actif</th><th>Filtre 10 DMA</th><th>Écart à la 10 j</th><th>RSI 14</th><th>Stoch RSI</th><th>Écart à la 50 j</th><th>Écart à la 200 j</th><th>Tendance</th><th>Pour l'or</th></tr></thead><tbody id="techB"></tbody></table></div>
   <p class="lead" style="font-size:13px">RSI et Stoch RSI calculés sur les clôtures quotidiennes. Sur ton graphique de 2 minutes, les valeurs sont différentes.</p>
 </div></div></section>
 
@@ -181,7 +187,7 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 </style>
 <section class="blk" data-sec id="correl"><div class="one"><div class="box">
   <div class="shead"><div><h2>Corrélations de l'or</h2><p class="lead">Sur les rendements quotidiens (variations pour les taux). Clique sur une ligne pour l'afficher dans le graphique de comparaison.</p></div></div>
-  <div class="scroll"><table class="mx click n"><thead><tr><th>Moteur</th><th>1 mois</th><th>3 mois</th><th>6 mois</th><th>1 an</th><th>3 ans</th></tr></thead><tbody id="mxb"></tbody></table></div>
+  <div class="scroll"><table class="mx click n"><thead><tr><th>Moteur</th><th>Quand il monte</th><th>1 mois</th><th>3 mois</th><th>6 mois</th><th>1 an</th><th>3 ans</th></tr></thead><tbody id="mxb"></tbody></table></div>
 </div></div></section>
 
 <section class="blk" data-sec id="cot"><div class="one"><div class="box">
@@ -313,6 +319,9 @@ footer{padding:24px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid v
 </div></div>
 
 <style>
+.bd{display:inline-block;padding:2px 8px;border-radius:3px;font:700 10.5px/1.5 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;border:1px solid}.bd.up{color:var(--pos);border-color:color-mix(in srgb,var(--pos) 50%,transparent);background:color-mix(in srgb,var(--pos) 12%,transparent)}.bd.dn{color:var(--neg);border-color:color-mix(in srgb,var(--neg) 50%,transparent);background:color-mix(in srgb,var(--neg) 12%,transparent)}.bd.nt{color:var(--mu);border-color:var(--line)}
+.sigsum{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 12px}.sigsum b{font:800 26px/1 Inter,sans-serif}
+.why{color:var(--mu);font-size:12.5px;font-family:Inter,sans-serif}
 .zoom{position:absolute;top:0;right:0;z-index:4;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--panel2);color:var(--mu);font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 .zoom:hover{color:var(--gold);border-color:var(--gold)}
 .zt{display:none}
@@ -426,16 +435,17 @@ const stat=(l,v,c='')=>`<div><span>${esc(l)}</span><b class="n ${c}">${esc(v)}</
 
 /* ---------- jauge ---------- */
 function chgAt(a,i,n,t){const v=valAt(a,i),p=valAt(a,i-n);if(v==null||p==null||i-n<0)return null;return t==='rate'?v-p:(v/p-1)*100}
-let COTI=null;
-function cotIdx(){if(COTI)return COTI;const c=G.cot;COTI=[];if(!c)return COTI;const p=c.mmL.map((l,i)=>(l-c.mmS[i])/c.oi[i]*100);let j=-1;G.dates.forEach((d,i)=>{while(j+1<c.dates.length&&c.dates[j+1]<=d)j++;COTI[i]=j>=25?pctRank(p.slice(0,j+1),p[j]):null});return COTI}
+let COTI=null,COTJ=null;
+function cotIdx(){if(COTI)return COTI;const c=G.cot;COTI=[];COTJ=[];if(!c)return COTI;const p=c.mmL.map((l,i)=>(l-c.mmS[i])/c.oi[i]*100);let j=-1;G.dates.forEach((d,i)=>{while(j+1<c.dates.length&&c.dates[j+1]<=d)j++;COTJ[i]=j;COTI[i]=j>=25?pctRank(p.slice(0,j+1),p[j]):null});return COTI}
+function cotFlow(i){cotIdx();const c=G.cot,j=COTJ[i];if(!c||j==null||j<4)return null;return((c.mmL[j]-c.mmS[j])-(c.mmL[j-4]-c.mmS[j-4]))/c.oi[j]*100}
 function sma(a,i,n){let s=0,k=0;for(let j=Math.max(0,i-n+1);j<=i;j++)if(a[j]!=null){s+=a[j];k++}return k>=n*.8?s/k:null}
 const FAC=[
   {k:'ry',n:'Taux réel 10 ans',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.ry10||[],i,h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.5:.25)),raw:c}}},
   {k:'usd',n:'Dollar (DXY)',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.dxy||[],i,h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(-c/(h>30?4:2)),raw:c}}},
   {k:'fed',n:'Taux 2 ans (Fed)',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.y2||[],i,h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.6:.3)),raw:c}}},
-  {k:'cot',n:'Fonds spéculatifs (COT)',s:'très acheteurs = contraire',calc:(h,i)=>{const r=cotIdx()[i];return r==null?{v:'—',sc:0,raw:null}:{v:r+'e centile',sc:cl((50-r)/40),raw:r}}},
+  {k:'cot',n:'Fonds spéculatifs (COT)',s:'achats des fonds sur 4 sem. = favorable',calc:(h,i)=>{const f=cotFlow(i);return f==null?{v:'—',sc:0,raw:null}:{v:sg(f,1,' % de l\u2019int. ouvert'),sc:cl(f/3),raw:f}}},
   {k:'mines',n:'Mines contre or',s:'mines plus fortes = favorable',calc:(h,i)=>{const c=chgAt(ratio('mg'),i,h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(c/(h>30?10:5)),raw:c}}},
-  {k:'peur',n:'Peur (VIX)',s:'hausse = favorable (refuge)',calc:(h,i)=>{const c=chgAt(G.s.vix||[],i,h,'rate');return{v:sg(c,1,' pt'),sc:c==null?0:cl(c/(h>30?8:5)),raw:c}}},
+  {k:'peur',n:'Peur (VIX)',s:'hausse = défavorable (selon tes données)',calc:(h,i)=>{const c=chgAt(G.s.vix||[],i,h,'rate');return{v:sg(c,1,' pt'),sc:c==null?0:cl(-c/(h>30?8:5)),raw:c}}},
   {k:'tend',n:'Tendance de l\u2019or',s:'écart à la moyenne de 50 jours',calc:(h,i)=>{const a=G.s.gold,m=sma(a,i,50),v=valAt(a,i);if(m==null||v==null)return{v:'—',sc:0,raw:null};const c=(v/m-1)*100;return{v:sg(c,1,' %'),sc:cl(c/5),raw:c}}}];
 function scoreAt(i){const tw=FAC.reduce((a,f)=>a+(W[f.k]??1),0)||1;return Math.round(FAC.reduce((a,f)=>a+f.calc(HZ,i).sc*(W[f.k]??1),0)/tw*100)}
 let HZ=+store.get('hz',20),W=store.get('w',{});
@@ -447,7 +457,7 @@ function gauge(){
   $('verdict').textContent=vd[0];$('verdict').className=vd[1];
   if(!$('factors').children.length)$('factors').innerHTML=R.map(f=>`<div class="fr" id="f-${f.k}"><span>${f.n}<small>${f.s} : <span class="n" data-v></span></small></span><div class="track"><i></i></div><span class="n" data-s style="text-align:right"></span><label>Poids <span class="n" data-wl></span><input type="range" min="0" max="2" step="0.5" data-w="${f.k}" aria-label="Poids de ${f.n}"></label></div>`).join('');
   R.forEach(f=>{const el=$('f-'+f.k),w=Math.abs(f.sc)*50;el.querySelector('[data-v]').textContent=f.v;const i=el.querySelector('i');i.style.left=(f.sc>=0?50:50-w)+'%';i.style.width=w+'%';i.style.background=f.sc>=0?'var(--pos)':'var(--neg)';
-    const s=el.querySelector('[data-s]');s.textContent=sg(f.sc,2);s.className='n '+(f.sc>.05?'pos':f.sc<-.05?'neg':'mu');el.querySelector('[data-w]').value=f.w;el.querySelector('[data-wl]').textContent='×'+f.w;el.style.opacity=f.w?1:.45});
+    const s=el.querySelector('[data-s]');s.innerHTML=BD(f.sc>=.25?1:f.sc<=-.25?-1:0);s.className='';el.querySelector('[data-w]').value=f.w;el.querySelector('[data-wl]').textContent='×'+f.w;el.style.opacity=f.w?1:.45});
   synth(R,g);
   if(typeof histo==='function'){clearTimeout(gauge.t);gauge.t=setTimeout(histo,250)}
 }
@@ -457,9 +467,9 @@ function synth(R,g){
   if(ry!=null)out.push(`Le taux réel 10 ans a ${ry>=0?'monté':'baissé'} de ${Math.abs(ry).toFixed(2)} pt en ${h}, ce qui ${ry>=0?'pèse sur':'soutient'} l\u2019or : quand les obligations protégées contre l\u2019inflation paient plus, l\u2019or, qui ne rapporte rien, attire moins.`);
   if(us!=null)out.push(`Le dollar est ${us>=0?'en hausse':'en baisse'} de ${Math.abs(us).toFixed(1)} % sur ${h}, ${us>=0?'un vent de face':'un appui'} pour l\u2019or, qui se négocie en dollars.`);
   if(fe!=null)out.push(`Le taux 2 ans, qui suit les attentes envers la Fed, a ${fe>=0?'monté':'baissé'} de ${Math.abs(fe).toFixed(2)} pt : le marché anticipe ${fe>=0?'moins de baisses de taux':'plus de baisses de taux'}.`);
-  if(co!=null)out.push(`Les fonds spéculatifs sont au ${co}e centile de leur position nette sur 3 ans${co>=80?' : la position est chargée, il reste peu d\u2019acheteurs et le risque de liquidation est plus grand':co<=20?' : ils sont peu exposés, il y a de la place pour des achats':', une position dans la moyenne'}.`);
+  if(co!=null)out.push(`Sur 4 semaines, les fonds spéculatifs ont ${co>=0?'acheté':'vendu'} l\u2019équivalent de ${Math.abs(co).toFixed(1)} % de l\u2019intérêt ouvert : selon tes données, ${co>=0?'c\u2019est plutôt favorable':'c\u2019est plutôt défavorable'} à l\u2019or, car suivre les fonds a mieux marché qu\u2019aller contre eux.`);
   if(mi!=null)out.push(`Les mines (GDX) ${mi>=0?'font mieux':'font moins bien'} que l\u2019or de ${Math.abs(mi).toFixed(1)} % : ${mi>=0?'elles confirment le mouvement':'elles ne le confirment pas'}.`);
-  if(vi!=null)out.push(`Le VIX a ${vi>=0?'monté':'baissé'} de ${Math.abs(vi).toFixed(1)} pt : ${vi>=0?'la nervosité peut ramener des achats de refuge':'les marchés sont calmes, peu de demande de refuge'}.`);
+  if(vi!=null)out.push(`Le VIX a ${vi>=0?'monté':'baissé'} de ${Math.abs(vi).toFixed(1)} pt : selon tes données, l\u2019or a plutôt ${vi>=0?'baissé':'monté'} dans ces conditions, parce que les investisseurs vendent souvent l\u2019or pour couvrir leurs pertes quand la peur monte.`);
   if(te!=null)out.push(`L\u2019or est ${te>=0?'au-dessus':'en dessous'} de sa moyenne de 50 jours (${sg(te,1,' %')}).`);
   {const a=G.s.gold,i=lastIdx(a),m=sma(a,i,10);if(m)out.push(`Côté filtre : l\u2019or est ${a[i]>=m?'au-dessus':'en dessous'} de sa 10 DMA quotidienne (${sg((a[i]/m-1)*100,1,' %')}), donc ton filtre est ${a[i]>=m?'ouvert':'fermé'}.`)}
   const act=R.filter(x=>x.w),top=act.length?[...act].sort((a,b)=>Math.abs(b.sc*b.w)-Math.abs(a.sc*a.w))[0]:null;
@@ -508,7 +518,7 @@ function updCmp(){
   const c=cmpData();
   $('cmpLeg').innerHTML=`<span><i style="background:${css('--au')}"></i>Or (${c.mode==='vol'?'en écarts-types':'% depuis le début'})</span><span><i style="background:${css('--c2')}"></i>${esc(c.meta.n)}${c.mode==='vol'?' (en écarts-types'+(c.inv?', inversé':'')+')':c.pct?' (% depuis le début'+(c.inv?', inversé':'')+')':c.inv?' (inversé : en haut = baisse)':''}</span>`;
   const r=corrPer(CK,CP),gch=(()=>{const a=G.s.gold,i=lastIdx(a),b=valAt(a,Math.max(0,N()-1-CP));return b?(a[i]/b-1)*100:null})(),dch=chgN(S(CK),Math.min(CP,N()-1),typ(CK));
-  $('cmpStats').innerHTML=stat('Or sur la période',sg(gch,1,' %'),gch>=0?'pos':'neg')+stat(c.meta.n+' sur la période',typ(CK)==='rate'?sg(dch,2,DRV[CK]&&DRV[CK].u?' pt':''):sg(dch,1,' %'))+stat('Corrélation (rendements quotidiens)',r==null?'—':sg(r,2))+stat('Lecture',r==null?'—':Math.abs(r)<.2?'lien faible':r<0?'ils bougent à l\u2019opposé':'ils bougent ensemble');
+  $('cmpStats').innerHTML=stat('Or sur la période',sg(gch,1,' %'),gch>=0?'pos':'neg')+stat(c.meta.n+' sur la période',typ(CK)==='rate'?sg(dch,2,DRV[CK]&&DRV[CK].u?' pt':''):sg(dch,1,' %'))+stat('Corrélation (rendements quotidiens)',r==null?'—':sg(r,2))+stat('Lecture',r==null?'—':Math.abs(r)<.2?'lien faible':r<0?'ils bougent à l\u2019opposé':'ils bougent ensemble')+(()=>{const u=UP[CK];if(!u)return'';const v=u[0]*sgn(dch,typ(CK)==='rate'?.05:1);return`<div><span>Pour l\u2019or sur la période</span><b style="margin-top:6px">${BD(v)}</b><span style="text-transform:none;letter-spacing:0;font-weight:400;font-size:12px">${esc((dch>0?'En hausse':'En baisse')+' : '+(u[0]===0?u[1]:u[0]*(dch>0?1:-1)>0?'favorable à l\u2019or':'défavorable à l\u2019or'))}</span></div>`})();
   document.querySelectorAll('#ratC .rc').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===CK));
 }
 const rcC=lineChart($('rc'),$('tip2'),()=>{
@@ -520,7 +530,7 @@ const rcC=lineChart($('rc'),$('tip2'),()=>{
 /* ---------- matrice ---------- */
 function matrix(){
   const P=[21,63,126,252,756],cell=v=>{if(v==null)return'<span class="cell mu">—</span>';const a=Math.min(1,Math.abs(v)),c=v>=0?'var(--pos)':'var(--neg)';return`<span class="cell" style="background:color-mix(in srgb,${c} ${Math.round(a*55)}%,transparent)">${sg(v,2)}</span>`};
-  $('mxb').innerHTML=Object.entries(DRV).filter(([k])=>G.s[k]).map(([k,d])=>`<tr data-k="${k}"><td>${esc(d.n)}</td>${P.map(p=>`<td>${cell(corrPer(k,p))}</td>`).join('')}</tr>`).join('');
+  $('mxb').innerHTML=Object.entries(DRV).filter(([k])=>G.s[k]).map(([k,d])=>`<tr data-k="${k}"><td>${esc(d.n)}</td><td>${upTxt(k)}</td>${P.map(p=>`<td>${cell(corrPer(k,p))}</td>`).join('')}</tr>`).join('');
   $('mxb').onclick=e=>{const tr=e.target.closest('tr');if(!tr)return;CK=tr.dataset.k;CI=null;store.set('drv',CK);updCmp();go('comparer')};
 }
 
@@ -534,7 +544,7 @@ function initCot(){
   $('cotT').innerHTML=CAT.map(([k,n,col])=>`<label class="chk"><input type="checkbox" data-c="${k}" ${CON[k]?'checked':''}><span style="color:var(${col})">●</span> ${n}</label>`).join('');
   $('cotT').onchange=e=>{const k=e.target.dataset.c;if(!k)return;CON[k]=e.target.checked?1:0;store.set('cot',CON);cotC()};
   const n=c.dates.length,mm=c.mmL.map((l,i)=>l-c.mmS[i]),mmp=mm.map((v,i)=>v/c.oi[i]*100),r=pctRank(mmp,mmp[n-1]),d1=mm[n-1]-mm[n-2],d4=mm[n-1]-mm[Math.max(0,n-5)];
-  $('cotS').innerHTML=stat('Fonds spéculatifs nets',nf(mm[n-1])+' contrats')+stat('Variation 1 semaine',(d1>=0?'+':'−')+nf(Math.abs(d1)),d1>=0?'pos':'neg')+stat('Variation 4 semaines',(d4>=0?'+':'−')+nf(Math.abs(d4)),d4>=0?'pos':'neg')+stat('Rang sur 3 ans',r+'e centile')+stat('Sommet 3 ans',nf(Math.max(...mm)))+stat('Creux 3 ans',nf(Math.min(...mm)));
+  $('cotS').innerHTML=`<div><span>Pour l\u2019or (fonds, 4 semaines)</span><b style="margin-top:6px">${BD(sgn(d4/c.oi[n-1]*100,1))}</b><span style="text-transform:none;letter-spacing:0;font-weight:400;font-size:12px">${d4>=0?'Les fonds achètent':'Les fonds vendent'} ; selon tes données, suivre les fonds a mieux marché.</span></div>`+stat('Fonds spéculatifs nets',nf(mm[n-1])+' contrats')+stat('Variation 1 semaine',(d1>=0?'+':'−')+nf(Math.abs(d1)),d1>=0?'pos':'neg')+stat('Variation 4 semaines',(d4>=0?'+':'−')+nf(Math.abs(d4)),d4>=0?'pos':'neg')+stat('Rang sur 3 ans',r+'e centile')+stat('Sommet 3 ans',nf(Math.max(...mm)))+stat('Creux 3 ans',nf(Math.min(...mm)));
   $('cotTb').innerHTML=c.dates.slice(-8).reverse().map((d,j)=>{const i=n-1-j,m=mm[i],dm=i>0?m-mm[i-1]:0,net=k=>nf(c[k+'L'][i]-c[k+'S'][i]);return`<tr><td>${esc(fd(d))}</td><td>${nf(m)}</td><td class="${dm>=0?'pos':'neg'}">${(dm>=0?'+':'−')+nf(Math.abs(dm))}</td><td>${net('pm')}</td><td>${net('sw')}</td><td>${net('nr')}</td><td>${nf(c.oi[i])}</td></tr>`}).join('');
   $('cotSrc').textContent='CFTC, rapport désagrégé du '+fd(c.dates[n-1])+', publié le vendredi à 15 h 30 (heure de l\u2019Est) avec les positions du mardi.';
   cotC();
@@ -547,7 +557,7 @@ const cotC=lineChart($('cotC'),$('tip3'),()=>{
 /* ---------- ratios ---------- */
 function ratios(){
   $('ratC').innerHTML=Object.entries(RAT).map(([k,r])=>{const a=ratio(k),i=lastIdx(a);if(i<0)return'';const w=a.slice(Math.max(0,i-756),i+1).filter(x=>x!=null),v=a[i],lo=Math.min(...w),hi=Math.max(...w),p=pctRank(w,v),c20=chgN(a,20,'px');
-    return`<button class="rc" data-k="${k}" aria-pressed="false"><h3>${esc(r.n)}</h3><div class="v n">${v.toFixed(r.f)}</div><small>${esc(r.d)} · ${sg(c20,1,' %')} sur 20 jours</small><svg data-sp="${k}"></svg><div class="pbar"><i style="left:calc(${(v-lo)/(hi-lo||1)*100}% - 1px)"></i></div><small style="display:flex;justify-content:space-between;gap:6px"><span class="n">${lo.toFixed(r.f)}</span><span>${p}e centile sur 3 ans</span><span class="n">${hi.toFixed(r.f)}</span></small></button>`}).join('');
+    const vv=UP[k]?UP[k][0]*sgn(c20,2):0;return`<button class="rc" data-k="${k}" aria-pressed="false"><h3 style="display:flex;justify-content:space-between;gap:8px;align-items:center">${esc(r.n)} ${BD(vv)}</h3><div class="v n">${v.toFixed(r.f)}</div><small>${esc(r.d)} · ${sg(c20,1,' %')} sur 20 jours</small><svg data-sp="${k}"></svg><div class="pbar"><i style="left:calc(${(v-lo)/(hi-lo||1)*100}% - 1px)"></i></div><small style="display:flex;justify-content:space-between;gap:6px"><span class="n">${lo.toFixed(r.f)}</span><span>${p}e centile sur 3 ans</span><span class="n">${hi.toFixed(r.f)}</span></small></button>`}).join('');
   const sp=()=>document.querySelectorAll('[data-sp]').forEach(s=>spark(s,ratio(s.dataset.sp).slice(-252)));sp();draws.push(sp);
   $('ratC').onclick=e=>{const b=e.target.closest('.rc');if(!b)return;CK=b.dataset.k;CI=null;store.set('drv',CK);updCmp();go('comparer')};
 }
@@ -560,8 +570,8 @@ function perfRow(a,n){const i=lastIdx(a);if(i<0)return null;const j=n==='ytd'?yt
 function perf(){
   const rows=PA.filter(([k])=>G.s[k]).map(([k,n])=>({k,n,v:PC.map(([,p])=>perfRow(G.s[k],p))}));
   rows.sort((a,b)=>((a.v[PS.c]??-1e9)-(b.v[PS.c]??-1e9))*PS.d);
-  $('ptH').innerHTML='<th>Actif</th>'+PC.map(([l],i)=>`<th data-c="${i}" ${PS.c===i?`aria-sort="${PS.d>0?'ascending':'descending'}"`:''}>${l}</th>`).join('');
-  $('ptB').innerHTML=rows.map(r=>`<tr><td class="${r.k==='gold'?'g':''}">${esc(r.n)}</td>${r.v.map(v=>`<td class="${v==null?'mu':v>=0?'pos':'neg'}">${sg(v,1,' %')}</td>`).join('')}</tr>`).join('');
+  $('ptH').innerHTML='<th>Actif</th><th>Pour l\u2019or (1 mois)</th>'+PC.map(([l],i)=>`<th data-c="${i}" ${PS.c===i?`aria-sort="${PS.d>0?'ascending':'descending'}"`:''}>${l}</th>`).join('');
+  $('ptB').innerHTML=rows.map(r=>`<tr><td class="${r.k==='gold'?'g':''}">${esc(r.n)}</td><td>${['gold','gld','gdxu'].includes(r.k)?'<span class="mu" title="Suit l\u2019or lui-même">—</span>':UP[r.k]?BD(UP[r.k][0]*sgn(r.v[1],1)):(r.k==='plat'?BD(sgn(r.v[1],1)):BD(0))}</td>${r.v.map(v=>`<td class="${v==null?'mu':v>=0?'pos':'neg'}">${sg(v,1,' %')}</td>`).join('')}</tr>`).join('');
   $('ptH').onclick=e=>{const th=e.target.closest('th[data-c]');if(!th)return;const c=+th.dataset.c;PS=PS.c===c?{c,d:-PS.d}:{c,d:-1};perf()};
 }
 function fx(){
@@ -616,7 +626,7 @@ function tech(){
   const rows=A.map(([k,n])=>{const a=G.s[k],i=lastIdx(a),v=a[i],m10=sma(a,i,10),m50=sma(a,i,50),m200=sma(a,i,200),r=rsiArr(a),K=stochK(r);
     const d=m=>m?(v/m-1)*100:null,t=m50&&m200?(v>m50&&m50>m200?['Haussière','pos']:v<m50&&m50<m200?['Baissière','neg']:['Mixte','mu']):['—','mu'];
     return{key:k,n,d10:d(m10),rsi:r[i],k:K[i],d50:d(m50),d200:d(m200),t}});
-  $('techB').innerHTML=rows.map(x=>`<tr><td>${esc(x.n)}</td><td class="${x.d10>=0?'pos':'neg'}">${x.d10==null?'—':x.d10>=0?'✓ au-dessus':'✗ en dessous'}</td><td>${sg(x.d10,1,' %')}</td><td class="${x.rsi>=70?'neg':x.rsi<=30?'pos':''}">${x.rsi==null?'—':x.rsi.toFixed(1)}</td><td class="${x.k>=80?'neg':x.k<=20?'pos':''}">${x.k==null?'—':x.k.toFixed(0)}</td><td class="${x.d50>=0?'pos':'neg'}">${sg(x.d50,1,' %')}</td><td class="${x.d200>=0?'pos':'neg'}">${sg(x.d200,1,' %')}</td><td class="${x.t[1]}">${x.t[0]}</td></tr>`).join('');
+  $('techB').innerHTML=rows.map(x=>`<tr><td>${esc(x.n)}</td><td class="${x.d10>=0?'pos':'neg'}">${x.d10==null?'—':x.d10>=0?'✓ au-dessus':'✗ en dessous'}</td><td>${sg(x.d10,1,' %')}</td><td class="${x.rsi>=70?'neg':x.rsi<=30?'pos':''}">${x.rsi==null?'—':x.rsi.toFixed(1)}</td><td class="${x.k>=80?'neg':x.k<=20?'pos':''}">${x.k==null?'—':x.k.toFixed(0)}</td><td class="${x.d50>=0?'pos':'neg'}">${sg(x.d50,1,' %')}</td><td class="${x.d200>=0?'pos':'neg'}">${sg(x.d200,1,' %')}</td><td class="${x.t[1]}">${x.t[0]}</td><td>${BD(x.d10==null?0:(x.key==='dxy'?-1:1)*(x.d10>=0?1:-1))}</td></tr>`).join('');
   const g=rows.find(x=>x.n==='Or'),u=rows.find(x=>x.n==='GDXU (×3)'),open=rows.filter(x=>x.d10>=0).length;
   $('filtS').innerHTML=(g?stat('Or : filtre 10 DMA',g.d10>=0?'Ouvert':'Fermé',g.d10>=0?'pos':'neg'):'')+(u?stat('GDXU : filtre 10 DMA',u.d10>=0?'Ouvert':'Fermé',u.d10>=0?'pos':'neg'):'')+stat('Actifs au-dessus de leur 10 DMA',open+' sur '+rows.length)+(g?stat('RSI 14 quotidien de l\u2019or',g.rsi==null?'—':g.rsi.toFixed(1)):'');
 }
@@ -633,6 +643,7 @@ function histo(){
   const all20=f20.filter((v,i)=>v!=null&&HS[i]!=null);
   $('hNote').textContent=`Pour comparer : sur toute la période, l\u2019or a fait ${sg(avg(all20),2,' %')} en moyenne sur 20 jours, et a monté ${all20.length?Math.round(all20.filter(v=>v>0).length/all20.length*100):'—'} % du temps. Les journées se chevauchent et la période ne couvre que 5 ans : c\u2019est un indice, pas une preuve. Le COT n\u2019entre dans le score qu\u2019à partir de 26 semaines d\u2019historique.`;
   hC();
+  signals();
 }
 const hC=lineChart($('hC'),$('tip5'),()=>{
   if(!G||!HS)return null;const n=N(),i0=Math.max(60,n-1-HP),a=G.s.gold,b=valAt(a,i0);
@@ -686,7 +697,7 @@ function distrib(){
 
 /* ---------- pages ---------- */
 const PG=[
- ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces qui poussent l\u2019or, la synthèse du jour et ton filtre 10 DMA.',['jauge','filtre']]]],
+ ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces, ce qui est haussier ou baissier pour l\u2019or, et ton filtre 10 DMA.',['jauge','signaux','filtre']]]],
  ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Jauge dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
  ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']],['banques','Banques','Les positions des grandes banques sur l\u2019or (swap dealers du COT), chaque semaine.',['banques']]]],
  ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
@@ -729,7 +740,7 @@ function banks(){
   const c=G.cot;if(!c){$('swS').innerHTML='<p class="mu">COT indisponible pour le moment.</p>';return}
   const n=c.dates.length,sw=c.swL.map((l,i)=>l-c.swS[i]),mm=c.mmL.map((l,i)=>l-c.mmS[i]),d1=sw[n-1]-sw[n-2],d4=sw[n-1]-sw[Math.max(0,n-5)],r=pctRank(sw,sw[n-1]),pc=sw[n-1]/c.oi[n-1]*100;
   const dsw=sw.slice(1).map((v,i)=>v-sw[i]),dmm=mm.slice(1).map((v,i)=>v-mm[i]),cc=corr(dsw,dmm),s4=c.swS[n-1]-c.swS[Math.max(0,n-5)];
-  $('swS').innerHTML=stat('Position nette des banques',nf(sw[n-1])+' contrats',sw[n-1]>=0?'pos':'neg')+stat('En % de l\u2019intérêt ouvert',sg(pc,1,' %'))+stat('Variation 4 semaines',(d4>=0?'+':'−')+nf(Math.abs(d4)),d4>=0?'pos':'neg')+stat('Ventes, variation 4 semaines',(s4>=0?'+':'−')+nf(Math.abs(s4)),s4<=0?'pos':'neg')+stat('Rang sur 3 ans',r+'e centile'+(r>=70?' (peu vendeuses)':r<=30?' (très vendeuses)':''))+stat('Effet miroir avec les fonds',cc==null?'—':sg(cc,2)+(cc<-.5?' (fort)':cc<-.2?' (modéré)':' (faible)'));
+  $('swS').innerHTML=`<div><span>Pour l\u2019or (banques, 4 semaines)</span><b style="margin-top:6px">${BD(-sgn(d4/c.oi[n-1]*100,1))}</b><span style="text-transform:none;letter-spacing:0;font-weight:400;font-size:12px">${d4<0?'Les banques vendent plus, en face des fonds qui achètent':'Les banques rachètent, en face des fonds qui vendent'} (effet miroir).</span></div>`+stat('Position nette des banques',nf(sw[n-1])+' contrats',sw[n-1]>=0?'pos':'neg')+stat('En % de l\u2019intérêt ouvert',sg(pc,1,' %'))+stat('Variation 4 semaines',(d4>=0?'+':'−')+nf(Math.abs(d4)),d4>=0?'pos':'neg')+stat('Ventes, variation 4 semaines',(s4>=0?'+':'−')+nf(Math.abs(s4)),s4<=0?'pos':'neg')+stat('Rang sur 3 ans',r+'e centile'+(r>=70?' (peu vendeuses)':r<=30?' (très vendeuses)':''))+stat('Effet miroir avec les fonds',cc==null?'—':sg(cc,2)+(cc<-.5?' (fort)':cc<-.2?' (modéré)':' (faible)'));
   $('bkT').innerHTML=c.dates.map((_,k)=>k).slice(-12).reverse().map(k=>{const d=k>0?sw[k]-sw[k-1]:0;return`<tr><td>${esc(fd(c.dates[k]))}</td><td>${nf(c.swL[k])}</td><td>${nf(c.swS[k])}</td><td>${nf(sw[k])}</td><td class="${d>=0?'pos':'neg'}">${(d>=0?'+':'−')+nf(Math.abs(d))}</td><td>${sg(sw[k]/c.oi[k]*100,1,' %')}</td><td>${nf(mm[k])}</td></tr>`}).join('');
   $('bkSrc').textContent='CFTC, COT désagrégé (catégorie swap dealers) du '+fd(c.dates[n-1])+'. En vert dans la colonne Var. : les banques sont moins vendeuses que la semaine d\u2019avant.';
   swC();bkC();
@@ -755,10 +766,10 @@ function analog(){
   cand.sort((x,y)=>x.d-y.d);const pick=[];for(const c of cand){if(pick.every(p=>Math.abs(p.i-c.i)>=15))pick.push(c);if(pick.length>=ANK)break}
   const fwd=(i,k)=>i+k<n&&a[i+k]!=null?(a[i+k]/a[i]-1)*100:null;
   pick.forEach(p=>{p.sim=Math.round(100*Math.exp(-p.d));p.f20=fwd(p.i,20);p.f60=fwd(p.i,60)});
-  AN=pick;
+  AN=pick;setTimeout(signals,0);
   const avg=x=>{const y=x.filter(v=>v!=null);return y.length?y.reduce((s,v)=>s+v,0)/y.length:null},up=x=>{const y=x.filter(v=>v!=null);return y.length?Math.round(y.filter(v=>v>0).length/y.length*100)+' %':'—'};
   const f20=pick.map(p=>p.f20),f60=pick.map(p=>p.f60),m20=avg(f20),m60=avg(f60),best=Math.max(...f60.filter(v=>v!=null)),worst=Math.min(...f60.filter(v=>v!=null));
-  $('anS').innerHTML=stat('Or 20 jours après, en moyenne',sg(m20,1,' %'),m20>=0?'pos':'neg')+stat('A monté après 20 jours',up(f20))+stat('Or 60 jours après, en moyenne',sg(m60,1,' %'),m60>=0?'pos':'neg')+stat('A monté après 60 jours',up(f60))+stat('Meilleur résultat à 60 jours',sg(best,1,' %'),'pos')+stat('Pire résultat à 60 jours',sg(worst,1,' %'),'neg');
+  $('anS').innerHTML=`<div><span>Pour l\u2019or (20 jours)</span><b style="margin-top:6px">${BD(m20>=1&&f20.filter(v=>v>0).length/f20.filter(v=>v!=null).length>=.6?1:m20<=-1?-1:0)}</b></div>`+stat('Or 20 jours après, en moyenne',sg(m20,1,' %'),m20>=0?'pos':'neg')+stat('A monté après 20 jours',up(f20))+stat('Or 60 jours après, en moyenne',sg(m60,1,' %'),m60>=0?'pos':'neg')+stat('A monté après 60 jours',up(f60))+stat('Meilleur résultat à 60 jours',sg(best,1,' %'),'pos')+stat('Pire résultat à 60 jours',sg(worst,1,' %'),'neg');
   const row=(lab,i,sim,f2,f6,cls='')=>`<tr class="${cls}"><td>${lab}</td><td>${sim}</td>${ANF.map(f=>{const v=f.f(i);return`<td class="${ANON[f.k]?'':'mu'}">${v==null?'—':esc(f.fmt(v))}</td>`}).join('')}<td class="${f2==null?'mu':f2>=0?'pos':'neg'}">${f2==null?'—':sg(f2,1,' %')}</td><td class="${f6==null?'mu':f6>=0?'pos':'neg'}">${f6==null?'—':sg(f6,1,' %')}</td></tr>`;
   $('anT').innerHTML=row('<b style="color:var(--gold)">Aujourd\u2019hui</b>',T,'—',null,null)+pick.map(p=>row(esc(fd(G.dates[p.i])),p.i,p.sim+' %',p.f20,p.f60)).join('');
   anC();
@@ -777,6 +788,39 @@ function initAnalog(){
   analog();
 }
 
+
+/* ---------- haussier / baissier ---------- */
+const BD=v=>v>0?'<span class="bd up">Haussier</span>':v<0?'<span class="bd dn">Baissier</span>':'<span class="bd nt">Neutre</span>';
+const sgn=(x,th)=>x==null||!isFinite(x)||Math.abs(x)<th?0:x>0?1:-1;
+// effet attendu sur l'or quand le moteur MONTE (+1 haussier, -1 baissier, 0 ambigu)
+const UP={ry10:[-1,'les obligations protégées paient plus, l\u2019or (sans rendement) attire moins'],dxy:[-1,'l\u2019or se négocie en dollars : un dollar fort le rend plus cher pour le reste du monde'],y2:[-1,'le marché attend moins de baisses de taux de la Fed'],be10:[1,'les attentes d\u2019inflation montent, l\u2019or protège contre l\u2019inflation'],silver:[1,'les métaux précieux montent ensemble'],gdx:[1,'les mines confirment la hausse de l\u2019or'],gdxj:[1,'les petites mines, plus risquées, confirment l\u2019appétit pour l\u2019or'],copper:[0,'lien faible et variable avec l\u2019or'],oil:[0,'peut pousser l\u2019inflation, mais le lien avec l\u2019or est variable'],spx:[0,'lien variable : l\u2019or monte parfois avec les actions, parfois contre'],vix:[-1,'selon tes données, l\u2019or a plutôt baissé quand la peur montait (ventes pour couvrir des pertes)'],btc:[0,'lien faible et variable'],tlt:[1,'les obligations montent quand les taux baissent, ce qui aide l\u2019or'],
+  gs:[-1,'quand l\u2019argent fait mieux que l\u2019or (ratio en baisse), c\u2019est typique d\u2019un marché haussier des métaux'],gc:[0,'reflète surtout la croissance économique, pas la direction de l\u2019or'],gspx:[1,'l\u2019or gagne en force contre les actions'],go:[0,'lien variable'],mg:[1,'les mines font mieux que le métal : confirmation'],jx:[1,'les petites mines, plus risquées, font mieux : appétit pour le secteur']};
+const upTxt=k=>{const u=UP[k];return u?BD(u[0]):'—'};
+function signals(){
+  if(!G)return;const n=N(),i=n-1,a=G.s.gold,L=[];
+  const add=(name,val,v,why)=>L.push({name,val,v,why});
+  const ry=chgN(G.s.ry10||[],20,'rate'),us=chgN(G.s.dxy||[],20,'px'),y2=chgN(G.s.y2||[],20,'rate'),be=chgN(G.s.be10||[],20,'rate'),vx=chgN(G.s.vix||[],20,'rate'),mg=chgN(ratio('mg'),20,'px'),gs=chgN(ratio('gs'),20,'px');
+  add('Taux réel 10 ans (20 jours)',sg(ry,2,' pt'),-sgn(ry,.05),ry>0?'En hausse : '+UP.ry10[1]+'.':'En baisse : le rendement sans risque recule, l\u2019or devient plus attirant.');
+  add('Dollar DXY (20 jours)',sg(us,1,' %'),-sgn(us,.5),us>0?'En hausse : '+UP.dxy[1]+'.':'En baisse : l\u2019or coûte moins cher pour les acheteurs étrangers.');
+  add('Taux 2 ans, attentes Fed (20 jours)',sg(y2,2,' pt'),-sgn(y2,.05),y2>0?'En hausse : '+UP.y2[1]+'.':'En baisse : le marché attend plus de baisses de taux.');
+  add('Point mort d\u2019inflation 10 ans (20 jours)',sg(be,2,' pt'),sgn(be,.05),be>0?'En hausse : '+UP.be10[1]+'.':'En baisse : moins de crainte d\u2019inflation.');
+  add('Peur, VIX (20 jours)',sg(vx,1,' pt'),-sgn(vx,2),'Selon tes données, l\u2019or a plutôt baissé quand le VIX montait, et monté quand il baissait.');
+  add('Mines contre or (20 jours)',sg(mg,1,' %'),sgn(mg,2),mg>0?'Les mines font mieux que l\u2019or : elles confirment.':'Les mines font moins bien que l\u2019or : elles ne confirment pas.');
+  add('Ratio or/argent (20 jours)',sg(gs,1,' %'),-sgn(gs,2),gs>0?'L\u2019argent fait moins bien que l\u2019or : prudence sur les métaux.':'L\u2019argent fait mieux que l\u2019or : typique d\u2019un marché haussier des métaux.');
+  const m10=sma(a,i,10),m50=sma(a,i,50),m200=sma(a,i,200),v=a[i];
+  if(m10)add('Ton filtre : or vs 10 DMA',sg((v/m10-1)*100,1,' %'),v>=m10?1:-1,v>=m10?'Au-dessus : ton filtre est ouvert.':'En dessous : ton filtre est fermé.');
+  if(m50)add('Or vs moyenne 50 jours',sg((v/m50-1)*100,1,' %'),v>=m50?1:-1,v>=m50?'Tendance de moyen terme positive.':'Tendance de moyen terme négative.');
+  if(m200)add('Or vs moyenne 200 jours',sg((v/m200-1)*100,1,' %'),v>=m200?1:-1,v>=m200?'Tendance de long terme positive.':'Tendance de long terme négative.');
+  const r=rsiArr(a)[i];if(r!=null)add('RSI 14 quotidien de l\u2019or',r.toFixed(1),r<=30?1:r>=70?-1:0,r<=30?'Survendu : un rebond est plus probable.':r>=70?'Suracheté : un repli est plus probable.':'Ni suracheté ni survendu.');
+  const c=G.cot;if(c){const k=c.dates.length,mm=c.mmL.map((l,j)=>l-c.mmS[j]),d4=mm[k-1]-mm[Math.max(0,k-5)];add('Fonds spéculatifs, COT (4 semaines)',(d4>=0?'+':'−')+nf(Math.abs(d4))+' contrats',sgn(d4/c.oi[k-1]*100,1),d4>0?'Les fonds achètent : selon tes données, suivre les fonds a mieux marché que d\u2019aller contre eux.':'Les fonds vendent : selon tes données, ça va plutôt avec un or plus faible.')}
+  const se=D.data&&D.data.tech&&D.data.tech.seas&&D.data.tech.seas.xauusd;if(se&&se.month){const cm=new Date().getMonth(),av=se.month[cm],w=se.monthWin[cm];add('Saisonnalité de '+MO[cm],sg(av,2,' %')+' · '+w+' %',av>=.5&&w>=55?1:av<=-.5&&w<=45?-1:0,`En moyenne, l\u2019or a fait ${sg(av,2,' %')} ce mois-ci et a monté ${w} % des années (${se.from}-${se.to}).`)}
+  if(AN&&AN.length){const f=AN.map(p=>p.f20).filter(x=>x!=null),m=f.reduce((s,x)=>s+x,0)/f.length,up=Math.round(f.filter(x=>x>0).length/f.length*100);add('Périodes semblables (20 jours après)',sg(m,1,' %')+' · '+up+' %',m>=1&&up>=60?1:m<=-1&&up<=40?-1:0,`Après les ${AN.length} périodes les plus semblables, l\u2019or a fait ${sg(m,1,' %')} en moyenne et a monté ${up} % du temps.`)}
+  if(HS){const s0=HS[i],bk=BK.find(([,t])=>t(s0));if(bk){const ix=HS.map((s,j)=>s!=null&&bk[1](s)&&j+20<n?j:-1).filter(j=>j>=0),f=ix.map(j=>(a[j+20]/a[j]-1)*100).filter(x=>isFinite(x)),m=f.length?f.reduce((s,x)=>s+x,0)/f.length:null;add('Score de la jauge, historique',(s0>0?'+':'')+s0+' · '+bk[0].split(' (')[0],m==null?0:sgn(m,.5),m==null?'Pas assez d\u2019historique.':`Avec un score comme aujourd\u2019hui, l\u2019or a fait ${sg(m,2,' %')} en moyenne les 20 jours suivants (${f.length} jours).`)}}
+  const up=L.filter(x=>x.v>0).length,dn=L.filter(x=>x.v<0).length,nt=L.length-up-dn;
+  $('sigSum').innerHTML=`<span class="bd up" style="font-size:13px">Haussier</span><b class="pos">${up}</b><span class="bd dn" style="font-size:13px;margin-left:10px">Baissier</span><b class="neg">${dn}</b><span class="bd nt" style="font-size:13px;margin-left:10px">Neutre</span><b class="mu">${nt}</b><span class="mu" style="margin-left:12px;font-size:14px">${up>dn+1?'La balance penche du côté haussier.':dn>up+1?'La balance penche du côté baissier.':'Pas de majorité claire.'}</span>`;
+  $('sigB').innerHTML=L.map(x=>`<tr><td style="font-family:Inter,sans-serif">${esc(x.name)}</td><td>${esc(x.val)}</td><td>${BD(x.v)}</td><td class="why" style="text-align:left;white-space:normal;min-width:260px">${esc(x.why)}</td></tr>`).join('');
+}
+
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
@@ -788,7 +832,7 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f]
   $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
   $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });
