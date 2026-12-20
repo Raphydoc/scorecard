@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:00:31Z",
+ "updatedAt": "2026-12-20T08:00:48Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 48.09,
    "cotChange": -2.36,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 86,
-   "uCrowd": "2026-12-19T12:01:08Z"
+   "crowdLong": 85,
+   "uCrowd": "2026-12-20T08:00:48Z"
   },
   "usoil": {
    "season": "bull",
@@ -1840,43 +1840,6 @@
   }
  ],
  "calendar": [
-  {
-   "ai": false,
-   "assets": {
-    "nasdaq": 1,
-    "spx500": 1,
-    "us30": 1
-   },
-   "date": "2026-11-19",
-   "epsA": 0.65,
-   "epsF": 0.64,
-   "id": null,
-   "kind": "earn",
-   "move": -2,
-   "name": "Résultats Walmart (WMT)",
-   "note": "Avant l’ouverture",
-   "revA": 188.84,
-   "revF": 187.2,
-   "time": "07:00"
-  },
-  {
-   "ai": false,
-   "assets": {
-    "nasdaq": 1,
-    "spx500": 1
-   },
-   "date": "2026-11-19",
-   "epsA": 2.91,
-   "epsF": 2.7,
-   "id": null,
-   "kind": "earn",
-   "move": -13,
-   "name": "Résultats Intuit (INTU)",
-   "note": "Après la clôture",
-   "revA": 4.354,
-   "revF": 4.31,
-   "time": "16:05"
-  },
   {
    "ai": true,
    "assets": {
@@ -40239,7 +40202,7 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-20T04:00:31Z",
+  "asOf": "2026-12-20T08:00:48Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %.",
@@ -40307,20 +40270,15 @@
    },
    "usoil": {
     "move": "−0,27 %",
-    "fr": "Le pétrole WTI recule (−0,27 %). Manchettes liées : « L'Irak autorise les accords préliminaires sur les champs pétroliers de Chevron et Exxon liés aux prix du pétrole - rapport » (11 h 02).",
-    "en": "WTI oil is down (−0.27%). Related headlines: “Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report” (11 h 02).",
-    "src": [
-     [
-      "Investing.com : L'Irak autorise les accords préliminaires sur les champs pétroliers de",
-      "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526"
-     ]
-    ],
+    "fr": "Le pétrole WTI recule (−0,27 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "WTI oil is down (−0.27%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "btcusd": {
-    "move": "−1,25 %",
-    "fr": "Le bitcoin recule (−1,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.25%). No related headline in today’s feed.",
+    "move": "−1,07 %",
+    "fr": "Le bitcoin recule (−1,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.07%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40393,23 +40351,23 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,63 %",
-    "fr": "EUR/CAD recule (−0,63 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is down (−0.63%). No related headline in today’s feed.",
+    "move": "−0,65 %",
+    "fr": "EUR/CAD recule (−0,65 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is down (−0.65%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,01 %",
-    "fr": "EUR/GBP est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is flat (+0.01%). No related headline in today’s feed.",
+    "move": "−0,37 %",
+    "fr": "EUR/GBP recule (−0,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is down (−0.37%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "0,00 %",
-    "fr": "EUR/JPY est stable (0,00 %). Manchettes liées : « Le Japon s'apprête à relancer le marché des options alors que les échanges d'actions uniques doublent presque » (19 h 56).",
-    "en": "EUR/JPY is flat (0.00%). Related headlines: “Japan moves to revive options market as single-stock trading nearly doubles” (19 h 56).",
+    "move": "−0,50 %",
+    "fr": "EUR/JPY recule (−0,50 %). Manchettes liées : « Le Japon s'apprête à relancer le marché des options alors que les échanges d'actions uniques doublent presque » (19 h 56).",
+    "en": "EUR/JPY is down (−0.50%). Related headlines: “Japan moves to revive options market as single-stock trading nearly doubles” (19 h 56).",
     "src": [
      [
       "Investing.com : Le Japon s'apprête à relancer le marché des options alors que les écha",
@@ -40426,9 +40384,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,75 %",
-    "fr": "EUR/AUD recule (−0,75 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.75%). No related headline in today’s feed.",
+    "move": "−0,76 %",
+    "fr": "EUR/AUD recule (−0,76 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.76%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
