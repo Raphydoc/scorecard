@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:20:48Z",
+ "updatedAt": "2026-12-20T16:00:19Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 48.09,
    "cotChange": -2.36,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 86,
-   "uCrowd": "2026-12-20T12:01:05Z"
+   "crowdLong": 85,
+   "uCrowd": "2026-12-20T16:00:19Z"
   },
   "usoil": {
    "season": "bull",
@@ -40202,11 +40202,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-20T14:20:48Z",
+  "asOf": "2026-12-20T16:00:19Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, l’argent −1,33 %.",
-   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, silver −1.33%.",
+   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, l’or −1,52 %, le S&P 500 +1,46 %, le bitcoin −1,46 %.",
+   "en": "Biggest moves today: the Nasdaq 100 +1.53%, gold −1.52%, the S&P 500 +1.46%, bitcoin −1.46%.",
    "src": []
   },
   "items": {
@@ -40226,9 +40226,13 @@
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé premier choix, Microsoft considéré comme un achat en baisse » (04 h 00).",
-    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy” (04 h 00).",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Alphabet paie 362 millions de dollars d'impôts européens en dehors de l'Irlande malgré 100 milliards de dollars de ventes européennes » (09 h 18) ; « 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé premier choix, Microsoft considéré comme un achat en baisse » (04 h 00).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales” (09 h 18); “5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy” (04 h 00).",
     "src": [
+     [
+      "Investing.com : Alphabet paie 362 millions de dollars d'impôts européens en dehors de ",
+      "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104"
+     ],
      [
       "Investing.com : 5 grands mouvements d'analystes en matière d'IA : Anthropic nommé prem",
       "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-anthropic-named-top-pick-microsoft-seen-as-a-dip-buy-5096524"
@@ -40281,9 +40285,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,14 %",
-    "fr": "Le bitcoin recule (−1,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.14%). No related headline in today’s feed.",
+    "move": "−1,46 %",
+    "fr": "Le bitcoin recule (−1,46 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.46%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40296,14 +40300,9 @@
    },
    "usdjpy": {
     "move": "+0,17 %",
-    "fr": "USD/JPY monte (+0,17 %). Manchettes liées : « Le Japon s'apprête à relancer le marché des options alors que les échanges d'actions uniques doublent presque » (19 h 56).",
-    "en": "USD/JPY is up (+0.17%). Related headlines: “Japan moves to revive options market as single-stock trading nearly doubles” (19 h 56).",
-    "src": [
-     [
-      "Investing.com : Le Japon s'apprête à relancer le marché des options alors que les écha",
-      "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680"
-     ]
-    ],
+    "fr": "USD/JPY monte (+0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is up (+0.17%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdcad": {
@@ -40371,14 +40370,9 @@
    },
    "eurjpy": {
     "move": "−0,50 %",
-    "fr": "EUR/JPY recule (−0,50 %). Manchettes liées : « Le Japon s'apprête à relancer le marché des options alors que les échanges d'actions uniques doublent presque » (19 h 56).",
-    "en": "EUR/JPY is down (−0.50%). Related headlines: “Japan moves to revive options market as single-stock trading nearly doubles” (19 h 56).",
-    "src": [
-     [
-      "Investing.com : Le Japon s'apprête à relancer le marché des options alors que les écha",
-      "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680"
-     ]
-    ],
+    "fr": "EUR/JPY recule (−0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is down (−0.50%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurchf": {
