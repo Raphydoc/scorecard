@@ -62,7 +62,9 @@ async function cot() {
   const t = await fetchText(url);
   if (!t) return null;
   try {
-    const rows = JSON.parse(t).reverse();
+    let rows = JSON.parse(t).reverse();
+    // un seul rapport par semaine : si deux rapports sont à moins de 5 jours d'écart, on garde le plus récent
+    rows = rows.filter((x, i) => i === rows.length - 1 || (new Date(rows[i + 1].report_date_as_yyyy_mm_dd) - new Date(x.report_date_as_yyyy_mm_dd)) / 864e5 >= 5);
     if (rows.length < 20) return null;
     const n = k => rows.map(x => x[k] == null ? null : +x[k]);
     return {dates: rows.map(x => x.report_date_as_yyyy_mm_dd.slice(0, 10)), oi: n('open_interest_all'),

@@ -413,7 +413,7 @@ function lineChart(svg,tip,get){
     const mv=e=>{const p=e.touches?e.touches[0]:e,r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((p.clientX-r.left-pl)/(w-pl-pr)*(n-1))));
       cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.setAttribute('visibility','visible');
       tip.innerHTML=`<div class="mu">${esc(xf(x[i]))}</div>`+all.filter(s=>!s.hideTip).map(s=>`<div><span style="color:${s.c}">●</span> ${esc(s.n)} : <b>${s.v[i]==null?'—':esc((s.f||(v=>v.toFixed(2)))(s.v[i]))}</b></div>`).join('');
-      tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top='36px'};
+      tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top=svg.closest('.chartw.big')?'70px':'36px'};
     const out=()=>{tip.style.display='none';cx.setAttribute('visibility','hidden')};
     hit.addEventListener('mousemove',mv);hit.addEventListener('touchstart',mv,{passive:true});hit.addEventListener('touchmove',mv,{passive:true});hit.addEventListener('mouseleave',out);hit.addEventListener('touchend',()=>setTimeout(out,1500));
   };
@@ -615,7 +615,7 @@ function tech(){
   const A=[['gold','Or'],['silver','Argent'],['gdx','Mines (GDX)'],['gdxj','Petites mines (GDXJ)'],['gdxu','GDXU (×3)'],['dxy','Dollar (DXY)']].filter(([k])=>G.s[k]);
   const rows=A.map(([k,n])=>{const a=G.s[k],i=lastIdx(a),v=a[i],m10=sma(a,i,10),m50=sma(a,i,50),m200=sma(a,i,200),r=rsiArr(a),K=stochK(r);
     const d=m=>m?(v/m-1)*100:null,t=m50&&m200?(v>m50&&m50>m200?['Haussière','pos']:v<m50&&m50<m200?['Baissière','neg']:['Mixte','mu']):['—','mu'];
-    return{k,n,d10:d(m10),rsi:r[i],k:K[i],d50:d(m50),d200:d(m200),t}});
+    return{key:k,n,d10:d(m10),rsi:r[i],k:K[i],d50:d(m50),d200:d(m200),t}});
   $('techB').innerHTML=rows.map(x=>`<tr><td>${esc(x.n)}</td><td class="${x.d10>=0?'pos':'neg'}">${x.d10==null?'—':x.d10>=0?'✓ au-dessus':'✗ en dessous'}</td><td>${sg(x.d10,1,' %')}</td><td class="${x.rsi>=70?'neg':x.rsi<=30?'pos':''}">${x.rsi==null?'—':x.rsi.toFixed(1)}</td><td class="${x.k>=80?'neg':x.k<=20?'pos':''}">${x.k==null?'—':x.k.toFixed(0)}</td><td class="${x.d50>=0?'pos':'neg'}">${sg(x.d50,1,' %')}</td><td class="${x.d200>=0?'pos':'neg'}">${sg(x.d200,1,' %')}</td><td class="${x.t[1]}">${x.t[0]}</td></tr>`).join('');
   const g=rows.find(x=>x.n==='Or'),u=rows.find(x=>x.n==='GDXU (×3)'),open=rows.filter(x=>x.d10>=0).length;
   $('filtS').innerHTML=(g?stat('Or : filtre 10 DMA',g.d10>=0?'Ouvert':'Fermé',g.d10>=0?'pos':'neg'):'')+(u?stat('GDXU : filtre 10 DMA',u.d10>=0?'Ouvert':'Fermé',u.d10>=0?'pos':'neg'):'')+stat('Actifs au-dessus de leur 10 DMA',open+' sur '+rows.length)+(g?stat('RSI 14 quotidien de l\u2019or',g.rsi==null?'—':g.rsi.toFixed(1)):'');
@@ -781,6 +781,7 @@ function initAnalog(){
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
   if(!g||!g.dates||!g.s||!g.s.gold){$('verdict').textContent='Données en préparation';$('asof').textContent='La première collecte automatique n\u2019a pas encore fini. Reviens dans quelques minutes.';return}
+  if(g.cot&&g.cot.dates){const c=g.cot,keep=c.dates.map((d,i)=>i===c.dates.length-1||(new Date(c.dates[i+1])-new Date(d))/864e5>=5);Object.keys(c).forEach(k=>{if(Array.isArray(c[k]))c[k]=c[k].filter((_,i)=>keep[i])})}
   G=g;D.data=d;FF=f;
   $('pgUpd').textContent='Données du '+fd(G.dates[N()-1]);$('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
   seg($('hz'),[['20 jours',20],['60 jours',60]],HZ,v=>{HZ=+v;store.set('hz',HZ);gauge()});
