@@ -41,22 +41,26 @@ jobs:
           dispatch(){ local code; code=$(curl -s -o /dev/null -w "%{http_code}" -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/$1/dispatches" -d '{"ref":"main"}'); echo "lancé $1 ($code)"; return 0; }
           slot(){ grep -qx "$1" pub/sent.txt && return 0; dispatch "$2" || true; echo "$1" >> pub/sent.txt; tail -n 400 pub/sent.txt > pub/sent.tmp && mv pub/sent.tmp pub/sent.txt; return 0; }
           orchestre(){
-            D=$(date -u +%Y%m%d); H=$((10#$(date -u +%H))); M=$((10#$(date -u +%M))); W=$(date -u +%u)   # W : 1 = lundi … 7 = dimanche
+            # heure de Toronto (gère l'heure d'été toute seule) : les mêmes heures locales toute l'année ; « L » dans les clés = créneaux en heure locale
+            D=$(TZ=America/Toronto date +%Y%m%d); H=$((10#$(TZ=America/Toronto date +%H))); M=$((10#$(TZ=America/Toronto date +%M))); W=$(TZ=America/Toronto date +%u)   # W : 1 = lundi … 7 = dimanche
             if [ $W -le 5 ]; then
-              slot "auto-$D-$H-$((M / 30))" auto.yml
-              slot "ff-$D-$H-$((M / 30))" forexfactory.yml
-              [ $M -ge 20 ] && slot "mk-$D-$H" marches.yml
-              [ $H -ge 13 ] && [ $H -le 21 ] && [ $M -ge 41 ] && slot "prix-$D-$H" prix.yml
-              [ $H -eq 22 ] && [ $M -ge 17 ] && slot "prix-$D-22" prix.yml
-              [ $H -eq 14 ] && [ $M -ge 47 ] && slot "live-$D" copie-live.yml
-              [ $W -eq 5 ] && [ $H -eq 21 ] && [ $M -ge 47 ] && slot "cot-$D" copie-live.yml
-              [ $H -eq 22 ] && [ $M -ge 12 ] && slot "bul-$D" bulletin.yml
-              [ $H -eq 22 ] && [ $M -ge 27 ] && slot "monde-$D" monde.yml
+              slot "auto-L$D-$H-$((M / 30))" auto.yml
+              slot "ff-L$D-$H-$((M / 30))" forexfactory.yml
+              [ $M -ge 20 ] && slot "mk-L$D-$H" marches.yml
+              [ $H -ge 8 ] && [ $H -le 16 ] && [ $M -ge 41 ] && slot "prix-L$D-$H" prix.yml        # 8 h 41 à 16 h 41
+              [ $H -eq 17 ] && [ $M -ge 17 ] && slot "prix-L$D-22" prix.yml                         # 17 h 17, après la clôture
+              [ $H -eq 9 ] && [ $M -ge 47 ] && slot "live-L$D" copie-live.yml                        # 9 h 47
+              [ $W -eq 5 ] && [ $H -eq 16 ] && [ $M -ge 47 ] && slot "cot-L$D" copie-live.yml        # vendredi 16 h 47 (COT)
+              [ $H -eq 8 ] && [ $M -ge 19 ] && slot "gold-am-L$D" gold.yml                           # Gold Terminal 8 h 19 : taux de la veille, avant l'ouverture
+              [ $H -eq 16 ] && [ $M -ge 41 ] && slot "gold-pm-L$D" gold.yml                          # Gold Terminal 16 h 41 : clôture, avant le bulletin
+              [ $W -eq 5 ] && [ $H -eq 15 ] && [ $M -ge 53 ] && slot "gold-cot-L$D" gold.yml         # Gold Terminal vendredi 15 h 53 : COT de 15 h 30
+              [ $H -eq 17 ] && [ $M -ge 12 ] && slot "bul-L$D" bulletin.yml                          # 17 h 12
+              [ $H -eq 17 ] && [ $M -ge 27 ] && slot "monde-L$D" monde.yml                           # 17 h 27
             else
-              slot "auto-$D-$((H / 4))" auto.yml
-              slot "ff-$D-$((H / 6))" forexfactory.yml
-              [ $M -ge 20 ] && slot "mk-$D-$((H / 6))" marches.yml
-              [ $W -eq 6 ] && [ $H -eq 13 ] && [ $M -ge 37 ] && slot "bt-$D" backtest.yml
+              slot "auto-L$D-$((H / 4))" auto.yml
+              slot "ff-L$D-$((H / 6))" forexfactory.yml
+              [ $M -ge 20 ] && slot "mk-L$D-$((H / 6))" marches.yml
+              [ $W -eq 6 ] && [ $H -eq 8 ] && [ $M -ge 37 ] && slot "bt-L$D" backtest.yml             # samedi 8 h 37
             fi
             return 0
           }

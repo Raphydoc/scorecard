@@ -34,6 +34,17 @@ async function yahoo(sym) {
   return null;
 }
 
+// ---------- Stooq : or et argent au comptant (XAUUSD, XAGUSD), comme sur ta plateforme ----------
+async function stooq(sym) {
+  const t = await fetchText(`https://stooq.com/q/d/l/?s=${sym}&i=d`);
+  if (!t || !t.startsWith('Date')) return null;
+  const m = new Map(), from = new Date(Date.now() - 5 * 366 * 864e5).toISOString().slice(0, 10);
+  t.trim().split('\n').slice(1).forEach(l => { const c = l.split(','); const d = c[0], v = +c[4]; const wd = new Date(d + 'T12:00:00Z').getUTCDay();
+    if (d >= from && wd > 0 && wd < 6 && isFinite(v) && v > 0) m.set(d, v); });
+  return m.size > 200 ? m : null;
+}
+const SPOT = {gold: 'xauusd', silver: 'xagusd'};
+
 // ---------- Trésor américain : courbes quotidiennes (réelle = TIPS, nominale) ----------
 // Source officielle des taux que FRED republie ; FRED bloque souvent les serveurs de GitHub.
 async function treasury(type, cols) {
@@ -83,7 +94,13 @@ const oldMap = k => { if (!old || !old.s || !old.s[k]) return null; const m = ne
 
 const maps = {}, fresh = {}, vol = {};
 console.log('Yahoo…');
-for (const [k, sym] of Object.entries(Y)) { console.log(' ', sym); const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; } await sleep(400); }
+const srcGold = {};
+for (const [k, sym] of Object.entries(Y)) {
+  console.log(' ', sym);
+  if (SPOT[k]) { const sp = await stooq(SPOT[k]); if (sp) { maps[k] = sp; fresh[k] = true; srcGold[k] = 'comptant (Stooq ' + SPOT[k].toUpperCase() + ')'; await sleep(400); continue; } }
+  const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (SPOT[k]) srcGold[k] = 'contrat à terme (Yahoo ' + sym + ')'; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; }
+  await sleep(400);
+}
 console.log('Trésor…');
 const real = await treasury('daily_treasury_real_yield_curve', {ry5: /^5 ?yr$/i, ry10: /^10 ?yr$/i});
 const nom = await treasury('daily_treasury_yield_curve', {y2: /^2 ?yr$/i, y10: /^10 ?yr$/i});
@@ -108,6 +125,6 @@ for (const [k, m] of Object.entries(maps)) {
 const c = await cot();
 const out = {asOf: new Date().toISOString(), dates, s, cot: c || (old && old.cot) || null,
   fresh: {...fresh, cot: !!c},
-  src: {yahoo: Y, tresor: 'U.S. Treasury, courbes quotidiennes réelle et nominale', cot: 'CFTC, rapport désagrégé, or COMEX (088691)'}};
+  src: {spot: srcGold, yahoo: Y, tresor: 'U.S. Treasury, courbes quotidiennes réelle et nominale', cot: 'CFTC, rapport désagrégé, or COMEX (088691)'}};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(OUT, dates.length, 'séances ;', Object.entries(out.fresh).filter(([, v]) => !v).map(([k]) => k).join(', ') || 'toutes les sources à jour');

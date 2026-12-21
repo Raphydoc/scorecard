@@ -21,6 +21,21 @@ const COT = {eurusd:'099741', xauusd:'088691', xagusd:'084691', nasdaq:'209742',
 const INV = new Set(['usdjpy', 'usdcad', 'usdchf']);
 const FROM = '2015-06-01';
 
+// or : score commun avec le Gold Terminal (goldforces.js) = Technique 25 + Sentiment 15 + Macro 40 + Marché 20.
+// Le bloc Marché se reconstitue sans regarder l'avenir à partir de gold.json (5 ans d'historique).
+globalThis.window = globalThis.window || {};
+try { (0, eval)(fs.readFileSync('goldforces.js', 'utf8')); } catch (e) { console.error('goldforces.js introuvable'); }
+const GFW = window.GoldForces ? window.GoldForces.W : null;
+const MKT = new Map();
+try {
+  const g = JSON.parse(fs.readFileSync('gold.json', 'utf8'));
+  for (let i = 60; i < g.dates.length; i++) {
+    const s = {}; for (const [k, v] of Object.entries(g.s)) s[k] = v ? v.slice(0, i + 1) : v;
+    const r = window.GoldForces.compute({dates: g.dates.slice(0, i + 1), s});
+    if (r) MKT.set(g.dates[i], r.pts);
+  }
+} catch (e) { console.error('gold.json : pas de bloc Marché', e.message); }
+
 const day = (k, t) => new Date((t + (/=X$/.test(SYM[k]) ? -43200 : 43200)) * 1000).toISOString().slice(0, 10);
 const monday = d => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.toISOString().slice(0, 10); };
 const sgn = x => x > 0 ? 1 : x < 0 ? -1 : 0;
@@ -72,11 +87,13 @@ function signals(k, B, C) {
     while (ci + 1 < cr.length && cr[ci + 1].pub <= b.d) ci++;
     const cotNet = ci >= 0 ? sgn(cr[ci].L - 50) : 0, cotChg = ci >= 1 ? sgn(cr[ci].L - cr[ci - 1].L) : 0;
     const tech = trend + dtrend + season, sent = cotNet + cotChg;
-    const pT = Math.round(tech / 4 * 30), pS = Math.round(sent / 3 * 20), total = pT + pS;
+    const G = k === 'xauusd' && GFW;
+    const pT = Math.round(tech / 4 * (G ? GFW.tech : 30)), pS = Math.round(sent / 3 * (G ? GFW.sent : 20));
+    const pM = G && MKT.has(b.d) ? MKT.get(b.d) : null, total = pT + pS + (pM || 0);
     // rendements à venir (on écarte les prix nuls ou négatifs, ex. le pétrole en avril 2020)
     const fw = n => i + n < B.length && b.c > 0 && B[i + n].c > 0 ? (B[i + n].c / b.c - 1) * 100 : null;
     const f1 = fw(1), f5 = fw(5);
-    out.push({d: b.d, total, pT, pS, f1, f5});
+    out.push({d: b.d, total, pT, pS, pM, f1, f5});
   }
   return out;
 }
@@ -106,6 +123,8 @@ for (const k of Object.keys(SYM)) {
   if (!B || B.length < 400) { console.error('pas de prix', k); continue; }
   const S = signals(k, B, C || []);
   res.assets[k] = {all: stats(S, 'total', 15), tech: stats(S, 'pT', 15), cot: C && C.length ? stats(S, 'pS', 13) : null, strong: stats(S, 'total', 30), cotWeeks: (C || []).length};
+  if (k === 'xauusd' && MKT.size) { const SM = S.filter(x => x.pM != null); res.assets[k].mkt = stats(SM, 'pM', 8); res.assets[k].allMkt = stats(SM, 'total', 15);
+    res.assets[k].note = 'Or : formule du score commun (technique 25 + fonds COT 15 + bloc Marché 20 du Gold Terminal depuis ' + (SM[0] ? SM[0].d : '—') + ')'; }
   S.forEach(x => { pooled.total.push(x); });
   console.error(k, B.length, 'jours', (C || []).length, 'semaines COT', JSON.stringify(res.assets[k].all).slice(0, 160));
   await sleep(400);
