@@ -97,7 +97,7 @@ console.log('Yahoo…');
 const srcGold = {};
 for (const [k, sym] of Object.entries(Y)) {
   console.log(' ', sym);
-  if (SPOT[k]) { const sp = await stooq(SPOT[k]); if (sp) { maps[k] = sp; fresh[k] = true; srcGold[k] = 'comptant (Stooq ' + SPOT[k].toUpperCase() + ')'; await sleep(400); continue; } }
+  if (SPOT[k]) { const ys = SPOT[k].toUpperCase() + '=X', sp = await yahoo(ys); if (sp && sp.c.size > 200) { maps[k] = sp.c; fresh[k] = true; srcGold[k] = 'comptant (Yahoo ' + ys + ')'; await sleep(400); continue; } console.log('  pas de cours au comptant pour', ys); }
   const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (SPOT[k]) srcGold[k] = 'contrat à terme (Yahoo ' + sym + ')'; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; }
   await sleep(400);
 }
