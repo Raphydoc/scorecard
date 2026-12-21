@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T05:31:03Z",
+ "updatedAt": "2026-12-21T06:30:57Z",
  "econ": {
   "values": {
    "adp": {
@@ -40202,11 +40202,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-21T05:31:03Z",
+  "asOf": "2026-12-21T06:30:57Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −1,83 %, le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %. À surveiller : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed ».",
-   "en": "Biggest moves today: bitcoin −1.83%, the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%. Watch: “Gold edges higher as traders await U.S. inflation data, assess dollar strength”; “Wall St futures steady as investors weigh AI concerns, Fed outlook”.",
+   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %, le bitcoin −0,97 %. À surveiller : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed ».",
+   "en": "Biggest moves today: the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%, bitcoin −0.97%. Watch: “Gold edges higher as traders await U.S. inflation data, assess dollar strength”; “Wall St futures steady as investors weigh AI concerns, Fed outlook”.",
    "src": [
     [
      "Investing.com",
@@ -40220,9 +40220,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "+0,04 %",
-    "fr": "L’or est stable (+0,04 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58).",
-    "en": "Gold is flat (+0.04%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58).",
+    "move": "−0,07 %",
+    "fr": "L’or recule (−0,07 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58).",
+    "en": "Gold is down (−0.07%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58).",
     "src": [
      [
       "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
@@ -40232,33 +40232,37 @@
     "auto": true
    },
    "xagusd": {
-    "move": "+0,33 %",
-    "fr": "L’argent monte (+0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+0.33%). No related headline in today’s feed.",
+    "move": "+0,13 %",
+    "fr": "L’argent monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+0.13%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Megaspeed, client de Nvidia, pourrait faire l'objet de nouvelles mesures à Singapour » (21 h 02) ; « Nadella de Microsoft préconise un accès moins cher à l’IA pour les défenseurs de la cybersécurité » (20 h 44).",
-    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Nvidia customer Megaspeed could face further action in Singapore” (21 h 02); “Microsoft’s Nadella urges cheaper AI access for cybersecurity defenders” (20 h 44).",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Nadella de Microsoft prévient que l'IA facilite les cyberattaques et préconise des défenses moins coûteuses » (00 h 42) ; « Megaspeed, client de Nvidia, pourrait faire l'objet de nouvelles mesures à Singapour » (21 h 02).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences” (00 h 42); “Nvidia customer Megaspeed could face further action in Singapore” (21 h 02).",
     "src": [
+     [
+      "Investing.com : Nadella de Microsoft prévient que l'IA facilite les cyberattaques et p",
+      "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482"
+     ],
      [
       "CNBC : Megaspeed, client de Nvidia, pourrait faire l'objet de nouvelles mesur",
       "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
-     ],
-     [
-      "Investing.com : Nadella de Microsoft préconise un accès moins cher à l’IA pour les déf",
-      "https://www.investing.com/news/stock-market-news/microsofts-nadella-urges-cheaper-ai-access-for-cybersecurity-defenders-5097400"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "+1,46 %",
-    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Les actions asiatiques augmentent alors que l’optimisme de l’IA compense les nouvelles restrictions américaines sur les exportations de puces » (22 h 12).",
-    "en": "The S&P 500 is up (+1.46%). Related headlines: “Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs” (22 h 12).",
+    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Les actions asiatiques augmentent alors que l’optimisme de l’IA compense les nouvelles restrictions américaines sur les exportations de puces » (22 h 12).",
+    "en": "The S&P 500 is up (+1.46%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs” (22 h 12).",
     "src": [
+     [
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469"
+     ],
      [
       "Investing.com : Les actions asiatiques augmentent alors que l’optimisme de l’IA compen",
       "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437"
@@ -40281,9 +40285,9 @@
     "auto": true
    },
    "usd": {
-    "move": "−0,10 %",
-    "fr": "Le dollar (DXY) recule (−0,10 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed » (19 h 28).",
-    "en": "The dollar (DXY) is down (−0.10%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Wall St futures steady as investors weigh AI concerns, Fed outlook” (19 h 28).",
+    "move": "−0,11 %",
+    "fr": "Le dollar (DXY) recule (−0,11 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed » (19 h 28).",
+    "en": "The dollar (DXY) is down (−0.11%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Wall St futures steady as investors weigh AI concerns, Fed outlook” (19 h 28).",
     "src": [
      [
       "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
@@ -40297,9 +40301,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "+0,63 %",
-    "fr": "Le pétrole WTI monte (+0,63 %). Manchettes liées : « Le pétrole augmente alors que le pétrolier iranien attaque les problèmes de perturbation de l'approvisionnement en carburant » (22 h 10) ; « Les prix du pétrole augmentent en raison des inquiétudes sur l'approvisionnement alimentées par les attaques au Moyen-Orient » (20 h 36).",
-    "en": "WTI oil is up (+0.63%). Related headlines: “Oil rises as Iran tanker attacks fuel supply disruption concerns” (22 h 10); “Oil prices rise on supply worries stoked by Middle East attacks” (20 h 36).",
+    "move": "+0,16 %",
+    "fr": "Le pétrole WTI monte (+0,16 %). Manchettes liées : « Le pétrole augmente alors que le pétrolier iranien attaque les problèmes de perturbation de l'approvisionnement en carburant » (22 h 10) ; « Les prix du pétrole augmentent en raison des inquiétudes sur l'approvisionnement alimentées par les attaques au Moyen-Orient » (20 h 36).",
+    "en": "WTI oil is up (+0.16%). Related headlines: “Oil rises as Iran tanker attacks fuel supply disruption concerns” (22 h 10); “Oil prices rise on supply worries stoked by Middle East attacks” (20 h 36).",
     "src": [
      [
       "Investing.com : Le pétrole augmente alors que le pétrolier iranien attaque les problèm",
@@ -40313,9 +40317,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,83 %",
-    "fr": "Le bitcoin recule (−1,83 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.83%). No related headline in today’s feed.",
+    "move": "−0,97 %",
+    "fr": "Le bitcoin recule (−0,97 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.97%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40327,53 +40331,58 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,08 %",
-    "fr": "USD/JPY monte (+0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is up (+0.08%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,12 %",
+    "fr": "USD/JPY monte (+0,12 %). Manchettes liées : « L'activiste Palliser déclare que Hirose Electric est sous-évalué et cherche à le racheter pour 200 milliards de yens » (00 h 51).",
+    "en": "USD/JPY is up (+0.12%). Related headlines: “Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback” (00 h 51).",
+    "src": [
+     [
+      "Investing.com : L'activiste Palliser déclare que Hirose Electric est sous-évalué et ch",
+      "https://www.investing.com/news/stock-market-news/activist-palliser-says-hirose-electric-undervalued-seeks-200-billion-yen-buyback-93CH-5097489"
+     ]
+    ],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,14 %",
-    "fr": "USD/CAD recule (−0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is down (−0.14%). No related headline in today’s feed.",
+    "move": "−0,12 %",
+    "fr": "USD/CAD recule (−0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is down (−0.12%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,05 %",
-    "fr": "GBP/USD est stable (−0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is flat (−0.05%). No related headline in today’s feed.",
+    "move": "−0,02 %",
+    "fr": "GBP/USD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is flat (−0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "audusd": {
     "move": "+0,13 %",
-    "fr": "AUD/USD monte (+0,13 %). Manchettes liées : « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03) ; « L'Australie prévoit une baisse de 25 % de la valeur des exportations de minerai de fer, à 50 milliards de dollars d'ici 2031. » (21 h 00).",
-    "en": "AUD/USD is up (+0.13%). Related headlines: “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03); “Australia forecasts 25% drop in iron ore export value to $50 billion by 2031” (21 h 00).",
+    "fr": "AUD/USD monte (+0,13 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
+    "en": "AUD/USD is up (+0.13%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
     "src": [
+     [
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469"
+     ],
      [
       "Investing.com : Vanguard Australia nomme Renae Smith au poste de directrice générale p",
       "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432"
-     ],
-     [
-      "Investing.com : L'Australie prévoit une baisse de 25 % de la valeur des exportations d",
-      "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410"
      ]
     ],
     "auto": true
    },
    "usdchf": {
-    "move": "−0,10 %",
-    "fr": "USD/CHF recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.10%). No related headline in today’s feed.",
+    "move": "−0,11 %",
+    "fr": "USD/CHF recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.11%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "0,00 %",
-    "fr": "NZD/USD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is flat (0.00%). No related headline in today’s feed.",
+    "move": "+0,05 %",
+    "fr": "NZD/USD est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is flat (+0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40406,61 +40415,66 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,08 %",
-    "fr": "EUR/CAD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,05 %",
+    "fr": "EUR/CAD est stable (−0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is flat (−0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,08 %",
-    "fr": "EUR/GBP monte (+0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is up (+0.08%). No related headline in today’s feed.",
+    "move": "+0,06 %",
+    "fr": "EUR/GBP monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is up (+0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,11 %",
-    "fr": "EUR/JPY monte (+0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is up (+0.11%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,16 %",
+    "fr": "EUR/JPY monte (+0,16 %). Manchettes liées : « L'activiste Palliser déclare que Hirose Electric est sous-évalué et cherche à le racheter pour 200 milliards de yens » (00 h 51).",
+    "en": "EUR/JPY is up (+0.16%). Related headlines: “Activist Palliser says Hirose Electric undervalued, seeks 200 billion yen buyback” (00 h 51).",
+    "src": [
+     [
+      "Investing.com : L'activiste Palliser déclare que Hirose Electric est sous-évalué et ch",
+      "https://www.investing.com/news/stock-market-news/activist-palliser-says-hirose-electric-undervalued-seeks-200-billion-yen-buyback-93CH-5097489"
+     ]
+    ],
     "auto": true
    },
    "eurchf": {
-    "move": "−0,07 %",
-    "fr": "EUR/CHF recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is down (−0.07%). No related headline in today’s feed.",
+    "move": "−0,08 %",
+    "fr": "EUR/CHF recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,11 %",
-    "fr": "EUR/AUD recule (−0,11 %). Manchettes liées : « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03) ; « L'Australie prévoit une baisse de 25 % de la valeur des exportations de minerai de fer, à 50 milliards de dollars d'ici 2031. » (21 h 00).",
-    "en": "EUR/AUD is down (−0.11%). Related headlines: “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03); “Australia forecasts 25% drop in iron ore export value to $50 billion by 2031” (21 h 00).",
+    "move": "−0,08 %",
+    "fr": "EUR/AUD recule (−0,08 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
+    "en": "EUR/AUD is down (−0.08%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
     "src": [
+     [
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469"
+     ],
      [
       "Investing.com : Vanguard Australia nomme Renae Smith au poste de directrice générale p",
       "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432"
-     ],
-     [
-      "Investing.com : L'Australie prévoit une baisse de 25 % de la valeur des exportations d",
-      "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410"
      ]
     ],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,18 %",
-    "fr": "GBP/AUD recule (−0,18 %). Manchettes liées : « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03) ; « L'Australie prévoit une baisse de 25 % de la valeur des exportations de minerai de fer, à 50 milliards de dollars d'ici 2031. » (21 h 00).",
-    "en": "GBP/AUD is down (−0.18%). Related headlines: “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03); “Australia forecasts 25% drop in iron ore export value to $50 billion by 2031” (21 h 00).",
+    "move": "−0,15 %",
+    "fr": "GBP/AUD recule (−0,15 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
+    "en": "GBP/AUD is down (−0.15%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
     "src": [
+     [
+      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
+      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469"
+     ],
      [
       "Investing.com : Vanguard Australia nomme Renae Smith au poste de directrice générale p",
       "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432"
-     ],
-     [
-      "Investing.com : L'Australie prévoit une baisse de 25 % de la valeur des exportations d",
-      "https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410"
      ]
     ],
     "auto": true
