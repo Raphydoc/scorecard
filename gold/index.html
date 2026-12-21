@@ -69,6 +69,12 @@ section[data-sec]{display:none}section[data-sec].on{display:block}
 <style>
 .hero{padding:24px 0;background:radial-gradient(110% 130% at 0% 0%,color-mix(in srgb,var(--gold) 16%,transparent),transparent 62%)}
 .hgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;align-items:start}.lcol{display:grid;gap:16px;align-content:start}
+.scgrid{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;align-items:center;margin-top:8px}
+.sctot{display:grid;gap:4px}.sctot b{font:800 38px/1 Inter,sans-serif}
+.scb{display:grid;grid-template-columns:8em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:13px;padding:4px 0}
+.scb .n{text-align:right}
+.drv{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}.drv:last-child{border:0}
+@media(max-width:600px){.scgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}
 .box{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
 .gauge{text-align:center;display:flex;flex-direction:column;justify-content:center;align-self:start;padding:28px 18px!important}
@@ -102,11 +108,16 @@ section[data-sec]{display:none}section[data-sec].on{display:block}
     <p><span class="n" id="gscore">—</span> sur une échelle de −100 à +100</p>
     <p id="asof"></p>
   </div><div class="synth" id="synth"></div></div>
-  <div class="box">
+  <div class="lcol"><div class="box">
     <div class="ghead"><h2>Les 7 forces qui poussent l'or</h2>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><div class="seg" id="hz"></div><button class="reset" id="wreset">Poids par défaut</button></div></div>
     <div id="factors"></div>
   </div>
+  <div class="box" id="scbox"><div class="ghead" style="margin-bottom:4px"><h2>Ce que dit le Scorecard</h2><a class="tb" href="../" style="min-height:34px">Ouvrir le Scorecard</a></div>
+    <div class="scgrid"><div class="sctot"><span class="mu" style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600">Score de l'or</span><b id="scT">—</b><span id="scV"></span><span class="mu" id="scD" style="font-size:12px"></span></div><div id="scBars"></div></div>
+    <div id="scDrv"></div>
+    <div class="synth" id="scCmp" style="margin-top:12px"></div>
+  </div></div>
 </div></section>
 
 <style>
@@ -459,6 +470,7 @@ function gauge(){
   R.forEach(f=>{const el=$('f-'+f.k),w=Math.abs(f.sc)*50;el.querySelector('[data-v]').textContent=f.v;const i=el.querySelector('i');i.style.left=(f.sc>=0?50:50-w)+'%';i.style.width=w+'%';i.style.background=f.sc>=0?'var(--pos)':'var(--neg)';
     const s=el.querySelector('[data-s]');s.innerHTML=BD(f.sc>=.25?1:f.sc<=-.25?-1:0);s.className='';el.querySelector('[data-w]').value=f.w;el.querySelector('[data-wl]').textContent='×'+f.w;el.style.opacity=f.w?1:.45});
   synth(R,g);
+  if(SCB)try{scorecard()}catch(e){}
   if(typeof histo==='function'){clearTimeout(gauge.t);gauge.t=setTimeout(histo,250)}
 }
 function synth(R,g){
@@ -821,9 +833,28 @@ function signals(){
   $('sigB').innerHTML=L.map(x=>`<tr><td style="font-family:Inter,sans-serif">${esc(x.name)}</td><td>${esc(x.val)}</td><td>${BD(x.v)}</td><td class="why" style="text-align:left;white-space:normal;min-width:260px">${esc(x.why)}</td></tr>`).join('');
 }
 
+
+/* ---------- ce que dit le Scorecard ---------- */
+let SCB=null;
+function scorecard(){
+  const B=SCB;if(!B||!B.days||!B.days.length){$('scbox').style.display='none';return}
+  const last=B.days[B.days.length-1],x=last.a&&last.a.xauusd;if(!x){$('scbox').style.display='none';return}
+  const s=x.s,v=s>=40?['Très haussier','pos']:s>=15?['Haussier','pos']:s<=-40?['Très baissier','neg']:s<=-15?['Baissier','neg']:['Neutre','mu'];
+  $('scT').textContent=(s>0?'+':'')+s;$('scT').className=v[1];$('scV').innerHTML=BD(s>=15?1:s<=-15?-1:0);
+  $('scD').textContent='Bulletin du '+fd(last.date);
+  const has=x.mc!=null;
+  $('scBars').innerHTML=has?[['Macro',x.mc,50],['Technique',x.tc,30],['Sentiment',x.sc,20]].map(([l,val,mx])=>{const w=Math.min(50,Math.abs(val)/mx*50);return`<div class="scb"><span>${l} <span class="mu" style="font-size:11px">/${mx}</span></span><div class="track"><i style="left:${val>=0?50:50-w}%;width:${w}%;background:${val>=0?'var(--pos)':'var(--neg)'}"></i></div><span class="n ${val>0?'pos':val<0?'neg':'mu'}">${(val>0?'+':'')+val}</span></div>`}).join(''):'<p class="mu" style="font-size:13px;margin:0">Le détail par bloc (Macro, Technique, Sentiment) arrivera avec la prochaine mise à jour du Scorecard, en semaine vers 17 h 12.</p>';
+  $('scDrv').innerHTML=x.d&&x.d.length?'<div style="margin-top:10px">'+x.d.map(([t,p])=>`<div class="drv"><span>${esc(t.charAt(0).toUpperCase()+t.slice(1))}</span><span class="n ${p>0?'pos':p<0?'neg':'mu'}">${(p>0?'+':'')+p}</span></div>`).join('')+'</div>':'';
+  const g=scoreAt(N()-1),gv=g>=15?1:g<=-15?-1:0,sv=s>=15?1:s<=-15?-1:0;
+  const R=FAC.map(f=>({n:f.n,sc:f.calc(HZ,N()-1).sc*(W[f.k]??1)})).sort((a,b)=>Math.abs(b.sc)-Math.abs(a.sc)).filter(f=>Math.abs(f.sc)>=.25).slice(0,3);
+  const gtxt=R.length?R.map(f=>`${f.n.charAt(0).toLowerCase()+f.n.slice(1)} (${f.sc>0?'haussier':'baissier'})`).join(', '):'aucune force marquée';
+  const stxt=x.d&&x.d.length?x.d.slice(0,3).map(([t,p])=>`${t} (${p>0?'haussier':'baissier'})`).join(', '):'son détail arrive ce soir';
+  $('scCmp').innerHTML=`<p><b>${gv===sv?'Les deux vont dans le même sens.':'Les deux ne disent pas la même chose, et c\u2019est normal.'}</b> Le Gold Terminal est à <b>${g>0?'+':''}${g}</b>, le Scorecard à <b>${s>0?'+':''}${s}</b>.</p><p>Le <b>Scorecard</b> regarde surtout l\u2019économie américaine, la tendance et le sentiment : en ce moment, ${esc(stxt)}. Le <b>Gold Terminal</b> regarde les forces de marché des 20 derniers jours : en ce moment, ${esc(gtxt)}.</p>${gv!==sv?'<p class="mu" style="font-size:13px">Quand les deux sont d\u2019accord, le signal est plus solide. Quand ils divergent, l\u2019économie et le marché ne racontent pas la même histoire : prudence.</p>':''}`;
+}
+
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
-Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f])=>{
+Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json'),J('../bulletin.json')]).then(([g,d,f,bl])=>{SCB=bl;
   if(!g||!g.dates||!g.s||!g.s.gold){$('verdict').textContent='Données en préparation';$('asof').textContent='La première collecte automatique n\u2019a pas encore fini. Reviens dans quelques minutes.';return}
   if(g.cot&&g.cot.dates){const c=g.cot,keep=c.dates.map((d,i)=>i===c.dates.length-1||(new Date(c.dates[i+1])-new Date(d))/864e5>=5);Object.keys(c).forEach(k=>{if(Array.isArray(c[k]))c[k]=c[k].filter((_,i)=>keep[i])})}
   G=g;D.data=d;FF=f;
@@ -832,7 +863,7 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json')]).then(([g,d,f]
   $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
   $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);run('scorecard',scorecard);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });

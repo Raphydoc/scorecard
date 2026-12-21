@@ -5518,7 +5518,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   window.__bias = () => {
     if(!state.mk || !state.tech || !state.tech.assets || !state.assets) return null;
     const out = {}; Object.keys(TOP_NAMES).forEach(k=>{ if(!state.assets[k]) return; const t = compute(k).total, te = state.tech.assets[k];
-      const C = compute(k); out[k] = {s:t, b:biasOf(t), r:C.raw, ob:C.raw>=4?'bull':C.raw<=-4?'bear':'neu', px:planPx(k).px, t:te ? te.score : null}; });
+      const C = compute(k); out[k] = {s:t, b:biasOf(t), r:C.raw, ob:C.raw>=4?'bull':C.raw<=-4?'bear':'neu', px:planPx(k).px, t:te ? te.score : null, tc:C.pTech, sc:C.pSent, mc:C.pMacro};
+      if(k==='xauusd'){ try{ out[k].d = scoreDrivers(k, 6).map(x=>[x.t, Math.round(x.pts)]); }catch(e){} } });
     return out;
   };
   function planImpNews(){
