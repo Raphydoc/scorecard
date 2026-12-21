@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:30:27Z",
+ "updatedAt": "2026-12-21T01:30:27Z",
  "econ": {
   "values": {
    "adp": {
@@ -40202,25 +40202,39 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-21T00:30:27Z",
+  "asOf": "2026-12-21T01:30:27Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %, l’argent +1,02 %.",
-   "en": "Biggest moves today: the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%, silver +1.02%.",
-   "src": []
+   "fr": "Plus fortes variations du jour : le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %, l’argent +1,18 %. À surveiller : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed ».",
+   "en": "Biggest moves today: the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%, silver +1.18%. Watch: “Gold edges higher as traders await U.S. inflation data, assess dollar strength”; “Wall St futures steady as investors weigh AI concerns, Fed outlook”.",
+   "src": [
+    [
+     "Investing.com",
+     "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+    ],
+    [
+     "Investing.com",
+     "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353"
+    ]
+   ]
   },
   "items": {
    "xauusd": {
-    "move": "+0,34 %",
-    "fr": "L’or monte (+0,34 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Gold is up (+0.34%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,30 %",
+    "fr": "L’or monte (+0,30 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58).",
+    "en": "Gold is up (+0.30%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58).",
+    "src": [
+     [
+      "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
+      "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+     ]
+    ],
     "auto": true
    },
    "xagusd": {
-    "move": "+1,02 %",
-    "fr": "L’argent monte (+1,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+1.02%). No related headline in today’s feed.",
+    "move": "+1,18 %",
+    "fr": "L’argent monte (+1,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+1.18%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40271,51 +40285,60 @@
     "auto": true
    },
    "usd": {
-    "move": "−0,11 %",
-    "fr": "Le dollar (DXY) recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The dollar (DXY) is down (−0.11%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−0,17 %",
+    "fr": "Le dollar (DXY) recule (−0,17 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed » (19 h 28).",
+    "en": "The dollar (DXY) is down (−0.17%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Wall St futures steady as investors weigh AI concerns, Fed outlook” (19 h 28).",
+    "src": [
+     [
+      "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
+      "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+     ],
+     [
+      "Investing.com : Les contrats à terme de Wall St sont stables alors que les investisseu",
+      "https://www.investing.com/news/stock-market-news/wall-st-futures-steady-as-investors-weigh-ai-concerns-fed-outlook-5097353"
+     ]
+    ],
     "auto": true
    },
    "usoil": {
-    "move": "+0,72 %",
-    "fr": "Le pétrole WTI monte (+0,72 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "WTI oil is up (+0.72%). No related headline in today’s feed.",
+    "move": "+0,42 %",
+    "fr": "Le pétrole WTI monte (+0,42 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "WTI oil is up (+0.42%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "btcusd": {
-    "move": "−0,33 %",
-    "fr": "Le bitcoin recule (−0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−0.33%). No related headline in today’s feed.",
+    "move": "−1,09 %",
+    "fr": "Le bitcoin recule (−1,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.09%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurusd": {
-    "move": "+0,03 %",
-    "fr": "EUR/USD est stable (+0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is flat (+0.03%). No related headline in today’s feed.",
+    "move": "+0,09 %",
+    "fr": "EUR/USD monte (+0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is up (+0.09%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,02 %",
-    "fr": "USD/JPY est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is flat (−0.02%). No related headline in today’s feed.",
+    "move": "−0,04 %",
+    "fr": "USD/JPY est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is flat (−0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,09 %",
-    "fr": "USD/CAD recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is down (−0.09%). No related headline in today’s feed.",
+    "move": "−0,11 %",
+    "fr": "USD/CAD recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is down (−0.11%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,01 %",
-    "fr": "GBP/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is flat (+0.01%). No related headline in today’s feed.",
+    "move": "+0,04 %",
+    "fr": "GBP/USD est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is flat (+0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40327,16 +40350,16 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,07 %",
-    "fr": "USD/CHF recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.07%). No related headline in today’s feed.",
+    "move": "−0,18 %",
+    "fr": "USD/CHF recule (−0,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.18%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,11 %",
-    "fr": "NZD/USD monte (+0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.11%). No related headline in today’s feed.",
+    "move": "+0,15 %",
+    "fr": "NZD/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40358,50 +40381,55 @@
    },
    "gdx": {
     "move": "−0,25 %",
-    "fr": "Le GDX (mines d’or) recule (−0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GDX (gold miners) is down (−0.25%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le GDX (mines d’or) recule (−0,25 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58).",
+    "en": "GDX (gold miners) is down (−0.25%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58).",
+    "src": [
+     [
+      "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
+      "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+     ]
+    ],
     "auto": true
    },
    "eurcad": {
-    "move": "−0,05 %",
-    "fr": "EUR/CAD est stable (−0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is flat (−0.05%). No related headline in today’s feed.",
+    "move": "−0,01 %",
+    "fr": "EUR/CAD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is flat (−0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,02 %",
-    "fr": "EUR/GBP est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is flat (+0.02%). No related headline in today’s feed.",
+    "move": "+0,05 %",
+    "fr": "EUR/GBP est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (+0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,01 %",
-    "fr": "EUR/JPY est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is flat (+0.01%). No related headline in today’s feed.",
+    "move": "+0,05 %",
+    "fr": "EUR/JPY est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is flat (+0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurchf": {
-    "move": "−0,03 %",
-    "fr": "EUR/CHF est stable (−0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (−0.03%). No related headline in today’s feed.",
+    "move": "−0,10 %",
+    "fr": "EUR/CHF recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.10%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,07 %",
-    "fr": "EUR/AUD recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.07%). No related headline in today’s feed.",
+    "move": "−0,03 %",
+    "fr": "EUR/AUD est stable (−0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is flat (−0.03%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,11 %",
-    "fr": "GBP/AUD recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is down (−0.11%). No related headline in today’s feed.",
+    "move": "−0,08 %",
+    "fr": "GBP/AUD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is down (−0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
