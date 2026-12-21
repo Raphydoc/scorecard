@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:30:35Z",
+ "updatedAt": "2026-12-21T15:01:00Z",
  "econ": {
   "values": {
    "adp": {
@@ -100,8 +100,8 @@
    "cotLong": 81.67,
    "cotChange": 0.13,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 81,
-   "uCrowd": "2026-12-21T12:00:38Z"
+   "crowdLong": 80,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "nasdaq": {
    "season": "neutral",
@@ -110,8 +110,8 @@
    "cotLong": 58.4,
    "cotChange": 1.58,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 60,
-   "uCrowd": "2026-12-21T08:31:04Z"
+   "crowdLong": 61,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "spx500": {
    "season": "bull",
@@ -129,8 +129,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 55.24,
    "cotChange": 0.81,
-   "crowdLong": 65,
-   "uCrowd": "2026-12-21T12:00:38Z",
+   "crowdLong": 64,
+   "uCrowd": "2026-12-21T15:01:00Z",
    "uCot": "2026-12-18T22:00:22Z"
   },
   "usd": {
@@ -140,8 +140,8 @@
    "cotLong": 67.46,
    "cotChange": -0.33,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 29,
-   "uCrowd": "2026-12-21T08:31:04Z"
+   "crowdLong": 30,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "xagusd": {
    "season": "bear",
@@ -150,8 +150,8 @@
    "cotLong": 62.48,
    "cotChange": -0.08,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 90,
-   "uCrowd": "2026-12-21T02:30:24Z"
+   "crowdLong": 89,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "btcusd": {
    "season": "bull",
@@ -160,8 +160,8 @@
    "cotLong": 48.09,
    "cotChange": -2.36,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 86,
-   "uCrowd": "2026-12-21T08:31:04Z"
+   "crowdLong": 85,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "usoil": {
    "season": "bull",
@@ -190,8 +190,8 @@
    "cotLong": 42.26,
    "cotChange": -0.66,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 71,
-   "uCrowd": "2026-12-21T08:31:04Z"
+   "crowdLong": 70,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "usdjpy": {
    "season": "bear",
@@ -200,8 +200,8 @@
    "cotLong": 49.22,
    "cotChange": 1.6,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 26,
-   "uCrowd": "2026-12-21T08:31:04Z"
+   "crowdLong": 27,
+   "uCrowd": "2026-12-21T15:01:00Z"
   },
   "usdcad": {
    "season": "neutral",
@@ -22750,7 +22750,7 @@
     "rsi": 53.2,
     "mom": "neutral",
     "macd": "bear+",
-    "macdHist": -7.8e-05,
+    "macdHist": -0.000078,
     "vol": "normal",
     "volAnn": 6.7,
     "volPct": 75,
