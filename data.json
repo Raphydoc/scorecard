@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:00:38Z",
+ "updatedAt": "2026-12-21T12:30:50Z",
  "econ": {
   "values": {
    "adp": {
@@ -40202,11 +40202,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-21T11:30:33Z",
+  "asOf": "2026-12-21T12:30:50Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −2,89 %, le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %. À surveiller : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed ».",
-   "en": "Biggest moves today: bitcoin −2.89%, the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%. Watch: “Gold edges higher as traders await U.S. inflation data, assess dollar strength”; “Wall St futures steady as investors weigh AI concerns, Fed outlook”.",
+   "fr": "Plus fortes variations du jour : le bitcoin −3,01 %, le Nasdaq 100 +1,53 %, le S&P 500 +1,46 %, le Dow Jones +1,23 %. À surveiller : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed ».",
+   "en": "Biggest moves today: bitcoin −3.01%, the Nasdaq 100 +1.53%, the S&P 500 +1.46%, the Dow +1.23%. Watch: “Gold edges higher as traders await U.S. inflation data, assess dollar strength”; “Wall St futures steady as investors weigh AI concerns, Fed outlook”.",
    "src": [
     [
      "Investing.com",
@@ -40220,52 +40220,61 @@
   },
   "items": {
    "xauusd": {
-    "move": "−0,41 %",
-    "fr": "L’or recule (−0,41 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58).",
-    "en": "Gold is down (−0.41%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58).",
+    "move": "−0,59 %",
+    "fr": "L’or recule (−0,59 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette action offre le plus fort effet de levier » (07 h 01).",
+    "en": "Gold is down (−0.59%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Looking to play gold and silver? Citi says this stock offers strongest leverage” (07 h 01).",
     "src": [
      [
       "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
       "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+     ],
+     [
+      "Investing.com : Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette ac",
+      "https://www.investing.com/news/stock-market-news/looking-to-play-gold-and-silver-citi-says-this-stock-offers-strongest-leverage-5097973"
      ]
     ],
     "auto": true
    },
    "xagusd": {
-    "move": "−0,47 %",
-    "fr": "L’argent recule (−0,47 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−0.47%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−0,68 %",
+    "fr": "L’argent recule (−0,68 %). Manchettes liées : « Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette action offre le plus fort effet de levier » (07 h 01).",
+    "en": "Silver is down (−0.68%). Related headlines: “Looking to play gold and silver? Citi says this stock offers strongest leverage” (07 h 01).",
+    "src": [
+     [
+      "Investing.com : Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette ac",
+      "https://www.investing.com/news/stock-market-news/looking-to-play-gold-and-silver-citi-says-this-stock-offers-strongest-leverage-5097973"
+     ]
+    ],
     "auto": true
    },
    "nasdaq": {
     "move": "+1,53 %",
-    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Le règlement de 16,8 milliards de dollars de Meta incite à se démener pour garantir que l’argent aide les adolescents » (06 h 20) ; « Les problèmes de Nvidia incitent les actionnaires à demander des changements au sein du conseil d’administration » (06 h 20).",
-    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens” (06 h 20); “Nvidia’s troubles spur shareholder push for boardroom changes” (06 h 20).",
+    "fr": "Le Nasdaq 100 monte (+1,53 %). Manchettes liées : « Pourquoi le titre NVIDIA grimpe-t-il aujourd’hui ? » (07 h 05) ; « Le règlement de 16,8 milliards de dollars de Meta incite à se démener pour garantir que l’argent aide les adolescents » (06 h 20).",
+    "en": "The Nasdaq 100 is up (+1.53%). Related headlines: “Why is NVIDIA stock climbing today?” (07 h 05); “Meta’s $16.8 billion settlement spurs scramble to ensure money helps teens” (06 h 20).",
     "src": [
+     [
+      "Investing.com : Pourquoi le titre NVIDIA grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5098008"
+     ],
      [
       "Investing.com : Le règlement de 16,8 milliards de dollars de Meta incite à se démener ",
       "https://www.investing.com/news/stock-market-news/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-teens-5097794"
-     ],
-     [
-      "Investing.com : Les problèmes de Nvidia incitent les actionnaires à demander des chang",
-      "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "+1,46 %",
-    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Une vague de retraite de 1,6 billion de dollars arrive pour votre fonds indiciel S&P 500, prévient Bank of America » (06 h 12) ; « Les stocks mondiaux de puces grimpent alors que les gains asiatiques suscitent l’espoir d’un rebond de l’IA » (05 h 28).",
-    "en": "The S&P 500 is up (+1.46%). Related headlines: “A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns” (06 h 12); “Global chip stocks climb as Asian gains spark hopes for AI rebound” (05 h 28).",
+    "fr": "Le S&P 500 monte (+1,46 %). Manchettes liées : « Regardez au-delà du rassemblement du Père Noël. C’est ici que deux stratèges de Wall Street voient des opportunités d’achat pour 2027. » (07 h 24) ; « Pourquoi le titre NVIDIA grimpe-t-il aujourd’hui ? » (07 h 05).",
+    "en": "The S&P 500 is up (+1.46%). Related headlines: “Look past the Santa Claus rally. Here&#x2019;s where two Wall Street strategists see buying opportunities for 2027.” (07 h 24); “Why is NVIDIA stock climbing today?” (07 h 05).",
     "src": [
      [
-      "MarketWatch : Une vague de retraite de 1,6 billion de dollars arrive pour votre fond",
-      "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories"
+      "MarketWatch : Regardez au-delà du rassemblement du Père Noël. C’est ici que deux str",
+      "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories"
      ],
      [
-      "Investing.com : Les stocks mondiaux de puces grimpent alors que les gains asiatiques s",
-      "https://www.investing.com/news/stock-market-news/global-chip-stocks-climb-as-asian-gains-spark-hopes-for-ai-rebound-5097734"
+      "Investing.com : Pourquoi le titre NVIDIA grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5098008"
      ]
     ],
     "auto": true
@@ -40285,9 +40294,9 @@
     "auto": true
    },
    "usd": {
-    "move": "−0,29 %",
-    "fr": "Le dollar (DXY) recule (−0,29 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed » (19 h 28).",
-    "en": "The dollar (DXY) is down (−0.29%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Wall St futures steady as investors weigh AI concerns, Fed outlook” (19 h 28).",
+    "move": "−0,28 %",
+    "fr": "Le dollar (DXY) recule (−0,28 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Les contrats à terme de Wall St sont stables alors que les investisseurs évaluent les préoccupations liées à l'IA et les perspectives de la Fed » (19 h 28).",
+    "en": "The dollar (DXY) is down (−0.28%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Wall St futures steady as investors weigh AI concerns, Fed outlook” (19 h 28).",
     "src": [
      [
       "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
@@ -40301,9 +40310,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "+0,20 %",
-    "fr": "Le pétrole WTI monte (+0,20 %). Manchettes liées : « Le pétrole augmente alors que le pétrolier iranien attaque les problèmes de perturbation de l'approvisionnement en carburant » (22 h 10) ; « Les prix du pétrole augmentent en raison des inquiétudes sur l'approvisionnement alimentées par les attaques au Moyen-Orient » (20 h 36).",
-    "en": "WTI oil is up (+0.20%). Related headlines: “Oil rises as Iran tanker attacks fuel supply disruption concerns” (22 h 10); “Oil prices rise on supply worries stoked by Middle East attacks” (20 h 36).",
+    "move": "+0,63 %",
+    "fr": "Le pétrole WTI monte (+0,63 %). Manchettes liées : « Le pétrole augmente alors que le pétrolier iranien attaque les problèmes de perturbation de l'approvisionnement en carburant » (22 h 10) ; « Les prix du pétrole augmentent en raison des inquiétudes sur l'approvisionnement alimentées par les attaques au Moyen-Orient » (20 h 36).",
+    "en": "WTI oil is up (+0.63%). Related headlines: “Oil rises as Iran tanker attacks fuel supply disruption concerns” (22 h 10); “Oil prices rise on supply worries stoked by Middle East attacks” (20 h 36).",
     "src": [
      [
       "Investing.com : Le pétrole augmente alors que le pétrolier iranien attaque les problèm",
@@ -40317,9 +40326,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−2,89 %",
-    "fr": "Le bitcoin recule (−2,89 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−2.89%). No related headline in today’s feed.",
+    "move": "−3,01 %",
+    "fr": "Le bitcoin recule (−3,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−3.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40347,16 +40356,16 @@
     "auto": true
    },
    "usdcad": {
-    "move": "−0,07 %",
-    "fr": "USD/CAD recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is down (−0.07%). No related headline in today’s feed.",
+    "move": "−0,02 %",
+    "fr": "USD/CAD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is flat (−0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,03 %",
-    "fr": "GBP/USD est stable (+0,03 %). Manchettes liées : « La livre sterling aujourd'hui : la livre augmente légèrement alors que le dollar s'atténue à l'approche de la semaine de vacances » (05 h 42) ; « Altria et Japan Tobacco soumettent une offre améliorée de 38 milliards de dollars sur Imperial Brands au Royaume-Uni » (02 h 24).",
-    "en": "GBP/USD is flat (+0.03%). Related headlines: “Sterling today: Pound edges up as dollar eases into holiday week” (05 h 42); “Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands” (02 h 24).",
+    "move": "+0,09 %",
+    "fr": "GBP/USD monte (+0,09 %). Manchettes liées : « La livre sterling aujourd'hui : la livre augmente légèrement alors que le dollar s'atténue à l'approche de la semaine de vacances » (05 h 42) ; « Altria et Japan Tobacco soumettent une offre améliorée de 38 milliards de dollars sur Imperial Brands au Royaume-Uni » (02 h 24).",
+    "en": "GBP/USD is up (+0.09%). Related headlines: “Sterling today: Pound edges up as dollar eases into holiday week” (05 h 42); “Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands” (02 h 24).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre augmente légèrement alors que",
@@ -40370,9 +40379,9 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,33 %",
-    "fr": "AUD/USD monte (+0,33 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
-    "en": "AUD/USD is up (+0.33%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
+    "move": "+0,28 %",
+    "fr": "AUD/USD monte (+0,28 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
+    "en": "AUD/USD is up (+0.28%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
@@ -40386,58 +40395,62 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,22 %",
-    "fr": "USD/CHF recule (−0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.22%). No related headline in today’s feed.",
+    "move": "−0,23 %",
+    "fr": "USD/CHF recule (−0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.23%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,15 %",
-    "fr": "NZD/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.15%). No related headline in today’s feed.",
+    "move": "+0,19 %",
+    "fr": "NZD/USD monte (+0,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.19%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
     "move": "+0,14 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « Les problèmes de Nvidia incitent les actionnaires à demander des changements au sein du conseil d’administration » (06 h 20) ; « Les contrats à terme de Wall St augmentent alors que les puces et les mégacaps alimentent les espoirs de rallye de fin d'année » (06 h 00).",
-    "en": "The SOX (chips) is up (+0.14%). Related headlines: “Nvidia’s troubles spur shareholder push for boardroom changes” (06 h 20); “Wall St futures edge up as chips, megacaps fuel year-end rally hopes” (06 h 00).",
+    "fr": "Le SOX (semi-conducteurs) monte (+0,14 %). Manchettes liées : « Pourquoi le titre NVIDIA grimpe-t-il aujourd’hui ? » (07 h 05) ; « Les 10 plus grandes tendances en matière de puces qui définiront 2027, selon Stifel » (06 h 32).",
+    "en": "The SOX (chips) is up (+0.14%). Related headlines: “Why is NVIDIA stock climbing today?” (07 h 05); “The 10 biggest chip trends defining 2027, according to Stifel” (06 h 32).",
     "src": [
      [
-      "Investing.com : Les problèmes de Nvidia incitent les actionnaires à demander des chang",
-      "https://www.investing.com/news/stock-market-news/nvidias-troubles-spur-shareholder-push-for-boardroom-changes-5097787"
+      "Investing.com : Pourquoi le titre NVIDIA grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5098008"
      ],
      [
-      "Investing.com : Les contrats à terme de Wall St augmentent alors que les puces et les ",
-      "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760"
+      "Investing.com : Les 10 plus grandes tendances en matière de puces qui définiront 2027,",
+      "https://www.investing.com/news/stock-market-news/the-10-biggest-chip-trends-defining-2027-according-to-stifel-5097878"
      ]
     ],
     "auto": true
    },
    "gdx": {
     "move": "−0,25 %",
-    "fr": "Le GDX (mines d’or) recule (−0,25 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58).",
-    "en": "GDX (gold miners) is down (−0.25%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58).",
+    "fr": "Le GDX (mines d’or) recule (−0,25 %). Manchettes liées : « L'or progresse alors que les traders attendent les données sur l'inflation américaine et évaluent la force du dollar » (19 h 58) ; « Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette action offre le plus fort effet de levier » (07 h 01).",
+    "en": "GDX (gold miners) is down (−0.25%). Related headlines: “Gold edges higher as traders await U.S. inflation data, assess dollar strength” (19 h 58); “Looking to play gold and silver? Citi says this stock offers strongest leverage” (07 h 01).",
     "src": [
      [
       "Investing.com : L'or progresse alors que les traders attendent les données sur l'infla",
       "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+     ],
+     [
+      "Investing.com : Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette ac",
+      "https://www.investing.com/news/stock-market-news/looking-to-play-gold-and-silver-citi-says-this-stock-offers-strongest-leverage-5097973"
      ]
     ],
     "auto": true
    },
    "eurcad": {
-    "move": "+0,21 %",
-    "fr": "EUR/CAD monte (+0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is up (+0.21%). No related headline in today’s feed.",
+    "move": "+0,25 %",
+    "fr": "EUR/CAD monte (+0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is up (+0.25%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,24 %",
-    "fr": "EUR/GBP monte (+0,24 %). Manchettes liées : « La livre sterling aujourd'hui : la livre augmente légèrement alors que le dollar s'atténue à l'approche de la semaine de vacances » (05 h 42) ; « Altria et Japan Tobacco soumettent une offre améliorée de 38 milliards de dollars sur Imperial Brands au Royaume-Uni » (02 h 24).",
-    "en": "EUR/GBP is up (+0.24%). Related headlines: “Sterling today: Pound edges up as dollar eases into holiday week” (05 h 42); “Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands” (02 h 24).",
+    "move": "+0,17 %",
+    "fr": "EUR/GBP monte (+0,17 %). Manchettes liées : « La livre sterling aujourd'hui : la livre augmente légèrement alors que le dollar s'atténue à l'approche de la semaine de vacances » (05 h 42) ; « Altria et Japan Tobacco soumettent une offre améliorée de 38 milliards de dollars sur Imperial Brands au Royaume-Uni » (02 h 24).",
+    "en": "EUR/GBP is up (+0.17%). Related headlines: “Sterling today: Pound edges up as dollar eases into holiday week” (05 h 42); “Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands” (02 h 24).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre augmente légèrement alors que",
@@ -40467,16 +40480,16 @@
     "auto": true
    },
    "eurchf": {
-    "move": "+0,06 %",
-    "fr": "EUR/CHF monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is up (+0.06%). No related headline in today’s feed.",
+    "move": "+0,05 %",
+    "fr": "EUR/CHF est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is flat (+0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,07 %",
-    "fr": "EUR/AUD recule (−0,07 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
-    "en": "EUR/AUD is down (−0.07%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
+    "move": "−0,02 %",
+    "fr": "EUR/AUD est stable (−0,02 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,99% » (00 h 30) ; « Vanguard Australia nomme Renae Smith au poste de directrice générale pour l'Asie-Pacifique » (22 h 03).",
+    "en": "EUR/AUD is flat (−0.02%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.99%” (00 h 30); “Vanguard Australia names Renae Smith as new MD for Asia-Pacific” (22 h 03).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
@@ -40490,9 +40503,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,31 %",
-    "fr": "GBP/AUD recule (−0,31 %). Manchettes liées : « La livre sterling aujourd'hui : la livre augmente légèrement alors que le dollar s'atténue à l'approche de la semaine de vacances » (05 h 42) ; « Altria et Japan Tobacco soumettent une offre améliorée de 38 milliards de dollars sur Imperial Brands au Royaume-Uni » (02 h 24).",
-    "en": "GBP/AUD is down (−0.31%). Related headlines: “Sterling today: Pound edges up as dollar eases into holiday week” (05 h 42); “Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands” (02 h 24).",
+    "move": "−0,19 %",
+    "fr": "GBP/AUD recule (−0,19 %). Manchettes liées : « La livre sterling aujourd'hui : la livre augmente légèrement alors que le dollar s'atténue à l'approche de la semaine de vacances » (05 h 42) ; « Altria et Japan Tobacco soumettent une offre améliorée de 38 milliards de dollars sur Imperial Brands au Royaume-Uni » (02 h 24).",
+    "en": "GBP/AUD is down (−0.19%). Related headlines: “Sterling today: Pound edges up as dollar eases into holiday week” (05 h 42); “Altria, Japan Tobacco submit sweetened $38 billion bid for UK’s Imperial Brands” (02 h 24).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre augmente légèrement alors que",
