@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:30:48Z",
+ "updatedAt": "2026-12-21T21:30:51Z",
  "econ": {
   "values": {
    "adp": {
@@ -170,8 +170,8 @@
    "cotLong": 49.89,
    "cotChange": 1.22,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 59,
-   "uCrowd": "2026-12-19T04:00:36Z"
+   "crowdLong": 58,
+   "uCrowd": "2026-12-21T21:30:51Z"
   },
   "rut": {
    "season": "bear",
@@ -180,8 +180,8 @@
    "cotLong": 46.16,
    "cotChange": 2.15,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 70,
-   "uCrowd": "2026-12-21T02:30:24Z"
+   "crowdLong": 71,
+   "uCrowd": "2026-12-21T21:30:51Z"
   },
   "eurusd": {
    "season": "bear",
@@ -210,8 +210,8 @@
    "cotLong": 81.46,
    "cotChange": -0.55,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 37,
-   "uCrowd": "2026-12-21T18:01:04Z"
+   "crowdLong": 38,
+   "uCrowd": "2026-12-21T21:30:51Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -240,8 +240,8 @@
    "cotLong": 75.18,
    "cotChange": -6.44,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 69,
-   "uCrowd": "2026-12-21T18:01:04Z"
+   "crowdLong": 68,
+   "uCrowd": "2026-12-21T21:30:51Z"
   },
   "nzdusd": {
    "season": "bear",
@@ -250,8 +250,8 @@
    "cotLong": 26.6,
    "cotChange": 0.43,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 74,
-   "uCrowd": "2026-12-21T18:01:04Z"
+   "crowdLong": 73,
+   "uCrowd": "2026-12-21T21:30:51Z"
   }
  },
  "history": [
@@ -36794,7 +36794,7 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-18T21:36:37Z",
+  "asOf": "2026-12-21T21:30:51Z",
   "bankcalls": [
    {
     "bank": "ING",
@@ -38162,6 +38162,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2026-12-21",
+    "session": "ny",
+    "auto": true,
+    "title": "Journée du 21 décembre : le bitcoin −3,47 %",
+    "title_en": "December 21: bitcoin −3.47%",
+    "body": "Bilan automatique de la journée (variations depuis la clôture d’hier). Plus fortes variations du jour : le bitcoin −3,47 %, l’argent −2,03 %, le pétrole WTI +1,34 %, l’or −1,13 %. À surveiller : « La Réserve fédérale annonce que son exigence de capital supplémentaire pour les banques les plus grandes et les plus complexes sera maintenue aux niveaux de 2026 jusqu'au 31 décembre 2027, jusqu'à ce que sa règle finale révisant l'exigence entre en vigueur » ; « Données clés et signaux de la Fed à surveiller : PCE, PIB et inscriptions au chômage ». Grosses manchettes : « La Réserve fédérale annonce que son exigence de capital supplémentaire pour les banques les plus grandes et les plus complexes sera maintenue aux niveaux de 2026 jusqu'au 31 décembre 2027, jusqu'à ce que sa règle finale révisant l'exigence entre en vigueur » (Federal Reserve) ; « Données clés et signaux de la Fed à surveiller : PCE, PIB et inscriptions au chômage » (Investing.com) ; « Le TSX chute dans un contexte de chute de l'or alors que les investisseurs attendent les données sur l'inflation aux États-Unis » (Investing.com).",
+    "body_en": "Automatic daily summary (changes since yesterday’s close). Biggest moves today: bitcoin −3.47%, silver −2.03%, WTI oil +1.34%, gold −1.13%. Watch: “Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect”; “Key data and Fed signals to watch: PCE, GDP, and jobless claims”. Top headlines: “Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect” (Federal Reserve); “Key data and Fed signals to watch: PCE, GDP, and jobless claims” (Investing.com); “TSX slips amid gold slump as investors await U.S. inflation data” (Investing.com).",
+    "sections": {
+     "indices": {
+      "fr": "Le Nasdaq 100 +0,26 %, le S&P 500 +0,66 %, le Dow Jones +0,45 %, le Russell 2000 +0,32 %, le SOX (semi-conducteurs) −0,67 %.",
+      "en": "The Nasdaq 100 +0.26%, the S&P 500 +0.66%, the Dow +0.45%, the Russell 2000 +0.32%, the SOX (chips) −0.67%."
+     },
+     "metals": {
+      "fr": "L’or −1,13 %, l’argent −2,03 %, le GDX (mines d’or) +0,27 %.",
+      "en": "Gold −1.13%, silver −2.03%, GDX (gold miners) +0.27%."
+     },
+     "forex": {
+      "fr": "Le dollar (DXY) −0,23 %, EUR/USD +0,17 %, USD/JPY 0,00 %, GBP/USD −0,07 %, USD/CAD −0,29 %, AUD/USD +0,39 %.",
+      "en": "The dollar (DXY) −0.23%, EUR/USD +0.17%, USD/JPY 0.00%, GBP/USD −0.07%, USD/CAD −0.29%, AUD/USD +0.39%."
+     },
+     "crypto": {
+      "fr": "Le bitcoin −3,47 %.",
+      "en": "Bitcoin −3.47%."
+     },
+     "energy": {
+      "fr": "Le pétrole WTI +1,34 %.",
+      "en": "WTI oil +1.34%."
+     }
+    },
+    "sources": [
+     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+     "https://www.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-5098825",
+     "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383"
+    ]
+   },
    {
     "date": "2026-12-18",
     "session": "ny",
@@ -40202,27 +40238,27 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-21T20:30:48Z",
+  "asOf": "2026-12-21T21:30:51Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −3,70 %, l’argent −2,22 %, le SOX (semi-conducteurs) −1,84 %, l’or −1,28 %. À surveiller : « Le TSX chute dans un contexte de chute de l'or alors que les investisseurs attendent les données sur l'inflation aux États-Unis » ; « Le dollar américain s'affaiblit en raison d'un appétit accru pour le risque et des prochaines données sur l'inflation ».",
-   "en": "Biggest moves today: bitcoin −3.70%, silver −2.22%, the SOX (chips) −1.84%, gold −1.28%. Watch: “TSX slips amid gold slump as investors await U.S. inflation data”; “U.S. dollar weakens amid increased risk appetite, upcoming inflation data”.",
+   "fr": "Plus fortes variations du jour : le bitcoin −3,47 %, l’argent −2,03 %, le pétrole WTI +1,34 %, l’or −1,13 %. À surveiller : « La Réserve fédérale annonce que son exigence de capital supplémentaire pour les banques les plus grandes et les plus complexes sera maintenue aux niveaux de 2026 jusqu'au 31 décembre 2027, jusqu'à ce que sa règle finale révisant l'exigence entre en vigueur » ; « Données clés et signaux de la Fed à surveiller : PCE, PIB et inscriptions au chômage ».",
+   "en": "Biggest moves today: bitcoin −3.47%, silver −2.03%, WTI oil +1.34%, gold −1.13%. Watch: “Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect”; “Key data and Fed signals to watch: PCE, GDP, and jobless claims”.",
    "src": [
     [
-     "Investing.com",
-     "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383"
+     "Federal Reserve",
+     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
     ],
     [
      "Investing.com",
-     "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459"
+     "https://www.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-5098825"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−1,28 %",
-    "fr": "L’or recule (−1,28 %). Manchettes liées : « Le TSX chute dans un contexte de chute de l'or alors que les investisseurs attendent les données sur l'inflation aux États-Unis » (09 h 56) ; « L'or chute avant les nouvelles données sur l'inflation américaine ; Focus sur les perspectives bellicistes de la Fed » (07 h 41).",
-    "en": "Gold is down (−1.28%). Related headlines: “TSX slips amid gold slump as investors await U.S. inflation data” (09 h 56); “Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus” (07 h 41).",
+    "move": "−1,13 %",
+    "fr": "L’or recule (−1,13 %). Manchettes liées : « Le TSX chute dans un contexte de chute de l'or alors que les investisseurs attendent les données sur l'inflation aux États-Unis » (09 h 56) ; « L'or chute avant les nouvelles données sur l'inflation américaine ; Focus sur les perspectives bellicistes de la Fed » (09 h 30).",
+    "en": "Gold is down (−1.13%). Related headlines: “TSX slips amid gold slump as investors await U.S. inflation data” (09 h 56); “Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus” (09 h 30).",
     "src": [
      [
       "Investing.com : Le TSX chute dans un contexte de chute de l'or alors que les investiss",
@@ -40236,99 +40272,94 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−2,22 %",
-    "fr": "L’argent recule (−2,22 %). Manchettes liées : « Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette action offre le plus fort effet de levier » (07 h 01).",
-    "en": "Silver is down (−2.22%). Related headlines: “Looking to play gold and silver? Citi says this stock offers strongest leverage” (07 h 01).",
-    "src": [
-     [
-      "Investing.com : Vous cherchez à jouer à l’or et à l’argent ? Citi affirme que cette ac",
-      "https://www.investing.com/news/stock-market-news/looking-to-play-gold-and-silver-citi-says-this-stock-offers-strongest-leverage-5097973"
-     ]
-    ],
+    "move": "−2,03 %",
+    "fr": "L’argent recule (−2,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−2.03%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+0,07 %",
-    "fr": "Le Nasdaq 100 monte (+0,07 %). Manchettes liées : « Le marché cherche à en faire quatre d'affilée – de plus, Amazon laisse entrer un agent d'IA externe. » (15 h 03) ; « Wall St envisage un quatrième jour de gains alors qu'Alphabet et Meta grimpent » (14 h 48).",
-    "en": "The Nasdaq 100 is up (+0.07%). Related headlines: “The market looks to make it four in a row — plus, Amazon lets an outside AI agent in” (15 h 03); “Wall St eyes fourth day of gains as Alphabet, Meta climb” (14 h 48).",
+    "move": "+0,26 %",
+    "fr": "Le Nasdaq 100 monte (+0,26 %). Manchettes liées : « Le PDG de Nvidia, Jensen Huang, s'engage à travailler « sans relâche » pour regagner la confiance. Voici sa lettre de vacances aux employés » (15 h 09) ; « Le marché cherche à en faire quatre d'affilée – de plus, Amazon laisse entrer un agent d'IA externe. » (15 h 03).",
+    "en": "The Nasdaq 100 is up (+0.26%). Related headlines: “Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees” (15 h 09); “The market looks to make it four in a row — plus, Amazon lets an outside AI agent in” (15 h 03).",
     "src": [
+     [
+      "CNBC : Le PDG de Nvidia, Jensen Huang, s'engage à travailler « sans relâche »",
+      "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+     ],
      [
       "CNBC : Le marché cherche à en faire quatre d'affilée – de plus, Amazon laisse",
       "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html"
-     ],
-     [
-      "Investing.com : Wall St envisage un quatrième jour de gains alors qu'Alphabet et Meta ",
-      "https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "+0,58 %",
-    "fr": "Le S&P 500 monte (+0,58 %). Manchettes liées : « Pourquoi l’action Oscar Health rebondit-elle aujourd’hui ? » (15 h 23) ; « Les actions européennes grimpent grâce à la vigueur des valeurs technologiques et de défense » (12 h 09).",
-    "en": "The S&P 500 is up (+0.58%). Related headlines: “Why is Oscar Health stock rallying today?” (15 h 23); “European stocks climb amid strength in tech, defense shares” (12 h 09).",
+    "move": "+0,66 %",
+    "fr": "Le S&P 500 monte (+0,66 %). Manchettes liées : « Pourquoi le titre de GE Aerospace grimpe-t-il aujourd’hui ? » (15 h 27) ; « Pourquoi les actions de Boeing grimpent-elles aujourd’hui ? » (15 h 27).",
+    "en": "The S&P 500 is up (+0.66%). Related headlines: “Why is GE Aerospace stock climbing today?” (15 h 27); “Why is Boeing stock climbing today?” (15 h 27).",
     "src": [
      [
-      "Investing.com : Pourquoi l’action Oscar Health rebondit-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-oscar-health-stock-rallying-today-93CH-5098790"
+      "Investing.com : Pourquoi le titre de GE Aerospace grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-climbing-today-93CH-5098795"
      ],
      [
-      "Investing.com : Les actions européennes grimpent grâce à la vigueur des valeurs techno",
-      "https://www.investing.com/news/stock-market-news/european-stocks-edge-higher-amid-strength-in-tech-defense-shares-5097687"
+      "Investing.com : Pourquoi les actions de Boeing grimpent-elles aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-boeing-stock-climbing-today-93CH-5098794"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "+0,46 %",
-    "fr": "Le Dow Jones monte (+0,46 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is up (+0.46%). No related headline in today’s feed.",
+    "move": "+0,45 %",
+    "fr": "Le Dow Jones monte (+0,45 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is up (+0.45%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "+0,27 %",
-    "fr": "Le Russell 2000 monte (+0,27 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is up (+0.27%). No related headline in today’s feed.",
+    "move": "+0,32 %",
+    "fr": "Le Russell 2000 monte (+0,32 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is up (+0.32%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "−0,24 %",
-    "fr": "Le dollar (DXY) recule (−0,24 %). Manchettes liées : « Le dollar américain s'affaiblit en raison d'un appétit accru pour le risque et des prochaines données sur l'inflation » (09 h 10) ; « L'or chute avant les nouvelles données sur l'inflation américaine ; Focus sur les perspectives bellicistes de la Fed » (07 h 41).",
-    "en": "The dollar (DXY) is down (−0.24%). Related headlines: “U.S. dollar weakens amid increased risk appetite, upcoming inflation data” (09 h 10); “Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus” (07 h 41).",
+    "move": "−0,23 %",
+    "fr": "Le dollar (DXY) recule (−0,23 %). Manchettes liées : « La Réserve fédérale annonce que son exigence de capital supplémentaire pour les banques les plus grandes et les plus complexes sera maintenue aux niveaux de 2026 jusqu'au 31 décembre 2027, jusqu'à ce que sa règle finale révisant l'exigence entre en vigueur » (16 h 00) ; « Données clés et signaux de la Fed à surveiller : PCE, PIB et inscriptions au chômage » (15 h 50).",
+    "en": "The dollar (DXY) is down (−0.23%). Related headlines: “Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect” (16 h 00); “Key data and Fed signals to watch: PCE, GDP, and jobless claims” (15 h 50).",
     "src": [
      [
-      "Investing.com : Le dollar américain s'affaiblit en raison d'un appétit accru pour le r",
-      "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459"
+      "Federal Reserve : La Réserve fédérale annonce que son exigence de capital supplémentaire",
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
      ],
      [
-      "Investing.com : L'or chute avant les nouvelles données sur l'inflation américaine ; Fo",
-      "https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375"
+      "Investing.com : Données clés et signaux de la Fed à surveiller : PCE, PIB et inscripti",
+      "https://www.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-5098825"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "+1,14 %",
-    "fr": "Le pétrole WTI monte (+1,14 %). Manchettes liées : « Mizuho voit un \"point d'entrée attractif\" pour acheter ce titre pétrolier majeur » (09 h 31) ; « Le pétrole étend ses gains alors que les attaques de pétroliers alimentent les inquiétudes en matière de rupture d'approvisionnement au Moyen-Orient » (09 h 25).",
-    "en": "WTI oil is up (+1.14%). Related headlines: “Mizuho sees \"attractive entry point\" to buy this major oil stock” (09 h 31); “Oil extends gains as tanker attacks fuel Mideast supply disruption concerns” (09 h 25).",
+    "move": "+1,34 %",
+    "fr": "Le pétrole WTI monte (+1,34 %). Manchettes liées : « Le pétrole se stabilise à la hausse alors que les attaques au Moyen-Orient l’emportent sur les inquiétudes concernant l’offre excédentaire » (15 h 30) ; « Mizuho voit un \"point d'entrée attractif\" pour acheter ce titre pétrolier majeur » (09 h 31).",
+    "en": "WTI oil is up (+1.34%). Related headlines: “Oil settles higher as Middle East attacks outweigh concerns about oversupply” (15 h 30); “Mizuho sees \"attractive entry point\" to buy this major oil stock” (09 h 31).",
     "src": [
+     [
+      "Investing.com : Le pétrole se stabilise à la hausse alors que les attaques au Moyen-Or",
+      "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399"
+     ],
      [
       "Investing.com : Mizuho voit un \"point d'entrée attractif\" pour acheter ce titre pétrol",
       "https://www.investing.com/news/stock-market-news/mizuho-sees-attractive-entry-point-to-buy-this-major-oil-stock-5098434"
-     ],
-     [
-      "Investing.com : Le pétrole étend ses gains alors que les attaques de pétroliers alimen",
-      "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436"
      ]
     ],
     "auto": true
    },
    "btcusd": {
-    "move": "−3,70 %",
-    "fr": "Le bitcoin recule (−3,70 %). Manchettes liées : « Le PDG de Coinbase déclare que la plupart des jetons cryptographiques sont du « bruit et de la spéculation » » (12 h 07) ; « La stratégie prolonge la séquence d'achat de Bitcoin à huit semaines avec l'achat de 1 500 pièces » (09 h 22).",
-    "en": "Bitcoin is down (−3.70%). Related headlines: “Coinbase CEO says most crypto tokens are &#x2018;noise and speculation&#x2019;” (12 h 07); “Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase” (09 h 22).",
+    "move": "−3,47 %",
+    "fr": "Le bitcoin recule (−3,47 %). Manchettes liées : « Le PDG de Coinbase déclare que la plupart des jetons cryptographiques sont du « bruit et de la spéculation » » (12 h 07) ; « La stratégie prolonge la séquence d'achat de Bitcoin à huit semaines avec l'achat de 1 500 pièces » (09 h 22).",
+    "en": "Bitcoin is down (−3.47%). Related headlines: “Coinbase CEO says most crypto tokens are &#x2018;noise and speculation&#x2019;” (12 h 07); “Strategy extends Bitcoin buying streak to eight weeks with 1,500-coin purchase” (09 h 22).",
     "src": [
      [
       "MarketWatch : Le PDG de Coinbase déclare que la plupart des jetons cryptographiques ",
@@ -40342,16 +40373,16 @@
     "auto": true
    },
    "eurusd": {
-    "move": "+0,16 %",
-    "fr": "EUR/USD monte (+0,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is up (+0.16%). No related headline in today’s feed.",
+    "move": "+0,17 %",
+    "fr": "EUR/USD monte (+0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is up (+0.17%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,02 %",
-    "fr": "USD/JPY est stable (−0,02 %). Manchettes liées : « Imperial Brands rejette la proposition de rachat adoucie de 38 milliards de dollars d'Altria et de Japan Tobacco » (10 h 42).",
-    "en": "USD/JPY is flat (−0.02%). Related headlines: “Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco” (10 h 42).",
+    "move": "0,00 %",
+    "fr": "USD/JPY est stable (0,00 %). Manchettes liées : « Imperial Brands rejette la proposition de rachat adoucie de 38 milliards de dollars d'Altria et de Japan Tobacco » (10 h 42).",
+    "en": "USD/JPY is flat (0.00%). Related headlines: “Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco” (10 h 42).",
     "src": [
      [
       "Investing.com : Imperial Brands rejette la proposition de rachat adoucie de 38 milliar",
@@ -40384,46 +40415,46 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,36 %",
-    "fr": "AUD/USD monte (+0,36 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.36%). No related headline in today’s feed.",
+    "move": "+0,39 %",
+    "fr": "AUD/USD monte (+0,39 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.39%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "−0,23 %",
-    "fr": "USD/CHF recule (−0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.23%). No related headline in today’s feed.",
+    "move": "−0,25 %",
+    "fr": "USD/CHF recule (−0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.25%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,15 %",
-    "fr": "NZD/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.15%). No related headline in today’s feed.",
+    "move": "+0,19 %",
+    "fr": "NZD/USD monte (+0,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.19%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−1,84 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−1,84 %). Manchettes liées : « Le projet de loi sur le contrôle des exportations de puces IA sera soumis au vote de la Chambre à la suite du scandale Nvidia » (14 h 15) ; « AMD et Roblox parmi les acteurs de la capitalisation boursière lundi » (14 h 07).",
-    "en": "The SOX (chips) is down (−1.84%). Related headlines: “AI chip export control bills up for House vote in Nvidia scandal's wake” (14 h 15); “AMD, Roblox among market cap stock movers on Monday” (14 h 07).",
+    "move": "−0,67 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,67 %). Manchettes liées : « Le PDG de Nvidia, Jensen Huang, s'engage à travailler « sans relâche » pour regagner la confiance. Voici sa lettre de vacances aux employés » (15 h 09) ; « Le projet de loi sur le contrôle des exportations de puces IA sera soumis au vote de la Chambre à la suite du scandale Nvidia » (14 h 15).",
+    "en": "The SOX (chips) is down (−0.67%). Related headlines: “Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees” (15 h 09); “AI chip export control bills up for House vote in Nvidia scandal's wake” (14 h 15).",
     "src": [
+     [
+      "CNBC : Le PDG de Nvidia, Jensen Huang, s'engage à travailler « sans relâche »",
+      "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+     ],
      [
       "CNBC : Le projet de loi sur le contrôle des exportations de puces IA sera sou",
       "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-     ],
-     [
-      "Investing.com : AMD et Roblox parmi les acteurs de la capitalisation boursière lundi",
-      "https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "−0,08 %",
-    "fr": "Le GDX (mines d’or) recule (−0,08 %). Manchettes liées : « Le TSX chute dans un contexte de chute de l'or alors que les investisseurs attendent les données sur l'inflation aux États-Unis » (09 h 56) ; « L'or chute avant les nouvelles données sur l'inflation américaine ; Focus sur les perspectives bellicistes de la Fed » (07 h 41).",
-    "en": "GDX (gold miners) is down (−0.08%). Related headlines: “TSX slips amid gold slump as investors await U.S. inflation data” (09 h 56); “Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus” (07 h 41).",
+    "move": "+0,27 %",
+    "fr": "Le GDX (mines d’or) monte (+0,27 %). Manchettes liées : « Le TSX chute dans un contexte de chute de l'or alors que les investisseurs attendent les données sur l'inflation aux États-Unis » (09 h 56) ; « L'or chute avant les nouvelles données sur l'inflation américaine ; Focus sur les perspectives bellicistes de la Fed » (09 h 30).",
+    "en": "GDX (gold miners) is up (+0.27%). Related headlines: “TSX slips amid gold slump as investors await U.S. inflation data” (09 h 56); “Gold dips ahead of fresh U.S. inflation data; hawkish Fed outlook in focus” (09 h 30).",
     "src": [
      [
       "Investing.com : Le TSX chute dans un contexte de chute de l'or alors que les investiss",
@@ -40453,16 +40484,16 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,23 %",
-    "fr": "EUR/GBP monte (+0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is up (+0.23%). No related headline in today’s feed.",
+    "move": "+0,25 %",
+    "fr": "EUR/GBP monte (+0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is up (+0.25%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,14 %",
-    "fr": "EUR/JPY monte (+0,14 %). Manchettes liées : « Imperial Brands rejette la proposition de rachat adoucie de 38 milliards de dollars d'Altria et de Japan Tobacco » (10 h 42).",
-    "en": "EUR/JPY is up (+0.14%). Related headlines: “Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco” (10 h 42).",
+    "move": "+0,18 %",
+    "fr": "EUR/JPY monte (+0,18 %). Manchettes liées : « Imperial Brands rejette la proposition de rachat adoucie de 38 milliards de dollars d'Altria et de Japan Tobacco » (10 h 42).",
+    "en": "EUR/JPY is up (+0.18%). Related headlines: “Imperial Brands rejects sweetened $38 billion takeover proposal from Altria, Japan Tobacco” (10 h 42).",
     "src": [
      [
       "Investing.com : Imperial Brands rejette la proposition de rachat adoucie de 38 milliar",
@@ -40472,23 +40503,23 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,06 %",
-    "fr": "EUR/CHF recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is down (−0.06%). No related headline in today’s feed.",
+    "move": "−0,08 %",
+    "fr": "EUR/CHF recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,22 %",
-    "fr": "EUR/AUD recule (−0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.22%). No related headline in today’s feed.",
+    "move": "−0,23 %",
+    "fr": "EUR/AUD recule (−0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.23%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,45 %",
-    "fr": "GBP/AUD recule (−0,45 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is down (−0.45%). No related headline in today’s feed.",
+    "move": "−0,48 %",
+    "fr": "GBP/AUD recule (−0,48 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is down (−0.48%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
