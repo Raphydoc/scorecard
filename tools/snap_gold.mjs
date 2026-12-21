@@ -37,7 +37,7 @@ async function yahoo(sym) {
 // ---------- Stooq : or et argent au comptant (XAUUSD, XAGUSD), comme sur ta plateforme ----------
 async function stooq(sym) {
   const t = await fetchText(`https://stooq.com/q/d/l/?s=${sym}&i=d`);
-  if (!t || !t.startsWith('Date')) return null;
+  if (!t || !t.startsWith('Date')) { console.log('  Stooq', sym, 'réponse inattendue :', JSON.stringify((t || '').slice(0, 160))); return null; }
   const m = new Map(), from = new Date(Date.now() - 5 * 366 * 864e5).toISOString().slice(0, 10);
   t.trim().split('\n').slice(1).forEach(l => { const c = l.split(','); const d = c[0], v = +c[4]; const wd = new Date(d + 'T12:00:00Z').getUTCDay();
     if (d >= from && wd > 0 && wd < 6 && isFinite(v) && v > 0) m.set(d, v); });
