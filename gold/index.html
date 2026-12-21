@@ -27,6 +27,7 @@ button,select,input{font:inherit;color:inherit}
 select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:0 10px;font-size:16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script src="../goldforces.js"></script>
 </head>
 <body>
 
@@ -83,7 +84,7 @@ section[data-sec]{display:none}section[data-sec].on{display:block}
 .gauge p{margin:6px 0 0;color:var(--mu);font-size:14px}
 .ghead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
 .ghead h2{font-size:24px}
-.fr{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 6.6em minmax(0,7em);gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.fr{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 6.6em 4.6em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
 .fr small{display:block;color:var(--mu);font-size:12px}
 .track{position:relative;height:12px;background:var(--panel2);border-radius:6px}
 .track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mu)}
@@ -106,15 +107,16 @@ section[data-sec]{display:none}section[data-sec].on{display:block}
     </svg>
     <h1 id="verdict">Chargement…</h1>
     <p><span class="n" id="gscore">—</span> sur une échelle de −100 à +100</p>
+    <p id="gsub" style="font-weight:600;color:var(--fg)"></p>
     <p id="asof"></p>
   </div><div class="synth" id="synth"></div></div>
   <div class="lcol"><div class="box">
-    <div class="ghead"><h2>Les 7 forces qui poussent l'or</h2>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><div class="seg" id="hz"></div><button class="reset" id="wreset">Poids par défaut</button></div></div>
+    <div class="ghead"><h2>Les 5 forces de marché</h2>
+      <span class="mu" style="font-size:12px">sur 20 séances · bloc Marché du score</span></div>
     <div id="factors"></div>
   </div>
-  <div class="box" id="scbox"><div class="ghead" style="margin-bottom:4px"><h2>Ce que dit le Scorecard</h2><a class="tb" href="../" style="min-height:34px">Ouvrir le Scorecard</a></div>
-    <div class="scgrid"><div class="sctot"><span class="mu" style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600">Score de l'or</span><b id="scT">—</b><span id="scV"></span><span class="mu" id="scD" style="font-size:12px"></span></div><div id="scBars"></div></div>
+  <div class="box" id="scbox"><div class="ghead" style="margin-bottom:4px"><h2>Le score commun, bloc par bloc</h2><a class="tb" href="../" style="min-height:34px">Ouvrir le Scorecard</a></div>
+    <div class="scgrid"><div class="sctot"><span class="mu" style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600">Score commun</span><b id="scT">—</b><span id="scV"></span><span class="mu" id="scD" style="font-size:12px"></span></div><div id="scBars"></div></div>
     <div id="scDrv"></div>
     <div class="synth" id="scCmp" style="margin-top:12px"></div>
   </div></div>
@@ -169,9 +171,9 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 </div></div></section>
 
 <section class="blk" data-sec id="histo"><div class="one"><div class="box">
-  <div class="shead"><div><h2>La jauge dans le temps</h2><p class="lead">Le score de la jauge recalculé pour chaque journée passée, avec tes poids et ton horizon actuels, comparé à l'or. Le tableau montre ce que l'or a fait <b>après</b> chaque niveau de score.</p></div><div class="seg" id="hper"></div></div>
+  <div class="shead"><div><h2>Les forces de marché dans le temps</h2><p class="lead">Le score des 5 forces de marché (le bloc Marché du score commun) recalculé pour chaque journée passée, comparé à l'or. Le tableau montre ce que l'or a fait <b>après</b> chaque niveau de score.</p></div><div class="seg" id="hper"></div></div>
   <div class="chartw"><svg id="hC" aria-label="Score de la jauge et or dans le temps"></svg><div class="tip" id="tip5"></div></div>
-  <div class="legend"><span><i style="background:var(--c3)"></i>Score de la jauge (axe de gauche)</span><span><i style="background:var(--au)"></i>Or, % depuis le début (axe de droite)</span></div>
+  <div class="legend"><span><i style="background:var(--c3)"></i>Score des forces de marché (axe de gauche)</span><span><i style="background:var(--au)"></i>Or, % depuis le début (axe de droite)</span></div>
   <div class="scroll" style="margin-top:14px"><table class="mx n"><thead><tr><th>Score ce jour-là</th><th>Jours</th><th>Or 20 jours après</th><th>Hausse après 20 j</th><th>Or 60 jours après</th><th>Hausse après 60 j</th></tr></thead><tbody id="hB"></tbody></table></div>
   <p class="lead" id="hNote" style="font-size:13px"></p>
 </div></div></section>
@@ -454,28 +456,33 @@ const FAC=[
   {k:'ry',n:'Taux réel 10 ans',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.ry10||[],i,h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.5:.25)),raw:c}}},
   {k:'usd',n:'Dollar (DXY)',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.dxy||[],i,h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(-c/(h>30?4:2)),raw:c}}},
   {k:'fed',n:'Taux 2 ans (Fed)',s:'baisse = favorable',calc:(h,i)=>{const c=chgAt(G.s.y2||[],i,h,'rate');return{v:sg(c,2,' pt'),sc:c==null?0:cl(-c/(h>30?.6:.3)),raw:c}}},
-  {k:'cot',n:'Fonds spéculatifs (COT)',s:'achats des fonds sur 4 sem. = favorable',calc:(h,i)=>{const f=cotFlow(i);return f==null?{v:'—',sc:0,raw:null}:{v:sg(f,1,' % de l\u2019int. ouvert'),sc:cl(f/3),raw:f}}},
   {k:'mines',n:'Mines contre or',s:'mines plus fortes = favorable',calc:(h,i)=>{const c=chgAt(ratio('mg'),i,h,'px');return{v:sg(c,1,' %'),sc:c==null?0:cl(c/(h>30?10:5)),raw:c}}},
-  {k:'peur',n:'Peur (VIX)',s:'hausse = défavorable (selon tes données)',calc:(h,i)=>{const c=chgAt(G.s.vix||[],i,h,'rate');return{v:sg(c,1,' pt'),sc:c==null?0:cl(-c/(h>30?8:5)),raw:c}}},
-  {k:'tend',n:'Tendance de l\u2019or',s:'écart à la moyenne de 50 jours',calc:(h,i)=>{const a=G.s.gold,m=sma(a,i,50),v=valAt(a,i);if(m==null||v==null)return{v:'—',sc:0,raw:null};const c=(v/m-1)*100;return{v:sg(c,1,' %'),sc:cl(c/5),raw:c}}}];
+  {k:'peur',n:'Peur (VIX)',s:'hausse = défavorable (selon tes données)',calc:(h,i)=>{const c=chgAt(G.s.vix||[],i,h,'rate');return{v:sg(c,1,' pt'),sc:c==null?0:cl(-c/(h>30?8:5)),raw:c}}}];
 function scoreAt(i){const tw=FAC.reduce((a,f)=>a+(W[f.k]??1),0)||1;return Math.round(FAC.reduce((a,f)=>a+f.calc(HZ,i).sc*(W[f.k]??1),0)/tw*100)}
-let HZ=+store.get('hz',20),W=store.get('w',{});
+let HZ=20,W={};
 function gauge(){
   const R=FAC.map(f=>({...f,...f.calc(HZ,N()-1),w:W[f.k]??1}));const tw=R.reduce((a,f)=>a+f.w,0)||1;
-  const g=Math.round(R.reduce((a,f)=>a+f.sc*f.w,0)/tw*100);
-  $('needle').style.transform=`rotate(${g*.9}deg)`;$('gscore').textContent=(g>0?'+':'')+g;
-  const vd=g>=40?['Vent très favorable','pos']:g>=15?['Vent favorable','pos']:g<=-40?['Vent très contraire','neg']:g<=-15?['Vent contraire','neg']:['Neutre',''];
+  const g=Math.round(R.reduce((a,f)=>a+f.sc*f.w,0)/tw*100),CS=commonScore(),t=CS.ok?CS.total:g;
+  $('needle').style.transform=`rotate(${t*.9}deg)`;$('gscore').textContent=(t>0?'+':'')+t;
+  const vd=t>=40?['Très haussier','pos']:t>=15?['Haussier','pos']:t<=-40?['Très baissier','neg']:t<=-15?['Baissier','neg']:['Neutre',''];
   $('verdict').textContent=vd[0];$('verdict').className=vd[1];
-  if(!$('factors').children.length)$('factors').innerHTML=R.map(f=>`<div class="fr" id="f-${f.k}"><span>${f.n}<small>${f.s} : <span class="n" data-v></span></small></span><div class="track"><i></i></div><span class="n" data-s style="text-align:right"></span><label>Poids <span class="n" data-wl></span><input type="range" min="0" max="2" step="0.5" data-w="${f.k}" aria-label="Poids de ${f.n}"></label></div>`).join('');
+  $('gsub').textContent=CS.ok?'Score commun de l\u2019or, le même que dans le Scorecard':'Bloc Marché seulement : le détail du Scorecard n\u2019est pas encore disponible';
+  if(!$('factors').children.length)$('factors').innerHTML=R.map(f=>`<div class="fr" id="f-${f.k}"><span>${f.n}<small>${f.s} : <span class="n" data-v></span></small></span><div class="track"><i></i></div><span class="n" data-s style="text-align:right"></span><span class="n" data-p style="text-align:right"></span></div>`).join('');
   R.forEach(f=>{const el=$('f-'+f.k),w=Math.abs(f.sc)*50;el.querySelector('[data-v]').textContent=f.v;const i=el.querySelector('i');i.style.left=(f.sc>=0?50:50-w)+'%';i.style.width=w+'%';i.style.background=f.sc>=0?'var(--pos)':'var(--neg)';
-    const s=el.querySelector('[data-s]');s.innerHTML=BD(f.sc>=.25?1:f.sc<=-.25?-1:0);s.className='';el.querySelector('[data-w]').value=f.w;el.querySelector('[data-wl]').textContent='×'+f.w;el.style.opacity=f.w?1:.45});
-  synth(R,g);
-  if(SCB)try{scorecard()}catch(e){}
+    const s=el.querySelector('[data-s]');s.innerHTML=BD(f.sc>=.25?1:f.sc<=-.25?-1:0);s.className='';{const pt=GoldForces.W.mkt*f.sc/FAC.length;const q=el.querySelector('[data-p]');q.textContent=(pt>=0?'+':'−')+Math.abs(pt).toFixed(1)+' pt';q.className='n '+(pt>.2?'pos':pt<-.2?'neg':'mu')}});
+  synth(R,g,CS);
+  try{scorecard(CS)}catch(e){console.error(e)}
   if(typeof histo==='function'){clearTimeout(gauge.t);gauge.t=setTimeout(histo,250)}
 }
-function synth(R,g){
-  const f=k=>R.find(x=>x.k===k).raw,out=[],h=HZ+' jours';
-  const ry=f('ry'),us=f('usd'),fe=f('fed'),co=f('cot'),mi=f('mines'),vi=f('peur'),te=f('tend');
+function commonScore(){
+  const GF=window.GoldForces&&G?GoldForces.compute(G):null,k=GF?GF.pts:0,e=SCB&&SCB.days&&SCB.days.length?SCB.days[SCB.days.length-1]:null,x=e&&e.a&&e.a.xauusd;
+  if(!x||x.mc==null)return{ok:false,k,GF};
+  let tc=x.tc,sc=x.sc,mc=x.mc;if(x.mk===undefined){tc=Math.round(tc*25/30);sc=Math.round(sc*15/20);mc=Math.round(mc*40/50)}
+  return{ok:true,tc,sc,mc,k,total:tc+sc+mc+k,date:e.date,x,GF,old:x.mk===undefined};
+}
+function synth(R,g,CS){
+  const f=k=>{const x=R.find(y=>y.k===k);return x?x.raw:null},out=[],h=HZ+' jours';
+  const ry=f('ry'),us=f('usd'),fe=f('fed'),co=cotFlow(N()-1),mi=f('mines'),vi=f('peur'),te=(()=>{const a=G.s.gold,i=lastIdx(a),m=sma(a,i,50);return m?(a[i]/m-1)*100:null})();
   if(ry!=null)out.push(`Le taux réel 10 ans a ${ry>=0?'monté':'baissé'} de ${Math.abs(ry).toFixed(2)} pt en ${h}, ce qui ${ry>=0?'pèse sur':'soutient'} l\u2019or : quand les obligations protégées contre l\u2019inflation paient plus, l\u2019or, qui ne rapporte rien, attire moins.`);
   if(us!=null)out.push(`Le dollar est ${us>=0?'en hausse':'en baisse'} de ${Math.abs(us).toFixed(1)} % sur ${h}, ${us>=0?'un vent de face':'un appui'} pour l\u2019or, qui se négocie en dollars.`);
   if(fe!=null)out.push(`Le taux 2 ans, qui suit les attentes envers la Fed, a ${fe>=0?'monté':'baissé'} de ${Math.abs(fe).toFixed(2)} pt : le marché anticipe ${fe>=0?'moins de baisses de taux':'plus de baisses de taux'}.`);
@@ -485,7 +492,8 @@ function synth(R,g){
   if(te!=null)out.push(`L\u2019or est ${te>=0?'au-dessus':'en dessous'} de sa moyenne de 50 jours (${sg(te,1,' %')}).`);
   {const a=G.s.gold,i=lastIdx(a),m=sma(a,i,10);if(m)out.push(`Côté filtre : l\u2019or est ${a[i]>=m?'au-dessus':'en dessous'} de sa 10 DMA quotidienne (${sg((a[i]/m-1)*100,1,' %')}), donc ton filtre est ${a[i]>=m?'ouvert':'fermé'}.`)}
   const act=R.filter(x=>x.w),top=act.length?[...act].sort((a,b)=>Math.abs(b.sc*b.w)-Math.abs(a.sc*a.w))[0]:null;
-  $('synth').innerHTML=`<p><b>Synthèse automatique :</b> ${g>=15?'le contexte est porteur pour l\u2019or':g<=-15?'le contexte joue contre l\u2019or':'les forces s\u2019équilibrent'} (score ${g>0?'+':''}${g}).${top?` La force la plus marquée en ce moment : <b>${esc(top.n)}</b>.`:''}</p><p>${out.map(esc).join(' ')}</p><p class="mu" style="font-size:13px">Texte généré à partir des données. Ce n\u2019est pas un conseil financier.</p>`;
+  const T=CS&&CS.ok?CS.total:g;
+  $('synth').innerHTML=`<p><b>Synthèse automatique :</b> ${T>=15?'le contexte est porteur pour l\u2019or':T<=-15?'le contexte joue contre l\u2019or':'les forces s\u2019équilibrent'} (score ${T>0?'+':''}${T}${CS&&CS.ok?` : Macro ${sg(CS.mc,0)}, Technique ${sg(CS.tc,0)}, Sentiment ${sg(CS.sc,0)}, Marché ${sg(CS.k,0)}`:''}).${top?` Côté marché, la force la plus marquée est <b>${esc(top.n)}</b>.`:''}</p><p>${out.map(esc).join(' ')}</p><p class="mu" style="font-size:13px">Texte généré à partir des données. Ce n\u2019est pas un conseil financier.</p>`;
 }
 
 /* ---------- comparaison ---------- */
@@ -710,7 +718,7 @@ function distrib(){
 /* ---------- pages ---------- */
 const PG=[
  ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces, ce qui est haussier ou baissier pour l\u2019or, et ton filtre 10 DMA.',['jauge','signaux','filtre']]]],
- ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Jauge dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
+ ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Forces dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
  ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']],['banques','Banques','Les positions des grandes banques sur l\u2019or (swap dealers du COT), chaque semaine.',['banques']]]],
  ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
  ['Statistiques',[['mois','Mois par mois','Le rendement de l\u2019or pour chaque mois depuis 5 ans.',['mois']],['repli','Repli et mouvements','La distance au sommet et la taille des mouvements quotidiens.',['repli']],['vol','Volatilité et flux','La volatilité réalisée de l\u2019or et les gros volumes dans GLD.',['vol']],['saison','Saisonnalité','Les mois et les jours de la semaine les plus forts pour l\u2019or.',['saison']]]],
@@ -827,29 +835,28 @@ function signals(){
   const c=G.cot;if(c){const k=c.dates.length,mm=c.mmL.map((l,j)=>l-c.mmS[j]),d4=mm[k-1]-mm[Math.max(0,k-5)];add('Fonds spéculatifs, COT (4 semaines)',(d4>=0?'+':'−')+nf(Math.abs(d4))+' contrats',sgn(d4/c.oi[k-1]*100,1),d4>0?'Les fonds achètent : selon tes données, suivre les fonds a mieux marché que d\u2019aller contre eux.':'Les fonds vendent : selon tes données, ça va plutôt avec un or plus faible.')}
   const se=D.data&&D.data.tech&&D.data.tech.seas&&D.data.tech.seas.xauusd;if(se&&se.month){const cm=new Date().getMonth(),av=se.month[cm],w=se.monthWin[cm];add('Saisonnalité de '+MO[cm],sg(av,2,' %')+' · '+w+' %',av>=.5&&w>=55?1:av<=-.5&&w<=45?-1:0,`En moyenne, l\u2019or a fait ${sg(av,2,' %')} ce mois-ci et a monté ${w} % des années (${se.from}-${se.to}).`)}
   if(AN&&AN.length){const f=AN.map(p=>p.f20).filter(x=>x!=null),m=f.reduce((s,x)=>s+x,0)/f.length,up=Math.round(f.filter(x=>x>0).length/f.length*100);add('Périodes semblables (20 jours après)',sg(m,1,' %')+' · '+up+' %',m>=1&&up>=60?1:m<=-1&&up<=40?-1:0,`Après les ${AN.length} périodes les plus semblables, l\u2019or a fait ${sg(m,1,' %')} en moyenne et a monté ${up} % du temps.`)}
-  if(HS){const s0=HS[i],bk=BK.find(([,t])=>t(s0));if(bk){const ix=HS.map((s,j)=>s!=null&&bk[1](s)&&j+20<n?j:-1).filter(j=>j>=0),f=ix.map(j=>(a[j+20]/a[j]-1)*100).filter(x=>isFinite(x)),m=f.length?f.reduce((s,x)=>s+x,0)/f.length:null;add('Score de la jauge, historique',(s0>0?'+':'')+s0+' · '+bk[0].split(' (')[0],m==null?0:sgn(m,.5),m==null?'Pas assez d\u2019historique.':`Avec un score comme aujourd\u2019hui, l\u2019or a fait ${sg(m,2,' %')} en moyenne les 20 jours suivants (${f.length} jours).`)}}
+  if(HS){const s0=HS[i],bk=BK.find(([,t])=>t(s0));if(bk){const ix=HS.map((s,j)=>s!=null&&bk[1](s)&&j+20<n?j:-1).filter(j=>j>=0),f=ix.map(j=>(a[j+20]/a[j]-1)*100).filter(x=>isFinite(x)),m=f.length?f.reduce((s,x)=>s+x,0)/f.length:null;add('Forces de marché, historique',(s0>0?'+':'')+s0+' · '+bk[0].split(' (')[0],m==null?0:sgn(m,.5),m==null?'Pas assez d\u2019historique.':`Avec des forces de marché comme aujourd\u2019hui, l\u2019or a fait ${sg(m,2,' %')} en moyenne les 20 jours suivants (${f.length} jours).`)}}
   const up=L.filter(x=>x.v>0).length,dn=L.filter(x=>x.v<0).length,nt=L.length-up-dn;
   $('sigSum').innerHTML=`<span class="bd up" style="font-size:13px">Haussier</span><b class="pos">${up}</b><span class="bd dn" style="font-size:13px;margin-left:10px">Baissier</span><b class="neg">${dn}</b><span class="bd nt" style="font-size:13px;margin-left:10px">Neutre</span><b class="mu">${nt}</b><span class="mu" style="margin-left:12px;font-size:14px">${up>dn+1?'La balance penche du côté haussier.':dn>up+1?'La balance penche du côté baissier.':'Pas de majorité claire.'}</span>`;
   $('sigB').innerHTML=L.map(x=>`<tr><td style="font-family:Inter,sans-serif">${esc(x.name)}</td><td>${esc(x.val)}</td><td>${BD(x.v)}</td><td class="why" style="text-align:left;white-space:normal;min-width:260px">${esc(x.why)}</td></tr>`).join('');
 }
 
 
-/* ---------- ce que dit le Scorecard ---------- */
+/* ---------- score commun, bloc par bloc ---------- */
 let SCB=null;
-function scorecard(){
-  const B=SCB;if(!B||!B.days||!B.days.length){$('scbox').style.display='none';return}
-  const last=B.days[B.days.length-1],x=last.a&&last.a.xauusd;if(!x){$('scbox').style.display='none';return}
-  const s=x.s,v=s>=40?['Très haussier','pos']:s>=15?['Haussier','pos']:s<=-40?['Très baissier','neg']:s<=-15?['Baissier','neg']:['Neutre','mu'];
-  $('scT').textContent=(s>0?'+':'')+s;$('scT').className=v[1];$('scV').innerHTML=BD(s>=15?1:s<=-15?-1:0);
-  $('scD').textContent='Bulletin du '+fd(last.date);
-  const has=x.mc!=null;
-  $('scBars').innerHTML=has?[['Macro',x.mc,50],['Technique',x.tc,30],['Sentiment',x.sc,20]].map(([l,val,mx])=>{const w=Math.min(50,Math.abs(val)/mx*50);return`<div class="scb"><span>${l} <span class="mu" style="font-size:11px">/${mx}</span></span><div class="track"><i style="left:${val>=0?50:50-w}%;width:${w}%;background:${val>=0?'var(--pos)':'var(--neg)'}"></i></div><span class="n ${val>0?'pos':val<0?'neg':'mu'}">${(val>0?'+':'')+val}</span></div>`}).join(''):'<p class="mu" style="font-size:13px;margin:0">Le détail par bloc (Macro, Technique, Sentiment) arrivera avec la prochaine mise à jour du Scorecard, en semaine vers 17 h 12.</p>';
-  $('scDrv').innerHTML=x.d&&x.d.length?'<div style="margin-top:10px">'+x.d.map(([t,p])=>`<div class="drv"><span>${esc(t.charAt(0).toUpperCase()+t.slice(1))}</span><span class="n ${p>0?'pos':p<0?'neg':'mu'}">${(p>0?'+':'')+p}</span></div>`).join('')+'</div>':'';
-  const g=scoreAt(N()-1),gv=g>=15?1:g<=-15?-1:0,sv=s>=15?1:s<=-15?-1:0;
-  const R=FAC.map(f=>({n:f.n,sc:f.calc(HZ,N()-1).sc*(W[f.k]??1)})).sort((a,b)=>Math.abs(b.sc)-Math.abs(a.sc)).filter(f=>Math.abs(f.sc)>=.25).slice(0,3);
-  const gtxt=R.length?R.map(f=>`${f.n.charAt(0).toLowerCase()+f.n.slice(1)} (${f.sc>0?'haussier':'baissier'})`).join(', '):'aucune force marquée';
-  const stxt=x.d&&x.d.length?x.d.slice(0,3).map(([t,p])=>`${t} (${p>0?'haussier':'baissier'})`).join(', '):'son détail arrive ce soir';
-  $('scCmp').innerHTML=`<p><b>${gv===sv?'Les deux vont dans le même sens.':'Les deux ne disent pas la même chose, et c\u2019est normal.'}</b> Le Gold Terminal est à <b>${g>0?'+':''}${g}</b>, le Scorecard à <b>${s>0?'+':''}${s}</b>.</p><p>Le <b>Scorecard</b> regarde surtout l\u2019économie américaine, la tendance et le sentiment : en ce moment, ${esc(stxt)}. Le <b>Gold Terminal</b> regarde les forces de marché des 20 derniers jours : en ce moment, ${esc(gtxt)}.</p>${gv!==sv?'<p class="mu" style="font-size:13px">Quand les deux sont d\u2019accord, le signal est plus solide. Quand ils divergent, l\u2019économie et le marché ne racontent pas la même histoire : prudence.</p>':''}`;
+function scorecard(CS){
+  CS=CS||commonScore();const GW=window.GoldForces?GoldForces.W:{macro:40,tech:25,sent:15,mkt:20};
+  const blocks=[['Macro',CS.mc,GW.macro,'économie américaine et taux 10 ans · Scorecard'],['Technique',CS.tc,GW.tech,'tendances et saisonnalité · Scorecard'],['Sentiment',CS.sc,GW.sent,'COT et foule · Scorecard'],['Marché',CS.k,GW.mkt,'les 5 forces ci-dessus · Gold Terminal']];
+  $('scT').textContent=CS.ok?(CS.total>0?'+':'')+CS.total:'—';$('scT').className=CS.ok?(CS.total>=15?'pos':CS.total<=-15?'neg':''):'mu';
+  $('scV').innerHTML=CS.ok?BD(CS.total>=15?1:CS.total<=-15?-1:0):'';
+  $('scD').textContent=CS.ok?'Blocs du Scorecard : bulletin du '+fd(CS.date):'';
+  $('scBars').innerHTML=blocks.map(([l,val,mx,src])=>{if(val==null)return`<div class="scb"><span>${l} <span class="mu" style="font-size:11px">/${mx}</span></span><span class="mu" style="font-size:12px">en attente du Scorecard</span><span></span></div>`;const w=Math.min(50,Math.abs(val)/mx*50);return`<div class="scb" title="${esc(src)}"><span>${l} <span class="mu" style="font-size:11px">/${mx}</span></span><div class="track"><i style="left:${val>=0?50:50-w}%;width:${w}%;background:${val>=0?'var(--pos)':'var(--neg)'}"></i></div><span class="n ${val>0?'pos':val<0?'neg':'mu'}">${(val>0?'+':'')+val}</span></div>`}).join('');
+  const D=[];
+  if(CS.ok&&CS.x.d)CS.x.d.forEach(([t,p])=>{let q=p;if(CS.old)q=p*(/tendance|mois historiquement/i.test(t)?25/30:/fonds|foule/i.test(t)?15/20:40/50);D.push([t.charAt(0).toUpperCase()+t.slice(1),q,'Scorecard'])});
+  if(CS.GF)CS.GF.parts.forEach(p=>{if(p.raw==null||Math.abs(p.pts)<.5)return;D.push([`${p.n} ${p.raw>0?p.up:p.dn} (${sg(p.raw,p.u===' %'?1:2,p.u)} en 20 séances)`,p.pts,'Gold Terminal'])});
+  D.sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));
+  $('scDrv').innerHTML=D.length?'<div style="margin-top:12px"><h3 style="margin-bottom:4px">Ce qui pèse le plus</h3>'+D.slice(0,8).map(([t,p,s])=>`<div class="drv"><span>${esc(t)} <span class="mu" style="font-size:11px">· ${s}</span></span><span class="n ${p>0?'pos':p<0?'neg':'mu'}">${(p>0?'+':'−')+Math.abs(p).toFixed(0)}</span></div>`).join('')+'</div>':'';
+  $('scCmp').innerHTML=`<p>Ce score est <b>le même que dans le Scorecard</b>. Les blocs Macro, Technique et Sentiment viennent du Scorecard. Le bloc Marché vient des 5 forces du Gold Terminal, sans le COT ni la tendance, déjà comptés par le Scorecard.</p><p class="mu" style="font-size:13px">Les blocs du Scorecard sont repris de son bulletin du soir (en semaine vers 17 h 12). Pendant la journée, le Scorecard en direct peut donc différer de quelques points.</p>`;
 }
 
 /* ---------- démarrage ---------- */
@@ -859,11 +866,8 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json'),J('../bulletin.
   if(g.cot&&g.cot.dates){const c=g.cot,keep=c.dates.map((d,i)=>i===c.dates.length-1||(new Date(c.dates[i+1])-new Date(d))/864e5>=5);Object.keys(c).forEach(k=>{if(Array.isArray(c[k]))c[k]=c[k].filter((_,i)=>keep[i])})}
   G=g;D.data=d;FF=f;
   $('pgUpd').textContent='Données du '+fd(G.dates[N()-1]);$('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
-  seg($('hz'),[['20 jours',20],['60 jours',60]],HZ,v=>{HZ=+v;store.set('hz',HZ);gauge()});
-  $('factors').oninput=e=>{const k=e.target.dataset.w;if(!k)return;W[k]=+e.target.value;store.set('w',W);gauge()};
-  $('wreset').onclick=()=>{W={};store.set('w',W);gauge()};
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);run('scorecard',scorecard);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });

@@ -1537,6 +1537,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
 .toolnav{display:flex;gap:6px;flex-wrap:wrap}.toolnav a.btn{text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap;font-size:13px}@media(max-width:760px){.topbtns{flex-wrap:wrap}.toolnav{width:100%}.topbtns{width:100%}.toolnav a.btn{flex:1 1 0;min-width:0;justify-content:center;font-size:11px;letter-spacing:0;padding-inline:4px}}
 </style>
 
+<script src="goldforces.js"></script>
 </head>
 <body>
 <div class="shell">
@@ -1649,9 +1650,10 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
       <div id="updated" class="updated">Chargement…</div>
       <div class="scores">
         <div class="score-row total"><span>Score total <small class="mut">/100</small></span><b id="sTotal" class="neu">0</b></div>
-        <div class="score-row"><span>Technique <small class="mut">/30</small></span><b id="sTech" class="neu">0</b></div>
-        <div class="score-row"><span>Sentiment <small class="mut">/20</small></span><b id="sSent" class="neu">0</b></div>
-        <div class="score-row"><span>Macroéconomie <small class="mut">/50</small></span><b id="sMacro" class="neu">0</b></div>
+        <div class="score-row"><span>Technique <small class="mut" id="mxTech">/30</small></span><b id="sTech" class="neu">0</b></div>
+        <div class="score-row"><span>Sentiment <small class="mut" id="mxSent">/20</small></span><b id="sSent" class="neu">0</b></div>
+        <div class="score-row"><span>Macroéconomie <small class="mut" id="mxMacro">/50</small></span><b id="sMacro" class="neu">0</b></div>
+        <div class="score-row" id="rowMkt" hidden><span>Marché <small class="mut">/20 · <a href="gold/" style="color:inherit">Gold Terminal</a></small></span><b id="sMkt" class="neu">0</b></div>
       </div>
       <div class="hist">
         <h2>Évolution du score <button type="button" class="xpand" id="histZoom">⤢ Agrandir</button></h2>
@@ -1983,13 +1985,18 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const sent = inst + r.crowd;
     const FB = fxBlock(asset); cats.fx = FB ? FB.data : 0; cats.cb = FB ? FB.cb : 0; r._fx = FB;
     const macro = cats.growth + cats.infl + cats.jobs + cats.spec + cats.fx + cats.cb;
-    const N = scoreNorm(asset, tech, sent, macro);
-    return {rows:r, cats:{tech, inst, crowd:r.crowd, ...cats}, tech, sent, macro, pTech:N.t, pSent:N.s, pMacro:N.m, total:N.total, raw:r.trend + r.season + sent + legacy};
+    const GF = asset==='xauusd' && window.GoldForces ? window.GoldForces.compute(state.goldj) : null;
+    const N = scoreNorm(asset, tech, sent, macro, GF ? GF.score : null);
+    return {rows:r, cats:{tech, inst, crowd:r.crowd, ...cats}, tech, sent, macro, pTech:N.t, pSent:N.s, pMacro:N.m, pMkt:N.k==null?null:N.k, gf:GF, total:N.total, raw:r.trend + r.season + sent + legacy};
   }
   // score de −100 à +100 : chaque bloc pèse toujours pareil, peu importe le nombre de données (macro 50, technique 30, sentiment 20)
   const SW = {macro:50, tech:30, sent:20};
   function macroMax(asset){ let m = wOf(asset,'yield10'); INDICATORS.forEach(ind=>{ if(!ind.only || ind.only===asset) m += wOf(asset,ind.id); }); const FB = fxBlock(asset); if(FB) m += FB.maxD + FB.maxC; return m || 1; }
-  function scoreNorm(asset, tech, sent, macro){
+  function scoreNorm(asset, tech, sent, macro, mkt){
+    // or : score commun avec le Gold Terminal = Macro 40 + Technique 25 + Sentiment 15 + Marché 20 (goldforces.js)
+    if(asset==='xauusd' && window.GoldForces){ const W = window.GoldForces.W;
+      const t = Math.round(W.tech*tech/4), s = Math.round(W.sent*sent/3), m = Math.round(Math.max(-W.macro, Math.min(W.macro, W.macro*macro/macroMax(asset)))), k = mkt==null ? 0 : Math.round(W.mkt*mkt/100);
+      return {t, s, m, k, total:t+s+m+k}; }
     const t = SW.tech*tech/4, s = SW.sent*sent/3, m = Math.max(-SW.macro, Math.min(SW.macro, SW.macro*macro/macroMax(asset)));
     return {t:Math.round(t), s:Math.round(s), m:Math.round(m), total:Math.round(t+s+m)};
   }
@@ -2182,6 +2189,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const [vt,vc] = verdict(C.total);
     $('verdict').textContent = vt; $('verdict').className = 'verdict '+vc;
     setScore($('sTotal'),C.total); setScore($('sTech'),C.pTech); setScore($('sSent'),C.pSent); setScore($('sMacro'),C.pMacro);
+    { const G = state.asset==='xauusd' && window.GoldForces, W = G ? window.GoldForces.W : null; $('mxTech').textContent = '/'+(G?W.tech:30); $('mxSent').textContent = '/'+(G?W.sent:20); $('mxMacro').textContent = '/'+(G?W.macro:50); $('rowMkt').hidden = !G; if(G) setScore($('sMkt'), C.pMkt||0); }
     const deg = 180*((Math.max(-GR,Math.min(GR,C.total))+GR)/(2*GR));
     $('needle').style.transformOrigin = '120px 122px';
     $('needle').style.transform = `rotate(${deg}deg)`;
@@ -2202,6 +2210,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     const w = $('whyBox'); if(w) w.innerHTML = whyHtml(state.asset);
     if(state.page==='score' && typeof renderFiche==='function') renderFiche();
   }
+  getJSON('gold.json','goldj').then(()=>{ if(state.loaded) try{ renderAll(); }catch(e){} });
   function renderAll(){ try{ fillSynthCot(); }catch(e){} if(typeof renderTape==='function') renderTape(); renderSummary(); renderTable(); renderHistory(); renderCalendar(); renderFed(); renderTop(); if(typeof renderEarn==='function') renderEarn(); if(typeof renderP2==='function') renderP2(); }
 
   // ---------- editing ----------
@@ -5180,6 +5189,8 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
     if(r.season) out.push({pts:SW.tech*r.season/4, t:r.season>0?L('mois historiquement favorable','historically strong month'):L('mois historiquement faible','historically weak month')});
     if(r.cotNet) out.push({pts:SW.sent*r.cotNet/3, t:r.cotNet>0?L('fonds acheteurs (COT)','funds long (COT)'):L('fonds vendeurs (COT)','funds short (COT)')});
     if(r.crowd) out.push({pts:SW.sent*r.crowd/3, t:r.crowd<0?L('foule trop acheteuse','crowd too long'):L('foule trop vendeuse','crowd too short')});
+    if(asset==='xauusd' && C.gf){ const W = window.GoldForces.W; out.forEach(o=>{ o.pts = o.pts*(/tendance|mois historiquement|trend|month/i.test(o.t) ? W.tech/SW.tech : /fonds|foule|funds|crowd/i.test(o.t) ? W.sent/SW.sent : W.macro/SW.macro); });
+      C.gf.parts.forEach(p=>{ if(p.raw==null || Math.abs(p.pts)<1) return; out.push({pts:p.pts, t:`${p.n.toLowerCase().replace('(dxy)','DXY').replace('(vix)','VIX').replace('(fed)','(Fed)')} ${p.raw>0?p.up:p.dn} (${(p.raw>0?'+':'−')+Math.abs(p.raw).toFixed(p.u===' %'?1:2).replace('.',',')}${p.u} en 20 séances)`}); }); }
     return out.sort((a,b)=>Math.abs(b.pts)-Math.abs(a.pts)).slice(0, n||3);
   }
 
@@ -5518,7 +5529,7 @@ html.tabhid *,html.tabhid *::before,html.tabhid *::after{animation-play-state:pa
   window.__bias = () => {
     if(!state.mk || !state.tech || !state.tech.assets || !state.assets) return null;
     const out = {}; Object.keys(TOP_NAMES).forEach(k=>{ if(!state.assets[k]) return; const t = compute(k).total, te = state.tech.assets[k];
-      const C = compute(k); out[k] = {s:t, b:biasOf(t), r:C.raw, ob:C.raw>=4?'bull':C.raw<=-4?'bear':'neu', px:planPx(k).px, t:te ? te.score : null, tc:C.pTech, sc:C.pSent, mc:C.pMacro};
+      const C = compute(k); out[k] = {s:t, b:biasOf(t), r:C.raw, ob:C.raw>=4?'bull':C.raw<=-4?'bear':'neu', px:planPx(k).px, t:te ? te.score : null, tc:C.pTech, sc:C.pSent, mc:C.pMacro, mk:C.pMkt};
       if(k==='xauusd'){ try{ out[k].d = scoreDrivers(k, 6).map(x=>[x.t, Math.round(x.pts)]); }catch(e){} } });
     return out;
   };
