@@ -10,7 +10,7 @@
 <script>try{var s=localStorage.getItem("sc-theme2");document.documentElement.dataset.theme=(s==="light"||s==="dark")?s:"dark";}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <style>
 :root{color-scheme:dark;--bg:#07060C;--panel:#0E0D15;--panel2:#17151F;--line:#26232F;--fg:#ECEBF2;--mu:#8D8A9A;--gold:#9D7BFF;--au:#F2B43A;--pos:#14A3AE;--neg:#E0383E;--c2:#5B8DEF;--c3:#F06EAA;--c4:#F08A3E}
-:root[data-theme=light]{color-scheme:light;--bg:#F4F3F8;--panel:#FFFFFF;--panel2:#EEECF4;--line:#DAD7E4;--fg:#17151F;--mu:#5E5B6B;--gold:#6D4FD8;--au:#A9740A;--pos:#0E8C96;--neg:#D3363C;--c2:#2E5BD6;--c3:#C2307A;--c4:#C2620E}
+:root[data-theme=light]{color-scheme:light;--bg:#F4F3F8;--panel:#FFFFFF;--panel2:#EEECF4;--line:#DAD7E4;--fg:#17151F;--mu:#5E5B6B;--gold:#6D4FD8;--au:#946508;--pos:#0B7A83;--neg:#D3363C;--c2:#2E5BD6;--c3:#C2307A;--c4:#C2620E}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Inter,system-ui,sans-serif;line-height:1.05;margin:0}
@@ -37,7 +37,7 @@ body{font-size:14px}
 .shell{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:100vh}
 .side{position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);background:var(--panel);padding:16px 0 24px}
 .sidebrand{display:block;padding:4px 18px 10px;font:700 11px/1 Inter,sans-serif;letter-spacing:.16em;color:var(--gold)}
-.navgrp{display:block;padding:14px 18px 4px;font:600 9.5px/1.2 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);opacity:.85}
+.navgrp{display:block;padding:14px 18px 4px;font:600 10.5px/1.2 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);opacity:.85}
 .pages button,.pages a{display:block;width:100%;text-align:left;border:0;border-left:3px solid transparent;background:none;padding:9px 18px;font:500 13px/1.25 Inter,sans-serif;color:var(--mu);cursor:pointer;text-decoration:none}
 .pages button:hover,.pages a:hover{color:var(--fg);background:var(--panel2)}
 .pages button[aria-current=page]{color:var(--gold);border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
@@ -45,7 +45,7 @@ body{font-size:14px}
 header.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 -20px;padding:10px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:12px}
 .mark{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--gold);border-radius:6px;color:var(--au);font:800 17px/1 Inter,sans-serif;background:linear-gradient(160deg,color-mix(in srgb,var(--gold) 18%,transparent),transparent)}
-.mark sup{display:block;font-size:9px;font-weight:600;margin-top:2px}
+.mark sup{display:block;font-size:10px;font-weight:600;margin-top:2px}
 .brand h1{font:700 22px/1.1 Inter,sans-serif;letter-spacing:-.01em}
 .brand p{margin:2px 0 0;font-size:12px;color:var(--mu)}
 .topbtns{display:flex;flex-wrap:wrap;gap:6px}
@@ -133,7 +133,7 @@ section.blk h2{font-size:clamp(24px,3vw,32px)}
 .tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:nowrap;display:none;z-index:5}
 .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mu);margin:8px 0 0}
 .legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;margin-top:12px}
 .stats div{background:var(--panel2);border-radius:8px;padding:10px 12px}
 .stats b{display:block;font:700 24px/1.1 Inter,system-ui,sans-serif;margin-top:2px}
 .stats span{font-size:12px;color:var(--mu)}
@@ -172,7 +172,7 @@ label.chk input{width:18px;height:18px;accent-color:var(--gold)}
 
 <section class="blk" data-sec id="histo"><div class="one"><div class="box">
   <div class="shead"><div><h2>Les forces de marché dans le temps</h2><p class="lead">Le score des 5 forces de marché (le bloc Marché du score commun) recalculé pour chaque journée passée, comparé à l'or. Le tableau montre ce que l'or a fait <b>après</b> chaque niveau de score.</p></div><div class="seg" id="hper"></div></div>
-  <div class="chartw"><svg id="hC" aria-label="Score de la jauge et or dans le temps"></svg><div class="tip" id="tip5"></div></div>
+  <div class="chartw"><svg id="hC" aria-label="Score des forces de marché et or dans le temps"></svg><div class="tip" id="tip5"></div></div>
   <div class="legend"><span><i style="background:var(--c3)"></i>Score des forces de marché (axe de gauche)</span><span><i style="background:var(--au)"></i>Or, % depuis le début (axe de droite)</span></div>
   <div class="scroll" style="margin-top:14px"><table class="mx n"><thead><tr><th>Score ce jour-là</th><th>Jours</th><th>Or 20 jours après</th><th>Hausse après 20 j</th><th>Or 60 jours après</th><th>Hausse après 60 j</th></tr></thead><tbody id="hB"></tbody></table></div>
   <p class="lead" id="hNote" style="font-size:13px"></p>
@@ -332,7 +332,7 @@ footer{padding:24px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid v
 </div></div>
 
 <style>
-.bd{display:inline-block;padding:2px 8px;border-radius:3px;font:700 10.5px/1.5 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;border:1px solid}.bd.up{color:var(--pos);border-color:color-mix(in srgb,var(--pos) 50%,transparent);background:color-mix(in srgb,var(--pos) 12%,transparent)}.bd.dn{color:var(--neg);border-color:color-mix(in srgb,var(--neg) 50%,transparent);background:color-mix(in srgb,var(--neg) 12%,transparent)}.bd.nt{color:var(--mu);border-color:var(--line)}
+.bd{display:inline-block;padding:2px 8px;border-radius:3px;font:700 11px/1.5 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;border:1px solid}.bd.up{color:var(--pos);border-color:color-mix(in srgb,var(--pos) 50%,transparent);background:color-mix(in srgb,var(--pos) 12%,transparent)}.bd.dn{color:var(--neg);border-color:color-mix(in srgb,var(--neg) 50%,transparent);background:color-mix(in srgb,var(--neg) 12%,transparent)}.bd.nt{color:var(--mu);border-color:var(--line)}
 .sigsum{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 12px}.sigsum b{font:800 26px/1 Inter,sans-serif}
 .why{color:var(--mu);font-size:12.5px;font-family:Inter,sans-serif}
 .zoom{position:absolute;top:0;right:0;z-index:4;display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--panel2);color:var(--mu);font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
@@ -356,20 +356,33 @@ section.blk{padding:12px 0 0!important;border-top:0!important}
 .gauge h1{font:800 34px/1.1 Inter,sans-serif!important;letter-spacing:.02em;text-transform:uppercase}
 .stats b,.rc .v,.card .v,.tech b{font-family:Inter,sans-serif!important;font-weight:700!important;letter-spacing:-.02em}
 .stats div{background:linear-gradient(180deg,var(--panel2),var(--panel))!important;border:1px solid var(--line);border-radius:6px!important}
-.stats span{font-size:9.5px!important;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
-.mx th{font-size:10px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.stats span{font-size:10.5px!important;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.mx th{font-size:11px!important;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
 .seg{border-radius:4px!important;padding:2px!important}.seg button{font-size:12px!important;letter-spacing:.06em;font-weight:600!important;border-radius:3px!important}
 .seg button[aria-pressed=true]{background:color-mix(in srgb,var(--gold) 16%,transparent)!important;color:var(--gold)!important;box-shadow:none!important}
 .lead{font-size:12.5px!important}
 .synth{border-radius:0 6px 6px 0!important}
 footer{margin-top:24px;padding:18px 0 0!important;border-top:1px solid var(--line)}
+
+/* ===== Finition : mobile, lisibilité ===== */
+.stats div>span:first-child{display:block;line-height:1.35}.stats div>small{display:block;line-height:1.4;margin-top:4px}
+@media(max-width:760px){
+  header.top{position:relative;display:block}
+  .brand{padding-right:52px}
+  .brand p{font-size:11.5px}
+  .topbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:10px}
+  .topbtns .tb{padding:0 4px;letter-spacing:0;font-size:10.5px;white-space:nowrap}
+  #themeBtn{position:absolute;top:10px;right:12px;width:40px;height:40px;padding:0}
+  .pghead .upd{float:none;display:inline-block;margin:0 0 8px}
+  .news a{display:inline-block;padding:7px 0}
+}
 </style>
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const cl=v=>Math.max(-1,Math.min(1,v));
-const sg=(v,d=2,u='')=>v==null||!isFinite(v)?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+u;
+const sg=(v,d=2,u='')=>v==null||!isFinite(v)?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d).replace('.',',')+u;
 const nf=v=>v==null||!isFinite(v)?'—':Math.round(v).toLocaleString('fr-CA');
 const MO=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
 const fd=s=>{const d=new Date(s+'T12:00');return d.getDate()+' '+MO[d.getMonth()]+' '+d.getFullYear()};
@@ -415,26 +428,26 @@ const ytdIdx=()=>{const y=G.dates[N()-1].slice(0,4);return Math.max(0,G.dates.fi
 function lineChart(svg,tip,get){
   const draw=()=>{
     const cfg=get();if(!cfg)return;const w=svg.clientWidth,h=svg.clientHeight;if(!w)return;
-    const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1),fmtR=v=>v.toFixed(2),xf=fd}=cfg,n=x.length;if(n<2)return;
+    const {x,L=[],R=[],zero,band,fmtL=v=>v.toFixed(1).replace('.',','),fmtR=v=>v.toFixed(2).replace('.',','),xf=fd}=cfg,n=x.length;if(n<2)return;
     const pl=R.length?48:6,pr=58,pt=34,pb=22,X=i=>pl+i/(n-1)*(w-pl-pr);
     const rng=(ss,isL)=>{let lo=Infinity,hi=-Infinity;ss.forEach(s=>s.v.forEach(v=>{if(v!=null&&isFinite(v)){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));if(!isFinite(lo)){lo=0;hi=1}if(zero&&isL){lo=Math.min(lo,0);hi=Math.max(hi,0)}if(band&&isL){lo=Math.max(Math.min(lo,0),band[0]);hi=Math.min(Math.max(hi,0),band[1])}const p=(hi-lo)*.08||1;return[lo-p,hi+p]};
     const [l0,l1]=rng(L,1),[r0,r1]=R.length?rng(R,0):[0,1];
     const YL=v=>pt+(l1-v)/(l1-l0)*(h-pt-pb),YR=v=>pt+(r1-v)/(r1-r0)*(h-pt-pb);
     const mu=css('--mu'),ln=css('--line');let g='';
     if(band)g+=`<rect x="${pl}" width="${w-pl-pr}" y="${YL(Math.min(band[1],l1))}" height="${YL(Math.max(band[0],l0))-YL(Math.min(band[1],l1))}" fill="${css('--panel2')}" opacity=".6"/>`;
-    for(let k=0;k<=4;k++){const v=l0+(l1-l0)*k/4,y=YL(v);g+=`<line x1="${pl}" x2="${w-pr}" y1="${y}" y2="${y}" stroke="${ln}" stroke-width="1"/><text x="${R.length?pl-6:w-pr+6}" y="${y+4}" font-size="10" text-anchor="${R.length?'end':'start'}" fill="${L[0]?L[0].c:mu}">${esc(fmtL(v))}</text>`}
-    if(R.length)for(let k=0;k<=4;k++){const v=r0+(r1-r0)*k/4;g+=`<text x="${w-pr+6}" y="${YR(v)+4}" font-size="10" fill="${R[0].c}">${esc(fmtR(v))}</text>`}
+    for(let k=0;k<=4;k++){const v=l0+(l1-l0)*k/4,y=YL(v);g+=`<line x1="${pl}" x2="${w-pr}" y1="${y}" y2="${y}" stroke="${ln}" stroke-width="1"/><text x="${R.length?pl-6:w-pr+6}" y="${y+4}" font-size="11" text-anchor="${R.length?'end':'start'}" fill="${L[0]?L[0].c:mu}">${esc(fmtL(v))}</text>`}
+    if(R.length)for(let k=0;k<=4;k++){const v=r0+(r1-r0)*k/4;g+=`<text x="${w-pr+6}" y="${YR(v)+4}" font-size="11" fill="${R[0].c}">${esc(fmtR(v))}</text>`}
     if(zero)g+=`<line x1="${pl}" x2="${w-pr}" y1="${YL(0)}" y2="${YL(0)}" stroke="${mu}" stroke-dasharray="3 4"/>`;
     const path=(s,Y)=>{let d='',m=false;s.v.forEach((v,i)=>{if(v==null||!isFinite(v)){m=false;return}d+=(m?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);m=true});return d};
     L.forEach(s=>{const p=path(s,L===L?YL:YL);if(s.fill&&p){const b=YL(Math.max(l0,Math.min(l1,0)));g+=`<path d="${p} L${X(n-1)} ${b} L${X(0)} ${b}Z" fill="${s.c}" opacity=".08"/>`}g+=`<path d="${p}" fill="none" stroke="${s.c}" stroke-width="${s.w||2}"/>`});
     R.forEach(s=>g+=`<path d="${path(s,YR)}" fill="none" stroke="${s.c}" stroke-width="1.6" opacity=".9"/>`);
-    const tk=Math.min(6,Math.max(2,Math.floor(w/130)));for(let k=0;k<tk;k++){const i=Math.round(k*(n-1)/(tk-1));g+=`<text x="${X(i)}" y="${h-6}" font-size="10" fill="${mu}" text-anchor="${k===0?'start':k===tk-1?'end':'middle'}">${esc(xf(x[i]))}</text>`}
+    const tk=Math.min(6,Math.max(2,Math.floor(w/130)));for(let k=0;k<tk;k++){const i=Math.round(k*(n-1)/(tk-1));g+=`<text x="${X(i)}" y="${h-6}" font-size="11" fill="${mu}" text-anchor="${k===0?'start':k===tk-1?'end':'middle'}">${esc(xf(x[i]))}</text>`}
     g+=`<line data-cx y1="${pt}" y2="${h-pb}" stroke="${mu}" stroke-dasharray="2 3" visibility="hidden"/><rect data-hit x="${pl}" y="0" width="${w-pl-pr}" height="${h}" fill="transparent"/>`;
     svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=g;
     const hit=svg.querySelector('[data-hit]'),cx=svg.querySelector('[data-cx]'),all=[...L,...R];
     const mv=e=>{const p=e.touches?e.touches[0]:e,r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(n-1,Math.round((p.clientX-r.left-pl)/(w-pl-pr)*(n-1))));
       cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.setAttribute('visibility','visible');
-      tip.innerHTML=`<div class="mu">${esc(xf(x[i]))}</div>`+all.filter(s=>!s.hideTip).map(s=>`<div><span style="color:${s.c}">●</span> ${esc(s.n)} : <b>${s.v[i]==null?'—':esc((s.f||(v=>v.toFixed(2)))(s.v[i]))}</b></div>`).join('');
+      tip.innerHTML=`<div class="mu">${esc(xf(x[i]))}</div>`+all.filter(s=>!s.hideTip).map(s=>`<div><span style="color:${s.c}">●</span> ${esc(s.n)} : <b>${s.v[i]==null?'—':esc((s.f||(v=>v.toFixed(2).replace('.',',')))(s.v[i]))}</b></div>`).join('');
       tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top=svg.closest('.chartw.big')?'70px':'36px'};
     const out=()=>{tip.style.display='none';cx.setAttribute('visibility','hidden')};
     hit.addEventListener('mousemove',mv);hit.addEventListener('touchstart',mv,{passive:true});hit.addEventListener('touchmove',mv,{passive:true});hit.addEventListener('mouseleave',out);hit.addEventListener('touchend',()=>setTimeout(out,1500));
@@ -469,7 +482,7 @@ function gauge(){
   $('gsub').textContent=CS.ok?'Score commun de l\u2019or, le même que dans le Scorecard':'Bloc Marché seulement : le détail du Scorecard n\u2019est pas encore disponible';
   if(!$('factors').children.length)$('factors').innerHTML=R.map(f=>`<div class="fr" id="f-${f.k}"><span>${f.n}<small>${f.s} : <span class="n" data-v></span></small></span><div class="track"><i></i></div><span class="n" data-s style="text-align:right"></span><span class="n" data-p style="text-align:right"></span></div>`).join('');
   R.forEach(f=>{const el=$('f-'+f.k),w=Math.abs(f.sc)*50;el.querySelector('[data-v]').textContent=f.v;const i=el.querySelector('i');i.style.left=(f.sc>=0?50:50-w)+'%';i.style.width=w+'%';i.style.background=f.sc>=0?'var(--pos)':'var(--neg)';
-    const s=el.querySelector('[data-s]');s.innerHTML=BD(f.sc>=.25?1:f.sc<=-.25?-1:0);s.className='';{const pt=GoldForces.W.mkt*f.sc/FAC.length;const q=el.querySelector('[data-p]');q.textContent=(pt>=0?'+':'−')+Math.abs(pt).toFixed(1)+' pt';q.className='n '+(pt>.2?'pos':pt<-.2?'neg':'mu')}});
+    const s=el.querySelector('[data-s]');s.innerHTML=BD(f.sc>=.25?1:f.sc<=-.25?-1:0);s.className='';{const pt=GoldForces.W.mkt*f.sc/FAC.length;const q=el.querySelector('[data-p]');q.textContent=(pt>=0?'+':'−')+Math.abs(pt).toFixed(1).replace('.',',')+' pt';q.className='n '+(pt>.2?'pos':pt<-.2?'neg':'mu')}});
   synth(R,g,CS);
   try{scorecard(CS)}catch(e){console.error(e)}
   if(typeof histo==='function'){clearTimeout(gauge.t);gauge.t=setTimeout(histo,250)}
@@ -483,12 +496,12 @@ function commonScore(){
 function synth(R,g,CS){
   const f=k=>{const x=R.find(y=>y.k===k);return x?x.raw:null},out=[],h=HZ+' jours';
   const ry=f('ry'),us=f('usd'),fe=f('fed'),co=cotFlow(N()-1),mi=f('mines'),vi=f('peur'),te=(()=>{const a=G.s.gold,i=lastIdx(a),m=sma(a,i,50);return m?(a[i]/m-1)*100:null})();
-  if(ry!=null)out.push(`Le taux réel 10 ans a ${ry>=0?'monté':'baissé'} de ${Math.abs(ry).toFixed(2)} pt en ${h}, ce qui ${ry>=0?'pèse sur':'soutient'} l\u2019or : quand les obligations protégées contre l\u2019inflation paient plus, l\u2019or, qui ne rapporte rien, attire moins.`);
-  if(us!=null)out.push(`Le dollar est ${us>=0?'en hausse':'en baisse'} de ${Math.abs(us).toFixed(1)} % sur ${h}, ${us>=0?'un vent de face':'un appui'} pour l\u2019or, qui se négocie en dollars.`);
-  if(fe!=null)out.push(`Le taux 2 ans, qui suit les attentes envers la Fed, a ${fe>=0?'monté':'baissé'} de ${Math.abs(fe).toFixed(2)} pt : le marché anticipe ${fe>=0?'moins de baisses de taux':'plus de baisses de taux'}.`);
-  if(co!=null)out.push(`Sur 4 semaines, les fonds spéculatifs ont ${co>=0?'acheté':'vendu'} l\u2019équivalent de ${Math.abs(co).toFixed(1)} % de l\u2019intérêt ouvert : selon tes données, ${co>=0?'c\u2019est plutôt favorable':'c\u2019est plutôt défavorable'} à l\u2019or, car suivre les fonds a mieux marché qu\u2019aller contre eux.`);
-  if(mi!=null)out.push(`Les mines (GDX) ${mi>=0?'font mieux':'font moins bien'} que l\u2019or de ${Math.abs(mi).toFixed(1)} % : ${mi>=0?'elles confirment le mouvement':'elles ne le confirment pas'}.`);
-  if(vi!=null)out.push(`Le VIX a ${vi>=0?'monté':'baissé'} de ${Math.abs(vi).toFixed(1)} pt : selon tes données, l\u2019or a plutôt ${vi>=0?'baissé':'monté'} dans ces conditions, parce que les investisseurs vendent souvent l\u2019or pour couvrir leurs pertes quand la peur monte.`);
+  if(ry!=null)out.push(`Le taux réel 10 ans a ${ry>=0?'monté':'baissé'} de ${Math.abs(ry).toFixed(2).replace('.',',')} pt en ${h}, ce qui ${ry>=0?'pèse sur':'soutient'} l\u2019or : quand les obligations protégées contre l\u2019inflation paient plus, l\u2019or, qui ne rapporte rien, attire moins.`);
+  if(us!=null)out.push(`Le dollar est ${us>=0?'en hausse':'en baisse'} de ${Math.abs(us).toFixed(1).replace('.',',')} % sur ${h}, ${us>=0?'un vent de face':'un appui'} pour l\u2019or, qui se négocie en dollars.`);
+  if(fe!=null)out.push(`Le taux 2 ans, qui suit les attentes envers la Fed, a ${fe>=0?'monté':'baissé'} de ${Math.abs(fe).toFixed(2).replace('.',',')} pt : le marché anticipe ${fe>=0?'moins de baisses de taux':'plus de baisses de taux'}.`);
+  if(co!=null)out.push(`Sur 4 semaines, les fonds spéculatifs ont ${co>=0?'acheté':'vendu'} l\u2019équivalent de ${Math.abs(co).toFixed(1).replace('.',',')} % de l\u2019intérêt ouvert : selon tes données, ${co>=0?'c\u2019est plutôt favorable':'c\u2019est plutôt défavorable'} à l\u2019or, car suivre les fonds a mieux marché qu\u2019aller contre eux.`);
+  if(mi!=null)out.push(`Les mines (GDX) ${mi>=0?'font mieux':'font moins bien'} que l\u2019or de ${Math.abs(mi).toFixed(1).replace('.',',')} % : ${mi>=0?'elles confirment le mouvement':'elles ne le confirment pas'}.`);
+  if(vi!=null)out.push(`Le VIX a ${vi>=0?'monté':'baissé'} de ${Math.abs(vi).toFixed(1).replace('.',',')} pt : selon tes données, l\u2019or a plutôt ${vi>=0?'baissé':'monté'} dans ces conditions, parce que les investisseurs vendent souvent l\u2019or pour couvrir leurs pertes quand la peur monte.`);
   if(te!=null)out.push(`L\u2019or est ${te>=0?'au-dessus':'en dessous'} de sa moyenne de 50 jours (${sg(te,1,' %')}).`);
   {const a=G.s.gold,i=lastIdx(a),m=sma(a,i,10);if(m)out.push(`Côté filtre : l\u2019or est ${a[i]>=m?'au-dessus':'en dessous'} de sa 10 DMA quotidienne (${sg((a[i]/m-1)*100,1,' %')}), donc ton filtre est ${a[i]>=m?'ouvert':'fermé'}.`)}
   const act=R.filter(x=>x.w),top=act.length?[...act].sort((a,b)=>Math.abs(b.sc*b.w)-Math.abs(a.sc*a.w))[0]:null;
@@ -516,7 +529,7 @@ function cmpData(){
     dv=raw.map(v=>v==null||!b2?null:(v/b2-1)*100);if(inv)dv=dv.map(v=>v==null?null:-v);f=v=>sg(v,1,' %');
   }else{
     dv=raw.slice();if(inv)dv=dv.map(v=>v==null?null:-v);
-    const u=meta.u||'',dec=isR?RAT[CK].f:(CK==='vix'||CK==='dxy'?1:2);f=v=>(inv?-v:v).toFixed(dec)+u;
+    const u=meta.u||'',dec=isR?RAT[CK].f:(CK==='vix'||CK==='dxy'?1:2);f=v=>(inv?-v:v).toFixed(dec).replace('.',',')+u;
   }
   return{x,gv,dv,meta,inv,f,gf,mode,native,pct:mode!=='dual'};
 }
@@ -531,7 +544,7 @@ function initCmp(){
   segBind($('rwin'),v=>{RW=+v;rcC()});
   cmpC=lineChart($('cmp'),$('tip'),()=>{const c=cmpData();$('inv').checked=c.inv;$('inv').disabled=c.native;
     const gold={n:'Or',v:c.gv,c:css('--au'),f:c.gf,fill:1},d={n:c.meta.n+(c.inv?' (inversé)':''),v:c.dv,c:css('--c2'),f:c.f};
-    return c.mode==='vol'?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0)+' σ'}:c.pct?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0)+' %'}:{x:c.x,L:[gold],R:[d],zero:true,fmtL:v=>v.toFixed(0)+' %',fmtR:c.f};});
+    return c.mode==='vol'?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0).replace('.',',')+' σ'}:c.pct?{x:c.x,L:[gold,d],zero:true,fmtL:v=>v.toFixed(0).replace('.',',')+' %'}:{x:c.x,L:[gold],R:[d],zero:true,fmtL:v=>v.toFixed(0).replace('.',',')+' %',fmtR:c.f};});
 }
 function updCmp(){
   $('drv').value=CK;cmpC();rcC();
@@ -544,7 +557,7 @@ function updCmp(){
 const rcC=lineChart($('rc'),$('tip2'),()=>{
   if(!G)return null;const n=N(),i0=Math.max(RW+1,n-1-CP),t=typ(CK),a=G.s.gold,b=S(CK),v=[];
   for(let i=i0;i<n;i++)v.push(corr(rets(a,'px',i-RW,i),rets(b,t,i-RW,i)));
-  return{x:G.dates.slice(i0),L:[{n:'Corrélation '+RW+' j',v,c:css('--c3'),f:v=>sg(v,2)}],zero:true,band:[-1,1],fmtL:v=>v.toFixed(1)};
+  return{x:G.dates.slice(i0),L:[{n:'Corrélation '+RW+' j',v,c:css('--c3'),f:v=>sg(v,2)}],zero:true,band:[-1,1],fmtL:v=>v.toFixed(1).replace('.',',')};
 });
 
 /* ---------- matrice ---------- */
@@ -571,13 +584,13 @@ function initCot(){
 }
 const cotC=lineChart($('cotC'),$('tip3'),()=>{
   if(!G||!G.cot)return null;const c=G.cot,L=CAT.filter(([k])=>CON[k]).map(([k,n,col])=>({n,c:css(col),v:c.dates.map((_,i)=>cotNet(k,i)),f:CU==='p'?(v=>sg(v,1,' %')):nf,w:k==='mm'?2.4:1.6}));
-  return{x:c.dates,L:L.length?L:[{n:'Aucune catégorie',v:c.dates.map(()=>0),c:css('--mu')}],zero:true,fmtL:CU==='p'?(v=>v.toFixed(0)+' %'):(v=>Math.round(v/1000)+' k')};
+  return{x:c.dates,L:L.length?L:[{n:'Aucune catégorie',v:c.dates.map(()=>0),c:css('--mu')}],zero:true,fmtL:CU==='p'?(v=>v.toFixed(0).replace('.',',')+' %'):(v=>Math.round(v/1000)+' k')};
 });
 
 /* ---------- ratios ---------- */
 function ratios(){
   $('ratC').innerHTML=Object.entries(RAT).map(([k,r])=>{const a=ratio(k),i=lastIdx(a);if(i<0)return'';const w=a.slice(Math.max(0,i-756),i+1).filter(x=>x!=null),v=a[i],lo=Math.min(...w),hi=Math.max(...w),p=pctRank(w,v),c20=chgN(a,20,'px');
-    const vv=UP[k]?UP[k][0]*sgn(c20,2):0;return`<button class="rc" data-k="${k}" aria-pressed="false"><h3 style="display:flex;justify-content:space-between;gap:8px;align-items:center">${esc(r.n)} ${BD(vv)}</h3><div class="v n">${v.toFixed(r.f)}</div><small>${esc(r.d)} · ${sg(c20,1,' %')} sur 20 jours</small><svg data-sp="${k}"></svg><div class="pbar"><i style="left:calc(${(v-lo)/(hi-lo||1)*100}% - 1px)"></i></div><small style="display:flex;justify-content:space-between;gap:6px"><span class="n">${lo.toFixed(r.f)}</span><span>${p}e centile sur 3 ans</span><span class="n">${hi.toFixed(r.f)}</span></small></button>`}).join('');
+    const vv=UP[k]?UP[k][0]*sgn(c20,2):0;return`<button class="rc" data-k="${k}" aria-pressed="false"><h3 style="display:flex;justify-content:space-between;gap:8px;align-items:center">${esc(r.n)} ${BD(vv)}</h3><div class="v n">${v.toFixed(r.f).replace('.',',')}</div><small>${esc(r.d)} · ${sg(c20,1,' %')} sur 20 jours</small><svg data-sp="${k}"></svg><div class="pbar"><i style="left:calc(${(v-lo)/(hi-lo||1)*100}% - 1px)"></i></div><small style="display:flex;justify-content:space-between;gap:6px"><span class="n">${lo.toFixed(r.f).replace('.',',')}</span><span>${p}e centile sur 3 ans</span><span class="n">${hi.toFixed(r.f).replace('.',',')}</span></small></button>`}).join('');
   const sp=()=>document.querySelectorAll('[data-sp]').forEach(s=>spark(s,ratio(s.dataset.sp).slice(-252)));sp();draws.push(sp);
   $('ratC').onclick=e=>{const b=e.target.closest('.rc');if(!b)return;CK=b.dataset.k;CI=null;store.set('drv',CK);updCmp();go('comparer')};
 }
@@ -604,14 +617,14 @@ function fx(){
 function vol(){
   const a=G.s.gold,n=N(),v=a.map((_,i)=>{if(i<21)return null;const r=rets(a,'px',i-20,i).filter(x=>x!=null);if(r.length<10)return null;const m=r.reduce((s,x)=>s+x,0)/r.length;return Math.sqrt(r.reduce((s,x)=>s+(x-m)**2,0)/(r.length-1)*252)*100});
   const i0=Math.max(0,n-757),vs=v.slice(i0),cur=vs[lastIdx(vs)],p=pctRank(vs,cur),vv=vs.filter(x=>x!=null),avg=vv.reduce((s,x)=>s+x,0)/vv.length;
-  lineChart($('volC'),$('tip4'),()=>({x:G.dates.slice(i0),L:[{n:'Volatilité 20 j',v:vs,c:css('--c4'),f:v=>v.toFixed(1)+' %',fill:1}],fmtL:v=>v.toFixed(0)+' %'}))();
-  $('volS').innerHTML=stat('Volatilité actuelle',cur.toFixed(1)+' %')+stat('Moyenne sur 3 ans',avg.toFixed(1)+' %')+stat('Rang sur 3 ans',p+'e centile')+stat('Mouvement quotidien typique',(cur/Math.sqrt(252)).toFixed(2)+' %');
+  lineChart($('volC'),$('tip4'),()=>({x:G.dates.slice(i0),L:[{n:'Volatilité 20 j',v:vs,c:css('--c4'),f:v=>v.toFixed(1).replace('.',',')+' %',fill:1}],fmtL:v=>v.toFixed(0).replace('.',',')+' %'}))();
+  $('volS').innerHTML=stat('Volatilité actuelle',cur.toFixed(1).replace('.',',')+' %')+stat('Moyenne sur 3 ans',avg.toFixed(1).replace('.',',')+' %')+stat('Rang sur 3 ans',p+'e centile')+stat('Mouvement quotidien typique',(cur/Math.sqrt(252)).toFixed(2).replace('.',',')+' %');
   const gv=G.s.gldv;if(!gv){$('gldB').textContent='Volume indisponible.';return}
   const rel=[];for(let i=n-60;i<n;i++){const w=gv.slice(i-50,i).filter(x=>x);const m=w.reduce((s,x)=>s+x,0)/w.length;rel.push(gv[i]&&m?gv[i]/m:null)}
   const mx=Math.max(...rel.filter(x=>x))||1;
-  $('gldB').innerHTML=rel.map((r,j)=>`<i class="${r>=1.5?'hi':''}" style="height:${r?r/mx*100:0}%" title="${esc(fd(G.dates[n-60+j]))} : ${r?r.toFixed(2):'—'}× la moyenne"></i>`).join('');
+  $('gldB').innerHTML=rel.map((r,j)=>`<i class="${r>=1.5?'hi':''}" style="height:${r?r/mx*100:0}%" title="${esc(fd(G.dates[n-60+j]))} : ${r?r.toFixed(2).replace('.',','):'—'}× la moyenne"></i>`).join('');
   const last=rel[rel.length-1],big=rel.filter(x=>x>=1.5).length,g5=chgN(G.s.gld||[],5,'px');
-  $('gldS').innerHTML=stat('Dernière séance',last?last.toFixed(2)+'× la moyenne':'—')+stat('Journées de gros flux (60 j)',String(big))+stat('GLD sur 5 jours',sg(g5,1,' %'),g5>=0?'pos':'neg');
+  $('gldS').innerHTML=stat('Dernière séance',last?last.toFixed(2).replace('.',',')+'× la moyenne':'—')+stat('Journées de gros flux (60 j)',String(big))+stat('GLD sur 5 jours',sg(g5,1,' %'),g5>=0?'pos':'neg');
 }
 
 /* ---------- saisonnalité ---------- */
@@ -634,7 +647,7 @@ function news(){
   const it=(D.data&&D.data.news||[]).filter(x=>(x.assets||[]).includes('xauusd')).slice(0,8);
   $('news').innerHTML=it.length?it.map(x=>`<li><b>${esc(x.title)}</b><small>${esc(x.date)} ${esc(x.time||'')} · ${esc(x.source||'')}</small>${x.summary?`<p>${esc(x.summary.length>260?x.summary.slice(0,257)+'…':x.summary)}</p>`:''}</li>`).join(''):'<li class="mu">Aucune nouvelle liée à l\u2019or dans le fil récent.</li>';
   const now=Date.now(),ev=(FF&&FF.items||[]).filter(e=>e.country==='USD'&&e.impact==='High'&&new Date(e.date).getTime()>now).slice(0,8);
-  $('evts').innerHTML=ev.length?ev.map(e=>`<div><b>${esc(new Date(e.date).toLocaleString('fr-CA',{weekday:'long',day:'numeric',hour:'2-digit',minute:'2-digit'}))}</b>${esc(e.title)}${e.forecast?` <span class="mu">(prévu ${esc(e.forecast)})</span>`:''}</div>`).join(''):'<div class="mu" style="grid-column:1/-1;font-family:Inter,sans-serif">Plus rien de majeur d\u2019ici la fin de la semaine. Le calendrier de la semaine prochaine arrive dimanche soir.</div>';
+  $('evts').innerHTML=ev.length?ev.map(e=>`<div><b>${esc(new Date(e.date).toLocaleString('fr-CA',{weekday:'long',day:'numeric',hour:'2-digit',minute:'2-digit'}))}</b>${esc(e.title)}${e.forecast?` <span class="mu">(prévu ${esc(String(e.forecast).replace(/(\d)\.(\d)/g,'$1,$2').replace(/(\d)%/g,'$1 %'))})</span>`:''}</div>`).join(''):'<div class="mu" style="grid-column:1/-1;font-family:Inter,sans-serif">Plus rien de majeur d\u2019ici la fin de la semaine. Le calendrier de la semaine prochaine arrive dimanche soir.</div>';
 }
 
 
@@ -646,9 +659,9 @@ function tech(){
   const rows=A.map(([k,n])=>{const a=G.s[k],i=lastIdx(a),v=a[i],m10=sma(a,i,10),m50=sma(a,i,50),m200=sma(a,i,200),r=rsiArr(a),K=stochK(r);
     const d=m=>m?(v/m-1)*100:null,t=m50&&m200?(v>m50&&m50>m200?['Haussière','pos']:v<m50&&m50<m200?['Baissière','neg']:['Mixte','mu']):['—','mu'];
     return{key:k,n,d10:d(m10),rsi:r[i],k:K[i],d50:d(m50),d200:d(m200),t}});
-  $('techB').innerHTML=rows.map(x=>`<tr><td>${esc(x.n)}</td><td class="${x.d10>=0?'pos':'neg'}">${x.d10==null?'—':x.d10>=0?'✓ au-dessus':'✗ en dessous'}</td><td>${sg(x.d10,1,' %')}</td><td class="${x.rsi>=70?'neg':x.rsi<=30?'pos':''}">${x.rsi==null?'—':x.rsi.toFixed(1)}</td><td class="${x.k>=80?'neg':x.k<=20?'pos':''}">${x.k==null?'—':x.k.toFixed(0)}</td><td class="${x.d50>=0?'pos':'neg'}">${sg(x.d50,1,' %')}</td><td class="${x.d200>=0?'pos':'neg'}">${sg(x.d200,1,' %')}</td><td class="${x.t[1]}">${x.t[0]}</td><td>${BD(x.d10==null?0:(x.key==='dxy'?-1:1)*(x.d10>=0?1:-1))}</td></tr>`).join('');
+  $('techB').innerHTML=rows.map(x=>`<tr><td>${esc(x.n)}</td><td class="${x.d10>=0?'pos':'neg'}">${x.d10==null?'—':x.d10>=0?'✓ au-dessus':'✗ en dessous'}</td><td>${sg(x.d10,1,' %')}</td><td class="${x.rsi>=70?'neg':x.rsi<=30?'pos':''}">${x.rsi==null?'—':x.rsi.toFixed(1).replace('.',',')}</td><td class="${x.k>=80?'neg':x.k<=20?'pos':''}">${x.k==null?'—':x.k.toFixed(0).replace('.',',')}</td><td class="${x.d50>=0?'pos':'neg'}">${sg(x.d50,1,' %')}</td><td class="${x.d200>=0?'pos':'neg'}">${sg(x.d200,1,' %')}</td><td class="${x.t[1]}">${x.t[0]}</td><td>${BD(x.d10==null?0:(x.key==='dxy'?-1:1)*(x.d10>=0?1:-1))}</td></tr>`).join('');
   const g=rows.find(x=>x.n==='Or'),u=rows.find(x=>x.n==='GDXU (×3)'),open=rows.filter(x=>x.d10>=0).length;
-  $('filtS').innerHTML=(g?stat('Or : filtre 10 DMA',g.d10>=0?'Ouvert':'Fermé',g.d10>=0?'pos':'neg'):'')+(u?stat('GDXU : filtre 10 DMA',u.d10>=0?'Ouvert':'Fermé',u.d10>=0?'pos':'neg'):'')+stat('Actifs au-dessus de leur 10 DMA',open+' sur '+rows.length)+(g?stat('RSI 14 quotidien de l\u2019or',g.rsi==null?'—':g.rsi.toFixed(1)):'');
+  $('filtS').innerHTML=(g?stat('Or : filtre 10 DMA',g.d10>=0?'Ouvert':'Fermé',g.d10>=0?'pos':'neg'):'')+(u?stat('GDXU : filtre 10 DMA',u.d10>=0?'Ouvert':'Fermé',u.d10>=0?'pos':'neg'):'')+stat('Actifs au-dessus de leur 10 DMA',open+' sur '+rows.length)+(g?stat('RSI 14 quotidien de l\u2019or',g.rsi==null?'—':g.rsi.toFixed(1).replace('.',',')):'');
 }
 
 /* ---------- la jauge dans le temps ---------- */
@@ -661,13 +674,13 @@ function histo(){
   $('hB').innerHTML=BK.map(([l,t])=>{const ix=HS.map((s,i)=>s!=null&&t(s)?i:-1).filter(i=>i>=0),a20=ix.map(i=>f20[i]).filter(v=>v!=null),a60=ix.map(i=>f60[i]).filter(v=>v!=null),m20=avg(a20),m60=avg(a60);
     return`<tr><td>${l}</td><td>${ix.length}</td><td class="${m20==null?'mu':m20>=0?'pos':'neg'}">${sg(m20,2,' %')}</td><td>${a20.length?Math.round(a20.filter(v=>v>0).length/a20.length*100)+' %':'—'}</td><td class="${m60==null?'mu':m60>=0?'pos':'neg'}">${sg(m60,2,' %')}</td><td>${a60.length?Math.round(a60.filter(v=>v>0).length/a60.length*100)+' %':'—'}</td></tr>`}).join('');
   const all20=f20.filter((v,i)=>v!=null&&HS[i]!=null);
-  $('hNote').textContent=`Pour comparer : sur toute la période, l\u2019or a fait ${sg(avg(all20),2,' %')} en moyenne sur 20 jours, et a monté ${all20.length?Math.round(all20.filter(v=>v>0).length/all20.length*100):'—'} % du temps. Les journées se chevauchent et la période ne couvre que 5 ans : c\u2019est un indice, pas une preuve. Le COT n\u2019entre dans le score qu\u2019à partir de 26 semaines d\u2019historique.`;
+  $('hNote').textContent=`Pour comparer : sur toute la période, l\u2019or a fait ${sg(avg(all20),2,' %')} en moyenne sur 20 jours, et a monté ${all20.length?Math.round(all20.filter(v=>v>0).length/all20.length*100):'—'} % du temps. Les journées se chevauchent et la période ne couvre que 5 ans : c\u2019est un indice, pas une preuve.`;
   hC();
   signals();
 }
 const hC=lineChart($('hC'),$('tip5'),()=>{
   if(!G||!HS)return null;const n=N(),i0=Math.max(60,n-1-HP),a=G.s.gold,b=valAt(a,i0);
-  return{x:G.dates.slice(i0),L:[{n:'Score',v:HS.slice(i0),c:css('--c3'),f:v=>(v>0?'+':'')+v}],R:[{n:'Or',v:a.slice(i0).map(v=>v==null?null:(v/b-1)*100),c:css('--au'),f:v=>sg(v,1,' %')}],zero:true,band:[-100,100],fmtL:v=>Math.round(v)+'',fmtR:v=>v.toFixed(0)+' %'};
+  return{x:G.dates.slice(i0),L:[{n:'Score',v:HS.slice(i0),c:css('--c3'),f:v=>(v>0?'+':'')+v}],R:[{n:'Or',v:a.slice(i0).map(v=>v==null?null:(v/b-1)*100),c:css('--au'),f:v=>sg(v,1,' %')}],zero:true,band:[-100,100],fmtL:v=>Math.round(v)+'',fmtR:v=>v.toFixed(0).replace('.',',')+' %'};
 });
 
 /* ---------- GDXU contre 3 × GDX ---------- */
@@ -677,7 +690,7 @@ const gC=lineChart($('gC'),$('tip6'),()=>{
   const bu=u[i0],bx=x[i0],U=[],X3=[],T=[];let th=1;
   for(let i=i0;i<n;i++){if(i>i0&&x[i]!=null&&valAt(x,i-1))th*=1+3*(x[i]/valAt(x,i-1)-1);U.push(u[i]==null?null:(u[i]/bu-1)*100);X3.push(x[i]==null?null:3*(x[i]/bx-1)*100);T.push((th-1)*100)}
   gC.last={U,X3,T,i0};
-  return{x:G.dates.slice(i0),L:[{n:'GDXU (réel)',v:U,c:css('--au'),f:v=>sg(v,1,' %'),w:2.4},{n:'3 × le rendement de GDX sur la période',v:X3,c:css('--c2'),f:v=>sg(v,1,' %')},{n:'3 × GDX chaque jour (théorique)',v:T,c:css('--c3'),f:v=>sg(v,1,' %')}],zero:true,fmtL:v=>v.toFixed(0)+' %'};
+  return{x:G.dates.slice(i0),L:[{n:'GDXU (réel)',v:U,c:css('--au'),f:v=>sg(v,1,' %'),w:2.4},{n:'3 × le rendement de GDX sur la période',v:X3,c:css('--c2'),f:v=>sg(v,1,' %')},{n:'3 × GDX chaque jour (théorique)',v:T,c:css('--c3'),f:v=>sg(v,1,' %')}],zero:true,fmtL:v=>v.toFixed(0).replace('.',',')+' %'};
 });
 function gdxu(){
   if(!G.s.gdxu){$('gS').innerHTML='<p class="mu">GDXU indisponible.</p>';return}
@@ -700,7 +713,7 @@ function heat(){
 /* ---------- repli et distribution ---------- */
 function repli(){
   const a=G.s.gold;let mx=-Infinity,mxI=0,worst=0,wI=0;const dd=a.map((v,i)=>{if(v==null)return null;if(v>mx){mx=v;mxI=i}const d=(v/mx-1)*100;if(d<worst){worst=d;wI=i}return d});
-  lineChart($('ddC'),$('tip7'),()=>({x:G.dates,L:[{n:'Repli',v:dd,c:css('--neg'),f:v=>sg(v,1,' %'),fill:1}],zero:true,fmtL:v=>v.toFixed(0)+' %'}))();
+  lineChart($('ddC'),$('tip7'),()=>({x:G.dates,L:[{n:'Repli',v:dd,c:css('--neg'),f:v=>sg(v,1,' %'),fill:1}],zero:true,fmtL:v=>v.toFixed(0).replace('.',',')+' %'}))();
   const cur=dd[lastIdx(dd)];
   $('ddS').innerHTML=stat('Repli actuel',sg(cur,1,' %'),cur<-.5?'neg':'pos')+stat('Sommet des 5 ans',fd(G.dates[mxI]))+stat('Séances depuis le sommet',String(N()-1-mxI))+stat('Pire repli des 5 ans',sg(worst,1,' %')+' ('+fd(G.dates[wI])+')');
 }
@@ -711,14 +724,14 @@ function distrib(){
   const last=r[r.length-1],lb=bin(last),mx=Math.max(...cnt)||1;
   $('dH').innerHTML=cnt.map((c,j)=>{const x0=lo+j*st;return`<i style="height:${c/mx*100}%;background:${j===lb?'var(--gold)':x0<0?'var(--neg)':'var(--pos)'};opacity:${j===lb?1:.7}" title="${sg(x0,2)} à ${sg(x0+st,2)} % : ${c} jours"></i>`}).join('');
   const m=r.reduce((s,v)=>s+v,0)/r.length,sd=Math.sqrt(r.reduce((s,v)=>s+(v-m)**2,0)/(r.length-1)),up=Math.max(...r),dn=Math.min(...r),big=Math.round(r.filter(v=>Math.abs(v)<=Math.abs(last)).length/r.length*100);
-  $('dS').innerHTML=stat('Dernière séance',sg(last,2,' %'),last>=0?'pos':'neg')+stat('Plus gros que',big+' % des journées')+stat('Écart-type quotidien',sd.toFixed(2)+' %')+stat('Journées à plus de ±1 %',Math.round(r.filter(v=>Math.abs(v)>1).length/r.length*100)+' %')+stat('Plus forte hausse',sg(up,2,' %')+' ('+fd(ds[r.indexOf(up)])+')','pos')+stat('Plus forte baisse',sg(dn,2,' %')+' ('+fd(ds[r.indexOf(dn)])+')','neg');
+  $('dS').innerHTML=stat('Dernière séance',sg(last,2,' %'),last>=0?'pos':'neg')+stat('Plus gros que',big+' % des journées')+stat('Écart-type quotidien',sd.toFixed(2).replace('.',',')+' %')+stat('Journées à plus de ±1 %',Math.round(r.filter(v=>Math.abs(v)>1).length/r.length*100)+' %')+stat('Plus forte hausse',sg(up,2,' %')+' ('+fd(ds[r.indexOf(up)])+')','pos')+stat('Plus forte baisse',sg(dn,2,' %')+' ('+fd(ds[r.indexOf(dn)])+')','neg');
 }
 
 
 /* ---------- pages ---------- */
 const PG=[
- ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','La jauge des 7 forces, ce qui est haussier ou baissier pour l\u2019or, et ton filtre 10 DMA.',['jauge','signaux','filtre']]]],
- ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Forces dans le temps','Le score recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
+ ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','Le score commun de l\u2019or, ses 5 forces de marché, ce qui est haussier ou baissier pour l\u2019or, et ton filtre 10 DMA.',['jauge','signaux','filtre']]]],
+ ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Forces dans le temps','Le score des 5 forces de marché recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
  ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']],['banques','Banques','Les positions des grandes banques sur l\u2019or (swap dealers du COT), chaque semaine.',['banques']]]],
  ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
  ['Statistiques',[['mois','Mois par mois','Le rendement de l\u2019or pour chaque mois depuis 5 ans.',['mois']],['repli','Repli et mouvements','La distance au sommet et la taille des mouvements quotidiens.',['repli']],['vol','Volatilité et flux','La volatilité réalisée de l\u2019or et les gros volumes dans GLD.',['vol']],['saison','Saisonnalité','Les mois et les jours de la semaine les plus forts pour l\u2019or.',['saison']]]],
@@ -752,7 +765,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){const w=document.querySelect
 /* ---------- banques ---------- */
 let BU='c';
 const swC=lineChart($('swC'),$('tip9'),()=>{if(!G||!G.cot)return null;const c=G.cot,u=(v,i)=>BU==='p'?v/c.oi[i]*100:v,f=BU==='p'?(v=>sg(v,1,' %')):nf;
-  return{x:c.dates,L:[{n:'Banques (swap dealers)',c:css('--c3'),w:2.4,f,v:c.swL.map((l,i)=>u(l-c.swS[i],i))},{n:'Fonds spéculatifs',c:css('--au'),w:1.8,f,v:c.mmL.map((l,i)=>u(l-c.mmS[i],i))}],zero:true,fmtL:BU==='p'?(v=>v.toFixed(0)+' %'):(v=>Math.round(v/1000)+' k')}});
+  return{x:c.dates,L:[{n:'Banques (swap dealers)',c:css('--c3'),w:2.4,f,v:c.swL.map((l,i)=>u(l-c.swS[i],i))},{n:'Fonds spéculatifs',c:css('--au'),w:1.8,f,v:c.mmL.map((l,i)=>u(l-c.mmS[i],i))}],zero:true,fmtL:BU==='p'?(v=>v.toFixed(0).replace('.',',')+' %'):(v=>Math.round(v/1000)+' k')}});
 const bkC=lineChart($('bkC'),$('tip8'),()=>{if(!G||!G.cot)return null;const c=G.cot;
   return{x:c.dates,L:[{n:'Acheteuses',c:css('--pos'),w:2,f:nf,v:c.swL},{n:'Vendeuses',c:css('--neg'),w:2,f:nf,v:c.swS}],fmtL:v=>Math.round(v/1000)+' k'}});
 function banks(){
@@ -773,7 +786,7 @@ const ANF=[
   {k:'usd',n:'Dollar (20 j)',f:i=>chgAt(G.s.dxy||[],i,20,'px'),fmt:v=>sg(v,1,' %')},
   {k:'mom',n:'Élan de l\u2019or (20 j)',f:i=>chgAt(G.s.gold,i,20,'px'),fmt:v=>sg(v,1,' %')},
   {k:'tend',n:'Or vs moyenne 50 j',f:i=>{const m=sma(G.s.gold,i,50),v=valAt(G.s.gold,i);return m&&v?(v/m-1)*100:null},fmt:v=>sg(v,1,' %')},
-  {k:'vix',n:'Peur (VIX)',f:i=>valAt(G.s.vix||[],i),fmt:v=>v.toFixed(1)},
+  {k:'vix',n:'Peur (VIX)',f:i=>valAt(G.s.vix||[],i),fmt:v=>v.toFixed(1).replace('.',',')},
   {k:'cot',n:'Positionnement des fonds',f:i=>cotIdx()[i],fmt:v=>Math.round(v)+'e'}];
 let ANON=store.get('anon',{ry:1,usd:1,mom:1,tend:1,vix:1,cot:1}),ANK=+store.get('ank',10),ANH=+store.get('anh',60),AN=null;
 function analog(){
@@ -798,7 +811,7 @@ const anC=lineChart($('anC'),$('tip10'),()=>{
   if(!G||!AN||!AN.length)return null;const n=N(),a=G.s.gold,H=ANH,x=Array.from({length:H+1},(_,k)=>k);
   const paths=AN.map(p=>x.map(k=>p.i+k<n&&a[p.i+k]!=null?(a[p.i+k]/a[p.i]-1)*100:null));
   const mean=x.map(k=>{const v=paths.map(q=>q[k]).filter(y=>y!=null);return v.length?v.reduce((s,y)=>s+y,0)/v.length:null});
-  return{x,xf:k=>'Jour '+k,zero:true,fmtL:v=>v.toFixed(0)+' %',L:[...paths.map((v,j)=>({n:fd(G.dates[AN[j].i]),v,c:css('--c2'),w:1,f:v=>sg(v,1,' %'),hideTip:true})),{n:'Moyenne',v:mean,c:css('--au'),w:3,f:v=>sg(v,1,' %')}]};
+  return{x,xf:k=>'Jour '+k,zero:true,fmtL:v=>v.toFixed(0).replace('.',',')+' %',L:[...paths.map((v,j)=>({n:fd(G.dates[AN[j].i]),v,c:css('--c2'),w:1,f:v=>sg(v,1,' %'),hideTip:true})),{n:'Moyenne',v:mean,c:css('--au'),w:3,f:v=>sg(v,1,' %')}]};
 });
 function initAnalog(){
   $('anF').innerHTML=ANF.map(f=>`<label class="chk"><input type="checkbox" data-af="${f.k}" ${ANON[f.k]?'checked':''}> ${esc(f.n)}</label>`).join('');
@@ -831,7 +844,7 @@ function signals(){
   if(m10)add('Ton filtre : or vs 10 DMA',sg((v/m10-1)*100,1,' %'),v>=m10?1:-1,v>=m10?'Au-dessus : ton filtre est ouvert.':'En dessous : ton filtre est fermé.');
   if(m50)add('Or vs moyenne 50 jours',sg((v/m50-1)*100,1,' %'),v>=m50?1:-1,v>=m50?'Tendance de moyen terme positive.':'Tendance de moyen terme négative.');
   if(m200)add('Or vs moyenne 200 jours',sg((v/m200-1)*100,1,' %'),v>=m200?1:-1,v>=m200?'Tendance de long terme positive.':'Tendance de long terme négative.');
-  const r=rsiArr(a)[i];if(r!=null)add('RSI 14 quotidien de l\u2019or',r.toFixed(1),r<=30?1:r>=70?-1:0,r<=30?'Survendu : un rebond est plus probable.':r>=70?'Suracheté : un repli est plus probable.':'Ni suracheté ni survendu.');
+  const r=rsiArr(a)[i];if(r!=null)add('RSI 14 quotidien de l\u2019or',r.toFixed(1).replace('.',','),r<=30?1:r>=70?-1:0,r<=30?'Survendu : un rebond est plus probable.':r>=70?'Suracheté : un repli est plus probable.':'Ni suracheté ni survendu.');
   const c=G.cot;if(c){const k=c.dates.length,mm=c.mmL.map((l,j)=>l-c.mmS[j]),d4=mm[k-1]-mm[Math.max(0,k-5)];add('Fonds spéculatifs, COT (4 semaines)',(d4>=0?'+':'−')+nf(Math.abs(d4))+' contrats',sgn(d4/c.oi[k-1]*100,1),d4>0?'Les fonds achètent : selon tes données, suivre les fonds a mieux marché que d\u2019aller contre eux.':'Les fonds vendent : selon tes données, ça va plutôt avec un or plus faible.')}
   const se=D.data&&D.data.tech&&D.data.tech.seas&&D.data.tech.seas.xauusd;if(se&&se.month){const cm=new Date().getMonth(),av=se.month[cm],w=se.monthWin[cm];add('Saisonnalité de '+MO[cm],sg(av,2,' %')+' · '+w+' %',av>=.5&&w>=55?1:av<=-.5&&w<=45?-1:0,`En moyenne, l\u2019or a fait ${sg(av,2,' %')} ce mois-ci et a monté ${w} % des années (${se.from}-${se.to}).`)}
   if(AN&&AN.length){const f=AN.map(p=>p.f20).filter(x=>x!=null),m=f.reduce((s,x)=>s+x,0)/f.length,up=Math.round(f.filter(x=>x>0).length/f.length*100);add('Périodes semblables (20 jours après)',sg(m,1,' %')+' · '+up+' %',m>=1&&up>=60?1:m<=-1&&up<=40?-1:0,`Après les ${AN.length} périodes les plus semblables, l\u2019or a fait ${sg(m,1,' %')} en moyenne et a monté ${up} % du temps.`)}
@@ -855,17 +868,19 @@ function scorecard(CS){
   if(CS.ok&&CS.x.d)CS.x.d.forEach(([t,p])=>{let q=p;if(CS.old)q=p*(/tendance|mois historiquement/i.test(t)?25/30:/fonds|foule/i.test(t)?15/20:40/50);D.push([t.charAt(0).toUpperCase()+t.slice(1),q,'Scorecard'])});
   if(CS.GF)CS.GF.parts.forEach(p=>{if(p.raw==null||Math.abs(p.pts)<.5)return;D.push([`${p.n} ${p.raw>0?p.up:p.dn} (${sg(p.raw,p.u===' %'?1:2,p.u)} en 20 séances)`,p.pts,'Gold Terminal'])});
   D.sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]));
-  $('scDrv').innerHTML=D.length?'<div style="margin-top:12px"><h3 style="margin-bottom:4px">Ce qui pèse le plus</h3>'+D.slice(0,8).map(([t,p,s])=>`<div class="drv"><span>${esc(t)} <span class="mu" style="font-size:11px">· ${s}</span></span><span class="n ${p>0?'pos':p<0?'neg':'mu'}">${(p>0?'+':'−')+Math.abs(p).toFixed(0)}</span></div>`).join('')+'</div>':'';
+  $('scDrv').innerHTML=D.length?'<div style="margin-top:12px"><h3 style="margin-bottom:4px">Ce qui pèse le plus</h3>'+D.slice(0,8).map(([t,p,s])=>`<div class="drv"><span>${esc(t)} <span class="mu" style="font-size:11px">· ${s}</span></span><span class="n ${p>0?'pos':p<0?'neg':'mu'}">${(p>0?'+':'−')+Math.abs(p).toFixed(0).replace('.',',')}</span></div>`).join('')+'</div>':'';
   $('scCmp').innerHTML=`<p>Ce score est <b>le même que dans le Scorecard</b>. Les blocs Macro, Technique et Sentiment viennent du Scorecard. Le bloc Marché vient des 5 forces du Gold Terminal, sans le COT ni la tendance, déjà comptés par le Scorecard.</p><p class="mu" style="font-size:13px">Les blocs du Scorecard sont repris de son bulletin du soir (en semaine vers 17 h 12). Pendant la journée, le Scorecard en direct peut donc différer de quelques points.</p>`;
 }
 
 /* ---------- démarrage ---------- */
 const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+/* nouvelles données : si la page reste ouverte, on vérifie toutes les 20 minutes et au retour sur l'onglet */
+let chkAt=Date.now();const chk=()=>{if(document.hidden||!G||Date.now()-chkAt<20*60e3)return;chkAt=Date.now();J('../gold.json').then(g=>{if(g&&g.asOf&&g.asOf!==G.asOf)location.reload()})};document.addEventListener('visibilitychange',chk);setInterval(chk,5*60e3);
 Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json'),J('../bulletin.json')]).then(([g,d,f,bl])=>{SCB=bl;
   if(!g||!g.dates||!g.s||!g.s.gold){$('verdict').textContent='Données en préparation';$('asof').textContent='La première collecte automatique n\u2019a pas encore fini. Reviens dans quelques minutes.';return}
   if(g.cot&&g.cot.dates){const c=g.cot,keep=c.dates.map((d,i)=>i===c.dates.length-1||(new Date(c.dates[i+1])-new Date(d))/864e5>=5);Object.keys(c).forEach(k=>{if(Array.isArray(c[k]))c[k]=c[k].filter((_,i)=>keep[i])})}
   G=g;D.data=d;FF=f;
-  $('pgUpd').textContent='Données du '+fd(G.dates[N()-1]);$('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
+  const ao=G.asOf?new Date(G.asOf):null,hm=ao&&!isNaN(ao)?ao.toLocaleTimeString('fr-CA',{hour:'numeric',minute:'2-digit'}).replace(':',' h ').replace(/\s*h\s*/,' h '):'';$('pgUpd').textContent='Mis à jour le '+fd(ao&&!isNaN(ao)?ao.toLocaleDateString('en-CA'):G.dates[N()-1])+(hm?' à '+hm:'');$('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
   run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
