@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:30:25Z",
+ "updatedAt": "2026-12-23T17:30:24Z",
  "econ": {
   "values": {
    "adp": {
@@ -21375,7 +21375,7 @@
     "rsi": 56.1,
     "mom": "bull",
     "macd": "bear+",
-    "macdHist": -4.4e-05,
+    "macdHist": -0.000044,
     "vol": "high",
     "volAnn": 4.9,
     "volPct": 88,
@@ -22625,7 +22625,7 @@
     "rsi": 47.3,
     "mom": "neutral",
     "macd": "bear+",
-    "macdHist": -8.4e-05,
+    "macdHist": -0.000084,
     "vol": "normal",
     "volAnn": 4.1,
     "volPct": 45,
@@ -40273,11 +40273,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-23T16:30:25Z",
+  "asOf": "2026-12-23T17:30:24Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le pétrole WTI −3,43 %, le bitcoin −2,54 %, le Nasdaq 100 +0,41 %, NZD/USD −0,37 %. À surveiller : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » ; « Les monnaies latino-américaines sont mitigées alors que les pressions inflationnistes persistent ».",
-   "en": "Biggest moves today: WTI oil −3.43%, bitcoin −2.54%, the Nasdaq 100 +0.41%, NZD/USD −0.37%. Watch: “U.S. stocks climb with inflation, spending data in focus”; “Latin American currencies mixed as inflation pressures persist”.",
+   "fr": "Plus fortes variations du jour : le pétrole WTI −3,49 %, le bitcoin −2,28 %, l’argent +1,03 %, le Nasdaq 100 +0,52 %. À surveiller : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » ; « Les monnaies latino-américaines sont mitigées alors que les pressions inflationnistes persistent ».",
+   "en": "Biggest moves today: WTI oil −3.49%, bitcoin −2.28%, silver +1.03%, the Nasdaq 100 +0.52%. Watch: “U.S. stocks climb with inflation, spending data in focus”; “Latin American currencies mixed as inflation pressures persist”.",
    "src": [
     [
      "Investing.com",
@@ -40291,39 +40291,44 @@
   },
   "items": {
    "xauusd": {
-    "move": "−0,35 %",
-    "fr": "L’or recule (−0,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Gold is down (−0.35%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,21 %",
+    "fr": "L’or monte (+0,21 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00).",
+    "en": "Gold is up (+0.21%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00).",
+    "src": [
+     [
+      "Investing.com : Les prix de l’or inversent leur tendance après une inflation américain",
+      "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
+     ]
+    ],
     "auto": true
    },
    "xagusd": {
-    "move": "−0,18 %",
-    "fr": "L’argent recule (−0,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−0.18%). No related headline in today’s feed.",
+    "move": "+1,03 %",
+    "fr": "L’argent monte (+1,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+1.03%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+0,41 %",
-    "fr": "Le Nasdaq 100 monte (+0,41 %). Manchettes liées : « ASML envisage de faire pression contre le projet de loi américain sur les puces IA qui ciblait Nvidia » (11 h 24) ; « Les lunettes intelligentes Meta pourraient faire l’objet d’une interdiction aux Pays-Bas en raison de réactions négatives en matière de confidentialité » (08 h 55).",
-    "en": "The Nasdaq 100 is up (+0.41%). Related headlines: “ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia” (11 h 24); “Meta smart glasses could face Dutch ban over privacy backlash” (08 h 55).",
+    "move": "+0,52 %",
+    "fr": "Le Nasdaq 100 monte (+0,52 %). Manchettes liées : « Tesla poursuivi en justice pour un accident mortel en 2025 lié à la technologie d'aide à la conduite » (12 h 00) ; « ASML envisage de faire pression contre le projet de loi américain sur les puces IA qui ciblait Nvidia » (11 h 24).",
+    "en": "The Nasdaq 100 is up (+0.52%). Related headlines: “Tesla sued over fatal 2025 crash tied to driver-assistance technology” (12 h 00); “ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia” (11 h 24).",
     "src": [
+     [
+      "Investing.com : Tesla poursuivi en justice pour un accident mortel en 2025 lié à la te",
+      "https://www.investing.com/news/stock-market-news/tesla-sued-over-fatal-2025-crash-tied-to-driverassistance-technology-5101904"
+     ],
      [
       "CNBC : ASML envisage de faire pression contre le projet de loi américain sur ",
       "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
-     ],
-     [
-      "Investing.com : Les lunettes intelligentes Meta pourraient faire l’objet d’une interdi",
-      "https://www.investing.com/news/stock-market-news/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-5102426"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "+0,12 %",
-    "fr": "Le S&P 500 monte (+0,12 %). Manchettes liées : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (11 h 09) ; « Le S&P 500 se négocierait à 3 290 – si l'on exclut tous les jours de décision de la Fed » (04 h 59).",
-    "en": "The S&P 500 is up (+0.12%). Related headlines: “U.S. stocks climb with inflation, spending data in focus” (11 h 09); “The S&P 500 would be trading at 3,290 &#x2014; if you take out all Fed decision days” (04 h 59).",
+    "move": "+0,27 %",
+    "fr": "Le S&P 500 monte (+0,27 %). Manchettes liées : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (11 h 09) ; « Le S&P 500 se négocierait à 3 290 – si l'on exclut tous les jours de décision de la Fed » (04 h 59).",
+    "en": "The S&P 500 is up (+0.27%). Related headlines: “U.S. stocks climb with inflation, spending data in focus” (11 h 09); “The S&P 500 would be trading at 3,290 &#x2014; if you take out all Fed decision days” (04 h 59).",
     "src": [
      [
       "Investing.com : Les actions américaines grimpent avec l'inflation et les données sur l",
@@ -40337,39 +40342,39 @@
     "auto": true
    },
    "us30": {
-    "move": "+0,12 %",
-    "fr": "Le Dow Jones monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is up (+0.12%). No related headline in today’s feed.",
+    "move": "+0,20 %",
+    "fr": "Le Dow Jones monte (+0,20 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is up (+0.20%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "−0,23 %",
-    "fr": "Le Russell 2000 recule (−0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is down (−0.23%). No related headline in today’s feed.",
+    "move": "−0,13 %",
+    "fr": "Le Russell 2000 recule (−0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−0.13%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,28 %",
-    "fr": "Le dollar (DXY) monte (+0,28 %). Manchettes liées : « L'indicateur d'inflation préféré de la Fed était de 3,8 % en novembre, plus élevé que prévu, ajoutant à la pression sur la Fed » (08 h 37) ; « Les rendements du Trésor ont peu changé avant les données sur l'inflation du PCE » (05 h 06).",
-    "en": "The dollar (DXY) is up (+0.28%). Related headlines: “Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed” (08 h 37); “Treasury yields are little changed ahead of PCE inflation data” (05 h 06).",
+    "move": "+0,24 %",
+    "fr": "Le dollar (DXY) monte (+0,24 %). Manchettes liées : « Les entreprises en dollars américains après des données d'inflation plus élevées que prévu » (09 h 39) ; « L'indicateur d'inflation préféré de la Fed était de 3,8 % en novembre, plus élevé que prévu, ajoutant à la pression sur la Fed » (08 h 37).",
+    "en": "The dollar (DXY) is up (+0.24%). Related headlines: “U.S. dollar firms after hotter-than-expected inflation data” (09 h 39); “Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed” (08 h 37).",
     "src": [
+     [
+      "Investing.com : Les entreprises en dollars américains après des données d'inflation pl",
+      "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948"
+     ],
      [
       "CNBC : L'indicateur d'inflation préféré de la Fed était de 3,8 % en novembre,",
       "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
-     ],
-     [
-      "CNBC : Les rendements du Trésor ont peu changé avant les données sur l'inflat",
-      "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "−3,43 %",
-    "fr": "Le pétrole WTI recule (−3,43 %). Manchettes liées : « Les stocks américains de brut et de carburant augmentent selon les dernières données hebdomadaires de l'EIA » (11 h 06) ; « Le pétrole interrompt sa hausse de cinq jours alors que Trump déclare qu'il n'a pas de plan immédiat pour attaquer l'Iran » (09 h 52).",
-    "en": "WTI oil is down (−3.43%). Related headlines: “US crude and fuel stockpiles rise in latest weekly EIA data” (11 h 06); “Oil snaps five-day rally as Trump says no immediate plan to attack Iran” (09 h 52).",
+    "move": "−3,49 %",
+    "fr": "Le pétrole WTI recule (−3,49 %). Manchettes liées : « Les stocks américains de brut et de carburant augmentent selon les dernières données hebdomadaires de l'EIA » (11 h 06) ; « Le pétrole interrompt sa hausse de cinq jours alors que Trump déclare qu'il n'a pas de plan immédiat pour attaquer l'Iran » (09 h 52).",
+    "en": "WTI oil is down (−3.49%). Related headlines: “US crude and fuel stockpiles rise in latest weekly EIA data” (11 h 06); “Oil snaps five-day rally as Trump says no immediate plan to attack Iran” (09 h 52).",
     "src": [
      [
       "Investing.com : Les stocks américains de brut et de carburant augmentent selon les der",
@@ -40383,9 +40388,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−2,54 %",
-    "fr": "Le bitcoin recule (−2,54 %). Manchettes liées : « Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la participation de Trump dans la cryptographie quelques semaines avant que les démocrates n’acquièrent le pouvoir » (09 h 53).",
-    "en": "Bitcoin is down (−2.54%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power” (09 h 53).",
+    "move": "−2,28 %",
+    "fr": "Le bitcoin recule (−2,28 %). Manchettes liées : « Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la participation de Trump dans la cryptographie quelques semaines avant que les démocrates n’acquièrent le pouvoir » (09 h 53).",
+    "en": "Bitcoin is down (−2.28%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power” (09 h 53).",
     "src": [
      [
       "CNBC : Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la part",
@@ -40402,9 +40407,9 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,15 %",
-    "fr": "USD/JPY monte (+0,15 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
-    "en": "USD/JPY is up (+0.15%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
+    "move": "+0,10 %",
+    "fr": "USD/JPY monte (+0,10 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
+    "en": "USD/JPY is up (+0.10%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
     "src": [
      [
       "Investing.com : Mizuho envisage une structure POWL pour accroître les ventes d'actions",
@@ -40418,16 +40423,16 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,24 %",
-    "fr": "USD/CAD monte (+0,24 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is up (+0.24%). No related headline in today’s feed.",
+    "move": "+0,15 %",
+    "fr": "USD/CAD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is up (+0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,33 %",
-    "fr": "GBP/USD recule (−0,33 %). Manchettes liées : « La livre sterling aujourd'hui : la livre chute alors que le dollar se renforce avant les données sur l'inflation américaine » (05 h 01).",
-    "en": "GBP/USD is down (−0.33%). Related headlines: “Sterling today: Pound slips as dollar firms before U.S. inflation data” (05 h 01).",
+    "move": "−0,34 %",
+    "fr": "GBP/USD recule (−0,34 %). Manchettes liées : « La livre sterling aujourd'hui : la livre chute alors que le dollar se renforce avant les données sur l'inflation américaine » (05 h 01).",
+    "en": "GBP/USD is down (−0.34%). Related headlines: “Sterling today: Pound slips as dollar firms before U.S. inflation data” (05 h 01).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre chute alors que le dollar se ",
@@ -40437,62 +40442,58 @@
     "auto": true
    },
    "audusd": {
-    "move": "−0,14 %",
-    "fr": "AUD/USD recule (−0,14 %). Manchettes liées : « L'australien Perpetual fait face à une action en justice contre KKR pour un accord annulé de 2,18 milliards de dollars australiens » (01 h 49) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,88% » (00 h 30).",
-    "en": "AUD/USD is down (−0.14%). Related headlines: “Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal” (01 h 49); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.88%” (00 h 30).",
-    "src": [
-     [
-      "Investing.com : L'australien Perpetual fait face à une action en justice contre KKR po",
-      "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973"
-     ],
-     [
-      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
-      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955"
-     ]
-    ],
+    "move": "−0,08 %",
+    "fr": "AUD/USD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is down (−0.08%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,33 %",
-    "fr": "USD/CHF monte (+0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.33%). No related headline in today’s feed.",
+    "move": "+0,31 %",
+    "fr": "USD/CHF monte (+0,31 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.31%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,37 %",
-    "fr": "NZD/USD recule (−0,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is down (−0.37%). No related headline in today’s feed.",
+    "move": "−0,33 %",
+    "fr": "NZD/USD recule (−0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.33%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−0,34 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,34 %). Manchettes liées : « Les actions asiatiques sont mitigées alors que les traders évaluent les restrictions américaines sur les puces et attendent l'inflation du PCE » (22 h 08) ; « ASML envisage de faire pression contre le projet de loi américain sur les puces IA qui ciblait Nvidia » (11 h 24).",
-    "en": "The SOX (chips) is down (−0.34%). Related headlines: “Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation” (22 h 08); “ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia” (11 h 24).",
+    "move": "−0,17 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,17 %). Manchettes liées : « ASML envisage de faire pression contre le projet de loi américain sur les puces IA qui ciblait Nvidia » (11 h 24) ; « Trump ne sait pas s'il signera le projet de loi sur le contrôle des exportations de puces IA » (11 h 04).",
+    "en": "The SOX (chips) is down (−0.17%). Related headlines: “ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia” (11 h 24); “Trump leaves open whether he’ll sign AI chip export control bill” (11 h 04).",
     "src": [
-     [
-      "Investing.com : Les actions asiatiques sont mitigées alors que les traders évaluent le",
-      "https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930"
-     ],
      [
       "CNBC : ASML envisage de faire pression contre le projet de loi américain sur ",
       "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+     ],
+     [
+      "CNBC : Trump ne sait pas s'il signera le projet de loi sur le contrôle des ex",
+      "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "+0,05 %",
-    "fr": "Le GDX (mines d’or) est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GDX (gold miners) is flat (+0.05%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,56 %",
+    "fr": "Le GDX (mines d’or) monte (+0,56 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00).",
+    "en": "GDX (gold miners) is up (+0.56%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00).",
+    "src": [
+     [
+      "Investing.com : Les prix de l’or inversent leur tendance après une inflation américain",
+      "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
+     ]
+    ],
     "auto": true
    },
    "eurcad": {
-    "move": "0,00 %",
-    "fr": "EUR/CAD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is flat (0.00%). No related headline in today’s feed.",
+    "move": "−0,10 %",
+    "fr": "EUR/CAD recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is down (−0.10%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40509,9 +40510,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,06 %",
-    "fr": "EUR/JPY recule (−0,06 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
-    "en": "EUR/JPY is down (−0.06%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
+    "move": "−0,12 %",
+    "fr": "EUR/JPY recule (−0,12 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
+    "en": "EUR/JPY is down (−0.12%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
     "src": [
      [
       "Investing.com : Mizuho envisage une structure POWL pour accroître les ventes d'actions",
@@ -40525,40 +40526,27 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,11 %",
-    "fr": "EUR/CHF recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is down (−0.11%). No related headline in today’s feed.",
+    "move": "−0,14 %",
+    "fr": "EUR/CHF recule (−0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.14%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,07 %",
-    "fr": "EUR/AUD recule (−0,07 %). Manchettes liées : « L'australien Perpetual fait face à une action en justice contre KKR pour un accord annulé de 2,18 milliards de dollars australiens » (01 h 49) ; « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,88% » (00 h 30).",
-    "en": "EUR/AUD is down (−0.07%). Related headlines: “Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal” (01 h 49); “Australia stocks higher at close of trade; S&P/ASX 200 up 0.88%” (00 h 30).",
-    "src": [
-     [
-      "Investing.com : L'australien Perpetual fait face à une action en justice contre KKR po",
-      "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973"
-     ],
-     [
-      "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
-      "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955"
-     ]
-    ],
+    "move": "−0,12 %",
+    "fr": "EUR/AUD recule (−0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.12%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,20 %",
-    "fr": "GBP/AUD recule (−0,20 %). Manchettes liées : « La livre sterling aujourd'hui : la livre chute alors que le dollar se renforce avant les données sur l'inflation américaine » (05 h 01) ; « L'australien Perpetual fait face à une action en justice contre KKR pour un accord annulé de 2,18 milliards de dollars australiens » (01 h 49).",
-    "en": "GBP/AUD is down (−0.20%). Related headlines: “Sterling today: Pound slips as dollar firms before U.S. inflation data” (05 h 01); “Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal” (01 h 49).",
+    "move": "−0,25 %",
+    "fr": "GBP/AUD recule (−0,25 %). Manchettes liées : « La livre sterling aujourd'hui : la livre chute alors que le dollar se renforce avant les données sur l'inflation américaine » (05 h 01).",
+    "en": "GBP/AUD is down (−0.25%). Related headlines: “Sterling today: Pound slips as dollar firms before U.S. inflation data” (05 h 01).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre chute alors que le dollar se ",
       "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060"
-     ],
-     [
-      "Investing.com : L'australien Perpetual fait face à une action en justice contre KKR po",
-      "https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973"
      ]
     ],
     "auto": true
