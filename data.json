@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:30:46Z",
+ "updatedAt": "2026-12-23T21:30:47Z",
  "econ": {
   "values": {
    "adp": {
@@ -21375,7 +21375,7 @@
     "rsi": 55.5,
     "mom": "bull",
     "macd": "bear+",
-    "macdHist": -8.8e-05,
+    "macdHist": -0.000088,
     "vol": "high",
     "volAnn": 4.9,
     "volPct": 88,
@@ -36793,7 +36793,7 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-22T21:30:40Z",
+  "asOf": "2026-12-23T21:30:47Z",
   "bankcalls": [
    {
     "bank": "ING",
@@ -38161,6 +38161,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2026-12-23",
+    "session": "ny",
+    "auto": true,
+    "title": "Journée du 23 décembre : le pétrole WTI −3,64 %",
+    "title_en": "December 23: WTI oil −3.64%",
+    "body": "Bilan automatique de la journée (variations depuis la clôture d’hier). Plus fortes variations du jour : le pétrole WTI −3,64 %, le bitcoin −2,31 %, l’argent +1,95 %, le SOX (semi-conducteurs) +1,75 %. À surveiller : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » ; « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. ». Grosses manchettes : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » (CNBC) ; « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. » (CNBC) ; « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (Investing.com).",
+    "body_en": "Automatic daily summary (changes since yesterday’s close). Biggest moves today: WTI oil −3.64%, bitcoin −2.31%, silver +1.95%, the SOX (chips) +1.75%. Watch: “10-year Treasury yield rises above 5.03% as inflation remains elevated”; “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand”. Top headlines: “10-year Treasury yield rises above 5.03% as inflation remains elevated” (CNBC); “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand” (CNBC); “U.S. stocks climb with inflation, spending data in focus” (Investing.com).",
+    "sections": {
+     "indices": {
+      "fr": "Le Nasdaq 100 +1,22 %, le S&P 500 +0,82 %, le Dow Jones +0,65 %, le Russell 2000 +0,45 %, le SOX (semi-conducteurs) +1,75 %.",
+      "en": "The Nasdaq 100 +1.22%, the S&P 500 +0.82%, the Dow +0.65%, the Russell 2000 +0.45%, the SOX (chips) +1.75%."
+     },
+     "metals": {
+      "fr": "L’or +0,83 %, l’argent +1,95 %, le GDX (mines d’or) +1,49 %.",
+      "en": "Gold +0.83%, silver +1.95%, GDX (gold miners) +1.49%."
+     },
+     "forex": {
+      "fr": "Le dollar (DXY) +0,19 %, EUR/USD −0,25 %, USD/JPY +0,09 %, GBP/USD −0,28 %, USD/CAD +0,15 %, AUD/USD +0,06 %.",
+      "en": "The dollar (DXY) +0.19%, EUR/USD −0.25%, USD/JPY +0.09%, GBP/USD −0.28%, USD/CAD +0.15%, AUD/USD +0.06%."
+     },
+     "crypto": {
+      "fr": "Le bitcoin −2,31 %.",
+      "en": "Bitcoin −2.31%."
+     },
+     "energy": {
+      "fr": "Le pétrole WTI −3,64 %.",
+      "en": "WTI oil −3.64%."
+     }
+    },
+    "sources": [
+     "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+     "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+     "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634"
+    ]
+   },
    {
     "date": "2026-12-22",
     "session": "ny",
@@ -40273,11 +40309,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-23T20:30:46Z",
+  "asOf": "2026-12-23T21:30:47Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le pétrole WTI −3,37 %, le bitcoin −1,73 %, l’argent +1,63 %, le SOX (semi-conducteurs) +0,93 %. À surveiller : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » ; « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. ».",
-   "en": "Biggest moves today: WTI oil −3.37%, bitcoin −1.73%, silver +1.63%, the SOX (chips) +0.93%. Watch: “10-year Treasury yield rises above 5.03% as inflation remains elevated”; “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand”.",
+   "fr": "Plus fortes variations du jour : le pétrole WTI −3,64 %, le bitcoin −2,31 %, l’argent +1,95 %, le SOX (semi-conducteurs) +1,75 %. À surveiller : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » ; « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. ».",
+   "en": "Biggest moves today: WTI oil −3.64%, bitcoin −2.31%, silver +1.95%, the SOX (chips) +1.75%. Watch: “10-year Treasury yield rises above 5.03% as inflation remains elevated”; “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand”.",
    "src": [
     [
      "CNBC",
@@ -40291,9 +40327,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "+0,66 %",
-    "fr": "L’or monte (+0,66 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00).",
-    "en": "Gold is up (+0.66%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00).",
+    "move": "+0,83 %",
+    "fr": "L’or monte (+0,83 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00).",
+    "en": "Gold is up (+0.83%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00).",
     "src": [
      [
       "Investing.com : Les prix de l’or inversent leur tendance après une inflation américain",
@@ -40303,56 +40339,65 @@
     "auto": true
    },
    "xagusd": {
-    "move": "+1,63 %",
-    "fr": "L’argent monte (+1,63 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+1.63%). No related headline in today’s feed.",
+    "move": "+1,95 %",
+    "fr": "L’argent monte (+1,95 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+1.95%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+0,92 %",
-    "fr": "Le Nasdaq 100 monte (+0,92 %). Manchettes liées : « Tesla livre le premier Cybercab à un acheteur privé » (15 h 17) ; « Meta en tête de la liste des meilleurs choix technologiques de Citi pour 2027, aux côtés de ces actions sous le radar » (14 h 51).",
-    "en": "The Nasdaq 100 is up (+0.92%). Related headlines: “Tesla delivers first Cybercab to private buyer” (15 h 17); “Meta headlines Citi&#x2019;s list of top tech picks for 2027 &#x2014;&#xa0;alongside these under-the-radar stocks” (14 h 51).",
+    "move": "+1,22 %",
+    "fr": "Le Nasdaq 100 monte (+1,22 %). Manchettes liées : « Pourquoi les actions NVIDIA rebondissent-elles aujourd’hui ? » (15 h 25) ; « Tesla livre le premier Cybercab à un acheteur privé » (15 h 17).",
+    "en": "The Nasdaq 100 is up (+1.22%). Related headlines: “Why is NVIDIA stock rallying today?” (15 h 25); “Tesla delivers first Cybercab to private buyer” (15 h 17).",
     "src": [
+     [
+      "Investing.com : Pourquoi les actions NVIDIA rebondissent-elles aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825"
+     ],
      [
       "Investing.com : Tesla livre le premier Cybercab à un acheteur privé",
       "https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820"
-     ],
-     [
-      "MarketWatch : Meta en tête de la liste des meilleurs choix technologiques de Citi po",
-      "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "+0,60 %",
-    "fr": "Le S&P 500 monte (+0,60 %). Manchettes liées : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (11 h 09) ; « Pourquoi l’histoire donne au marché boursier 74,1 % de chances de remonter en 2027 » (12 h 36).",
-    "en": "The S&P 500 is up (+0.60%). Related headlines: “U.S. stocks climb with inflation, spending data in focus” (11 h 09); “Why history gives the stock market a 74.1% chance of rising again in 2027” (12 h 36).",
+    "move": "+0,82 %",
+    "fr": "Le S&P 500 monte (+0,82 %). Manchettes liées : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (11 h 09) ; « La bourse ferme-t-elle tôt demain pour le réveillon de Noël ? Qu'est-ce qui est ouvert le jour de Noël ? » (16 h 22).",
+    "en": "The S&P 500 is up (+0.82%). Related headlines: “U.S. stocks climb with inflation, spending data in focus” (11 h 09); “Does the stock market close early tomorrow for Christmas Eve? What&#x2019;s open on Christmas Day?” (16 h 22).",
     "src": [
      [
       "Investing.com : Les actions américaines grimpent avec l'inflation et les données sur l",
       "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634"
      ],
      [
-      "MarketWatch : Pourquoi l’histoire donne au marché boursier 74,1 % de chances de remo",
-      "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
+      "MarketWatch : La bourse ferme-t-elle tôt demain pour le réveillon de Noël ? Qu'est-c",
+      "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "+0,48 %",
-    "fr": "Le Dow Jones monte (+0,48 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is up (+0.48%). No related headline in today’s feed.",
+    "move": "+0,65 %",
+    "fr": "Le Dow Jones monte (+0,65 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is up (+0.65%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "+0,25 %",
-    "fr": "Le Russell 2000 monte (+0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is up (+0.25%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,45 %",
+    "fr": "Le Russell 2000 monte (+0,45 %). Manchettes liées : « Actions de détail des fêtes : sélections de valeur Revolve, Buckle et petites capitalisations examinées » (15 h 35) ; « Comparaison des ETF à petite capitalisation : coûts, rendements et perspectives 2027 » (15 h 30).",
+    "en": "The Russell 2000 is up (+0.45%). Related headlines: “Holiday retail stocks: Revolve, Buckle, and small-cap value picks screened” (15 h 35); “Small-cap ETF comparison: costs, returns, and 2027 outlook” (15 h 30).",
+    "src": [
+     [
+      "Investing.com : Actions de détail des fêtes : sélections de valeur Revolve, Buckle et ",
+      "https://www.investing.com/news/stock-market-news/holiday-retail-stocks-revolve-buckle-and-smallcap-value-picks-screened-93CH-5102837"
+     ],
+     [
+      "Investing.com : Comparaison des ETF à petite capitalisation : coûts, rendements et per",
+      "https://www.investing.com/news/stock-market-news/smallcap-etf-comparison-costs-returns-and-2027-outlook-93CH-5102830"
+     ]
+    ],
     "auto": true
    },
    "usd": {
@@ -40372,9 +40417,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "−3,37 %",
-    "fr": "Le pétrole WTI recule (−3,37 %). Manchettes liées : « Les stocks américains de brut et de carburant augmentent selon les dernières données hebdomadaires de l'EIA » (11 h 06) ; « Le pétrole interrompt sa hausse de cinq jours alors que Trump déclare qu'il n'a pas de plan immédiat pour attaquer l'Iran » (09 h 52).",
-    "en": "WTI oil is down (−3.37%). Related headlines: “US crude and fuel stockpiles rise in latest weekly EIA data” (11 h 06); “Oil snaps five-day rally as Trump says no immediate plan to attack Iran” (09 h 52).",
+    "move": "−3,64 %",
+    "fr": "Le pétrole WTI recule (−3,64 %). Manchettes liées : « Les stocks américains de brut et de carburant augmentent selon les dernières données hebdomadaires de l'EIA » (11 h 06) ; « Le pétrole interrompt sa hausse de cinq jours alors que Trump déclare qu'il n'a pas de plan immédiat pour attaquer l'Iran » (09 h 52).",
+    "en": "WTI oil is down (−3.64%). Related headlines: “US crude and fuel stockpiles rise in latest weekly EIA data” (11 h 06); “Oil snaps five-day rally as Trump says no immediate plan to attack Iran” (09 h 52).",
     "src": [
      [
       "Investing.com : Les stocks américains de brut et de carburant augmentent selon les der",
@@ -40388,9 +40433,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,73 %",
-    "fr": "Le bitcoin recule (−1,73 %). Manchettes liées : « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. » (12 h 48) ; « Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la participation de Trump dans la cryptographie quelques semaines avant que les démocrates n’acquièrent le pouvoir » (09 h 53).",
-    "en": "Bitcoin is down (−1.73%). Related headlines: “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand” (12 h 48); “UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power” (09 h 53).",
+    "move": "−2,31 %",
+    "fr": "Le bitcoin recule (−2,31 %). Manchettes liées : « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. » (12 h 48) ; « Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la participation de Trump dans la cryptographie quelques semaines avant que les démocrates n’acquièrent le pouvoir » (09 h 53).",
+    "en": "Bitcoin is down (−2.31%). Related headlines: “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand” (12 h 48); “UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power” (09 h 53).",
     "src": [
      [
       "CNBC : Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2",
@@ -40411,9 +40456,9 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,10 %",
-    "fr": "USD/JPY monte (+0,10 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
-    "en": "USD/JPY is up (+0.10%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
+    "move": "+0,09 %",
+    "fr": "USD/JPY monte (+0,09 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
+    "en": "USD/JPY is up (+0.09%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
     "src": [
      [
       "Investing.com : Mizuho envisage une structure POWL pour accroître les ventes d'actions",
@@ -40427,9 +40472,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,13 %",
-    "fr": "USD/CAD monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is up (+0.13%). No related headline in today’s feed.",
+    "move": "+0,15 %",
+    "fr": "USD/CAD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is up (+0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40441,9 +40486,9 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,03 %",
-    "fr": "AUD/USD est stable (+0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is flat (+0.03%). No related headline in today’s feed.",
+    "move": "+0,06 %",
+    "fr": "AUD/USD monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -40462,25 +40507,25 @@
     "auto": true
    },
    "sox": {
-    "move": "+0,93 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+0,93 %). Manchettes liées : « Gerstner d'Altimeter a recommencé à acheter Nvidia et CoreWeave après que les actions soient devenues « trop bon marché pour être ignorées » » (13 h 50) ; « La Chine exclusive envisage des restrictions plus larges sur les exportations de terres rares dans le cadre de la confrontation sur la facture américaine des puces, selon des sources » (13 h 42).",
-    "en": "The SOX (chips) is up (+0.93%). Related headlines: “Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’” (13 h 50); “Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say” (13 h 42).",
+    "move": "+1,75 %",
+    "fr": "Le SOX (semi-conducteurs) monte (+1,75 %). Manchettes liées : « Pourquoi les actions NVIDIA rebondissent-elles aujourd’hui ? » (15 h 25) ; « Gerstner d'Altimeter a recommencé à acheter Nvidia et CoreWeave après que les actions soient devenues « trop bon marché pour être ignorées » » (13 h 50).",
+    "en": "The SOX (chips) is up (+1.75%). Related headlines: “Why is NVIDIA stock rallying today?” (15 h 25); “Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’” (13 h 50).",
     "src": [
+     [
+      "Investing.com : Pourquoi les actions NVIDIA rebondissent-elles aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825"
+     ],
      [
       "CNBC : Gerstner d'Altimeter a recommencé à acheter Nvidia et CoreWeave après ",
       "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
-     ],
-     [
-      "Investing.com : La Chine exclusive envisage des restrictions plus larges sur les expor",
-      "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "+1,66 %",
-    "fr": "Le GDX (mines d’or) monte (+1,66 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00) ; « Les mineurs de terres rares américains se mobilisent après un rapport de Reuters sur les restrictions aux exportations chinoises » (13 h 48).",
-    "en": "GDX (gold miners) is up (+1.66%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00); “US rare earth miners rally after Reuters report on China export curbs” (13 h 48).",
+    "move": "+1,49 %",
+    "fr": "Le GDX (mines d’or) monte (+1,49 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00) ; « Les mineurs de terres rares américains se mobilisent après un rapport de Reuters sur les restrictions aux exportations chinoises » (13 h 48).",
+    "en": "GDX (gold miners) is up (+1.49%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00); “US rare earth miners rally after Reuters report on China export curbs” (13 h 48).",
     "src": [
      [
       "Investing.com : Les prix de l’or inversent leur tendance après une inflation américain",
@@ -40494,23 +40539,23 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,08 %",
-    "fr": "EUR/CAD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,06 %",
+    "fr": "EUR/CAD recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is down (−0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,10 %",
-    "fr": "EUR/GBP monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is up (+0.10%). No related headline in today’s feed.",
+    "move": "+0,08 %",
+    "fr": "EUR/GBP monte (+0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is up (+0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,08 %",
-    "fr": "EUR/JPY recule (−0,08 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
-    "en": "EUR/JPY is down (−0.08%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
+    "move": "−0,10 %",
+    "fr": "EUR/JPY recule (−0,10 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
+    "en": "EUR/JPY is down (−0.10%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
     "src": [
      [
       "Investing.com : Mizuho envisage une structure POWL pour accroître les ventes d'actions",
@@ -40524,23 +40569,23 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,19 %",
-    "fr": "EUR/CHF recule (−0,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is down (−0.19%). No related headline in today’s feed.",
+    "move": "−0,20 %",
+    "fr": "EUR/CHF recule (−0,20 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.20%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,21 %",
-    "fr": "EUR/AUD recule (−0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.21%). No related headline in today’s feed.",
+    "move": "−0,24 %",
+    "fr": "EUR/AUD recule (−0,24 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.24%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,32 %",
-    "fr": "GBP/AUD recule (−0,32 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is down (−0.32%). No related headline in today’s feed.",
+    "move": "−0,34 %",
+    "fr": "GBP/AUD recule (−0,34 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is down (−0.34%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
