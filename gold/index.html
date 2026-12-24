@@ -322,6 +322,57 @@ footer{padding:24px 0 40px;color:var(--mu);font-size:13px;border-top:1px solid v
     <div class="seas" id="wk" style="margin-top:12px"></div><h3 style="margin:22px 0 0">Résumé de la saisonnalité</h3><div class="stats two-s" id="seasSum"></div></div>
 </div></section>
 
+
+<style>
+.mon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,640px),1fr));gap:14px}
+.mon .box{padding:14px 14px 8px}
+.mt{width:100%;border-collapse:collapse;font-size:13px}
+.mt th,.mt td{padding:5px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.mt th:first-child,.mt td:first-child{text-align:left}
+.mt th{color:var(--mu);font:600 10.5px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.mt td{font-family:"JetBrains Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.mt td:first-child{font-family:Inter,system-ui,sans-serif;font-weight:600}
+.mt tbody tr:hover{background:var(--panel2)}
+.mt .rg{position:relative;display:inline-block;width:70px;height:6px;border-radius:3px;background:var(--panel2);vertical-align:middle}
+.mt .rg i{position:absolute;top:-3px;width:3px;height:12px;border-radius:2px;background:var(--au)}
+.mt svg{width:84px;height:22px;vertical-align:middle;display:block;margin-left:auto}
+.mt .eff{font:600 10.5px Inter,sans-serif;letter-spacing:.06em}
+.mt .eff.up{color:var(--pos)}.mt .eff.dn{color:var(--neg)}
+.montop{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.montop div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.montop span{display:block;font:600 10.5px/1.3 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}
+.montop b{display:block;font:700 22px/1.2 "JetBrains Mono",ui-monospace,monospace;margin-top:4px}
+.montop em{font:500 13px "JetBrains Mono",ui-monospace,monospace;font-style:normal}
+@media(max-width:560px){.mt [data-w]{display:none}.montop{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.montop div{padding:7px 8px}.montop span{font-size:10px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.montop b{font-size:15px}.montop em{font-size:11.5px}.mt .hm{display:none}.mt{font-size:12px}.mt th,.mt td{padding:5px 4px}}
+</style>
+<section class="blk" data-sec id="ecran"><div class="one">
+  <div class="montop" id="monTop"></div>
+  <div class="mon" id="monG"></div>
+  <p class="lead" id="monNote" style="margin-top:12px"></p>
+</div></section>
+
+<section class="blk" data-sec id="courbe"><div class="one" style="display:grid;gap:16px"><div class="box">
+  <div class="shead"><div><h2>Courbe des contrats à terme de l'or</h2><p class="lead">Le prix de l'or pour chaque mois de livraison au COMEX. Normalement, les mois éloignés coûtent plus cher (le <b>contango</b>) : la différence paie l'intérêt et l'entreposage. Si l'écart devient plus petit que les taux d'intérêt, ou si la courbe s'inverse (la <b>backwardation</b>), c'est que l'or physique est recherché tout de suite.</p></div><div class="seg" id="cvCmp"></div></div>
+  <div class="chartw"><svg id="cvC" aria-label="Courbe des contrats à terme de l'or"></svg><div class="tip" id="tipCv"></div></div>
+  <div class="legend" id="cvLeg"></div>
+  <div class="stats" id="cvS"></div>
+</div><div class="box">
+  <h3>Chaque contrat</h3>
+  <div class="scroll"><table class="mx n"><thead><tr><th>Contrat</th><th>Livraison</th><th>Prix</th><th>Écart avec le 1er</th><th>Écart annualisé</th><th>Taux du Trésor</th><th>Différence</th><th class="hm">Variation 1 sem.</th></tr></thead><tbody id="cvB"></tbody></table></div>
+  <p class="lead" id="cvNote" style="margin-top:10px"></p>
+</div></div></section>
+
+<section class="blk" data-sec id="juste"><div class="one" style="display:grid;gap:16px"><div class="box">
+  <div class="shead"><div><h2>L'or face au taux réel 10 ans</h2><p class="lead">Le taux réel (taux des obligations protégées contre l'inflation) est le coût de garder de l'or, qui ne paie pas d'intérêt. L'échelle du taux est <b>inversée</b> : quand la ligne violette monte, le taux réel baisse, ce qui aide normalement l'or.</p></div><div class="seg" id="jsPer"></div></div>
+  <div class="chartw"><svg id="jsC" aria-label="Or et taux réel 10 ans inversé"></svg><div class="tip" id="tipJs"></div></div>
+  <div class="legend" id="jsLeg"></div>
+</div><div class="box">
+  <div class="shead"><div><h2>Juste valeur selon le taux réel</h2><p class="lead">On calcule le prix que l'or « devrait » avoir selon le taux réel, d'après leur lien sur la période choisie. L'écart montre si l'or est cher ou pas cher par rapport aux taux. Regarde le R² : plus il est bas, moins le taux réel explique l'or et moins cet écart veut dire quelque chose.</p></div><div class="seg" id="jsWin"></div></div>
+  <div class="chartw"><svg id="jsR" aria-label="Écart entre l'or et sa juste valeur"></svg><div class="tip" id="tipJr"></div></div>
+  <div class="legend" id="jrLeg"></div>
+  <div class="stats" id="jsS"></div>
+</div></div></section>
+
 <section class="blk" data-sec id="nouvelles"><div class="one" style="display:grid;gap:16px">
   <div class="box"><h2>À surveiller cette semaine</h2><p class="lead">Annonces USD à fort impact, celles qui font le plus bouger l'or.</p><div class="evg n" id="evts" style="margin-top:12px"></div>
     <p style="margin:14px 0 0"><a href="https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html" style="color:var(--gold);font-weight:600">Probabilités de la Fed sur CME FedWatch →</a></p></div>
@@ -727,13 +778,120 @@ function distrib(){
   $('dS').innerHTML=stat('Dernière séance',sg(last,2,' %'),last>=0?'pos':'neg')+stat('Plus gros que',big+' % des journées')+stat('Écart-type quotidien',sd.toFixed(2).replace('.',',')+' %')+stat('Journées à plus de ±1 %',Math.round(r.filter(v=>Math.abs(v)>1).length/r.length*100)+' %')+stat('Plus forte hausse',sg(up,2,' %')+' ('+fd(ds[r.indexOf(up)])+')','pos')+stat('Plus forte baisse',sg(dn,2,' %')+' ('+fd(ds[r.indexOf(dn)])+')','neg');
 }
 
+/* ---------- écran de surveillance (style BTMM) ---------- */
+const MON=[
+ ['Métaux',[['gold','Or (GC)',2],['silver','Argent (SI)',2],['plat','Platine',1],['copper','Cuivre',3],['r:gs','Or / argent',1]]],
+ ['Dollar et devises',[['dxy','Dollar (DXY)',2],['eur','EUR/USD',4],['cad','USD/CAD',4],['jpy','USD/JPY',2]]],
+ ['Taux américains',[['y3m','3 mois',2],['y2','2 ans',2],['y10','10 ans',2],['ry10','Réel 10 ans',2],['be10','Point mort 10 ans',2]]],
+ ['Actions et risque',[['spx','S&P 500',0],['ndx','Nasdaq 100',0],['vix','VIX',2],['gvz','GVZ (vol. de l\u2019or)',2],['btc','Bitcoin',0]]],
+ ['Mines et FNB',[['gdx','GDX',2],['gdxj','GDXJ',2],['gdxu','GDXU',2],['gld','GLD',2],['tlt','TLT',2]]],
+ ['Énergie',[['oil','Pétrole WTI',2]]]];
+const RATE_K=new Set(['y3m','y6m','y1','y2','y10','ry5','ry10','be10']);
+function monSer(k){return k.startsWith('r:')?ratio(k.slice(2)):(G.s[k]||null)}
+function monChg(a,n,rate){const v=chgN(a,n,rate?'rate':'px');return v==null?null:rate?v*100:v}
+function monCell(v,rate){if(v==null)return '<td>—</td>';const c=Math.abs(v)<(rate?.5:.005)?'':v>0?'pos':'neg';return `<td class="${c}">${rate?sg(v,0,' pb'):sg(v,2,' %')}</td>`}
+function monSpark(a){const n=63,v=a.slice(-n),f=v.filter(x=>x!=null);if(f.length<2)return '';const lo=Math.min(...f),hi=Math.max(...f),w=84,h=22;let d='';v.forEach((x,i)=>{if(x==null)return;d+=(d?'L':'M')+(i/(v.length-1)*w).toFixed(1)+' '+(2+(hi-x)/(hi-lo||1)*(h-4)).toFixed(1)});const up=f[f.length-1]>=f[0];return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="${up?'var(--pos)':'var(--neg)'}" stroke-width="1.5"/></svg>`}
+function ecran(){
+  const yi=ytdIdx(),i1=N()-1;
+  const row=([k,nm,dp])=>{const a=monSer(k);if(!a)return '';const li=lastIdx(a);if(li<0||i1-li>7)return '';const rate=RATE_K.has(k),last=a[li];
+    const w=a.slice(Math.max(0,li-251),li+1).filter(x=>x!=null),lo=Math.min(...w),hi=Math.max(...w),pos=hi>lo?(last-lo)/(hi-lo)*100:50;
+    const yp=valAt(a,yi),ytd=yp==null?null:rate?(last-yp)*100:(last/yp-1)*100;
+    const c1=monChg(a,1,rate),u=UP[k]&&UP[k][0]&&c1&&Math.abs(c1)>=(rate?2:0.2)?Math.sign(c1)*UP[k][0]:0;
+    return `<tr><td>${esc(nm)}</td><td>${rate?last.toFixed(dp).replace('.',',')+' %':last.toLocaleString('fr-CA',{minimumFractionDigits:dp,maximumFractionDigits:dp})}</td>${monCell(c1,rate)}${monCell(monChg(a,5,rate),rate).replace('<td','<td data-w')}${monCell(monChg(a,21,rate),rate)}<td class="hm ${ytd==null?'':ytd>0?'pos':'neg'}">${ytd==null?'—':rate?sg(ytd,0,' pb'):sg(ytd,1,' %')}</td><td class="hm"><span class="rg" title="Plus bas 52 sem. ${lo.toFixed(dp).replace('.',',')} · plus haut ${hi.toFixed(dp).replace('.',',')}"><i style="left:calc(${pos.toFixed(0)}% - 1.5px)"></i></span></td><td class="hm">${monSpark(a.slice(0,li+1))}</td><td class="eff ${u>0?'up':u<0?'dn':''}">${u>0?'Haussier':u<0?'Baissier':'·'}</td></tr>`};
+  $('monG').innerHTML=MON.map(([t,rs])=>{const body=rs.map(row).join('');return body?`<div class="box"><h3>${esc(t)}</h3><div class="scroll"><table class="mt"><thead><tr><th>Actif</th><th>Dernier</th><th>1 j</th><th data-w>1 sem.</th><th>1 mois</th><th class="hm">Janv.</th><th class="hm">52 sem.</th><th class="hm">3 mois</th><th title="Effet du mouvement du jour sur l\u2019or">Pour l\u2019or</th></tr></thead><tbody>${body}</tbody></table></div></div>`:''}).join('');
+  const tile=(k,nm,dp)=>{const a=monSer(k);if(!a)return '';const li=lastIdx(a);if(li<0)return '';const rate=RATE_K.has(k),c=monChg(a,1,rate);return `<div><span>${esc(nm)}</span><b>${rate?a[li].toFixed(dp).replace('.',',')+' %':a[li].toLocaleString('fr-CA',{minimumFractionDigits:dp,maximumFractionDigits:dp})}</b><em class="${c==null?'':c>0?'pos':c<0?'neg':''}">${c==null?'—':rate?sg(c,0,' pb'):sg(c,2,' %')}</em></div>`};
+  $('monTop').innerHTML=tile('gold','Or',1)+tile('silver','Argent',2)+tile('dxy','Dollar (DXY)',2)+tile('ry10','Taux réel 10 ans',2)+tile('y10','Taux 10 ans',2)+tile('vix','VIX',2)+tile('ndx','Nasdaq 100',0);
+  $('monNote').textContent=`Dernières valeurs au ${fd(G.dates[i1])}. Les taux bougent en points de base (pb) : 100 pb = 1 point de pourcentage. La barre « 52 sem. » situe le prix entre son plus bas et son plus haut de l\u2019année. « Pour l\u2019or » dit si le mouvement du jour aide ou nuit à l\u2019or (le point veut dire que le lien est faible ou que le mouvement est trop petit : moins de 0,2 % ou de 2 pb). Les cours de l\u2019or et de l\u2019argent sont ceux des contrats à terme.`;
+}
+
+/* ---------- courbe des contrats à terme ---------- */
+const MOL=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+let CVC=store.get('cvc',21),cvDraw=null;
+function cvAt(c,date){let v=null;for(let i=0;i<c.d.length;i++){if(c.d[i]<=date)v=c.p[i];else break}return v}
+function trRate(months){const s=G.s,get=k=>s[k]?valAt(s[k],N()-1):null;const pts=[[3,get('y3m')],[6,get('y6m')],[12,get('y1')],[24,get('y2')]].filter(x=>x[1]!=null);if(!pts.length)return null;if(months<=pts[0][0])return pts[0][1];for(let i=1;i<pts.length;i++)if(months<=pts[i][0]){const [a,va]=pts[i-1],[b,vb]=pts[i];return va+(vb-va)*(months-a)/(b-a)}return pts[pts.length-1][1]}
+function courbe(){
+  const cv=G.curve;
+  if(!cv||!cv.c||cv.c.filter(c=>c.m>cv.asOf.slice(0,7)).length<3){$('cvS').innerHTML='';$('cvB').innerHTML='<tr><td colspan="8">La courbe sera disponible après la prochaine collecte automatique.</td></tr>';$('cvC').innerHTML='';return}
+  const C=cv.c.filter(c=>c.m>cv.asOf.slice(0,7)),front=C[0],D0=cv.asOf,dates=front.d,iNow=dates.length-1;
+  const back=n=>dates[Math.max(0,iNow-n)];
+  const lab=c=>{const [y,m]=c.m.split('-');return MOL[+m-1]+' '+y.slice(2)};
+  const mdiff=(a,b)=>{const [y1,m1]=a.m.split('-').map(Number),[y2,m2]=b.m.split('-').map(Number);return (y2-y1)*12+(m2-m1)};
+  const now=C.map(c=>cvAt(c,D0)),old=C.map(c=>cvAt(c,back(CVC)));
+  seg($('cvCmp'),[['vs 1 sem.',5],['vs 1 mois',21],['vs 3 mois',63]],CVC,v=>{CVC=+v;store.set('cvc',CVC);courbe();redraw()});
+  // graphique
+  const svg=$('cvC'),tip=$('tipCv');
+  const draw=()=>{const w=svg.clientWidth,h=svg.clientHeight;if(!w||!G.curve)return;const pl=8,pr=70,pt=24,pb=26,n=C.length,X=i=>pl+20+i/(n-1)*(w-pl-pr-40);
+    const all=[...now,...old].filter(v=>v!=null),lo=Math.min(...all),hi=Math.max(...all),pad=(hi-lo)*.12||5,l0=lo-pad,l1=hi+pad,Y=v=>pt+(l1-v)/(l1-l0)*(h-pt-pb);
+    const mu=css('--mu'),ln=css('--line'),au=css('--au'),ac=css('--gold');let g='';
+    for(let k=0;k<=4;k++){const v=l0+(l1-l0)*k/4;g+=`<line x1="${pl}" x2="${w-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${ln}"/><text x="${w-pr+6}" y="${Y(v)+4}" font-size="11" fill="${mu}">${esc(Math.round(v).toLocaleString('fr-CA'))}</text>`}
+    const line=(a,c,dash)=>{let d='';a.forEach((v,i)=>{if(v!=null)d+=(d?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)});return `<path d="${d}" fill="none" stroke="${c}" stroke-width="2.2" ${dash?'stroke-dasharray="5 4" opacity=".8"':''}/>`+a.map((v,i)=>v==null?'':`<circle cx="${X(i)}" cy="${Y(v)}" r="${dash?3:4}" fill="${c}"/>`).join('')};
+    g+=line(old,ac,1)+line(now,au,0);
+    C.forEach((c,i)=>g+=`<text x="${X(i)}" y="${h-7}" font-size="11" fill="${mu}" text-anchor="middle">${esc(lab(c))}</text>`);
+    g+=`<rect data-hit x="0" y="0" width="${w}" height="${h}" fill="transparent"/>`;
+    svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=g;
+    const hit=svg.querySelector('[data-hit]');
+    const mv=e=>{const p=e.touches?e.touches[0]:e,r=svg.getBoundingClientRect();let i=Math.round((p.clientX-r.left-pl-20)/(w-pl-pr-40)*(n-1));i=Math.max(0,Math.min(n-1,i));
+      tip.innerHTML=`<div class="mu">${esc(C[i].sym.replace('.CMX',''))} · livraison ${esc(lab(C[i]))}</div><div><span style="color:${au}">●</span> Aujourd\u2019hui : <b>${now[i]==null?'—':now[i].toLocaleString('fr-CA',{minimumFractionDigits:1,maximumFractionDigits:1})}</b></div><div><span style="color:${ac}">●</span> ${esc(fd(back(CVC)))} : <b>${old[i]==null?'—':old[i].toLocaleString('fr-CA',{minimumFractionDigits:1,maximumFractionDigits:1})}</b></div>`;
+      tip.style.display='block';const tw=tip.offsetWidth;let lx=X(i)+12;if(lx+tw>w)lx=X(i)-tw-12;tip.style.left=Math.max(0,lx)+'px';tip.style.top='30px'};
+    hit.addEventListener('mousemove',mv);hit.addEventListener('touchstart',mv,{passive:true});hit.addEventListener('mouseleave',()=>tip.style.display='none');hit.addEventListener('touchend',()=>setTimeout(()=>tip.style.display='none',1500));
+  };
+  if(!cvDraw)draws.push(()=>cvDraw&&cvDraw());cvDraw=draw;draw();
+  $('cvLeg').innerHTML=`<span><i style="background:${css('--au')}"></i>Aujourd\u2019hui (${esc(fd(D0))})</span><span><i style="background:${css('--gold')}"></i>${esc(fd(back(CVC)))}</span>`;
+  // tableau
+  const rows=C.map((c,i)=>{const p=now[i];if(p==null)return '';const md=mdiff(front,c),sp=p-now[0],ann=md>0?((p/now[0])**(12/md)-1)*100:null,tr=trRate(Math.max(1,md+1)),df=ann!=null&&tr!=null?ann-tr:null;
+    const w1=cvAt(c,back(5)),ch=w1?(p/w1-1)*100:null;
+    return `<tr><td>${esc(c.sym.replace('.CMX',''))}</td><td>${esc(lab(c))}</td><td>${p.toLocaleString('fr-CA',{minimumFractionDigits:1,maximumFractionDigits:1})}</td><td>${i?sg(sp,1,' $'):'—'}</td><td>${ann==null?'—':sg(ann,2,' %')}</td><td>${tr==null||!i?'—':tr.toFixed(2).replace('.',',')+' %'}</td><td class="${df==null||!i?'':df<-0.5?'pos':df>0.5?'neg':''}">${df==null||!i?'—':sg(df,2,' pt')}</td><td class="hm ${ch==null?'':ch>0?'pos':'neg'}">${ch==null?'—':sg(ch,2,' %')}</td></tr>`}).join('');
+  $('cvB').innerHTML=rows;
+  // synthèse
+  const i2=Math.min(C.length-1,3),md=mdiff(front,C[i2]),ann=md>0&&now[i2]&&now[0]?((now[i2]/now[0])**(12/md)-1)*100:null,tr=trRate(md+1),df=ann!=null&&tr!=null?ann-tr:null;
+  const back2=C.slice(0,4).some((c,i)=>i&&now[i]!=null&&now[i-1]!=null&&now[i]<now[i-1]*0.999);
+  const annOld=md>0&&old[i2]&&old[0]?((old[i2]/old[0])**(12/md)-1)*100:null;
+  let verd,cls,expl;
+  if(back2){verd='Backwardation';cls='pos';expl='Au moins un mois éloigné coûte moins cher qu\u2019un mois proche : l\u2019or physique est très recherché tout de suite. C\u2019est rare et plutôt haussier.'}
+  else if(df!=null&&df<-0.75){verd='Contango serré';cls='pos';expl='L\u2019écart entre les mois est plus petit que les taux d\u2019intérêt : on paie une prime pour avoir l\u2019or maintenant. Signe de demande physique, plutôt haussier.'}
+  else if(df!=null&&df>0.75){verd='Contango large';cls='neg';expl='L\u2019écart entre les mois est plus grand que les taux d\u2019intérêt : peu de pression sur l\u2019or physique. Plutôt neutre à baissier.'}
+  else {verd='Contango normal';cls='';expl='L\u2019écart entre les mois correspond à peu près aux taux d\u2019intérêt : rien d\u2019anormal sur le marché physique.'}
+  $('cvS').innerHTML=`<div><span>Forme de la courbe</span><b class="${cls}">${esc(verd)}</b><small>${esc(expl)}</small></div>`+stat(`Écart annualisé jusqu\u2019à ${lab(C[i2])}`,ann==null?'—':sg(ann,2,' %'))+stat('Taux du Trésor pour la même durée',tr==null?'—':tr.toFixed(2).replace('.',',')+' %')+stat('Différence',df==null?'—':sg(df,2,' pt'),df==null?'':df<-0.75?'pos':df>0.75?'neg':'')+stat(`Écart annualisé au ${fd(back(CVC))}`,annOld==null?'—':sg(annOld,2,' %'));
+  $('cvNote').textContent=`Écart annualisé : ce que rapporte par année le fait d\u2019acheter le contrat éloigné plutôt que le premier. On le compare au taux du Trésor américain de même durée : une différence négative (en vert) veut dire que l\u2019or physique est recherché. Le contrat du mois en cours (en livraison) est retiré. Les contrats les plus éloignés se négocient peu : leur prix peut être moins précis, c\u2019est pourquoi le verdict utilise les 4 premiers. Contrats COMEX de 100 onces, prix de clôture de Yahoo Finance au ${fd(D0)}.`;
+}
+
+/* ---------- or face au taux réel, juste valeur ---------- */
+let JSP=store.get('jsp',756),JSW=store.get('jsw2',252),JSD=null;
+function juste(){
+  const g=G.s.gold,r=G.s.ry10;if(!r){$('jsS').innerHTML='';return}
+  const n=N();
+  seg($('jsPer'),[['1A',252],['3A',756],['5A',9999]],JSP,v=>{JSP=+v;store.set('jsp',JSP);redraw()});
+  seg($('jsWin'),[['Lien sur 6 mois',126],['1 an',252],['2 ans',504],['5 ans',9999]],JSW,v=>{JSW=+v;store.set('jsw2',JSW);juste();redraw()});
+  // régression ln(or) = a + b·taux réel, sur la fenêtre choisie
+  const i0=Math.max(0,n-JSW),xs=[],ys=[];
+  for(let i=i0;i<n;i++)if(g[i]!=null&&r[i]!=null){xs.push(r[i]);ys.push(Math.log(g[i]))}
+  const m=xs.length;if(m<60){$('jsS').innerHTML='';return}
+  const mx=xs.reduce((a,v)=>a+v,0)/m,my=ys.reduce((a,v)=>a+v,0)/m;let sxy=0,sxx=0,syy=0;for(let k=0;k<m;k++){sxy+=(xs[k]-mx)*(ys[k]-my);sxx+=(xs[k]-mx)**2;syy+=(ys[k]-my)**2}
+  const b=sxy/sxx,a=my-b*mx,r2=sxy*sxy/(sxx*syy);
+  const fair=g.map((v,i)=>i>=i0&&r[i]!=null?Math.exp(a+b*r[i]):null),res=g.map((v,i)=>fair[i]&&v!=null?(v/fair[i]-1)*100:null);
+  const rv=res.filter(v=>v!=null),sd=Math.sqrt(rv.reduce((s,v)=>s+v*v,0)/rv.length);
+  const li=lastIdx(res),cur=res[li],z=sd?cur/sd:0,fv=fair[li];
+  JSD={i0,fair,res,up:fair.map(v=>v==null?null:v*(1+sd/100)),dn:fair.map(v=>v==null?null:v*(1-sd/100))};
+  if(!juste.init){juste.init=1;
+    lineChart($('jsC'),$('tipJs'),()=>{const p0=Math.max(0,N()-JSP);return {x:G.dates.slice(p0),L:[{n:'Or',c:css('--au'),v:G.s.gold.slice(p0),f:v=>v.toLocaleString('fr-CA',{maximumFractionDigits:0})+' $'}],R:[{n:'Taux réel 10 ans',c:css('--gold'),v:G.s.ry10.slice(p0).map(v=>v==null?null:-v),f:v=>(-v).toFixed(2).replace('.',',')+' %'}],fmtL:v=>Math.round(v).toLocaleString('fr-CA'),fmtR:v=>(-v).toFixed(2).replace('.',',')+' %'}});
+    lineChart($('jsR'),$('tipJr'),()=>{if(!JSD)return null;const k=JSD.i0,f=v=>v.toLocaleString('fr-CA',{maximumFractionDigits:0})+' $';return {x:G.dates.slice(k),L:[{n:'Or',c:css('--au'),v:G.s.gold.slice(k),f},{n:'Juste valeur',c:css('--gold'),v:JSD.fair.slice(k),f},{n:'Juste valeur + 1 σ',c:css('--mu'),v:JSD.up.slice(k),f,w:1},{n:'Juste valeur − 1 σ',c:css('--mu'),v:JSD.dn.slice(k),f,w:1}],fmtL:v=>Math.round(v).toLocaleString('fr-CA')}});
+  }
+  $('jsLeg').innerHTML=`<span><i style="background:${css('--au')}"></i>Or (échelle de gauche)</span><span><i style="background:${css('--gold')}"></i>Taux réel 10 ans, échelle inversée (à droite)</span>`;
+  $('jrLeg').innerHTML=`<span><i style="background:${css('--au')}"></i>Or</span><span><i style="background:${css('--gold')}"></i>Juste valeur selon le taux réel</span><span><i style="background:${css('--mu')}"></i>Zone normale (± 1 écart-type)</span>`;
+  const sens=(Math.exp(b)-1)*100,inv=b>0,weak=r2<0.3||inv;
+  const verd=inv?'Lien inversé':weak?'Lien trop faible':z>1.5?'Or surévalué':z>0.75?'Or un peu surévalué':z<-1.5?'Or sous-évalué':z<-0.75?'Or un peu sous-évalué':'Dans la normale';
+  const vc=weak?'':z>0.75?'neg':z<-0.75?'pos':'';
+  $('jsS').innerHTML=`<div><span>Verdict</span><b class="${vc}">${esc(verd)}</b><small>${inv?'Sur cette période, l\u2019or a monté en même temps que le taux réel : le lien habituel ne tient pas, ne te fie pas à l\u2019écart.':weak?'Sur cette période, le taux réel explique moins de 30 % des mouvements de l\u2019or : ne te fie pas à l\u2019écart.':z>0.75?'L\u2019or est plus haut que ce que les taux réels justifient. Plutôt baissier si le lien tient.':z<-0.75?'L\u2019or est plus bas que ce que les taux réels justifient. Plutôt haussier si le lien tient.':'L\u2019or est près de ce que les taux réels justifient.'}</small></div>`
+    +stat('Juste valeur aujourd\u2019hui',fv?Math.round(fv).toLocaleString('fr-CA')+' $':'—')+stat('Écart',sg(cur,1,' %'),vc)+stat('Écart en écarts-types',sg(z,2,' σ'),vc)+stat('Si le taux réel monte de 1 pt',sg(sens,1,' %')+' sur l\u2019or',sens<0?'':'neg')+stat('R² (force du lien)',r2.toFixed(2).replace('.',','));
+}
+
 
 /* ---------- pages ---------- */
 const PG=[
- ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','Le score commun de l\u2019or, ses 5 forces de marché, ce qui est haussier ou baissier pour l\u2019or, et ton filtre 10 DMA.',['jauge','signaux','filtre']]]],
- ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Forces dans le temps','Le score des 5 forces de marché recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
+ ['Aujourd\u2019hui',[['vue','Vue d\u2019ensemble','Le score commun de l\u2019or, ses 5 forces de marché, ce qui est haussier ou baissier pour l\u2019or, et ton filtre 10 DMA.',['jauge','signaux','filtre']],['ecran','Écran de surveillance','Tous les marchés qui comptent pour l\u2019or sur un seul écran : prix, variations, fourchette de l\u2019année et effet sur l\u2019or.',['ecran']]]],
+ ['Analyse',[['comparer','Comparer','L\u2019or face à un moteur ou à un ratio, avec la corrélation glissante.',['comparer']],['histo','Forces dans le temps','Le score des 5 forces de marché recalculé chaque jour depuis 5 ans, et ce que l\u2019or a fait ensuite.',['histo']],['correl','Corrélations','Le lien entre l\u2019or et chaque moteur, sur 5 périodes.',['correl']],['juste','Or et taux réel','L\u2019or face au taux réel 10 ans inversé, et sa juste valeur selon ce lien.',['juste']],['analog','Périodes semblables','Les moments des 5 dernières années qui ressemblaient le plus à aujourd\u2019hui, et ce que l\u2019or a fait ensuite.',['analog']]]],
  ['Positionnement',[['cot','COT désagrégé','Qui détient l\u2019or à terme : fonds, producteurs, banques, petits traders.',['cot']],['banques','Banques','Les positions des grandes banques sur l\u2019or (swap dealers du COT), chaque semaine.',['banques']]]],
- ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
+ ['Marchés',[['ratios','Ratios','Or/argent, or/cuivre, or/S&P, or/pétrole et les mines, dans leur fourchette de 3 ans.',['ratios']],['perf','Performance et devises','L\u2019or contre les autres marchés, et l\u2019or en CAD, EUR et JPY.',['perf','devises']],['courbe','Courbe à terme','Le prix de l\u2019or pour chaque mois de livraison, et ce que la forme de la courbe dit du marché physique.',['courbe']],['gdxu','GDXU','GDXU face à 3 fois GDX : l\u2019érosion du levier.',['gdxu']]]],
  ['Statistiques',[['mois','Mois par mois','Le rendement de l\u2019or pour chaque mois depuis 5 ans.',['mois']],['repli','Repli et mouvements','La distance au sommet et la taille des mouvements quotidiens.',['repli']],['vol','Volatilité et flux','La volatilité réalisée de l\u2019or et les gros volumes dans GLD.',['vol']],['saison','Saisonnalité','Les mois et les jours de la semaine les plus forts pour l\u2019or.',['saison']]]],
  ['Nouvelles',[['nouvelles','Nouvelles et calendrier','Les nouvelles qui touchent l\u2019or et les annonces de la semaine.',['nouvelles']]]]];
 const PGI={};PG.forEach(([,ps])=>ps.forEach(p=>PGI[p[0]]=p));
@@ -882,7 +1040,7 @@ Promise.all([J('../gold.json'),J('../data.json'),J('../ff.json'),J('../bulletin.
   G=g;D.data=d;FF=f;
   const ao=G.asOf?new Date(G.asOf):null,hm=ao&&!isNaN(ao)?ao.toLocaleTimeString('fr-CA',{hour:'numeric',minute:'2-digit'}).replace(':',' h ').replace(/\s*h\s*/,' h '):'';$('pgUpd').textContent='Mis à jour le '+fd(ao&&!isNaN(ao)?ao.toLocaleDateString('en-CA'):G.dates[N()-1])+(hm?' à '+hm:'');$('asof').textContent='Données au '+fd(G.dates[N()-1])+(G.cot?' · COT du '+fd(G.cot.dates[G.cot.dates.length-1]):'');
   const run=(n,f)=>{try{f()}catch(e){console.error(n,e)}};
-  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);
+  run('tech',tech);seg($('hper'),[['1A',252],['3A',756],['5A',9999]],HP,v=>{HP=+v;store.set('hp',HP);hC()});seg($('gper'),[['3M',63],['6M',126],['1A',252],['3A',756],['5A',9999]],GP,v=>{GP=+v;store.set('gp',GP);gdxu()});segBind($('dper'),v=>{DP=+v;distrib()});run('jauge',gauge);run('histo',histo);run('gdxu',gdxu);run('heat',heat);run('repli',repli);run('distrib',distrib);run('cmp',initCmp);run('mx',matrix);run('analog',initAnalog);run('cot',initCot);run('ecran',ecran);run('courbe',courbe);run('juste',juste);run('banques',banks);run('ratios',ratios);run('perf',perf);run('fx',fx);run('vol',vol);run('saison',seasons);run('news',news);run('upd',updCmp);run('signaux',signals);
   const stale=Object.entries(G.fresh||{}).filter(([,v])=>!v).map(([k])=>k);
   $('foot').textContent=`Or : ${G.src&&G.src.spot&&G.src.spot.gold?G.src.spot.gold:'contrat à terme (Yahoo GC=F)'}. Sources : Yahoo Finance (marchés), Trésor américain (taux réels, taux, point mort), CFTC (COT désagrégé), fil de nouvelles et calendrier du Scorecard. Collecte automatique par GitHub Actions du lundi au vendredi vers 8 h 19 et 16 h 41, et le vendredi après le COT. Dernière collecte : ${new Date(G.asOf).toLocaleString('fr-CA',{dateStyle:'long',timeStyle:'short'})}.${stale.length?' Séries reprises de la collecte précédente : '+stale.join(', ')+'.':''} Ce n\u2019est pas un conseil financier.`;
 });
