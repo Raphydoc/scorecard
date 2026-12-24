@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:30:44Z",
+ "updatedAt": "2026-12-24T11:30:52Z",
  "econ": {
   "values": {
    "adp": {
@@ -100,8 +100,8 @@
    "cotLong": 81.67,
    "cotChange": 0.13,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 78,
-   "uCrowd": "2026-12-24T08:30:30Z"
+   "crowdLong": 77,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "nasdaq": {
    "season": "neutral",
@@ -110,8 +110,8 @@
    "cotLong": 58.4,
    "cotChange": 1.58,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 64,
-   "uCrowd": "2026-12-23T12:30:29Z"
+   "crowdLong": 65,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "spx500": {
    "season": "bull",
@@ -129,8 +129,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 55.24,
    "cotChange": 0.81,
-   "crowdLong": 62,
-   "uCrowd": "2026-12-24T08:30:30Z",
+   "crowdLong": 63,
+   "uCrowd": "2026-12-24T11:30:52Z",
    "uCot": "2026-12-18T22:00:22Z"
   },
   "usd": {
@@ -140,8 +140,8 @@
    "cotLong": 67.46,
    "cotChange": -0.33,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 33,
-   "uCrowd": "2026-12-22T10:30:57Z"
+   "crowdLong": 34,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "xagusd": {
    "season": "bear",
@@ -150,8 +150,8 @@
    "cotLong": 62.48,
    "cotChange": -0.08,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 89,
-   "uCrowd": "2026-12-24T08:30:30Z"
+   "crowdLong": 88,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "btcusd": {
    "season": "bull",
@@ -190,8 +190,8 @@
    "cotLong": 42.26,
    "cotChange": -0.66,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 67,
-   "uCrowd": "2026-12-22T10:30:57Z"
+   "crowdLong": 66,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "usdjpy": {
    "season": "bear",
@@ -210,8 +210,8 @@
    "cotLong": 81.46,
    "cotChange": -0.55,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 41,
-   "uCrowd": "2026-12-24T05:01:38Z"
+   "crowdLong": 43,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -240,8 +240,8 @@
    "cotLong": 75.18,
    "cotChange": -6.44,
    "uCot": "2026-12-18T22:00:22Z",
-   "crowdLong": 66,
-   "uCrowd": "2026-12-24T08:30:30Z"
+   "crowdLong": 67,
+   "uCrowd": "2026-12-24T11:30:52Z"
   },
   "nzdusd": {
    "season": "bear",
@@ -39069,11 +39069,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-24T10:30:44Z",
+  "asOf": "2026-12-24T11:30:52Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +2,77 %, l’argent +2,29 %, le SOX (semi-conducteurs) +1,75 %, l’or +1,31 %. À surveiller : « Les devises asiatiques gagnent alors que le dollar recule après les données sur l'inflation américaine ; gagné, le yuan mène » ; « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents ».",
-   "en": "Biggest moves today: bitcoin +2.77%, silver +2.29%, the SOX (chips) +1.75%, gold +1.31%. Watch: “Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead”; “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious”.",
+   "fr": "Plus fortes variations du jour : le bitcoin +2,67 %, l’argent +1,97 %, le SOX (semi-conducteurs) +1,75 %, le Nasdaq 100 +1,22 %. À surveiller : « Les devises asiatiques gagnent alors que le dollar recule après les données sur l'inflation américaine ; gagné, le yuan mène » ; « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents ».",
+   "en": "Biggest moves today: bitcoin +2.67%, silver +1.97%, the SOX (chips) +1.75%, the Nasdaq 100 +1.22%. Watch: “Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead”; “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious”.",
    "src": [
     [
      "Investing.com",
@@ -39087,56 +39087,61 @@
   },
   "items": {
    "xauusd": {
-    "move": "+1,31 %",
-    "fr": "L’or monte (+1,31 %). Manchettes liées : « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents » (22 h 38) ; « Les prix de l'or sont volatils après une inflation américaine plus élevée que prévu en novembre » (16 h 22).",
-    "en": "Gold is up (+1.31%). Related headlines: “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious” (22 h 38); “Gold prices volatile after U.S. inflation hotter than expected in November” (16 h 22).",
+    "move": "+1,16 %",
+    "fr": "L’or monte (+1,16 %). Manchettes liées : « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents » (22 h 38) ; « Cette situation haussière pour l’or et l’argent ne s’est produite que deux fois en 27 ans. Voici ce qui pourrait le déclencher. » (05 h 37).",
+    "en": "Gold is up (+1.16%). Related headlines: “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious” (22 h 38); “This bullish set-up for gold and silver has only occurred twice in 27 years. Here&#x2019;s what could trigger it.” (05 h 37).",
     "src": [
      [
       "Investing.com : Les prix de l'or sont mitigés alors que les données sur les dépenses a",
       "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650"
      ],
      [
-      "Investing.com : Les prix de l'or sont volatils après une inflation américaine plus éle",
-      "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
+      "MarketWatch : Cette situation haussière pour l’or et l’argent ne s’est produite que ",
+      "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
    },
    "xagusd": {
-    "move": "+2,29 %",
-    "fr": "L’argent monte (+2,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+2.29%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+1,97 %",
+    "fr": "L’argent monte (+1,97 %). Manchettes liées : « Cette situation haussière pour l’or et l’argent ne s’est produite que deux fois en 27 ans. Voici ce qui pourrait le déclencher. » (05 h 37).",
+    "en": "Silver is up (+1.97%). Related headlines: “This bullish set-up for gold and silver has only occurred twice in 27 years. Here&#x2019;s what could trigger it.” (05 h 37).",
+    "src": [
+     [
+      "MarketWatch : Cette situation haussière pour l’or et l’argent ne s’est produite que ",
+      "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories"
+     ]
+    ],
     "auto": true
    },
    "nasdaq": {
     "move": "+1,22 %",
-    "fr": "Le Nasdaq 100 monte (+1,22 %). Manchettes liées : « Factbox-Le secteur financier mondial est aux prises avec une recrudescence des cyberattaques » (04 h 30) ; « UBS nomme les principales valeurs pharmaceutiques et biotechnologiques à grande capitalisation à surveiller en 2027 » (00 h 57).",
-    "en": "The Nasdaq 100 is up (+1.22%). Related headlines: “Factbox-Global finance industry grapples with surge in cyberattacks” (04 h 30); “UBS names top large-cap pharma and biotech stocks to watch in 2027” (00 h 57).",
+    "fr": "Le Nasdaq 100 monte (+1,22 %). Manchettes liées : « Un tribunal néerlandais ordonne à Meta d'arrêter la vente de lunettes intelligentes aux Pays-Bas » (06 h 18) ; « Factbox-Le secteur financier mondial est aux prises avec une recrudescence des cyberattaques » (04 h 30).",
+    "en": "The Nasdaq 100 is up (+1.22%). Related headlines: “Dutch court orders Meta to halt sales of smart glasses in the Netherlands” (06 h 18); “Factbox-Global finance industry grapples with surge in cyberattacks” (04 h 30).",
     "src": [
+     [
+      "Investing.com : Un tribunal néerlandais ordonne à Meta d'arrêter la vente de lunettes ",
+      "https://www.investing.com/news/stock-market-news/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-5103755"
+     ],
      [
       "Investing.com : Factbox-Le secteur financier mondial est aux prises avec une recrudesc",
       "https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5103720"
-     ],
-     [
-      "Investing.com : UBS nomme les principales valeurs pharmaceutiques et biotechnologiques",
-      "https://www.investing.com/news/stock-market-news/ubs-names-top-largecap-pharma-and-biotech-stocks-to-watch-in-2027-5103666"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "+0,40 %",
-    "fr": "Le S&P 500 monte (+0,40 %). Manchettes liées : « Le titre Alstom augmente, prolongeant ses gains après un contrat de 107 millions d'euros au Brésil » (05 h 05) ; « Pourquoi le titre Abivax grimpe-t-il aujourd’hui ? » (04 h 17).",
-    "en": "The S&P 500 is up (+0.40%). Related headlines: “Alstom stock rises, extending gains after €107M Brazil contract” (05 h 05); “Why is Abivax stock climbing today?” (04 h 17).",
+    "fr": "Le S&P 500 monte (+0,40 %). Manchettes liées : « Pourquoi le titre Alstom grimpe-t-il aujourd’hui ? » (05 h 47) ; « Le titre Alstom augmente, prolongeant ses gains après un contrat de 107 millions d'euros au Brésil » (05 h 05).",
+    "en": "The S&P 500 is up (+0.40%). Related headlines: “Why is Alstom stock climbing today?” (05 h 47); “Alstom stock rises, extending gains after €107M Brazil contract” (05 h 05).",
     "src": [
+     [
+      "Investing.com : Pourquoi le titre Alstom grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745"
+     ],
      [
       "Investing.com : Le titre Alstom augmente, prolongeant ses gains après un contrat de 10",
       "https://www.investing.com/news/stock-market-news/alstom-stock-rises-extending-gains-after-107m-brazil-contract-93CH-5103738"
-     ],
-     [
-      "Investing.com : Pourquoi le titre Abivax grimpe-t-il aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715"
      ]
     ],
     "auto": true
@@ -39155,20 +39160,15 @@
    },
    "rut": {
     "move": "−0,26 %",
-    "fr": "Le Russell 2000 recule (−0,26 %). Manchettes liées : « Actions de détail des fêtes : sélections de valeur Revolve, Buckle et petites capitalisations examinées » (15 h 35).",
-    "en": "The Russell 2000 is down (−0.26%). Related headlines: “Holiday retail stocks: Revolve, Buckle, and small-cap value picks screened” (15 h 35).",
-    "src": [
-     [
-      "Investing.com : Actions de détail des fêtes : sélections de valeur Revolve, Buckle et ",
-      "https://www.investing.com/news/stock-market-news/holiday-retail-stocks-revolve-buckle-and-smallcap-value-picks-screened-93CH-5102837"
-     ]
-    ],
+    "fr": "Le Russell 2000 recule (−0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−0.26%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usd": {
-    "move": "−0,04 %",
-    "fr": "Le dollar (DXY) est stable (−0,04 %). Manchettes liées : « Les devises asiatiques gagnent alors que le dollar recule après les données sur l'inflation américaine ; gagné, le yuan mène » (23 h 56) ; « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents » (22 h 38).",
-    "en": "The dollar (DXY) is flat (−0.04%). Related headlines: “Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead” (23 h 56); “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious” (22 h 38).",
+    "move": "−0,05 %",
+    "fr": "Le dollar (DXY) est stable (−0,05 %). Manchettes liées : « Les devises asiatiques gagnent alors que le dollar recule après les données sur l'inflation américaine ; gagné, le yuan mène » (23 h 56) ; « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents » (22 h 38).",
+    "en": "The dollar (DXY) is flat (−0.05%). Related headlines: “Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead” (23 h 56); “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious” (22 h 38).",
     "src": [
      [
       "Investing.com : Les devises asiatiques gagnent alors que le dollar recule après les do",
@@ -39182,9 +39182,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "−0,41 %",
-    "fr": "Le pétrole WTI recule (−0,41 %). Manchettes liées : « Les actions européennes gagnent grâce à l'optimisme sur la trêve commerciale entre les États-Unis et la Chine et à la baisse du pétrole » (03 h 36) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
-    "en": "WTI oil is down (−0.41%). Related headlines: “European shares gain on US-China trade truce optimism, lower oil” (03 h 36); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
+    "move": "−0,04 %",
+    "fr": "Le pétrole WTI est stable (−0,04 %). Manchettes liées : « Les actions européennes gagnent grâce à l'optimisme sur la trêve commerciale entre les États-Unis et la Chine et à la baisse du pétrole » (03 h 36) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
+    "en": "WTI oil is flat (−0.04%). Related headlines: “European shares gain on US-China trade truce optimism, lower oil” (03 h 36); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
     "src": [
      [
       "Investing.com : Les actions européennes gagnent grâce à l'optimisme sur la trêve comme",
@@ -39198,39 +39198,39 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+2,77 %",
-    "fr": "Le bitcoin monte (+2,77 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is up (+2.77%). No related headline in today’s feed.",
+    "move": "+2,67 %",
+    "fr": "Le bitcoin monte (+2,67 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is up (+2.67%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurusd": {
-    "move": "+0,06 %",
-    "fr": "EUR/USD monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is up (+0.06%). No related headline in today’s feed.",
+    "move": "+0,07 %",
+    "fr": "EUR/USD monte (+0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is up (+0.07%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,11 %",
-    "fr": "USD/JPY monte (+0,11 %). Manchettes liées : « L’Impériale soutient provisoirement l’offre « finale » d’Altria et Japan Tobacco de 38,5 milliards de dollars » (04 h 24) ; « Imperial Brands « souhaite recommander » la cinquième offre d’Altria et Japan Tobacco ; les actions sautent » (03 h 18).",
-    "en": "USD/JPY is up (+0.11%). Related headlines: “Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer” (04 h 24); “Imperial Brands ‘minded to recommend’ fifth Altria, Japan Tobacco bid; shares jump” (03 h 18).",
+    "move": "+0,12 %",
+    "fr": "USD/JPY monte (+0,12 %). Manchettes liées : « Analyse-La concurrence chinoise et les coûts des logiciels poussent Nissan vers ses rivaux japonais » (05 h 36) ; « L’Impériale soutient provisoirement l’offre « finale » d’Altria et Japan Tobacco de 38,5 milliards de dollars » (04 h 24).",
+    "en": "USD/JPY is up (+0.12%). Related headlines: “Analysis-China competition, software costs push Nissan towards Japanese rivals” (05 h 36); “Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer” (04 h 24).",
     "src": [
+     [
+      "Investing.com : Analyse-La concurrence chinoise et les coûts des logiciels poussent Ni",
+      "https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742"
+     ],
      [
       "Investing.com : L’Impériale soutient provisoirement l’offre « finale » d’Altria et Jap",
       "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719"
-     ],
-     [
-      "Investing.com : Imperial Brands « souhaite recommander » la cinquième offre d’Altria e",
-      "https://www.investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5103700"
      ]
     ],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,03 %",
-    "fr": "USD/CAD est stable (−0,03 %). Manchettes liées : « EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien New Look Vision » (19 h 36) ; « OpenAI recherche des bureaux à Toronto pour étendre sa présence canadienne - Bloomberg » (17 h 07).",
-    "en": "USD/CAD is flat (−0.03%). Related headlines: “Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group” (19 h 36); “OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg” (17 h 07).",
+    "move": "0,00 %",
+    "fr": "USD/CAD est stable (0,00 %). Manchettes liées : « EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien New Look Vision » (19 h 36) ; « OpenAI recherche des bureaux à Toronto pour étendre sa présence canadienne - Bloomberg » (17 h 07).",
+    "en": "USD/CAD is flat (0.00%). Related headlines: “Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group” (19 h 36); “OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg” (17 h 07).",
     "src": [
      [
       "Investing.com : EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien",
@@ -39244,9 +39244,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,13 %",
-    "fr": "GBP/USD monte (+0,13 %). Manchettes liées : « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
-    "en": "GBP/USD is up (+0.13%). Related headlines: “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
+    "move": "+0,18 %",
+    "fr": "GBP/USD monte (+0,18 %). Manchettes liées : « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
+    "en": "GBP/USD is up (+0.18%). Related headlines: “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
     "src": [
      [
       "Investing.com : Les actions britanniques augmentent lors de la demi-journée de négocia",
@@ -39260,23 +39260,23 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,15 %",
-    "fr": "AUD/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.15%). No related headline in today’s feed.",
+    "move": "+0,13 %",
+    "fr": "AUD/USD monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.13%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,05 %",
-    "fr": "USD/CHF est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is flat (+0.05%). No related headline in today’s feed.",
+    "move": "+0,03 %",
+    "fr": "USD/CHF est stable (+0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is flat (+0.03%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,14 %",
-    "fr": "NZD/USD monte (+0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.14%). No related headline in today’s feed.",
+    "move": "+0,06 %",
+    "fr": "NZD/USD monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39298,24 +39298,24 @@
    },
    "gdx": {
     "move": "+1,49 %",
-    "fr": "Le GDX (mines d’or) monte (+1,49 %). Manchettes liées : « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents » (22 h 38) ; « Les prix de l'or sont volatils après une inflation américaine plus élevée que prévu en novembre » (16 h 22).",
-    "en": "GDX (gold miners) is up (+1.49%). Related headlines: “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious” (22 h 38); “Gold prices volatile after U.S. inflation hotter than expected in November” (16 h 22).",
+    "fr": "Le GDX (mines d’or) monte (+1,49 %). Manchettes liées : « Les prix de l'or sont mitigés alors que les données sur les dépenses américaines et les perspectives de taux de la Fed maintiennent les investisseurs prudents » (22 h 38) ; « Cette situation haussière pour l’or et l’argent ne s’est produite que deux fois en 27 ans. Voici ce qui pourrait le déclencher. » (05 h 37).",
+    "en": "GDX (gold miners) is up (+1.49%). Related headlines: “Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious” (22 h 38); “This bullish set-up for gold and silver has only occurred twice in 27 years. Here&#x2019;s what could trigger it.” (05 h 37).",
     "src": [
      [
       "Investing.com : Les prix de l'or sont mitigés alors que les données sur les dépenses a",
       "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650"
      ],
      [
-      "Investing.com : Les prix de l'or sont volatils après une inflation américaine plus éle",
-      "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
+      "MarketWatch : Cette situation haussière pour l’or et l’argent ne s’est produite que ",
+      "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
    },
    "eurcad": {
-    "move": "+0,09 %",
-    "fr": "EUR/CAD monte (+0,09 %). Manchettes liées : « EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien New Look Vision » (19 h 36) ; « OpenAI recherche des bureaux à Toronto pour étendre sa présence canadienne - Bloomberg » (17 h 07).",
-    "en": "EUR/CAD is up (+0.09%). Related headlines: “Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group” (19 h 36); “OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg” (17 h 07).",
+    "move": "+0,13 %",
+    "fr": "EUR/CAD monte (+0,13 %). Manchettes liées : « EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien New Look Vision » (19 h 36) ; « OpenAI recherche des bureaux à Toronto pour étendre sa présence canadienne - Bloomberg » (17 h 07).",
+    "en": "EUR/CAD is up (+0.13%). Related headlines: “Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group” (19 h 36); “OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg” (17 h 07).",
     "src": [
      [
       "Investing.com : EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien",
@@ -39329,9 +39329,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,03 %",
-    "fr": "EUR/GBP est stable (−0,03 %). Manchettes liées : « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
-    "en": "EUR/GBP is flat (−0.03%). Related headlines: “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
+    "move": "−0,09 %",
+    "fr": "EUR/GBP recule (−0,09 %). Manchettes liées : « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
+    "en": "EUR/GBP is down (−0.09%). Related headlines: “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
     "src": [
      [
       "Investing.com : Les actions britanniques augmentent lors de la demi-journée de négocia",
@@ -39345,39 +39345,39 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,20 %",
-    "fr": "EUR/JPY monte (+0,20 %). Manchettes liées : « L’Impériale soutient provisoirement l’offre « finale » d’Altria et Japan Tobacco de 38,5 milliards de dollars » (04 h 24) ; « Imperial Brands « souhaite recommander » la cinquième offre d’Altria et Japan Tobacco ; les actions sautent » (03 h 18).",
-    "en": "EUR/JPY is up (+0.20%). Related headlines: “Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer” (04 h 24); “Imperial Brands ‘minded to recommend’ fifth Altria, Japan Tobacco bid; shares jump” (03 h 18).",
+    "move": "+0,21 %",
+    "fr": "EUR/JPY monte (+0,21 %). Manchettes liées : « Analyse-La concurrence chinoise et les coûts des logiciels poussent Nissan vers ses rivaux japonais » (05 h 36) ; « L’Impériale soutient provisoirement l’offre « finale » d’Altria et Japan Tobacco de 38,5 milliards de dollars » (04 h 24).",
+    "en": "EUR/JPY is up (+0.21%). Related headlines: “Analysis-China competition, software costs push Nissan towards Japanese rivals” (05 h 36); “Imperial provisionally backs ’final’ $38.5 billion Altria, Japan Tobacco offer” (04 h 24).",
     "src": [
+     [
+      "Investing.com : Analyse-La concurrence chinoise et les coûts des logiciels poussent Ni",
+      "https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742"
+     ],
      [
       "Investing.com : L’Impériale soutient provisoirement l’offre « finale » d’Altria et Jap",
       "https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719"
-     ],
-     [
-      "Investing.com : Imperial Brands « souhaite recommander » la cinquième offre d’Altria e",
-      "https://www.investing.com/news/stock-market-news/imperial-brands-minded-to-recommend-fifth-altria-japan-tobacco-bid-shares-jump-5103700"
      ]
     ],
     "auto": true
    },
    "eurchf": {
-    "move": "+0,13 %",
-    "fr": "EUR/CHF monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is up (+0.13%). No related headline in today’s feed.",
+    "move": "+0,12 %",
+    "fr": "EUR/CHF monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is up (+0.12%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,02 %",
-    "fr": "EUR/AUD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is flat (−0.02%). No related headline in today’s feed.",
+    "move": "−0,01 %",
+    "fr": "EUR/AUD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is flat (−0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,01 %",
-    "fr": "GBP/AUD est stable (−0,01 %). Manchettes liées : « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
-    "en": "GBP/AUD is flat (−0.01%). Related headlines: “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
+    "move": "+0,06 %",
+    "fr": "GBP/AUD monte (+0,06 %). Manchettes liées : « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20) ; « Le champ pétrolier controversé de Rosebank en Grande-Bretagne met en lumière une tension énergétique mondiale » (01 h 07).",
+    "en": "GBP/AUD is up (+0.06%). Related headlines: “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20); “The controversial Rosebank oil field in Britain highlights a global energy tension” (01 h 07).",
     "src": [
      [
       "Investing.com : Les actions britanniques augmentent lors de la demi-journée de négocia",
