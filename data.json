@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:31:02Z",
+ "updatedAt": "2026-12-24T21:31:03Z",
  "econ": {
   "values": {
    "adp": {
@@ -120,8 +120,8 @@
    "cotLong": 41.04,
    "cotChange": -5.67,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 59,
-   "uCrowd": "2026-12-24T08:30:30Z"
+   "crowdLong": 58,
+   "uCrowd": "2026-12-24T21:31:03Z"
   },
   "us30": {
    "season": "neutral",
@@ -129,8 +129,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 51.24,
    "cotChange": -4,
-   "crowdLong": 62,
-   "uCrowd": "2026-12-24T18:30:19Z",
+   "crowdLong": 63,
+   "uCrowd": "2026-12-24T21:31:03Z",
    "uCot": "2026-12-24T15:00:47Z"
   },
   "usd": {
@@ -220,8 +220,8 @@
    "cotLong": 44.93,
    "cotChange": -2.53,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 68,
-   "uCrowd": "2026-12-24T08:30:30Z"
+   "crowdLong": 67,
+   "uCrowd": "2026-12-24T21:31:03Z"
   },
   "audusd": {
    "season": "neutral",
@@ -250,8 +250,8 @@
    "cotLong": 26.02,
    "cotChange": -0.58,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 70,
-   "uCrowd": "2026-12-24T18:30:19Z"
+   "crowdLong": 74,
+   "uCrowd": "2026-12-24T21:31:03Z"
   }
  },
  "history": [
@@ -21125,7 +21125,7 @@
     "rsi": 34.2,
     "mom": "bear",
     "macd": "bull+",
-    "macdHist": 9.4e-05,
+    "macdHist": 0.000094,
     "vol": "normal",
     "volAnn": 6.7,
     "volPct": 76,
@@ -35553,7 +35553,7 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-23T21:30:47Z",
+  "asOf": "2026-12-24T21:31:03Z",
   "bankcalls": [
    {
     "bank": "ING",
@@ -36921,6 +36921,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2026-12-24",
+    "session": "ny",
+    "auto": true,
+    "title": "Journée du 24 décembre : le bitcoin +3,12 %",
+    "title_en": "December 24: bitcoin +3.12%",
+    "body": "Bilan automatique de la journée (variations depuis la clôture d’hier). Plus fortes variations du jour : le bitcoin +3,12 %, l’argent +2,26 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation » ; « Les rendements américains oscillent au-dessus de 5 % après avoir atteint un plus haut de deux semaines en raison de craintes persistantes d'inflation. ». Grosses manchettes : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation » (MarketWatch) ; « Les rendements américains oscillent au-dessus de 5 % après avoir atteint un plus haut de deux semaines en raison de craintes persistantes d'inflation. » (Investing.com) ; « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (CNBC).",
+    "body_en": "Automatic daily summary (changes since yesterday’s close). Biggest moves today: bitcoin +3.12%, silver +2.26%, the SOX (chips) −0.90%, the Dow +0.86%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”; “U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears”. Top headlines: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears” (MarketWatch); “U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears” (Investing.com); “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (CNBC).",
+    "sections": {
+     "indices": {
+      "fr": "Le Nasdaq 100 +0,50 %, le S&P 500 +0,71 %, le Dow Jones +0,86 %, le Russell 2000 +0,47 %, le SOX (semi-conducteurs) −0,90 %.",
+      "en": "The Nasdaq 100 +0.50%, the S&P 500 +0.71%, the Dow +0.86%, the Russell 2000 +0.47%, the SOX (chips) −0.90%."
+     },
+     "metals": {
+      "fr": "L’or +0,78 %, l’argent +2,26 %, le GDX (mines d’or) +0,70 %.",
+      "en": "Gold +0.78%, silver +2.26%, GDX (gold miners) +0.70%."
+     },
+     "forex": {
+      "fr": "Le dollar (DXY) −0,25 %, EUR/USD +0,25 %, USD/JPY +0,10 %, GBP/USD +0,30 %, USD/CAD −0,10 %, AUD/USD +0,15 %.",
+      "en": "The dollar (DXY) −0.25%, EUR/USD +0.25%, USD/JPY +0.10%, GBP/USD +0.30%, USD/CAD −0.10%, AUD/USD +0.15%."
+     },
+     "crypto": {
+      "fr": "Le bitcoin +3,12 %.",
+      "en": "Bitcoin +3.12%."
+     },
+     "energy": {
+      "fr": "Le pétrole WTI −0,44 %.",
+      "en": "WTI oil −0.44%."
+     }
+    },
+    "sources": [
+     "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+     "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
+     "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+    ]
+   },
    {
     "date": "2026-12-23",
     "session": "ny",
@@ -38367,42 +38403,6 @@
     ],
     "title": "Le krach des puces revient en Asie : Kospi −5,6 %, Nikkei −3,6 %, SoftBank −16 %",
     "title_en": "Chip rout returns to Asia: Kospi −5.6%, Nikkei −3.6%, SoftBank −16%"
-   },
-   {
-    "body": "Au lendemain de la meilleure séance depuis avril 2025, Wall Street a terminé en ordre dispersé : le S&P 500 a cédé 0,50 % à 7 201,09 et le Nasdaq 1,48 % à 23 733,54, tandis que le Dow a gagné 0,85 % à 50 018,70, repassant au-dessus des 50 000 points (Reuters). Nvidia a perdu 5,86 % à 155,38 $ et les semi-conducteurs ont plongé, alors que les détaillants comme Dollar Tree (+11,18 %) ont mené la rotation. L’indice de confiance du Conference Board a bondi à 103,3 contre 91,9, et CME FedWatch prête maintenant une hausse de 25 points de base à la Fed du 9 décembre, avant l’indice PCE de mercredi. L’or a reculé de 1,72 % sur la séance et l’argent de 3,03 %, le pétrole a gagné 0,75 % et le bitcoin est resté collé aux 60 000 $.",
-    "body_en": "A day after the best session since April 2025, Wall Street finished mixed: the S&P 500 fell 0.50% to 7,201.09 and the Nasdaq 1.48% to 23,733.54, while the Dow gained 0.85% to 50,018.70, back above the 50,000 mark (Reuters). Nvidia lost 5.86% to $155.38 and chipmakers tumbled, while retailers such as Dollar Tree (+11.18%) led the rotation. The Conference Board confidence index jumped to 103.3 from 91.9, and CME FedWatch now prices a 25-basis-point hike at the Fed’s December 9 meeting, ahead of Wednesday’s PCE index. Gold fell 1.72% over the session and silver 3.03%, oil gained 0.75% and bitcoin hugged $60,000.",
-    "date": "2026-11-24",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin slipped 0.39% during the New York session, around $59,700, following record November outflows of $4.71B from US spot ETFs (CoinDesk).",
-      "fr": "Le bitcoin a glissé de 0,39 % pendant la séance new-yorkaise, autour de 59 700 $, dans la foulée de sorties record de 4,71 G$ des FNB au comptant américains en novembre (CoinDesk)."
-     },
-     "energy": {
-      "en": "WTI gained 0.75% over the session, near $81.4, staying close to three-month lows.",
-      "fr": "Le WTI a gagné 0,75 % sur la séance, vers 81,4 $, sans s’éloigner de ses creux de trois mois."
-     },
-     "forex": {
-      "en": "A quiet session for the dollar (index −0.06% near 103.8): EUR/USD flat (−0.01%) near 1.097, USD/JPY +0.09% at 159.24, and the loonie firmed as USD/CAD fell 0.40% to 1.4270.",
-      "fr": "Séance calme pour le dollar (indice −0,06 % vers 103,8) : EUR/USD stable (−0,01 %) près de 1,097, USD/JPY +0,09 % à 159,24, et le huard s’est raffermi avec un USD/CAD en baisse de 0,40 % à 1,4270."
-     },
-     "indices": {
-      "en": "After a sharply lower open, rotation out of tech lifted the rest of the market: between 9:30 a.m. and 4 p.m., the Dow rose 1.07%, the Russell 2000 1.01% and the S&P 500 0.42%, while the Nasdaq 100 still slipped 0.25% (−1.99% at the close per Reuters), dragged by Analog Devices (−17.37%), Texas Instruments (−11.25%), Micron (−11.01%) and Hewlett Packard Enterprise (−16.31%).",
-      "fr": "Après une ouverture en net repli, la rotation hors de la tech a soutenu le reste de la cote : entre 9 h 30 et 16 h, le Dow a pris 1,07 %, le Russell 2000 1,01 % et le S&P 500 0,42 %, alors que le Nasdaq 100 cédait encore 0,25 % (−1,99 % à la clôture selon Reuters), plombé par Analog Devices (−17,37 %), Texas Instruments (−11,25 %), Micron (−11,01 %) et Hewlett Packard Enterprise (−16,31 %)."
-     },
-     "metals": {
-      "en": "Gold tested $3,600 support ($3,602 around 10 a.m. per Kitco) after the consumer confidence data, then ended the session down 1.72% near $3,552; silver dropped 3.03% to about $40.60 as bets on a more hawkish Fed weighed on metals.",
-      "fr": "L’or a testé le support des 3 600 $ (3 602 $ vers 10 h selon Kitco) après la confiance des consommateurs, puis a fini la séance à −1,72 % près de 3 552 $; l’argent a chuté de 3,03 % vers 40,60 $, les paris sur une Fed plus restrictive pesant sur les métaux."
-     }
-    },
-    "session": "ny",
-    "sources": [
-     "https://www.marketscreener.com/news/nasdaq-s-p-500-end-lower-following-monday-s-nvidia-fueled-rally-ce7851dbdd81f720",
-     "https://www.kitco.com/news/article/2026-11-24/gold-price-testing-support-near-3600-us-consumer-confidence-sees-sharp-rise",
-     "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion",
-     "https://finance.yahoo.com/markets/stocks/articles/bruised-p-500-seen-gaining-183627006.html"
-    ],
-    "title": "Le Dow repasse les 50 000 pendant que les puces décrochent : Nvidia −5,9 %, Nasdaq −1,5 %, l’or perd 1,7 %",
-    "title_en": "Dow reclaims 50,000 as chips slide: Nvidia −5.9%, Nasdaq −1.5%, gold sheds 1.7%"
    }
   ],
   "research": [
@@ -39069,11 +39069,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-24T20:31:02Z",
+  "asOf": "2026-12-24T21:31:03Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +2,84 %, l’argent +2,26 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation » ; « Les rendements américains oscillent au-dessus de 5 % après avoir atteint un plus haut de deux semaines en raison de craintes persistantes d'inflation. ».",
-   "en": "Biggest moves today: bitcoin +2.84%, silver +2.26%, the SOX (chips) −0.90%, the Dow +0.86%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”; “U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears”.",
+   "fr": "Plus fortes variations du jour : le bitcoin +3,12 %, l’argent +2,26 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation » ; « Les rendements américains oscillent au-dessus de 5 % après avoir atteint un plus haut de deux semaines en raison de craintes persistantes d'inflation. ».",
+   "en": "Biggest moves today: bitcoin +3.12%, silver +2.26%, the SOX (chips) −0.90%, the Dow +0.86%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”; “U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears”.",
    "src": [
     [
      "MarketWatch",
@@ -39128,16 +39128,16 @@
    },
    "spx500": {
     "move": "+0,71 %",
-    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « S&P 500 et les stocks de puces chutent alors que Trump dit qu'il signera le projet de loi sur l'exportation de puces » (13 h 05) ; « Pourquoi l’action MARA Holdings gagne-t-elle aujourd’hui ? » (12 h 11).",
-    "en": "The S&P 500 is up (+0.71%). Related headlines: “S&P 500, chip stocks slip as Trump says he will sign chip export bill” (13 h 05); “Why is MARA Holdings stock gaining today?” (12 h 11).",
+    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « La bourse est-elle ouverte à Noël ? La poste distribuera-t-elle le courrier ? » (16 h 00) ; « S&P 500 et les stocks de puces chutent alors que Trump dit qu'il signera le projet de loi sur l'exportation de puces » (13 h 05).",
+    "en": "The S&P 500 is up (+0.71%). Related headlines: “Is the stock market open on Christmas? Will the post office deliver mail?” (16 h 00); “S&P 500, chip stocks slip as Trump says he will sign chip export bill” (13 h 05).",
     "src": [
+     [
+      "MarketWatch : La bourse est-elle ouverte à Noël ? La poste distribuera-t-elle le cou",
+      "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
+     ],
      [
       "Investing.com : S&P 500 et les stocks de puces chutent alors que Trump dit qu'il signe",
       "https://www.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5103998"
-     ],
-     [
-      "Investing.com : Pourquoi l’action MARA Holdings gagne-t-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-gaining-today-93CH-5103982"
      ]
     ],
     "auto": true
@@ -39185,25 +39185,25 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+2,84 %",
-    "fr": "Le bitcoin monte (+2,84 %). Manchettes liées : « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09) ; « Le rallye Bitcoin fait grimper les actions Coinbase, Strategy et Robinhood » (08 h 44).",
-    "en": "Bitcoin is up (+2.84%). Related headlines: “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09); “Bitcoin rally lifts Coinbase, Strategy and Robinhood shares” (08 h 44).",
+    "move": "+3,12 %",
+    "fr": "Le bitcoin monte (+3,12 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
+    "en": "Bitcoin is up (+3.12%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
     "src": [
+     [
+      "CNBC : Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa partici",
+      "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
+     ],
      [
       "Investing.com : Coinbase, Circle et Block comparés au milieu du rebond des actions cry",
       "https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002"
-     ],
-     [
-      "Investing.com : Le rallye Bitcoin fait grimper les actions Coinbase, Strategy et Robin",
-      "https://www.investing.com/news/stock-market-news/bitcoin-rally-lifts-coinbase-strategy-and-robinhood-shares-5103869"
      ]
     ],
     "auto": true
    },
    "eurusd": {
-    "move": "+0,26 %",
-    "fr": "EUR/USD monte (+0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is up (+0.26%). No related headline in today’s feed.",
+    "move": "+0,25 %",
+    "fr": "EUR/USD monte (+0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is up (+0.25%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39224,9 +39224,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "−0,08 %",
-    "fr": "USD/CAD recule (−0,08 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
-    "en": "USD/CAD is down (−0.08%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
+    "move": "−0,10 %",
+    "fr": "USD/CAD recule (−0,10 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
+    "en": "USD/CAD is down (−0.10%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
@@ -39268,16 +39268,16 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,28 %",
-    "fr": "USD/CHF recule (−0,28 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.28%). No related headline in today’s feed.",
+    "move": "−0,27 %",
+    "fr": "USD/CHF recule (−0,27 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.27%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,25 %",
-    "fr": "NZD/USD monte (+0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.25%). No related headline in today’s feed.",
+    "move": "+0,23 %",
+    "fr": "NZD/USD monte (+0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.23%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39310,9 +39310,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "+0,21 %",
-    "fr": "EUR/CAD monte (+0,21 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
-    "en": "EUR/CAD is up (+0.21%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
+    "move": "+0,19 %",
+    "fr": "EUR/CAD monte (+0,19 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
+    "en": "EUR/CAD is up (+0.19%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
@@ -39326,9 +39326,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,03 %",
-    "fr": "EUR/GBP est stable (−0,03 %). Manchettes liées : « Michael Burry parie sur le constructeur britannique Barratt Redrow » (07 h 31) ; « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20).",
-    "en": "EUR/GBP is flat (−0.03%). Related headlines: “Michael Burry bets on UK homebuilder Barratt Redrow” (07 h 31); “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20).",
+    "move": "−0,04 %",
+    "fr": "EUR/GBP est stable (−0,04 %). Manchettes liées : « Michael Burry parie sur le constructeur britannique Barratt Redrow » (07 h 31) ; « Les actions britanniques augmentent lors de la demi-journée de négociation de la veille de Noël lors de la 6e séance de gains » (03 h 20).",
+    "en": "EUR/GBP is flat (−0.04%). Related headlines: “Michael Burry bets on UK homebuilder Barratt Redrow” (07 h 31); “British stocks rise in Christmas Eve half-day trade in 6th session of gains” (03 h 20).",
     "src": [
      [
       "Investing.com : Michael Burry parie sur le constructeur britannique Barratt Redrow",
@@ -39342,9 +39342,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,36 %",
-    "fr": "EUR/JPY monte (+0,36 %). Manchettes liées : « Altria vs Japan Tobacco : comparaison fondamentale des bilans » (07 h 03) ; « Analyse-La concurrence chinoise et les coûts des logiciels poussent Nissan vers ses rivaux japonais » (05 h 36).",
-    "en": "EUR/JPY is up (+0.36%). Related headlines: “Altria vs Japan Tobacco: fundamental balance sheet comparison” (07 h 03); “Analysis-China competition, software costs push Nissan towards Japanese rivals” (05 h 36).",
+    "move": "+0,35 %",
+    "fr": "EUR/JPY monte (+0,35 %). Manchettes liées : « Altria vs Japan Tobacco : comparaison fondamentale des bilans » (07 h 03) ; « Analyse-La concurrence chinoise et les coûts des logiciels poussent Nissan vers ses rivaux japonais » (05 h 36).",
+    "en": "EUR/JPY is up (+0.35%). Related headlines: “Altria vs Japan Tobacco: fundamental balance sheet comparison” (07 h 03); “Analysis-China competition, software costs push Nissan towards Japanese rivals” (05 h 36).",
     "src": [
      [
       "Investing.com : Altria vs Japan Tobacco : comparaison fondamentale des bilans",
@@ -39365,9 +39365,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "+0,16 %",
-    "fr": "EUR/AUD monte (+0,16 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "EUR/AUD is up (+0.16%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
+    "move": "+0,14 %",
+    "fr": "EUR/AUD monte (+0,14 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
+    "en": "EUR/AUD is up (+0.14%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
@@ -39377,9 +39377,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "+0,19 %",
-    "fr": "GBP/AUD monte (+0,19 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12) ; « Michael Burry parie sur le constructeur britannique Barratt Redrow » (07 h 31).",
-    "en": "GBP/AUD is up (+0.19%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12); “Michael Burry bets on UK homebuilder Barratt Redrow” (07 h 31).",
+    "move": "+0,14 %",
+    "fr": "GBP/AUD monte (+0,14 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12) ; « Michael Burry parie sur le constructeur britannique Barratt Redrow » (07 h 31).",
+    "en": "GBP/AUD is up (+0.14%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12); “Michael Burry bets on UK homebuilder Barratt Redrow” (07 h 31).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
