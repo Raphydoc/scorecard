@@ -50,7 +50,7 @@
   }
  },
  "igAt": "2026-12-24T15:00:47Z",
- "lastRun": "2026-12-24T15:00:47Z",
+ "lastRun": "2026-12-24T15:30:49Z",
  "lastLog": [
   "claims : source muette",
   "gdp : source muette",
@@ -58,24 +58,7 @@
   "au_jobs : source muette",
   "au_unemp : source muette",
   "cn_pmi : source muette",
-  "COT xauusd : 81.54 %",
-  "COT xagusd : 61.16 %",
-  "COT nasdaq : 68.31 %",
-  "COT spx500 : 41.04 %",
-  "COT us30 : 51.24 %",
-  "COT rut : 36.3 %",
-  "COT usd : 69.59 %",
-  "COT usoil : 51.66 %",
-  "COT btcusd : 51.4 %",
-  "COT eurusd : 42.04 %",
-  "COT usdjpy : 47.16 %",
-  "COT usdcad : 81.22 %",
-  "COT gbpusd : 44.93 %",
-  "COT audusd : 27.56 %",
-  "COT usdchf : 75.18 %",
-  "COT nzdusd : 26.02 %",
-  "foule IG : 23/23 pages lues",
-  "résultats d'entreprises : 0 ajoutés, 0 chiffres remplis",
+  "pourquoi ça bouge : 24 actifs",
   "FRED erreur The operation was aborted due to timeout ICSA",
   "FRED erreur The operation was aborted due to timeout ICSA",
   "FRED erreur The operation was aborted due to timeout A191RL1Q225SBEA",
@@ -84,63 +67,65 @@
   "HTTP 503 https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=2024-01&format",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2024-01&forma",
+  "HTTP 404 https://www.stats.govt.nz/information-releases/consumers-price-index-december-2026-quarter",
+  "HTTP 404 https://www.stats.govt.nz/information-releases/labour-market-statistics-december-2026-quar",
   "NBS : lien PMI introuvable"
  ],
  "fx": {
   "eu_core": {
    "p": "2026-11-01",
    "v": 2.4,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "eu_gdp": {
    "p": "2026-07-01",
    "v": 0.4,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "gb_cpi": {
    "p": "2026-11-01",
    "v": 3.6,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "gb_unemp": {
    "p": "2026-10-01",
    "v": 4.7,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "ca_cpi": {
    "p": "2026-11-01",
    "v": 169.3,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "ca_jobs": {
    "p": "2026-11-01",
    "v": 21124,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "ca_unemp": {
    "p": "2026-11-01",
    "v": 6.4,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "ca_gdp": {
    "p": "2026-10-01",
    "v": 0.2,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "eu_cpi": {
    "p": "2026-11-01",
    "v": 3.7,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "eu_unemp": {
    "p": "2026-10-01",
    "v": 6.6,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "gb_gdp": {
    "p": "2026-10-01",
    "v": 0,
-   "at": 1798124447340
+   "at": 1798126249594
   },
   "au_cpi": {
    "p": "2026-10-01",
@@ -180,7 +165,7 @@
   "nz_cpi": {
    "p": "2026-07-01",
    "v": 0.7,
-   "at": 1798104628182
+   "at": 1798126249594
   },
   "jp_tokyo": {
    "p": "2026-11-01",
@@ -195,7 +180,7 @@
   "nz_jobs": {
    "p": "2026-07-01",
    "v": -0.1,
-   "at": 1798104628182
+   "at": 1798126249594
   }
  },
  "earnAt": "2026-12-24T15:00:47Z",
