@@ -89,7 +89,7 @@ const srcGold = {gold: 'contrat à terme (Yahoo GC=F)', silver: 'contrat à term
 for (const [k, sym] of Object.entries(Y)) { console.log(' ', sym); const r = await yahoo(sym); if (r) { maps[k] = r.c; fresh[k] = true; if (k === 'gld') vol.gldv = r.v; } else { maps[k] = oldMap(k); fresh[k] = false; } await sleep(400); }
 console.log('Trésor…');
 const real = await treasury('daily_treasury_real_yield_curve', {ry5: /^5 ?yr$/i, ry10: /^10 ?yr$/i});
-const nom = await treasury('daily_treasury_yield_curve', {y2: /^2 ?yr$/i, y10: /^10 ?yr$/i});
+const nom = await treasury('daily_treasury_yield_curve', {y3m: /^3 ?mo$/i, y6m: /^6 ?mo$/i, y1: /^1 ?yr$/i, y2: /^2 ?yr$/i, y10: /^10 ?yr$/i});
 for (const [k, m] of Object.entries({...real, ...nom})) { maps[k] = m || oldMap(k); fresh[k] = !!m; }
 if (real.ry10 && nom.y10) { const m = new Map(); nom.y10.forEach((v, d) => { if (real.ry10.has(d)) m.set(d, +(v - real.ry10.get(d)).toFixed(3)); }); maps.be10 = m; fresh.be10 = true; }
 else { maps.be10 = oldMap('be10'); fresh.be10 = false; }
