@@ -50,22 +50,19 @@
   }
  },
  "igAt": "2026-12-24T11:30:52Z",
- "lastRun": "2026-12-24T12:30:47Z",
+ "lastRun": "2026-12-24T13:00:53Z",
  "lastLog": [
   "claims : source muette",
   "gdp : source muette",
-  "ca_cpi : source muette",
   "au_cpi : source muette",
   "au_jobs : source muette",
   "au_unemp : source muette",
   "cn_pmi : source muette",
-  "pourquoi ça bouge : 24 actifs",
   "FRED erreur The operation was aborted due to timeout ICSA",
   "FRED erreur The operation was aborted due to timeout ICSA",
   "FRED erreur The operation was aborted due to timeout A191RL1Q225SBEA",
   "FRED erreur The operation was aborted due to timeout A191RL1Q225SBEA",
   "EIA : Release Date: 12/23/2026 · 422481 → 423309",
-  "StatCan HTTP 522",
   "HTTP 503 https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=2024-01&format",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2024-01&forma",
@@ -75,57 +72,57 @@
   "eu_core": {
    "p": "2026-11-01",
    "v": 2.4,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "eu_gdp": {
    "p": "2026-07-01",
    "v": 0.4,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "gb_cpi": {
    "p": "2026-11-01",
    "v": 3.6,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "gb_unemp": {
    "p": "2026-10-01",
    "v": 4.7,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "ca_cpi": {
    "p": "2026-11-01",
    "v": 169.3,
-   "at": 1798113652344
+   "at": 1798117253095
   },
   "ca_jobs": {
    "p": "2026-11-01",
    "v": 21124,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "ca_unemp": {
    "p": "2026-11-01",
    "v": 6.4,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "ca_gdp": {
    "p": "2026-10-01",
    "v": 0.2,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "eu_cpi": {
    "p": "2026-11-01",
    "v": 3.7,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "eu_unemp": {
    "p": "2026-10-01",
    "v": 6.6,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "gb_gdp": {
    "p": "2026-10-01",
    "v": 0,
-   "at": 1798115447706
+   "at": 1798117253095
   },
   "au_cpi": {
    "p": "2026-10-01",
