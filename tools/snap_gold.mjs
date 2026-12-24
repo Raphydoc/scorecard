@@ -109,8 +109,36 @@ for (const [k, m] of Object.entries(maps)) {
   });
 }
 const c = await cot();
-const out = {asOf: new Date().toISOString(), dates, s, cot: c || (old && old.cot) || null,
-  fresh: {...fresh, cot: !!c},
+
+// ---------- Courbe des contrats à terme de l'or (COMEX, Yahoo GCx27.CMX) ----------
+// Mois actifs de l'or : février (G), avril (J), juin (M), août (Q), octobre (V), décembre (Z).
+// On garde ~70 séances par contrat pour comparer la courbe d'aujourd'hui à celle d'il y a 1 semaine et 1 mois.
+async function curve() {
+  const code = {2: 'G', 4: 'J', 6: 'M', 8: 'Q', 10: 'V', 12: 'Z'}, now = new Date(), res = [];
+  let y = now.getUTCFullYear(), m = now.getUTCMonth() + 1;
+  for (let i = 0; i < 26 && res.length < 8; i++, m++) {
+    if (m > 12) { m = 1; y++; }
+    if (!code[m]) continue;
+    const sym = `GC${code[m]}${String(y).slice(2)}.CMX`;
+    const t = await fetchText(`https://query1.finance.yahoo.com/v8/finance/chart/${sym}?range=6mo&interval=1d`);
+    await sleep(400);
+    if (!t) continue;
+    try {
+      const r = JSON.parse(t).chart.result[0], q = r.indicators.quote[0], d = [], p = [];
+      (r.timestamp || []).forEach((ts, k) => { const v = q.close[k]; if (v != null) { d.push(NYD.format(new Date(ts * 1000))); p.push(rnd(v)); } });
+      if (p.length < 5) continue;
+      res.push({sym, m: `${y}-${String(m).padStart(2, '0')}`, oi: r.meta && r.meta.openInterest || null, d: d.slice(-70), p: p.slice(-70)});
+    } catch (e) { console.error('courbe', sym, e.message); }
+  }
+  // un contrat expiré peut encore répondre : on garde ceux qui ont coté dans les 7 derniers jours
+  const last = res.reduce((a, x) => x.d[x.d.length - 1] > a ? x.d[x.d.length - 1] : a, '');
+  const ok = res.filter(x => (new Date(last) - new Date(x.d[x.d.length - 1])) / 864e5 <= 7);
+  console.log('courbe :', ok.map(x => x.sym).join(' ') || 'aucun contrat');
+  return ok.length >= 3 ? {asOf: last, c: ok} : null;
+}
+const cv = await curve();
+const out = {asOf: new Date().toISOString(), dates, s, cot: c || (old && old.cot) || null, curve: cv || (old && old.curve) || null,
+  fresh: {...fresh, cot: !!c, curve: !!cv},
   src: {spot: srcGold, yahoo: Y, tresor: 'U.S. Treasury, courbes quotidiennes réelle et nominale', cot: 'CFTC, rapport désagrégé, or COMEX (088691)'}};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(OUT, dates.length, 'séances ;', Object.entries(out.fresh).filter(([, v]) => !v).map(([k]) => k).join(', ') || 'toutes les sources à jour');

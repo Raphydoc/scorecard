@@ -5,6 +5,9 @@ on:
     - cron: '53 20 * * 5'     # vendredi vers 15 h 53, après la publication du COT de 15 h 30
     - cron: '19 13 * * 1-5'   # du lundi au vendredi vers 8 h 19, pour avoir les taux de la veille avant l'ouverture
   workflow_dispatch:
+  push:                        # relance la collecte quand le script change
+    branches: [main]
+    paths: ['tools/snap_gold.mjs']
 permissions:
   contents: write
 concurrency: gold
