@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:31:22Z",
+ "updatedAt": "2026-12-24T03:31:11Z",
  "econ": {
   "values": {
    "adp": {
@@ -21125,7 +21125,7 @@
     "rsi": 33.4,
     "mom": "bear",
     "macd": "bull+",
-    "macdHist": 2.9e-05,
+    "macdHist": 0.000029,
     "vol": "normal",
     "volAnn": 6.7,
     "volPct": 76,
@@ -39069,11 +39069,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-24T02:31:22Z",
+  "asOf": "2026-12-24T03:31:11Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) +1,75 %, le Nasdaq 100 +1,22 %, l’argent +1,16 %, le S&P 500 +0,82 %. À surveiller : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » ; « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. ».",
-   "en": "Biggest moves today: the SOX (chips) +1.75%, the Nasdaq 100 +1.22%, silver +1.16%, the S&P 500 +0.82%. Watch: “10-year Treasury yield rises above 5.03% as inflation remains elevated”; “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand”.",
+   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) +1,75 %, l’argent +1,37 %, le Nasdaq 100 +1,22 %, le S&P 500 +0,82 %. À surveiller : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » ; « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. ».",
+   "en": "Biggest moves today: the SOX (chips) +1.75%, silver +1.37%, the Nasdaq 100 +1.22%, the S&P 500 +0.82%. Watch: “10-year Treasury yield rises above 5.03% as inflation remains elevated”; “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand”.",
    "src": [
     [
      "CNBC",
@@ -39087,9 +39087,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "+0,61 %",
-    "fr": "L’or monte (+0,61 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00).",
-    "en": "Gold is up (+0.61%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00).",
+    "move": "+0,65 %",
+    "fr": "L’or monte (+0,65 %). Manchettes liées : « Les prix de l’or inversent leur tendance après une inflation américaine plus élevée que prévu en novembre » (09 h 00).",
+    "en": "Gold is up (+0.65%). Related headlines: “Gold prices reverse course after U.S. inflation hotter than expected in November” (09 h 00).",
     "src": [
      [
       "Investing.com : Les prix de l’or inversent leur tendance après une inflation américain",
@@ -39099,9 +39099,9 @@
     "auto": true
    },
    "xagusd": {
-    "move": "+1,16 %",
-    "fr": "L’argent monte (+1,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+1.16%). No related headline in today’s feed.",
+    "move": "+1,37 %",
+    "fr": "L’argent monte (+1,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+1.37%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39123,16 +39123,16 @@
    },
    "spx500": {
     "move": "+0,82 %",
-    "fr": "Le S&P 500 monte (+0,82 %). Manchettes liées : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (11 h 09) ; « Le stock de Relmada augmente après le dépôt de l'IND pour un programme de lutte contre le cancer de la vessie » (17 h 03).",
-    "en": "The S&P 500 is up (+0.82%). Related headlines: “U.S. stocks climb with inflation, spending data in focus” (11 h 09); “Relmada stock rises after IND filing for bladder cancer program” (17 h 03).",
+    "fr": "Le S&P 500 monte (+0,82 %). Manchettes liées : « Les actions américaines grimpent avec l'inflation et les données sur les dépenses au centre de l'attention » (11 h 09) ; « Les actions asiatiques progressent alors que la prolongation de la trêve commerciale entre les États-Unis et la Chine renforce le sentiment » (22 h 02).",
+    "en": "The S&P 500 is up (+0.82%). Related headlines: “U.S. stocks climb with inflation, spending data in focus” (11 h 09); “Asia stocks gain as U.S.-China trade truce extension lifts sentiment” (22 h 02).",
     "src": [
      [
       "Investing.com : Les actions américaines grimpent avec l'inflation et les données sur l",
       "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634"
      ],
      [
-      "Investing.com : Le stock de Relmada augmente après le dépôt de l'IND pour un programme",
-      "https://www.investing.com/news/stock-market-news/relmada-stock-rises-after-ind-filing-for-bladder-cancer-program-5103115"
+      "Investing.com : Les actions asiatiques progressent alors que la prolongation de la trê",
+      "https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
      ]
     ],
     "auto": true
@@ -39166,9 +39166,9 @@
     "auto": true
    },
    "usd": {
-    "move": "−0,14 %",
-    "fr": "Le dollar (DXY) recule (−0,14 %). Manchettes liées : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » (13 h 46) ; « Les entreprises en dollars américains après des données d'inflation plus élevées que prévu » (09 h 39).",
-    "en": "The dollar (DXY) is down (−0.14%). Related headlines: “10-year Treasury yield rises above 5.03% as inflation remains elevated” (13 h 46); “U.S. dollar firms after hotter-than-expected inflation data” (09 h 39).",
+    "move": "−0,09 %",
+    "fr": "Le dollar (DXY) recule (−0,09 %). Manchettes liées : « Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation reste élevée » (13 h 46) ; « Les entreprises en dollars américains après des données d'inflation plus élevées que prévu » (09 h 39).",
+    "en": "The dollar (DXY) is down (−0.09%). Related headlines: “10-year Treasury yield rises above 5.03% as inflation remains elevated” (13 h 46); “U.S. dollar firms after hotter-than-expected inflation data” (09 h 39).",
     "src": [
      [
       "CNBC : Le rendement du Trésor à 10 ans dépasse 5,03 % alors que l’inflation r",
@@ -39182,9 +39182,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "0,00 %",
-    "fr": "Le pétrole WTI est stable (0,00 %). Manchettes liées : « Le pétrole maintient ses pertes alors que les traders évaluent les risques au Moyen-Orient par rapport à une offre résiliente » (21 h 02) ; « Les prix du pétrole chutent alors que les craintes concernant l’offre s’estompent après que Trump ait exclu une action immédiate de l’Iran » (20 h 54).",
-    "en": "WTI oil is flat (0.00%). Related headlines: “Oil holds losses as traders weigh Middle East risks against resilient supply” (21 h 02); “Oil prices drop as supply fears recede after Trump rules out immediate Iran action” (20 h 54).",
+    "move": "−0,16 %",
+    "fr": "Le pétrole WTI recule (−0,16 %). Manchettes liées : « Le pétrole maintient ses pertes alors que les traders évaluent les risques au Moyen-Orient par rapport à une offre résiliente » (21 h 02) ; « Les prix du pétrole chutent alors que les craintes concernant l’offre s’estompent après que Trump ait exclu une action immédiate de l’Iran » (20 h 54).",
+    "en": "WTI oil is down (−0.16%). Related headlines: “Oil holds losses as traders weigh Middle East risks against resilient supply” (21 h 02); “Oil prices drop as supply fears recede after Trump rules out immediate Iran action” (20 h 54).",
     "src": [
      [
       "Investing.com : Le pétrole maintient ses pertes alors que les traders évaluent les ris",
@@ -39198,9 +39198,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,41 %",
-    "fr": "Le bitcoin monte (+0,41 %). Manchettes liées : « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. » (12 h 48) ; « Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la participation de Trump dans la cryptographie quelques semaines avant que les démocrates n’acquièrent le pouvoir » (09 h 53).",
-    "en": "Bitcoin is up (+0.41%). Related headlines: “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand” (12 h 48); “UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power” (09 h 53).",
+    "move": "+0,06 %",
+    "fr": "Le bitcoin monte (+0,06 %). Manchettes liées : « Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2027 alors que les hausses de taux et les préoccupations quantiques remettent en question la demande institutionnelle. » (12 h 48) ; « Le « Cheikh espion » des Émirats arabes unis abandonne 49 % de la participation de Trump dans la cryptographie quelques semaines avant que les démocrates n’acquièrent le pouvoir » (09 h 53).",
+    "en": "Bitcoin is up (+0.06%). Related headlines: “Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand” (12 h 48); “UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power” (09 h 53).",
     "src": [
      [
       "CNBC : Le cycle de quatre ans du Bitcoin sera confronté à un test majeur en 2",
@@ -39214,16 +39214,16 @@
     "auto": true
    },
    "eurusd": {
-    "move": "+0,14 %",
-    "fr": "EUR/USD monte (+0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is up (+0.14%). No related headline in today’s feed.",
+    "move": "+0,08 %",
+    "fr": "EUR/USD monte (+0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is up (+0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "0,00 %",
-    "fr": "USD/JPY est stable (0,00 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
-    "en": "USD/JPY is flat (0.00%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
+    "move": "+0,01 %",
+    "fr": "USD/JPY est stable (+0,01 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
+    "en": "USD/JPY is flat (+0.01%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
     "src": [
      [
       "Investing.com : Mizuho envisage une structure POWL pour accroître les ventes d'actions",
@@ -39253,30 +39253,30 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,17 %",
-    "fr": "GBP/USD monte (+0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is up (+0.17%). No related headline in today’s feed.",
+    "move": "+0,15 %",
+    "fr": "GBP/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is up (+0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "audusd": {
-    "move": "+0,10 %",
-    "fr": "AUD/USD monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.10%). No related headline in today’s feed.",
+    "move": "+0,15 %",
+    "fr": "AUD/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "−0,12 %",
-    "fr": "USD/CHF recule (−0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.12%). No related headline in today’s feed.",
+    "move": "−0,08 %",
+    "fr": "USD/CHF recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,12 %",
-    "fr": "NZD/USD monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.12%). No related headline in today’s feed.",
+    "move": "+0,14 %",
+    "fr": "NZD/USD monte (+0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.14%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39313,9 +39313,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "+0,12 %",
-    "fr": "EUR/CAD monte (+0,12 %). Manchettes liées : « EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien New Look Vision » (19 h 36) ; « OpenAI recherche des bureaux à Toronto pour étendre sa présence canadienne - Bloomberg » (17 h 07).",
-    "en": "EUR/CAD is up (+0.12%). Related headlines: “Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group” (19 h 36); “OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg” (17 h 07).",
+    "move": "+0,08 %",
+    "fr": "EUR/CAD monte (+0,08 %). Manchettes liées : « EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien New Look Vision » (19 h 36) ; « OpenAI recherche des bureaux à Toronto pour étendre sa présence canadienne - Bloomberg » (17 h 07).",
+    "en": "EUR/CAD is up (+0.08%). Related headlines: “Ray-Ban maker EssilorLuxottica to acquire Canada’s New Look Vision Group” (19 h 36); “OpenAI seeks Toronto office space to expand Canadian presence - Bloomberg” (17 h 07).",
     "src": [
      [
       "Investing.com : EssilorLuxottica, fabricant de Ray-Ban, va acquérir le groupe canadien",
@@ -39329,16 +39329,16 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,02 %",
-    "fr": "EUR/GBP est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is flat (−0.02%). No related headline in today’s feed.",
+    "move": "−0,04 %",
+    "fr": "EUR/GBP est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (−0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,14 %",
-    "fr": "EUR/JPY monte (+0,14 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
-    "en": "EUR/JPY is up (+0.14%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
+    "move": "+0,11 %",
+    "fr": "EUR/JPY monte (+0,11 %). Manchettes liées : « Mizuho envisage une structure POWL pour accroître les ventes d'actions américaines au Japon, rapporte Bloomberg » (11 h 20) ; « Le titre d'Imperial Brands grimpe alors qu'Altria et Japan Tobacco relèvent leur offre à 40 milliards de dollars » (08 h 59).",
+    "en": "EUR/JPY is up (+0.11%). Related headlines: “Mizuho eyes POWL structure to expand U.S. share sales in Japan, Bloomberg reports” (11 h 20); “Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion” (08 h 59).",
     "src": [
      [
       "Investing.com : Mizuho envisage une structure POWL pour accroître les ventes d'actions",
@@ -39359,16 +39359,16 @@
     "auto": true
    },
    "euraud": {
-    "move": "+0,10 %",
-    "fr": "EUR/AUD monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is up (+0.10%). No related headline in today’s feed.",
+    "move": "−0,01 %",
+    "fr": "EUR/AUD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is flat (−0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "+0,10 %",
-    "fr": "GBP/AUD monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is up (+0.10%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "GBP/AUD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
