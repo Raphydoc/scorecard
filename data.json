@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:31:29Z",
+ "updatedAt": "2026-12-25T05:31:10Z",
  "econ": {
   "values": {
    "adp": {
@@ -39073,11 +39073,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-25T04:31:29Z",
+  "asOf": "2026-12-25T05:31:10Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %, le Nasdaq 100 +0,50 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation ».",
-   "en": "Biggest moves today: the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%, the Nasdaq 100 +0.50%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”.",
+   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le bitcoin +0,84 %, le S&P 500 +0,71 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation ».",
+   "en": "Biggest moves today: the SOX (chips) −0.90%, the Dow +0.86%, bitcoin +0.84%, the S&P 500 +0.71%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”.",
    "src": [
     [
      "MarketWatch",
@@ -39102,32 +39102,28 @@
    },
    "nasdaq": {
     "move": "+0,50 %",
-    "fr": "Le Nasdaq 100 monte (+0,50 %). Manchettes liées : « Le rallye de la veille de Noël fait grimper nos stocks – et pourquoi nous ne transpirons pas le revers des lunettes de Meta » (11 h 44) ; « Pourquoi l’action NVIDIA gagne-t-elle aujourd’hui ? » (10 h 08).",
-    "en": "The Nasdaq 100 is up (+0.50%). Related headlines: “Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback” (11 h 44); “Why is NVIDIA stock gaining today?” (10 h 08).",
+    "fr": "Le Nasdaq 100 monte (+0,50 %). Manchettes liées : « Le rallye de la veille de Noël fait grimper nos stocks – et pourquoi nous ne transpirons pas le revers des lunettes de Meta » (11 h 44).",
+    "en": "The Nasdaq 100 is up (+0.50%). Related headlines: “Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback” (11 h 44).",
     "src": [
      [
       "CNBC : Le rallye de la veille de Noël fait grimper nos stocks – et pourquoi n",
       "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
-     ],
-     [
-      "Investing.com : Pourquoi l’action NVIDIA gagne-t-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-gaining-today-93CH-5103917"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "+0,71 %",
-    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/BMV IPC en hausse de 0,07% » (16 h 30) ; « La bourse est-elle ouverte à Noël ? La poste distribuera-t-elle le courrier ? » (16 h 00).",
-    "en": "The S&P 500 is up (+0.71%). Related headlines: “Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%” (16 h 30); “Is the stock market open on Christmas? Will the post office deliver mail?” (16 h 00).",
+    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « Les actions chinoises de terres rares rebondissent alors que les restrictions américaines sur les puces augmentent le risque de représailles » (23 h 24) ; « Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/BMV IPC en hausse de 0,07% » (16 h 30).",
+    "en": "The S&P 500 is up (+0.71%). Related headlines: “Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk” (23 h 24); “Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%” (16 h 30).",
     "src": [
+     [
+      "Investing.com : Les actions chinoises de terres rares rebondissent alors que les restr",
+      "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
+     ],
      [
       "Investing.com : Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/",
       "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036"
-     ],
-     [
-      "MarketWatch : La bourse est-elle ouverte à Noël ? La poste distribuera-t-elle le cou",
-      "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
@@ -39166,9 +39162,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,27 %",
-    "fr": "Le bitcoin monte (+0,27 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
-    "en": "Bitcoin is up (+0.27%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
+    "move": "+0,84 %",
+    "fr": "Le bitcoin monte (+0,84 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
+    "en": "Bitcoin is up (+0.84%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
     "src": [
      [
       "CNBC : Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa partici",
@@ -39182,23 +39178,23 @@
     "auto": true
    },
    "eurusd": {
-    "move": "+0,04 %",
-    "fr": "EUR/USD est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is flat (+0.04%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "EUR/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,04 %",
-    "fr": "USD/JPY est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is flat (−0.04%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "USD/JPY est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,01 %",
-    "fr": "USD/CAD est stable (−0,01 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
-    "en": "USD/CAD is flat (−0.01%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
+    "move": "0,00 %",
+    "fr": "USD/CAD est stable (0,00 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
+    "en": "USD/CAD is flat (0.00%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
@@ -39212,9 +39208,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,09 %",
-    "fr": "GBP/USD recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is down (−0.09%). No related headline in today’s feed.",
+    "move": "−0,05 %",
+    "fr": "GBP/USD est stable (−0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is flat (−0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39231,31 +39227,31 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,08 %",
-    "fr": "USD/CHF recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,09 %",
+    "fr": "USD/CHF recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.09%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,03 %",
-    "fr": "NZD/USD est stable (−0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is flat (−0.03%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "NZD/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Le Nikkei chute alors que les actions du secteur de la fabrication de puces suivent le déclin américain ; Les actions chinoises reculent » (22 h 20) ; « Explication – Voici ce que contient le projet de loi chinois sur les restrictions sur les puces que Trump signera » (16 h 54).",
-    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat” (22 h 20); “Explainer-Here’s what’s in the China chip curbs bill Trump will sign” (16 h 54).",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à restreindre l’accès de la Chine aux puces d’IA ? » (00 h 12) ; « Les actions chinoises de terres rares rebondissent alors que les restrictions américaines sur les puces augmentent le risque de représailles » (23 h 24).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “What has Trump said on bill passed by Congress to restrict China’s access to AI chips?” (00 h 12); “Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk” (23 h 24).",
     "src": [
      [
-      "Investing.com : Le Nikkei chute alors que les actions du secteur de la fabrication de ",
-      "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059"
+      "Investing.com : Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à res",
+      "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
      ],
      [
-      "Investing.com : Explication – Voici ce que contient le projet de loi chinois sur les r",
-      "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039"
+      "Investing.com : Les actions chinoises de terres rares rebondissent alors que les restr",
+      "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
      ]
     ],
     "auto": true
@@ -39284,9 +39280,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,01 %",
-    "fr": "EUR/GBP est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is flat (+0.01%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "EUR/GBP est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39298,16 +39294,16 @@
     "auto": true
    },
    "eurchf": {
-    "move": "+0,08 %",
-    "fr": "EUR/CHF monte (+0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is up (+0.08%). No related headline in today’s feed.",
+    "move": "+0,02 %",
+    "fr": "EUR/CHF est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is flat (+0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,01 %",
-    "fr": "EUR/AUD est stable (−0,01 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "EUR/AUD is flat (−0.01%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
+    "move": "−0,04 %",
+    "fr": "EUR/AUD est stable (−0,04 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
+    "en": "EUR/AUD is flat (−0.04%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
@@ -39317,9 +39313,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,06 %",
-    "fr": "GBP/AUD recule (−0,06 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "GBP/AUD is down (−0.06%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
+    "move": "−0,03 %",
+    "fr": "GBP/AUD est stable (−0,03 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
+    "en": "GBP/AUD is flat (−0.03%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
