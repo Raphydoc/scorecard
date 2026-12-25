@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:31:11Z",
+ "updatedAt": "2026-12-25T19:31:21Z",
  "econ": {
   "values": {
    "adp": {
@@ -110,8 +110,8 @@
    "cotLong": 68.31,
    "cotChange": 9.91,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 65,
-   "uCrowd": "2026-12-25T16:31:05Z"
+   "crowdLong": 64,
+   "uCrowd": "2026-12-25T19:31:21Z"
   },
   "spx500": {
    "season": "bull",
@@ -120,8 +120,8 @@
    "cotLong": 41.04,
    "cotChange": -5.67,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 59,
-   "uCrowd": "2026-12-25T16:31:05Z"
+   "crowdLong": 58,
+   "uCrowd": "2026-12-25T19:31:21Z"
   },
   "us30": {
    "season": "neutral",
@@ -180,8 +180,8 @@
    "cotLong": 36.3,
    "cotChange": -9.85,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 67,
-   "uCrowd": "2026-12-25T16:31:05Z"
+   "crowdLong": 66,
+   "uCrowd": "2026-12-25T19:31:21Z"
   },
   "eurusd": {
    "season": "bear",
@@ -210,8 +210,8 @@
    "cotLong": 81.22,
    "cotChange": -0.24,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 40,
-   "uCrowd": "2026-12-25T16:31:05Z"
+   "crowdLong": 41,
+   "uCrowd": "2026-12-25T19:31:21Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -250,8 +250,8 @@
    "cotLong": 26.02,
    "cotChange": -0.58,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 74,
-   "uCrowd": "2026-12-25T04:01:04Z"
+   "crowdLong": 70,
+   "uCrowd": "2026-12-25T19:31:21Z"
   }
  },
  "history": [
@@ -39056,7 +39056,7 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-25T18:31:11Z",
+  "asOf": "2026-12-25T19:31:21Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %, le Nasdaq 100 +0,50 %.",
@@ -39121,9 +39121,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,49 %",
-    "fr": "Le bitcoin monte (+0,49 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is up (+0.49%). No related headline in today’s feed.",
+    "move": "+0,50 %",
+    "fr": "Le bitcoin monte (+0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is up (+0.50%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39187,16 +39187,12 @@
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Le yuan chinois s'affaiblit alors que les restrictions américaines sur les puces suscitent les craintes d'une guerre commerciale » (03 h 07) ; « Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à restreindre l’accès de la Chine aux puces d’IA ? » (00 h 12).",
-    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Chinese yuan weakens as U.S. chip restrictions spur trade war fears” (03 h 07); “What has Trump said on bill passed by Congress to restrict China’s access to AI chips?” (00 h 12).",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Le yuan chinois s'affaiblit alors que les restrictions américaines sur les puces suscitent les craintes d'une guerre commerciale » (03 h 07).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Chinese yuan weakens as U.S. chip restrictions spur trade war fears” (03 h 07).",
     "src": [
      [
       "Investing.com : Le yuan chinois s'affaiblit alors que les restrictions américaines sur",
       "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
-     ],
-     [
-      "Investing.com : Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à res",
-      "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
      ]
     ],
     "auto": true
