@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T07:01:14Z",
+ "updatedAt": "2026-12-25T07:30:49Z",
  "econ": {
   "values": {
    "adp": {
@@ -39056,11 +39056,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-25T06:31:10Z",
+  "asOf": "2026-12-25T07:30:49Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +1,13 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation ».",
-   "en": "Biggest moves today: bitcoin +1.13%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”.",
+   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %, le bitcoin +0,60 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation ».",
+   "en": "Biggest moves today: the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%, bitcoin +0.60%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”.",
    "src": [
     [
      "MarketWatch",
@@ -39085,14 +39085,9 @@
    },
    "nasdaq": {
     "move": "+0,50 %",
-    "fr": "Le Nasdaq 100 monte (+0,50 %). Manchettes liées : « Le rallye de la veille de Noël fait grimper nos stocks – et pourquoi nous ne transpirons pas le revers des lunettes de Meta » (11 h 44).",
-    "en": "The Nasdaq 100 is up (+0.50%). Related headlines: “Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback” (11 h 44).",
-    "src": [
-     [
-      "CNBC : Le rallye de la veille de Noël fait grimper nos stocks – et pourquoi n",
-      "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
-     ]
-    ],
+    "fr": "Le Nasdaq 100 monte (+0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Nasdaq 100 is up (+0.50%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "spx500": {
@@ -39140,9 +39135,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+1,13 %",
-    "fr": "Le bitcoin monte (+1,13 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
-    "en": "Bitcoin is up (+1.13%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
+    "move": "+0,60 %",
+    "fr": "Le bitcoin monte (+0,60 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
+    "en": "Bitcoin is up (+0.60%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
     "src": [
      [
       "CNBC : Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa partici",
@@ -39163,25 +39158,25 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,01 %",
-    "fr": "USD/JPY est stable (+0,01 %). Manchettes liées : « Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signale son soutien à l'offre commune d'Altria » (00 h 38) ; « Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ? » (00 h 32).",
-    "en": "USD/JPY is flat (+0.01%). Related headlines: “Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid” (00 h 38); “Why is Japan Tobacco stock rising today?” (00 h 32).",
+    "move": "−0,08 %",
+    "fr": "USD/JPY recule (−0,08 %). Manchettes liées : « Les actions japonaises sont en baisse à la clôture des échanges ; Le Nikkei 225 en baisse de 0,59% » (02 h 05) ; « Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signale son soutien à l'offre commune d'Altria » (00 h 38).",
+    "en": "USD/JPY is down (−0.08%). Related headlines: “Japan stocks lower at close of trade; Nikkei 225 down 0.59%” (02 h 05); “Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid” (00 h 38).",
     "src": [
+     [
+      "Investing.com : Les actions japonaises sont en baisse à la clôture des échanges ; Le N",
+      "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070"
+     ],
      [
       "Investing.com : Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signa",
       "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
-     ],
-     [
-      "Investing.com : Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
      ]
     ],
     "auto": true
    },
    "usdcad": {
-    "move": "+0,01 %",
-    "fr": "USD/CAD est stable (+0,01 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14).",
-    "en": "USD/CAD is flat (+0.01%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14).",
+    "move": "+0,06 %",
+    "fr": "USD/CAD monte (+0,06 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14).",
+    "en": "USD/CAD is up (+0.06%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
@@ -39191,9 +39186,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,07 %",
-    "fr": "GBP/USD recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is down (−0.07%). No related headline in today’s feed.",
+    "move": "−0,10 %",
+    "fr": "GBP/USD recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is down (−0.10%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39210,16 +39205,16 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,17 %",
-    "fr": "USD/CHF recule (−0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.17%). No related headline in today’s feed.",
+    "move": "−0,03 %",
+    "fr": "USD/CHF est stable (−0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is flat (−0.03%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,01 %",
-    "fr": "NZD/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is flat (+0.01%). No related headline in today’s feed.",
+    "move": "+0,04 %",
+    "fr": "NZD/USD est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is flat (+0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39247,9 +39242,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,05 %",
-    "fr": "EUR/CAD est stable (−0,05 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14).",
-    "en": "EUR/CAD is flat (−0.05%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14).",
+    "move": "+0,03 %",
+    "fr": "EUR/CAD est stable (+0,03 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14).",
+    "en": "EUR/CAD is flat (+0.03%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
@@ -39259,39 +39254,39 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,01 %",
-    "fr": "EUR/GBP est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is flat (+0.01%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "EUR/GBP est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,19 %",
-    "fr": "EUR/JPY monte (+0,19 %). Manchettes liées : « Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signale son soutien à l'offre commune d'Altria » (00 h 38) ; « Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ? » (00 h 32).",
-    "en": "EUR/JPY is up (+0.19%). Related headlines: “Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid” (00 h 38); “Why is Japan Tobacco stock rising today?” (00 h 32).",
+    "move": "−0,05 %",
+    "fr": "EUR/JPY est stable (−0,05 %). Manchettes liées : « Les actions japonaises sont en baisse à la clôture des échanges ; Le Nikkei 225 en baisse de 0,59% » (02 h 05) ; « Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signale son soutien à l'offre commune d'Altria » (00 h 38).",
+    "en": "EUR/JPY is flat (−0.05%). Related headlines: “Japan stocks lower at close of trade; Nikkei 225 down 0.59%” (02 h 05); “Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid” (00 h 38).",
     "src": [
+     [
+      "Investing.com : Les actions japonaises sont en baisse à la clôture des échanges ; Le N",
+      "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070"
+     ],
      [
       "Investing.com : Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signa",
       "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
-     ],
-     [
-      "Investing.com : Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
      ]
     ],
     "auto": true
    },
    "eurchf": {
-    "move": "−0,02 %",
-    "fr": "EUR/CHF est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (−0.02%). No related headline in today’s feed.",
+    "move": "−0,09 %",
+    "fr": "EUR/CHF recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.09%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,03 %",
-    "fr": "EUR/AUD est stable (−0,03 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "EUR/AUD is flat (−0.03%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
+    "move": "−0,04 %",
+    "fr": "EUR/AUD est stable (−0,04 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
+    "en": "EUR/AUD is flat (−0.04%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
