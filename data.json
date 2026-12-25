@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:30:34Z",
+ "updatedAt": "2026-12-25T09:30:33Z",
  "econ": {
   "values": {
    "adp": {
@@ -39056,11 +39056,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-25T08:30:34Z",
+  "asOf": "2026-12-25T09:30:33Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +1,12 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin +1.12%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
+   "fr": "Plus fortes variations du jour : le bitcoin +1,78 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
+   "en": "Biggest moves today: bitcoin +1.78%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
    "src": []
   },
   "items": {
@@ -39124,15 +39124,20 @@
    },
    "usoil": {
     "move": "0,00 %",
-    "fr": "Le pétrole WTI est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "WTI oil is flat (0.00%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le pétrole WTI est stable (0,00 %). Manchettes liées : « Le pétrole reste stable alors que l'Iran craint une détente ; le brut devrait connaître un gain annuel de 40 % » (15 h 06).",
+    "en": "WTI oil is flat (0.00%). Related headlines: “Oil steady as Iran fears ease; crude set for 40% annual gain” (15 h 06).",
+    "src": [
+     [
+      "Investing.com : Le pétrole reste stable alors que l'Iran craint une détente ; le brut ",
+      "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
+     ]
+    ],
     "auto": true
    },
    "btcusd": {
-    "move": "+1,12 %",
-    "fr": "Le bitcoin monte (+1,12 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23).",
-    "en": "Bitcoin is up (+1.12%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23).",
+    "move": "+1,78 %",
+    "fr": "Le bitcoin monte (+1,78 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23).",
+    "en": "Bitcoin is up (+1.78%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23).",
     "src": [
      [
       "CNBC : Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa partici",
@@ -39172,22 +39177,17 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,10 %",
-    "fr": "GBP/USD recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is down (−0.10%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "GBP/USD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "audusd": {
     "move": "+0,12 %",
-    "fr": "AUD/USD monte (+0,12 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "AUD/USD is up (+0.12%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
-    "src": [
-     [
-      "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
-      "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
-     ]
-    ],
+    "fr": "AUD/USD monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is up (+0.12%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdchf": {
@@ -39206,16 +39206,16 @@
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à restreindre l’accès de la Chine aux puces d’IA ? » (00 h 12) ; « Les actions chinoises de terres rares rebondissent alors que les restrictions américaines sur les puces augmentent le risque de représailles » (23 h 24).",
-    "en": "The SOX (chips) is down (−0.90%). Related headlines: “What has Trump said on bill passed by Congress to restrict China’s access to AI chips?” (00 h 12); “Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk” (23 h 24).",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Le yuan chinois s'affaiblit alors que les restrictions américaines sur les puces suscitent les craintes d'une guerre commerciale » (03 h 07) ; « Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à restreindre l’accès de la Chine aux puces d’IA ? » (00 h 12).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Chinese yuan weakens as U.S. chip restrictions spur trade war fears” (03 h 07); “What has Trump said on bill passed by Congress to restrict China’s access to AI chips?” (00 h 12).",
     "src": [
+     [
+      "Investing.com : Le yuan chinois s'affaiblit alors que les restrictions américaines sur",
+      "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+     ],
      [
       "Investing.com : Qu’a dit Trump sur le projet de loi adopté par le Congrès visant à res",
       "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
-     ],
-     [
-      "Investing.com : Les actions chinoises de terres rares rebondissent alors que les restr",
-      "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
      ]
     ],
     "auto": true
@@ -39228,9 +39228,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,01 %",
-    "fr": "EUR/CAD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is flat (−0.01%). No related headline in today’s feed.",
+    "move": "−0,02 %",
+    "fr": "EUR/CAD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is flat (−0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39265,27 +39265,17 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,13 %",
-    "fr": "EUR/AUD recule (−0,13 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "EUR/AUD is down (−0.13%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
-    "src": [
-     [
-      "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
-      "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
-     ]
-    ],
+    "move": "−0,14 %",
+    "fr": "EUR/AUD recule (−0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is down (−0.14%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gbpaud": {
     "move": "−0,06 %",
-    "fr": "GBP/AUD recule (−0,06 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "GBP/AUD is down (−0.06%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
-    "src": [
-     [
-      "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
-      "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025"
-     ]
-    ],
+    "fr": "GBP/AUD recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is down (−0.06%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    }
   }
