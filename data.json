@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T20:31:08Z",
+ "updatedAt": "2026-12-25T21:31:27Z",
  "econ": {
   "values": {
    "adp": {
@@ -35540,7 +35540,7 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-24T21:31:03Z",
+  "asOf": "2026-12-25T21:31:27Z",
   "bankcalls": [
    {
     "bank": "ING",
@@ -36908,6 +36908,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2026-12-25",
+    "session": "ny",
+    "auto": true,
+    "title": "Journée du 25 décembre : le bitcoin +1,11 %",
+    "title_en": "December 25: bitcoin +1.11%",
+    "body": "Bilan automatique de la journée (variations depuis la clôture d’hier). Plus fortes variations du jour : le bitcoin +1,11 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %. Grosses manchettes : « Une milice irakienne soutenue par l'Iran affirme avoir attaqué une base américaine au Koweït » (Investing.com) ; « La balance commerciale des biens et les stocks de détail parmi les données clés attendues lundi » (Investing.com) ; « Des pirates informatiques ont volé des données de paiement lors d'un cyberincident chez Nexi en Italie, selon le blog de l'entreprise » (Investing.com).",
+    "body_en": "Automatic daily summary (changes since yesterday’s close). Biggest moves today: bitcoin +1.11%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%. Top headlines: “Iran-backed Iraq militia says it attacked US base in Kuwait” (Investing.com); “Goods trade balance and retail inventories among key data due Monday” (Investing.com); “Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says” (Investing.com).",
+    "sections": {
+     "indices": {
+      "fr": "Le Nasdaq 100 +0,50 %, le S&P 500 +0,71 %, le Dow Jones +0,86 %, le Russell 2000 +0,47 %, le SOX (semi-conducteurs) −0,90 %.",
+      "en": "The Nasdaq 100 +0.50%, the S&P 500 +0.71%, the Dow +0.86%, the Russell 2000 +0.47%, the SOX (chips) −0.90%."
+     },
+     "metals": {
+      "fr": "L’or 0,00 %, l’argent 0,00 %, le GDX (mines d’or) +0,70 %.",
+      "en": "Gold 0.00%, silver 0.00%, GDX (gold miners) +0.70%."
+     },
+     "forex": {
+      "fr": "Le dollar (DXY) 0,00 %, EUR/USD +0,11 %, USD/JPY −0,08 %, GBP/USD 0,00 %, USD/CAD +0,01 %, AUD/USD +0,12 %.",
+      "en": "The dollar (DXY) 0.00%, EUR/USD +0.11%, USD/JPY −0.08%, GBP/USD 0.00%, USD/CAD +0.01%, AUD/USD +0.12%."
+     },
+     "crypto": {
+      "fr": "Le bitcoin +1,11 %.",
+      "en": "Bitcoin +1.11%."
+     },
+     "energy": {
+      "fr": "Le pétrole WTI 0,00 %.",
+      "en": "WTI oil 0.00%."
+     }
+    },
+    "sources": [
+     "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+     "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+     "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107"
+    ]
+   },
    {
     "date": "2026-12-24",
     "session": "ny",
@@ -38356,40 +38392,6 @@
     ],
     "title": "PCE chaud, Fed vers une hausse : l’or et l’argent cassent, le pétrole bondit de 4 % sur Ras Tanura",
     "title_en": "Hot PCE, Fed tilting to a hike: gold and silver break down, oil jumps 4% on Ras Tanura"
-   },
-   {
-    "body": "Le rallye déclenché par le retour de Jensen Huang chez Nvidia s’est retourné : après la chute de 5,9 % de Nvidia mardi à Wall Street, le Nikkei a perdu 3,6 % à 56 502,97, le Kospi 5,6 % à 4 725,84 et le Taiex plus de 6 %, tandis que Shanghai cédait 0,9 % et que le Hang Seng gagnait 1 % (AP). En Australie, l’inflation d’octobre a grimpé à 4,9 % sur un an, plus que prévu, ce qui pourrait pousser la RBA à monter ses taux (AP). Le dollar s’est raffermi (indice +0,17 % sur la séance) et le rendement américain à 10 ans s’est tenu à 4,93 %, avant l’indice PCE de mercredi. L’or a reculé de 0,76 % et l’argent de 1,64 %, le bitcoin a cédé 0,82 % et le pétrole 0,42 %.",
-    "body_en": "The rally sparked by Jensen Huang’s return to Nvidia reversed: after Nvidia’s 5.9% drop on Wall Street Tuesday, the Nikkei fell 3.6% to 56,502.97, the Kospi 5.6% to 4,725.84 and the Taiex more than 6%, while Shanghai lost 0.9% and the Hang Seng gained 1% (AP). In Australia, October inflation rose to 4.9% year on year, above expectations, which could push the RBA to raise rates (AP). The dollar firmed (index +0.17% over the session) and the U.S. 10-year yield held at 4.93% ahead of Wednesday’s PCE index. Gold fell 0.76% and silver 1.64%, bitcoin lost 0.82% and oil 0.42%.",
-    "date": "2026-11-25",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin stayed below $60,000, down 0.82% at about $59,247.",
-      "fr": "Le bitcoin est resté sous les 60 000 $, reculant de 0,82 % vers 59 247 $."
-     },
-     "energy": {
-      "en": "Oil gave back part of Tuesday’s jump: Brent fell 1.3% to $87.67 in Asian morning trade (AP), and WTI lost 0.42% over the session.",
-      "fr": "Le pétrole a rendu une partie du bond de mardi : le Brent reculait de 1,3 % à 87,67 $ en matinée asiatique (AP), et le WTI a perdu 0,42 % sur la séance."
-     },
-     "forex": {
-      "en": "The dollar gained ground: USD/JPY +0.11% at 159.43, EUR/USD −0.26% at 1.0939 and USD/CAD +0.05% at 1.4281; AUD/USD fell 0.63% despite hotter-than-expected Australian inflation.",
-      "fr": "Le dollar a gagné du terrain : USD/JPY +0,11 % à 159,43, EUR/USD −0,26 % à 1,0939 et USD/CAD +0,05 % à 1,4281; l’AUD/USD a cédé 0,63 % malgré l’inflation australienne plus forte que prévu."
-     },
-     "indices": {
-      "en": "AI-linked stocks plunged: SoftBank −16.1%, Kioxia −15.4%, Samsung −9.1%, SK Hynix −8.6%, TSMC −8.1% and MediaTek −10%; the ASX 200 lost 0.5% to 8,683.90 and U.S. futures slipped (AP).",
-      "fr": "Les valeurs liées à l’IA ont plongé : SoftBank −16,1 %, Kioxia −15,4 %, Samsung −9,1 %, SK Hynix −8,6 %, TSMC −8,1 % et MediaTek −10 %; l’ASX 200 a perdu 0,5 % à 8 683,90 et les contrats à terme américains glissaient (AP)."
-     },
-     "metals": {
-      "en": "Gold extended Tuesday’s decline, slipping 0.76% to about $3,521, and silver lost 1.64% to about $40.06.",
-      "fr": "L’or a prolongé sa baisse de mardi, reculant de 0,76 % vers 3 521 $, et l’argent a perdu 1,64 % vers 40,06 $."
-     }
-    },
-    "session": "tok",
-    "sources": [
-     "https://www.wsls.com/business/2026/11/25/asian-stocks-mostly-decline-as-ai-shares-fall-following-a-retreat-on-wall-street/",
-     "https://www.aljazeera.com/news/2026/11/25/asias-stock-markets-dive-as-doubts-to-swirl-over-ai-boom"
-    ],
-    "title": "Le krach des puces revient en Asie : Kospi −5,6 %, Nikkei −3,6 %, SoftBank −16 %",
-    "title_en": "Chip rout returns to Asia: Kospi −5.6%, Nikkei −3.6%, SoftBank −16%"
    }
   ],
   "research": [
@@ -39056,11 +39058,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-25T20:31:08Z",
+  "asOf": "2026-12-25T21:31:27Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %, le Nasdaq 100 +0,50 %.",
-   "en": "Biggest moves today: the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%, the Nasdaq 100 +0.50%.",
+   "fr": "Plus fortes variations du jour : le bitcoin +1,11 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
+   "en": "Biggest moves today: bitcoin +1.11%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
    "src": []
   },
   "items": {
@@ -39121,9 +39123,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,25 %",
-    "fr": "Le bitcoin monte (+0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is up (+0.25%). No related headline in today’s feed.",
+    "move": "+1,11 %",
+    "fr": "Le bitcoin monte (+1,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is up (+1.11%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39136,14 +39138,9 @@
    },
    "usdjpy": {
     "move": "−0,08 %",
-    "fr": "USD/JPY recule (−0,08 %). Manchettes liées : « Les actions japonaises sont en baisse à la clôture des échanges ; Le Nikkei 225 en baisse de 0,59% » (02 h 05).",
-    "en": "USD/JPY is down (−0.08%). Related headlines: “Japan stocks lower at close of trade; Nikkei 225 down 0.59%” (02 h 05).",
-    "src": [
-     [
-      "Investing.com : Les actions japonaises sont en baisse à la clôture des échanges ; Le N",
-      "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070"
-     ]
-    ],
+    "fr": "USD/JPY recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is down (−0.08%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdcad": {
@@ -39216,14 +39213,9 @@
    },
    "eurjpy": {
     "move": "−0,06 %",
-    "fr": "EUR/JPY recule (−0,06 %). Manchettes liées : « Les actions japonaises sont en baisse à la clôture des échanges ; Le Nikkei 225 en baisse de 0,59% » (02 h 05).",
-    "en": "EUR/JPY is down (−0.06%). Related headlines: “Japan stocks lower at close of trade; Nikkei 225 down 0.59%” (02 h 05).",
-    "src": [
-     [
-      "Investing.com : Les actions japonaises sont en baisse à la clôture des échanges ; Le N",
-      "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070"
-     ]
-    ],
+    "fr": "EUR/JPY recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is down (−0.06%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurchf": {
