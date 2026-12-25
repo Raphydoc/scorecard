@@ -50,7 +50,7 @@
   }
  },
  "igAt": "2026-12-25T16:31:05Z",
- "lastRun": "2026-12-25T17:31:06Z",
+ "lastRun": "2026-12-25T18:01:22Z",
  "lastLog": [
   "claims : source muette",
   "gdp : source muette",
@@ -66,64 +66,63 @@
   "HTTP 503 https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=2024-01&format",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2024-01&forma",
-  "NBS : lien PMI introuvable",
-  "HTTP 503 https://raw.githubusercontent.com/Raphydoc/scorecard/direct/live.json"
+  "NBS : lien PMI introuvable"
  ],
  "fx": {
   "eu_core": {
    "p": "2026-11-01",
    "v": 2.4,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "eu_gdp": {
    "p": "2026-07-01",
    "v": 0.4,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "gb_cpi": {
    "p": "2026-11-01",
    "v": 3.6,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "gb_unemp": {
    "p": "2026-10-01",
    "v": 4.7,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "ca_cpi": {
    "p": "2026-11-01",
    "v": 169.3,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "ca_jobs": {
    "p": "2026-11-01",
    "v": 21124,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "ca_unemp": {
    "p": "2026-11-01",
    "v": 6.4,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "ca_gdp": {
    "p": "2026-10-01",
    "v": 0.2,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "eu_cpi": {
    "p": "2026-11-01",
    "v": 3.7,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "eu_unemp": {
    "p": "2026-10-01",
    "v": 6.6,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "gb_gdp": {
    "p": "2026-10-01",
    "v": 0,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "au_cpi": {
    "p": "2026-10-01",
@@ -153,7 +152,7 @@
   "jp_unemp": {
    "p": "2026-11-01",
    "v": 2.5,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "jp_gdp": {
    "p": "2026-07-01",
@@ -168,7 +167,7 @@
   "jp_tokyo": {
    "p": "2026-12-01",
    "v": 3.1,
-   "at": 1798219866969
+   "at": 1798221682630
   },
   "cn_pmi": {
    "p": "2026-11-01",
