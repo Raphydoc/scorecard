@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:31:10Z",
+ "updatedAt": "2026-12-25T06:31:10Z",
  "econ": {
   "values": {
    "adp": {
@@ -39073,11 +39073,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-25T05:31:10Z",
+  "asOf": "2026-12-25T06:31:10Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le bitcoin +0,84 %, le S&P 500 +0,71 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation ».",
-   "en": "Biggest moves today: the SOX (chips) −0.90%, the Dow +0.86%, bitcoin +0.84%, the S&P 500 +0.71%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”.",
+   "fr": "Plus fortes variations du jour : le bitcoin +1,13 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %. À surveiller : « Le diesel tombe en dessous de 5 dollars le gallon pour la première fois depuis l'été, atténuant les craintes d'inflation ».",
+   "en": "Biggest moves today: bitcoin +1.13%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%. Watch: “Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears”.",
    "src": [
     [
      "MarketWatch",
@@ -39144,14 +39144,9 @@
    },
    "usd": {
     "move": "0,00 %",
-    "fr": "Le dollar (DXY) est stable (0,00 %). Manchettes liées : « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
-    "en": "The dollar (DXY) is flat (0.00%). Related headlines: “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
-    "src": [
-     [
-      "Investing.com : Le huard reste stable alors que la croissance inquiète et que le dolla",
-      "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966"
-     ]
-    ],
+    "fr": "Le dollar (DXY) est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The dollar (DXY) is flat (0.00%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usoil": {
@@ -39162,9 +39157,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,84 %",
-    "fr": "Le bitcoin monte (+0,84 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
-    "en": "Bitcoin is up (+0.84%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
+    "move": "+1,13 %",
+    "fr": "Le bitcoin monte (+1,13 %). Manchettes liées : « Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa participation dans la banque cryptographique proposée par la famille Trump, selon une source » (16 h 23) ; « Coinbase, Circle et Block comparés au milieu du rebond des actions cryptographiques » (13 h 09).",
+    "en": "Bitcoin is up (+1.13%). Related headlines: “UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says” (16 h 23); “Coinbase, Circle and Block compared amid crypto equity rebound” (13 h 09).",
     "src": [
      [
       "CNBC : Le « Spy Sheikh » des Émirats arabes unis renonce à 49 % de sa partici",
@@ -39178,39 +39173,44 @@
     "auto": true
    },
    "eurusd": {
-    "move": "+0,01 %",
-    "fr": "EUR/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is flat (+0.01%). No related headline in today’s feed.",
+    "move": "+0,06 %",
+    "fr": "EUR/USD monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is up (+0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "0,00 %",
-    "fr": "USD/JPY est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is flat (0.00%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,01 %",
+    "fr": "USD/JPY est stable (+0,01 %). Manchettes liées : « Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signale son soutien à l'offre commune d'Altria » (00 h 38) ; « Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ? » (00 h 32).",
+    "en": "USD/JPY is flat (+0.01%). Related headlines: “Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid” (00 h 38); “Why is Japan Tobacco stock rising today?” (00 h 32).",
+    "src": [
+     [
+      "Investing.com : Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signa",
+      "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
+     ],
+     [
+      "Investing.com : Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
+     ]
+    ],
     "auto": true
    },
    "usdcad": {
-    "move": "0,00 %",
-    "fr": "USD/CAD est stable (0,00 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
-    "en": "USD/CAD is flat (0.00%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
+    "move": "+0,01 %",
+    "fr": "USD/CAD est stable (+0,01 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14).",
+    "en": "USD/CAD is flat (+0.01%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
       "https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005"
-     ],
-     [
-      "Investing.com : Le huard reste stable alors que la croissance inquiète et que le dolla",
-      "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966"
      ]
     ],
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,05 %",
-    "fr": "GBP/USD est stable (−0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is flat (−0.05%). No related headline in today’s feed.",
+    "move": "−0,07 %",
+    "fr": "GBP/USD recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is down (−0.07%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39227,9 +39227,9 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,09 %",
-    "fr": "USD/CHF recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.09%). No related headline in today’s feed.",
+    "move": "−0,17 %",
+    "fr": "USD/CHF recule (−0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is down (−0.17%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39264,46 +39264,51 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,03 %",
-    "fr": "EUR/CAD est stable (−0,03 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14) ; « Le huard reste stable alors que la croissance inquiète et que le dollar américain ferme freine ses gains la veille de Noël » (11 h 20).",
-    "en": "EUR/CAD is flat (−0.03%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14); “Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve” (11 h 20).",
+    "move": "−0,05 %",
+    "fr": "EUR/CAD est stable (−0,05 %). Manchettes liées : « Comparaison des valorisations, des bénéfices et des multiples des pairs du secteur aéronautique canadien » (13 h 14).",
+    "en": "EUR/CAD is flat (−0.05%). Related headlines: “Canadian aerospace valuations, earnings and peer multiples compared” (13 h 14).",
     "src": [
      [
       "Investing.com : Comparaison des valorisations, des bénéfices et des multiples des pair",
       "https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005"
-     ],
-     [
-      "Investing.com : Le huard reste stable alors que la croissance inquiète et que le dolla",
-      "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966"
      ]
     ],
     "auto": true
    },
    "eurgbp": {
-    "move": "0,00 %",
-    "fr": "EUR/GBP est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is flat (0.00%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "EUR/GBP est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,16 %",
-    "fr": "EUR/JPY monte (+0,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is up (+0.16%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,19 %",
+    "fr": "EUR/JPY monte (+0,19 %). Manchettes liées : « Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signale son soutien à l'offre commune d'Altria » (00 h 38) ; « Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ? » (00 h 32).",
+    "en": "EUR/JPY is up (+0.19%). Related headlines: “Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid” (00 h 38); “Why is Japan Tobacco stock rising today?” (00 h 32).",
+    "src": [
+     [
+      "Investing.com : Les actions de Japan Tobacco augmentent alors qu'Imperial Brands signa",
+      "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
+     ],
+     [
+      "Investing.com : Pourquoi le titre de Japan Tobacco augmente-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
+     ]
+    ],
     "auto": true
    },
    "eurchf": {
-    "move": "+0,02 %",
-    "fr": "EUR/CHF est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (+0.02%). No related headline in today’s feed.",
+    "move": "−0,02 %",
+    "fr": "EUR/CHF est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is flat (−0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,04 %",
-    "fr": "EUR/AUD est stable (−0,04 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "EUR/AUD is flat (−0.04%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
+    "move": "−0,03 %",
+    "fr": "EUR/AUD est stable (−0,03 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
+    "en": "EUR/AUD is flat (−0.03%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
@@ -39313,9 +39318,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,03 %",
-    "fr": "GBP/AUD est stable (−0,03 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
-    "en": "GBP/AUD is flat (−0.03%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
+    "move": "−0,02 %",
+    "fr": "GBP/AUD est stable (−0,02 %). Manchettes liées : « Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises australiennes, rapporte le FT » (14 h 12).",
+    "en": "GBP/AUD is flat (−0.02%). Related headlines: “KPMG global bosses approve bailout of Australian business, FT reports” (14 h 12).",
     "src": [
      [
       "Investing.com : Les patrons mondiaux de KPMG approuvent le sauvetage des entreprises a",
