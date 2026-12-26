@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:01:15Z",
+ "updatedAt": "2026-12-26T13:00:55Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 51.4,
    "cotChange": 3.31,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 86,
-   "uCrowd": "2026-12-26T02:30:46Z"
+   "crowdLong": 85,
+   "uCrowd": "2026-12-26T13:00:55Z"
   },
   "usoil": {
    "season": "bull",
@@ -39019,11 +39019,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-26T09:01:15Z",
+  "asOf": "2026-12-26T13:00:55Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −1,55 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin −1.55%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
+   "fr": "Plus fortes variations du jour : le bitcoin −1,16 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
+   "en": "Biggest moves today: bitcoin −1.16%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
    "src": []
   },
   "items": {
@@ -39043,16 +39043,26 @@
    },
    "nasdaq": {
     "move": "+0,50 %",
-    "fr": "Le Nasdaq 100 monte (+0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Nasdaq 100 is up (+0.50%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le Nasdaq 100 monte (+0,50 %). Manchettes liées : « La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – pour l’instant » (08 h 01).",
+    "en": "The Nasdaq 100 is up (+0.50%). Related headlines: “The S&P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now” (08 h 01).",
+    "src": [
+     [
+      "MarketWatch : La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – po",
+      "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+     ]
+    ],
     "auto": true
    },
    "spx500": {
     "move": "+0,71 %",
-    "fr": "Le S&P 500 monte (+0,71 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The S&P 500 is up (+0.71%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – pour l’instant » (08 h 01).",
+    "en": "The S&P 500 is up (+0.71%). Related headlines: “The S&P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now” (08 h 01).",
+    "src": [
+     [
+      "MarketWatch : La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – po",
+      "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+     ]
+    ],
     "auto": true
    },
    "us30": {
@@ -39084,9 +39094,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,55 %",
-    "fr": "Le bitcoin recule (−1,55 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.55%). No related headline in today’s feed.",
+    "move": "−1,16 %",
+    "fr": "Le bitcoin recule (−1,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.16%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39146,9 +39156,14 @@
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The SOX (chips) is down (−0.90%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – pour l’instant » (08 h 01).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “The S&P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now” (08 h 01).",
+    "src": [
+     [
+      "MarketWatch : La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – po",
+      "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+     ]
+    ],
     "auto": true
    },
    "gdx": {
