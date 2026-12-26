@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:01:05Z",
+ "updatedAt": "2026-12-26T09:01:15Z",
  "econ": {
   "values": {
    "adp": {
@@ -1840,23 +1840,6 @@
   }
  ],
  "calendar": [
-  {
-   "ai": false,
-   "assets": {
-    "spx500": 1
-   },
-   "date": "2026-11-25",
-   "epsA": 3.89,
-   "epsF": 4.07,
-   "id": null,
-   "kind": "earn",
-   "move": 4.6,
-   "name": "Résultats Deere (DE)",
-   "note": "Avant l’ouverture",
-   "revA": 10.514,
-   "revF": 10.3,
-   "time": "07:00"
-  },
   {
    "ai": false,
    "assets": {
@@ -39036,11 +39019,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-26T05:01:05Z",
+  "asOf": "2026-12-26T09:01:15Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −1,68 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin −1.68%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
+   "fr": "Plus fortes variations du jour : le bitcoin −1,55 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
+   "en": "Biggest moves today: bitcoin −1.55%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
    "src": []
   },
   "items": {
@@ -39101,9 +39084,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,68 %",
-    "fr": "Le bitcoin recule (−1,68 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.68%). No related headline in today’s feed.",
+    "move": "−1,55 %",
+    "fr": "Le bitcoin recule (−1,55 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.55%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39116,15 +39099,20 @@
    },
    "usdjpy": {
     "move": "−0,08 %",
-    "fr": "USD/JPY recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is down (−0.08%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "USD/JPY recule (−0,08 %). Manchettes liées : « Japan Airlines et ANA annulent 117 vols en raison d'une tempête de neige au Japon » (03 h 14).",
+    "en": "USD/JPY is down (−0.08%). Related headlines: “Japan Airlines, ANA cancel 117 flights amid Japan snowstorm” (03 h 14).",
+    "src": [
+     [
+      "Investing.com : Japan Airlines et ANA annulent 117 vols en raison d'une tempête de nei",
+      "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
+     ]
+    ],
     "auto": true
    },
    "usdcad": {
-    "move": "−0,01 %",
-    "fr": "USD/CAD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is flat (−0.01%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "USD/CAD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39186,9 +39174,14 @@
    },
    "eurjpy": {
     "move": "−0,06 %",
-    "fr": "EUR/JPY recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is down (−0.06%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "EUR/JPY recule (−0,06 %). Manchettes liées : « Japan Airlines et ANA annulent 117 vols en raison d'une tempête de neige au Japon » (03 h 14).",
+    "en": "EUR/JPY is down (−0.06%). Related headlines: “Japan Airlines, ANA cancel 117 flights amid Japan snowstorm” (03 h 14).",
+    "src": [
+     [
+      "Investing.com : Japan Airlines et ANA annulent 117 vols en raison d'une tempête de nei",
+      "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
+     ]
+    ],
     "auto": true
    },
    "eurchf": {
