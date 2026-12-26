@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:00:55Z",
+ "updatedAt": "2026-12-26T14:50:21Z",
  "econ": {
   "values": {
    "adp": {
@@ -39019,11 +39019,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-26T13:00:55Z",
+  "asOf": "2026-12-26T14:50:21Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −1,16 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin −1.16%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
+   "fr": "Plus fortes variations du jour : le bitcoin −1,04 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
+   "en": "Biggest moves today: bitcoin −1.04%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
    "src": []
   },
   "items": {
@@ -39094,9 +39094,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,16 %",
-    "fr": "Le bitcoin recule (−1,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.16%). No related headline in today’s feed.",
+    "move": "−1,04 %",
+    "fr": "Le bitcoin recule (−1,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−1.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39135,9 +39135,14 @@
    },
    "audusd": {
     "move": "0,00 %",
-    "fr": "AUD/USD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is flat (0.00%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "AUD/USD est stable (0,00 %). Manchettes liées : « KPMG approuve un plan de financement pour les entreprises australiennes au milieu d'un scandale d'audit » (09 h 18).",
+    "en": "AUD/USD is flat (0.00%). Related headlines: “KPMG approves funding package for Australian business amid audit scandal” (09 h 18).",
+    "src": [
+     [
+      "Investing.com : KPMG approuve un plan de financement pour les entreprises australienne",
+      "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
+     ]
+    ],
     "auto": true
    },
    "usdchf": {
@@ -39208,16 +39213,26 @@
    },
    "euraud": {
     "move": "0,00 %",
-    "fr": "EUR/AUD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is flat (0.00%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "EUR/AUD est stable (0,00 %). Manchettes liées : « KPMG approuve un plan de financement pour les entreprises australiennes au milieu d'un scandale d'audit » (09 h 18).",
+    "en": "EUR/AUD is flat (0.00%). Related headlines: “KPMG approves funding package for Australian business amid audit scandal” (09 h 18).",
+    "src": [
+     [
+      "Investing.com : KPMG approuve un plan de financement pour les entreprises australienne",
+      "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
+     ]
+    ],
     "auto": true
    },
    "gbpaud": {
     "move": "0,00 %",
-    "fr": "GBP/AUD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is flat (0.00%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "GBP/AUD est stable (0,00 %). Manchettes liées : « KPMG approuve un plan de financement pour les entreprises australiennes au milieu d'un scandale d'audit » (09 h 18).",
+    "en": "GBP/AUD is flat (0.00%). Related headlines: “KPMG approves funding package for Australian business amid audit scandal” (09 h 18).",
+    "src": [
+     [
+      "Investing.com : KPMG approuve un plan de financement pour les entreprises australienne",
+      "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
+     ]
+    ],
     "auto": true
    }
   }
