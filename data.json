@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T23:34:27Z",
+ "updatedAt": "2026-12-27T01:01:11Z",
  "econ": {
   "values": {
    "adp": {
@@ -39019,11 +39019,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-26T23:34:27Z",
+  "asOf": "2026-12-27T01:01:11Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −1,19 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin −1.19%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
+   "fr": "Plus fortes variations du jour : le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %, le Nasdaq 100 +0,50 %.",
+   "en": "Biggest moves today: the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%, the Nasdaq 100 +0.50%.",
    "src": []
   },
   "items": {
@@ -39094,9 +39094,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,19 %",
-    "fr": "Le bitcoin recule (−1,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.19%). No related headline in today’s feed.",
+    "move": "−0,14 %",
+    "fr": "Le bitcoin recule (−0,14 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.14%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39161,12 +39161,16 @@
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – pour l’instant » (08 h 01).",
-    "en": "The SOX (chips) is down (−0.90%). Related headlines: “The S&P 500&#x2019;s earnings growth runs through Nvidia and Micron &#x2014; for now” (08 h 01).",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « SK Hynix commence la production en série de puces HBM4E de nouvelle génération » (19 h 25) ; « SK Hynix démarre la production de puces HBM4E alors que la rivalité avec Samsung s'intensifie » (19 h 18).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “SK Hynix begins mass production of next-generation HBM4E chips” (19 h 25); “SK Hynix starts HBM4E chip production as Samsung rivalry intensifies” (19 h 18).",
     "src": [
      [
-      "MarketWatch : La croissance des bénéfices du S&P 500 passe par Nvidia et Micron – po",
-      "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+      "Investing.com : SK Hynix commence la production en série de puces HBM4E de nouvelle gé",
+      "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
+     ],
+     [
+      "Investing.com : SK Hynix démarre la production de puces HBM4E alors que la rivalité av",
+      "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
      ]
     ],
     "auto": true
