@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:00:56Z",
+ "updatedAt": "2026-12-27T17:00:39Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 51.4,
    "cotChange": 3.31,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 85,
-   "uCrowd": "2026-12-27T13:00:56Z"
+   "crowdLong": 84,
+   "uCrowd": "2026-12-27T17:00:39Z"
   },
   "usoil": {
    "season": "bull",
@@ -39019,11 +39019,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-27T13:00:56Z",
+  "asOf": "2026-12-27T17:00:39Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +0,97 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin +0.97%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
+   "fr": "Plus fortes variations du jour : le bitcoin +1,13 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
+   "en": "Biggest moves today: bitcoin +1.13%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
    "src": []
   },
   "items": {
@@ -39050,12 +39050,16 @@
    },
    "spx500": {
     "move": "+0,71 %",
-    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « Un groupe de titres chinois appelle à un soutien coordonné pour stabiliser le marché boursier (rapport) » (01 h 41).",
-    "en": "The S&P 500 is up (+0.71%). Related headlines: “China securities group urges coordinated support to stabilize stock market: report” (01 h 41).",
+    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « Pourquoi l’histoire donne au marché boursier 74,1 % de chances de remonter en 2027 » (10 h 25) ; « La grande inquiétude de Wall Street en fin d’année : le Père Noël quittera-t-il la ville pour la 4e année consécutive ? » (09 h 00).",
+    "en": "The S&P 500 is up (+0.71%). Related headlines: “Why history gives the stock market a 74.1% chance of rising again in 2027” (10 h 25); “Wall Street&#x2019;s big year-end worry: Will Santa skip town for the 4th year in a row?” (09 h 00).",
     "src": [
      [
-      "Investing.com : Un groupe de titres chinois appelle à un soutien coordonné pour stabil",
-      "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185"
+      "MarketWatch : Pourquoi l’histoire donne au marché boursier 74,1 % de chances de remo",
+      "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
+     ],
+     [
+      "MarketWatch : La grande inquiétude de Wall Street en fin d’année : le Père Noël quit",
+      "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
@@ -39089,9 +39093,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,97 %",
-    "fr": "Le bitcoin monte (+0,97 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is up (+0.97%). No related headline in today’s feed.",
+    "move": "+1,13 %",
+    "fr": "Le bitcoin monte (+1,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is up (+1.13%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39110,9 +39114,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,01 %",
-    "fr": "USD/CAD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is flat (+0.01%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "USD/CAD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39125,9 +39129,14 @@
    },
    "audusd": {
     "move": "+0,12 %",
-    "fr": "AUD/USD monte (+0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is up (+0.12%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "AUD/USD monte (+0,12 %). Manchettes liées : « Electrolux affirme qu'une cyberattaque contre les magasins en ligne australiens pourrait affecter 18 000 clients » (09 h 30).",
+    "en": "AUD/USD is up (+0.12%). Related headlines: “Electrolux says cyberattack on Australian online stores may impact 18,000 customers” (09 h 30).",
+    "src": [
+     [
+      "Investing.com : Electrolux affirme qu'une cyberattaque contre les magasins en ligne au",
+      "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
+     ]
+    ],
     "auto": true
    },
    "usdchf": {
@@ -39146,16 +39155,12 @@
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « SK Hynix commence la production en série de puces HBM4E de nouvelle génération » (19 h 25) ; « SK Hynix démarre la production de puces HBM4E alors que la rivalité avec Samsung s'intensifie » (19 h 18).",
-    "en": "The SOX (chips) is down (−0.90%). Related headlines: “SK Hynix begins mass production of next-generation HBM4E chips” (19 h 25); “SK Hynix starts HBM4E chip production as Samsung rivalry intensifies” (19 h 18).",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Les espoirs du rassemblement du Père Noël se heurtent aux préoccupations liées à l'exportation de puces. Comment nous positionnons notre portefeuille » (09 h 17).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio” (09 h 17).",
     "src": [
      [
-      "Investing.com : SK Hynix commence la production en série de puces HBM4E de nouvelle gé",
-      "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
-     ],
-     [
-      "Investing.com : SK Hynix démarre la production de puces HBM4E alors que la rivalité av",
-      "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172"
+      "CNBC : Les espoirs du rassemblement du Père Noël se heurtent aux préoccupatio",
+      "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
      ]
     ],
     "auto": true
@@ -39197,16 +39202,26 @@
    },
    "euraud": {
     "move": "−0,16 %",
-    "fr": "EUR/AUD recule (−0,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is down (−0.16%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "EUR/AUD recule (−0,16 %). Manchettes liées : « Electrolux affirme qu'une cyberattaque contre les magasins en ligne australiens pourrait affecter 18 000 clients » (09 h 30).",
+    "en": "EUR/AUD is down (−0.16%). Related headlines: “Electrolux says cyberattack on Australian online stores may impact 18,000 customers” (09 h 30).",
+    "src": [
+     [
+      "Investing.com : Electrolux affirme qu'une cyberattaque contre les magasins en ligne au",
+      "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
+     ]
+    ],
     "auto": true
    },
    "gbpaud": {
     "move": "−0,04 %",
-    "fr": "GBP/AUD est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is flat (−0.04%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "GBP/AUD est stable (−0,04 %). Manchettes liées : « Electrolux affirme qu'une cyberattaque contre les magasins en ligne australiens pourrait affecter 18 000 clients » (09 h 30).",
+    "en": "GBP/AUD is flat (−0.04%). Related headlines: “Electrolux says cyberattack on Australian online stores may impact 18,000 customers” (09 h 30).",
+    "src": [
+     [
+      "Investing.com : Electrolux affirme qu'une cyberattaque contre les magasins en ligne au",
+      "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
+     ]
+    ],
     "auto": true
    }
   }
