@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T01:00:34Z",
+ "updatedAt": "2026-12-28T05:00:40Z",
  "econ": {
   "values": {
    "adp": {
@@ -129,8 +129,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 51.24,
    "cotChange": -4,
-   "crowdLong": 56,
-   "uCrowd": "2026-12-26T02:30:46Z",
+   "crowdLong": 55,
+   "uCrowd": "2026-12-28T05:00:40Z",
    "uCot": "2026-12-24T15:00:47Z"
   },
   "usd": {
@@ -170,8 +170,8 @@
    "cotLong": 51.66,
    "cotChange": 1.78,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 57,
-   "uCrowd": "2026-12-28T01:00:34Z"
+   "crowdLong": 58,
+   "uCrowd": "2026-12-28T05:00:40Z"
   },
   "rut": {
    "season": "bear",
@@ -180,8 +180,8 @@
    "cotLong": 36.3,
    "cotChange": -9.85,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 69,
-   "uCrowd": "2026-12-26T02:30:46Z"
+   "crowdLong": 68,
+   "uCrowd": "2026-12-28T05:00:40Z"
   },
   "eurusd": {
    "season": "bear",
@@ -210,8 +210,8 @@
    "cotLong": 81.22,
    "cotChange": -0.24,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 40,
-   "uCrowd": "2026-12-28T01:00:34Z"
+   "crowdLong": 41,
+   "uCrowd": "2026-12-28T05:00:40Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -250,8 +250,8 @@
    "cotLong": 26.02,
    "cotChange": -0.58,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 75,
-   "uCrowd": "2026-12-26T02:30:46Z"
+   "crowdLong": 74,
+   "uCrowd": "2026-12-28T05:00:40Z"
   }
  },
  "history": [
@@ -39019,47 +39019,70 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-27T20:31:55Z",
+  "asOf": "2026-12-28T05:00:40Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin +1,91 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %, le S&P 500 +0,71 %.",
-   "en": "Biggest moves today: bitcoin +1.91%, the SOX (chips) −0.90%, the Dow +0.86%, the S&P 500 +0.71%.",
-   "src": []
+   "fr": "Plus fortes variations du jour : le bitcoin −1,90 %, l’argent −1,18 %, le SOX (semi-conducteurs) −0,90 %, le Dow Jones +0,86 %. À surveiller : « Change Asie : le yen atteint son plus bas niveau depuis 5 mois alors que la BOJ signale les risques d'inflation dus à la faiblesse de la monnaie » ; « La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis, dit Trump, appelant à une baisse des taux ».",
+   "en": "Biggest moves today: bitcoin −1.90%, silver −1.18%, the SOX (chips) −0.90%, the Dow +0.86%. Watch: “Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness”; “The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates”.",
+   "src": [
+    [
+     "Investing.com",
+     "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
+    ],
+    [
+     "CNBC",
+     "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+    ]
+   ]
   },
   "items": {
    "xauusd": {
-    "move": "+0,13 %",
-    "fr": "L’or monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Gold is up (+0.13%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−0,66 %",
+    "fr": "L’or recule (−0,66 %). Manchettes liées : « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (20 h 38).",
+    "en": "Gold is down (−0.66%). Related headlines: “Gold prices slip as Fed rate hike bets, firm dollar weigh” (20 h 38).",
+    "src": [
+     [
+      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
+      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
+     ]
+    ],
     "auto": true
    },
    "xagusd": {
-    "move": "+0,13 %",
-    "fr": "L’argent monte (+0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+0.13%). No related headline in today’s feed.",
+    "move": "−1,18 %",
+    "fr": "L’argent recule (−1,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.18%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
     "move": "+0,50 %",
-    "fr": "Le Nasdaq 100 monte (+0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Nasdaq 100 is up (+0.50%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le Nasdaq 100 monte (+0,50 %). Manchettes liées : « Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 millions de dollars de produits criminels présumés » (23 h 04) ; « Google déploie les garanties Gemini alors que les craintes de chiffrement de l'IA ébranlent Wall Street » (17 h 30).",
+    "en": "The Nasdaq 100 is up (+0.50%). Related headlines: “Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds” (23 h 04); “Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street” (17 h 30).",
+    "src": [
+     [
+      "CNBC : Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 mi",
+      "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+     ],
+     [
+      "Investing.com : Google déploie les garanties Gemini alors que les craintes de chiffrem",
+      "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216"
+     ]
+    ],
     "auto": true
    },
    "spx500": {
     "move": "+0,71 %",
-    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « Le marché boursier n’a pas encore atteint son plus bas. Voici pourquoi j’achète quand même. » (13 h 29) ; « Pourquoi l’histoire donne au marché boursier 74,1 % de chances de remonter en 2027 » (10 h 25).",
-    "en": "The S&P 500 is up (+0.71%). Related headlines: “The stock market hasn&#x2019;t bottomed yet. Here&#x2019;s why I&#x2019;m buying anyway.” (13 h 29); “Why history gives the stock market a 74.1% chance of rising again in 2027” (10 h 25).",
+    "fr": "Le S&P 500 monte (+0,71 %). Manchettes liées : « Pourquoi l’action de Yes Bank grimpe-t-elle aujourd’hui ? » (23 h 04) ; « Les actions asiatiques chutent à cause du projet de loi américain visant l’accès de la Chine aux puces d’IA » (22 h 34).",
+    "en": "The S&P 500 is up (+0.71%). Related headlines: “Why is Yes Bank stock climbing today?” (23 h 04); “Asia stocks fall on U.S. bill targeting China’s access to AI chips” (22 h 34).",
     "src": [
      [
-      "MarketWatch : Le marché boursier n’a pas encore atteint son plus bas. Voici pourquoi",
-      "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
+      "Investing.com : Pourquoi l’action de Yes Bank grimpe-t-elle aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-yes-bank-stock-climbing-today-93CH-5104245"
      ],
      [
-      "MarketWatch : Pourquoi l’histoire donne au marché boursier 74,1 % de chances de remo",
-      "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
+      "Investing.com : Les actions asiatiques chutent à cause du projet de loi américain visa",
+      "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
      ]
     ],
     "auto": true
@@ -39079,149 +39102,184 @@
     "auto": true
    },
    "usd": {
-    "move": "+0,06 %",
-    "fr": "Le dollar (DXY) monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The dollar (DXY) is up (+0.06%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "usoil": {
-    "move": "−0,37 %",
-    "fr": "Le pétrole WTI recule (−0,37 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "WTI oil is down (−0.37%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "btcusd": {
-    "move": "+1,91 %",
-    "fr": "Le bitcoin monte (+1,91 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is up (+1.91%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "eurusd": {
-    "move": "−0,04 %",
-    "fr": "EUR/USD est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is flat (−0.04%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "usdjpy": {
-    "move": "−0,08 %",
-    "fr": "USD/JPY recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is down (−0.08%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "usdcad": {
-    "move": "+0,01 %",
-    "fr": "USD/CAD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is flat (+0.01%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "gbpusd": {
-    "move": "−0,03 %",
-    "fr": "GBP/USD est stable (−0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is flat (−0.03%). No related headline in today’s feed.",
-    "src": [],
-    "auto": true
-   },
-   "audusd": {
-    "move": "+0,12 %",
-    "fr": "AUD/USD monte (+0,12 %). Manchettes liées : « Electrolux affirme qu'une cyberattaque contre les magasins en ligne australiens pourrait affecter 18 000 clients » (09 h 30).",
-    "en": "AUD/USD is up (+0.12%). Related headlines: “Electrolux says cyberattack on Australian online stores may impact 18,000 customers” (09 h 30).",
+    "move": "+0,13 %",
+    "fr": "Le dollar (DXY) monte (+0,13 %). Manchettes liées : « La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis, dit Trump, appelant à une baisse des taux » (21 h 29) ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (20 h 38).",
+    "en": "The dollar (DXY) is up (+0.13%). Related headlines: “The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates” (21 h 29); “Gold prices slip as Fed rate hike bets, firm dollar weigh” (20 h 38).",
     "src": [
      [
-      "Investing.com : Electrolux affirme qu'une cyberattaque contre les magasins en ligne au",
-      "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
+      "CNBC : La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis,",
+      "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+     ],
+     [
+      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
+      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
      ]
     ],
     "auto": true
    },
+   "usoil": {
+    "move": "+0,05 %",
+    "fr": "Le pétrole WTI est stable (+0,05 %). Manchettes liées : « Le pétrole chute alors que les États-Unis poussent à des négociations directes avec l’Iran pour réduire les tensions au Moyen-Orient » (21 h 24) ; « Le pétrole tombe en dessous de 90 dollars alors que l'Iran exclut les négociations et que les attaques d'Ormuz persistent » (20 h 10).",
+    "en": "WTI oil is flat (+0.05%). Related headlines: “Oil falls as US push for direct talks with Iran reduces Middle East tensions” (21 h 24); “Oil slips below $90 as Iran rules out talks, Hormuz attacks persist” (20 h 10).",
+    "src": [
+     [
+      "Investing.com : Le pétrole chute alors que les États-Unis poussent à des négociations ",
+      "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234"
+     ],
+     [
+      "Investing.com : Le pétrole tombe en dessous de 90 dollars alors que l'Iran exclut les ",
+      "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+     ]
+    ],
+    "auto": true
+   },
+   "btcusd": {
+    "move": "−1,90 %",
+    "fr": "Le bitcoin recule (−1,90 %). Manchettes liées : « Google déploie les protections Gemini pour réduire les risques de cryptographie » (16 h 42).",
+    "en": "Bitcoin is down (−1.90%). Related headlines: “Google rolls out Gemini safeguards to curb cryptography risks” (16 h 42).",
+    "src": [
+     [
+      "Investing.com : Google déploie les protections Gemini pour réduire les risques de cryp",
+      "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213"
+     ]
+    ],
+    "auto": true
+   },
+   "eurusd": {
+    "move": "−0,09 %",
+    "fr": "EUR/USD recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is down (−0.09%). No related headline in today’s feed.",
+    "src": [],
+    "auto": true
+   },
+   "usdjpy": {
+    "move": "+0,18 %",
+    "fr": "USD/JPY monte (+0,18 %). Manchettes liées : « Change Asie : le yen atteint son plus bas niveau depuis 5 mois alors que la BOJ signale les risques d'inflation dus à la faiblesse de la monnaie » (21 h 58) ; « Le yen atteint brièvement son plus bas de 5 mois après les signaux politiques de la BoJ » (21 h 21).",
+    "en": "USD/JPY is up (+0.18%). Related headlines: “Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness” (21 h 58); “Yen briefly hits 5-month low after BOJ policy signals” (21 h 21).",
+    "src": [
+     [
+      "Investing.com : Change Asie : le yen atteint son plus bas niveau depuis 5 mois alors q",
+      "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
+     ],
+     [
+      "Investing.com : Le yen atteint brièvement son plus bas de 5 mois après les signaux pol",
+      "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233"
+     ]
+    ],
+    "auto": true
+   },
+   "usdcad": {
+    "move": "+0,03 %",
+    "fr": "USD/CAD est stable (+0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is flat (+0.03%). No related headline in today’s feed.",
+    "src": [],
+    "auto": true
+   },
+   "gbpusd": {
+    "move": "−0,12 %",
+    "fr": "GBP/USD recule (−0,12 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is down (−0.12%). No related headline in today’s feed.",
+    "src": [],
+    "auto": true
+   },
+   "audusd": {
+    "move": "−0,16 %",
+    "fr": "AUD/USD recule (−0,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is down (−0.16%). No related headline in today’s feed.",
+    "src": [],
+    "auto": true
+   },
    "usdchf": {
-    "move": "−0,13 %",
-    "fr": "USD/CHF recule (−0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is down (−0.13%). No related headline in today’s feed.",
+    "move": "+0,21 %",
+    "fr": "USD/CHF monte (+0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.21%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,15 %",
-    "fr": "NZD/USD monte (+0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.15%). No related headline in today’s feed.",
+    "move": "−0,29 %",
+    "fr": "NZD/USD recule (−0,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.29%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
     "move": "−0,90 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Les espoirs du rassemblement du Père Noël se heurtent aux préoccupations liées à l'exportation de puces. Comment nous positionnons notre portefeuille » (09 h 17).",
-    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio” (09 h 17).",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,90 %). Manchettes liées : « Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 millions de dollars de produits criminels présumés » (23 h 04) ; « Les actions asiatiques chutent à cause du projet de loi américain visant l’accès de la Chine aux puces d’IA » (22 h 34).",
+    "en": "The SOX (chips) is down (−0.90%). Related headlines: “Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds” (23 h 04); “Asia stocks fall on U.S. bill targeting China’s access to AI chips” (22 h 34).",
     "src": [
      [
-      "CNBC : Les espoirs du rassemblement du Père Noël se heurtent aux préoccupatio",
-      "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+      "CNBC : Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 mi",
+      "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+     ],
+     [
+      "Investing.com : Les actions asiatiques chutent à cause du projet de loi américain visa",
+      "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
      ]
     ],
     "auto": true
    },
    "gdx": {
     "move": "+0,70 %",
-    "fr": "Le GDX (mines d’or) monte (+0,70 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GDX (gold miners) is up (+0.70%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le GDX (mines d’or) monte (+0,70 %). Manchettes liées : « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (20 h 38).",
+    "en": "GDX (gold miners) is up (+0.70%). Related headlines: “Gold prices slip as Fed rate hike bets, firm dollar weigh” (20 h 38).",
+    "src": [
+     [
+      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
+      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
+     ]
+    ],
     "auto": true
    },
    "eurcad": {
-    "move": "−0,08 %",
-    "fr": "EUR/CAD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,06 %",
+    "fr": "EUR/CAD recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is down (−0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,10 %",
-    "fr": "EUR/GBP recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is down (−0.10%). No related headline in today’s feed.",
+    "move": "+0,03 %",
+    "fr": "EUR/GBP est stable (+0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (+0.03%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,21 %",
-    "fr": "EUR/JPY recule (−0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is down (−0.21%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,09 %",
+    "fr": "EUR/JPY monte (+0,09 %). Manchettes liées : « Change Asie : le yen atteint son plus bas niveau depuis 5 mois alors que la BOJ signale les risques d'inflation dus à la faiblesse de la monnaie » (21 h 58) ; « Le yen atteint brièvement son plus bas de 5 mois après les signaux politiques de la BoJ » (21 h 21).",
+    "en": "EUR/JPY is up (+0.09%). Related headlines: “Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness” (21 h 58); “Yen briefly hits 5-month low after BOJ policy signals” (21 h 21).",
+    "src": [
+     [
+      "Investing.com : Change Asie : le yen atteint son plus bas niveau depuis 5 mois alors q",
+      "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
+     ],
+     [
+      "Investing.com : Le yen atteint brièvement son plus bas de 5 mois après les signaux pol",
+      "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233"
+     ]
+    ],
     "auto": true
    },
    "eurchf": {
-    "move": "+0,04 %",
-    "fr": "EUR/CHF est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (+0.04%). No related headline in today’s feed.",
+    "move": "+0,10 %",
+    "fr": "EUR/CHF monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is up (+0.10%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,16 %",
-    "fr": "EUR/AUD recule (−0,16 %). Manchettes liées : « Electrolux affirme qu'une cyberattaque contre les magasins en ligne australiens pourrait affecter 18 000 clients » (09 h 30).",
-    "en": "EUR/AUD is down (−0.16%). Related headlines: “Electrolux says cyberattack on Australian online stores may impact 18,000 customers” (09 h 30).",
-    "src": [
-     [
-      "Investing.com : Electrolux affirme qu'une cyberattaque contre les magasins en ligne au",
-      "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
-     ]
-    ],
+    "move": "+0,06 %",
+    "fr": "EUR/AUD monte (+0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is up (+0.06%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,11 %",
-    "fr": "GBP/AUD recule (−0,11 %). Manchettes liées : « Electrolux affirme qu'une cyberattaque contre les magasins en ligne australiens pourrait affecter 18 000 clients » (09 h 30).",
-    "en": "GBP/AUD is down (−0.11%). Related headlines: “Electrolux says cyberattack on Australian online stores may impact 18,000 customers” (09 h 30).",
-    "src": [
-     [
-      "Investing.com : Electrolux affirme qu'une cyberattaque contre les magasins en ligne au",
-      "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197"
-     ]
-    ],
+    "move": "+0,04 %",
+    "fr": "GBP/AUD est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is flat (+0.04%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    }
   }
