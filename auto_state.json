@@ -50,72 +50,73 @@
   }
  },
  "igAt": "2026-12-28T14:30:55Z",
- "lastRun": "2026-12-28T15:30:53Z",
+ "lastRun": "2026-12-28T16:00:57Z",
  "lastLog": [
   "au_cpi : source muette",
   "au_jobs : source muette",
   "au_unemp : source muette",
   "cn_pmi : source muette",
+  "pourquoi ça bouge : 24 actifs",
   "HTTP 503 https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=2024-01&format",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2024-01&forma",
-  "NBS : lien PMI introuvable"
+  "erreur fetch failed https://www.stats.gov.cn/english/PressRelease/"
  ],
  "fx": {
   "eu_core": {
    "p": "2026-11-01",
    "v": 2.4,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "eu_gdp": {
    "p": "2026-07-01",
    "v": 0.4,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "gb_cpi": {
    "p": "2026-11-01",
    "v": 3.6,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "gb_unemp": {
    "p": "2026-10-01",
    "v": 4.7,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "ca_cpi": {
    "p": "2026-11-01",
    "v": 169.3,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "ca_jobs": {
    "p": "2026-11-01",
    "v": 21124,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "ca_unemp": {
    "p": "2026-11-01",
    "v": 6.4,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "ca_gdp": {
    "p": "2026-10-01",
    "v": 2390916,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "eu_cpi": {
    "p": "2026-11-01",
    "v": 3.7,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "eu_unemp": {
    "p": "2026-10-01",
    "v": 6.6,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "gb_gdp": {
    "p": "2026-10-01",
    "v": 0,
-   "at": 1798471853739
+   "at": 1798473657677
   },
   "au_cpi": {
    "p": "2026-10-01",
