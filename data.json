@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T17:01:15Z",
+ "updatedAt": "2026-12-28T18:00:15Z",
  "econ": {
   "values": {
    "adp": {
@@ -129,8 +129,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 51.24,
    "cotChange": -4,
-   "crowdLong": 55,
-   "uCrowd": "2026-12-28T14:30:55Z",
+   "crowdLong": 56,
+   "uCrowd": "2026-12-28T18:00:15Z",
    "uCot": "2026-12-24T15:00:47Z"
   },
   "usd": {
@@ -140,8 +140,8 @@
    "cotLong": 69.59,
    "cotChange": 2.13,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 32,
-   "uCrowd": "2026-12-28T14:30:55Z"
+   "crowdLong": 30,
+   "uCrowd": "2026-12-28T18:00:15Z"
   },
   "xagusd": {
    "season": "bear",
@@ -180,8 +180,8 @@
    "cotLong": 36.3,
    "cotChange": -9.85,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 69,
-   "uCrowd": "2026-12-28T14:30:55Z"
+   "crowdLong": 68,
+   "uCrowd": "2026-12-28T18:00:15Z"
   },
   "eurusd": {
    "season": "bear",
@@ -190,8 +190,8 @@
    "cotLong": 42.04,
    "cotChange": -0.21,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 68,
-   "uCrowd": "2026-12-28T14:30:55Z"
+   "crowdLong": 70,
+   "uCrowd": "2026-12-28T18:00:15Z"
   },
   "usdjpy": {
    "season": "bear",
@@ -21091,7 +21091,7 @@
     "rsi": 31.7,
     "mom": "bear",
     "macd": "bear",
-    "macdHist": -1.7e-05,
+    "macdHist": -0.000017,
     "vol": "normal",
     "volAnn": 6.7,
     "volPct": 78,
@@ -39019,11 +39019,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-28T17:01:15Z",
+  "asOf": "2026-12-28T18:00:15Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : l’argent −1,97 %, le pétrole WTI −1,63 %, le bitcoin −1,32 %, l’or −1,18 %. À surveiller : « Deux hausses de la Fed, puis une réduction surprise ? Voici le nouveau playbook de Goldman Sachs pour 2027. » ; « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier ».",
-   "en": "Biggest moves today: silver −1.97%, WTI oil −1.63%, bitcoin −1.32%, gold −1.18%. Watch: “Two Fed hikes, then a surprise cut? Here&#x2019;s Goldman Sachs&#x2019;s new 2027 playbook.”; “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1”.",
+   "fr": "Plus fortes variations du jour : l’argent −2,05 %, le pétrole WTI −1,71 %, le bitcoin −1,37 %, l’or −1,22 %. À surveiller : « Deux hausses de la Fed, puis une réduction surprise ? Voici le nouveau playbook de Goldman Sachs pour 2027. » ; « La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis, dit Trump, appelant à une baisse des taux ».",
+   "en": "Biggest moves today: silver −2.05%, WTI oil −1.71%, bitcoin −1.37%, gold −1.22%. Watch: “Two Fed hikes, then a surprise cut? Here&#x2019;s Goldman Sachs&#x2019;s new 2027 playbook.”; “The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates”.",
    "src": [
     [
      "MarketWatch",
@@ -39031,45 +39031,50 @@
     ],
     [
      "CNBC",
-     "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
+     "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−1,18 %",
-    "fr": "L’or recule (−1,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Gold is down (−1.18%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−1,22 %",
+    "fr": "L’or recule (−1,22 %). Manchettes liées : « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (02 h 14).",
+    "en": "Gold is down (−1.22%). Related headlines: “Gold prices slip as Fed rate hike bets, firm dollar weigh” (02 h 14).",
+    "src": [
+     [
+      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
+      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
+     ]
+    ],
     "auto": true
    },
    "xagusd": {
-    "move": "−1,97 %",
-    "fr": "L’argent recule (−1,97 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.97%). No related headline in today’s feed.",
+    "move": "−2,05 %",
+    "fr": "L’argent recule (−2,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−2.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "−0,65 %",
-    "fr": "Le Nasdaq 100 recule (−0,65 %). Manchettes liées : « Dell et Tesla parmi les acteurs de la capitalisation boursière lundi » (10 h 31) ; « Pourquoi l’action Alphabet baisse-t-elle aujourd’hui ? » (10 h 30).",
-    "en": "The Nasdaq 100 is down (−0.65%). Related headlines: “Dell, Tesla among market cap stock movers on Monday” (10 h 31); “Why is Alphabet stock sliding today?” (10 h 30).",
+    "move": "−0,77 %",
+    "fr": "Le Nasdaq 100 recule (−0,77 %). Manchettes liées : « Nvidia est peut-être un ressort hélicoïdal. Voici comment Mike Khouw l'échange » (11 h 59) ; « Dell et Tesla parmi les acteurs de la capitalisation boursière lundi » (10 h 31).",
+    "en": "The Nasdaq 100 is down (−0.77%). Related headlines: “Nvidia may be a coiled spring. Here's how Mike Khouw is trading it” (11 h 59); “Dell, Tesla among market cap stock movers on Monday” (10 h 31).",
     "src": [
+     [
+      "CNBC : Nvidia est peut-être un ressort hélicoïdal. Voici comment Mike Khouw l",
+      "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+     ],
      [
       "Investing.com : Dell et Tesla parmi les acteurs de la capitalisation boursière lundi",
       "https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823"
-     ],
-     [
-      "Investing.com : Pourquoi l’action Alphabet baisse-t-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "−0,33 %",
-    "fr": "Le S&P 500 recule (−0,33 %). Manchettes liées : « Pourquoi l’action ASML rebondit-elle aujourd’hui ? » (10 h 34) ; « Pourquoi le titre de Lam Research grimpe-t-il aujourd’hui ? » (10 h 19).",
-    "en": "The S&P 500 is down (−0.33%). Related headlines: “Why is ASML stock rallying today?” (10 h 34); “Why is Lam Research stock climbing today?” (10 h 19).",
+    "move": "−0,38 %",
+    "fr": "Le S&P 500 recule (−0,38 %). Manchettes liées : « Pourquoi l’action ASML rebondit-elle aujourd’hui ? » (10 h 34) ; « Pourquoi le titre de Lam Research grimpe-t-il aujourd’hui ? » (10 h 19).",
+    "en": "The S&P 500 is down (−0.38%). Related headlines: “Why is ASML stock rallying today?” (10 h 34); “Why is Lam Research stock climbing today?” (10 h 19).",
     "src": [
      [
       "Investing.com : Pourquoi l’action ASML rebondit-elle aujourd’hui ?",
@@ -39083,55 +39088,55 @@
     "auto": true
    },
    "us30": {
-    "move": "−0,07 %",
-    "fr": "Le Dow Jones recule (−0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is down (−0.07%). No related headline in today’s feed.",
+    "move": "−0,08 %",
+    "fr": "Le Dow Jones recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is down (−0.08%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "−0,49 %",
-    "fr": "Le Russell 2000 recule (−0,49 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is down (−0.49%). No related headline in today’s feed.",
+    "move": "−0,38 %",
+    "fr": "Le Russell 2000 recule (−0,38 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−0.38%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,25 %",
-    "fr": "Le dollar (DXY) monte (+0,25 %). Manchettes liées : « Deux hausses de la Fed, puis une réduction surprise ? Voici le nouveau playbook de Goldman Sachs pour 2027. » (10 h 01) ; « Le compte rendu de décembre du FOMC sera attendu mercredi pendant la semaine écourtée des vacances, commente la Deutsche Bank » (05 h 31).",
-    "en": "The dollar (DXY) is up (+0.25%). Related headlines: “Two Fed hikes, then a surprise cut? Here&#x2019;s Goldman Sachs&#x2019;s new 2027 playbook.” (10 h 01); “FOMC December minutes due Wednesday in holiday-shortened week, Deutche Bank comments” (05 h 31).",
+    "move": "+0,29 %",
+    "fr": "Le dollar (DXY) monte (+0,29 %). Manchettes liées : « Deux hausses de la Fed, puis une réduction surprise ? Voici le nouveau playbook de Goldman Sachs pour 2027. » (10 h 01) ; « La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis, dit Trump, appelant à une baisse des taux » (09 h 33).",
+    "en": "The dollar (DXY) is up (+0.29%). Related headlines: “Two Fed hikes, then a surprise cut? Here&#x2019;s Goldman Sachs&#x2019;s new 2027 playbook.” (10 h 01); “The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates” (09 h 33).",
     "src": [
      [
       "MarketWatch : Deux hausses de la Fed, puis une réduction surprise ? Voici le nouveau",
       "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories"
      ],
      [
-      "Investing.com : Le compte rendu de décembre du FOMC sera attendu mercredi pendant la s",
-      "https://www.investing.com/news/stock-market-news/fomc-december-minutes-due-wednesday-in-holidayshortened-week-deutche-bank-comments-93CH-5104325"
+      "CNBC : La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis,",
+      "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "−1,63 %",
-    "fr": "Le pétrole WTI recule (−1,63 %). Manchettes liées : « Des paris sur l’IA aux chocs pétroliers : une année 2026 mouvementée en six graphiques » (08 h 29) ; « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
-    "en": "WTI oil is down (−1.63%). Related headlines: “From AI bets to oil shocks: turbulent 2026 in six charts” (08 h 29); “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
+    "move": "−1,71 %",
+    "fr": "Le pétrole WTI recule (−1,71 %). Manchettes liées : « Les prix du pétrole baissent légèrement, ébranlant la grève américaine contre Cuba » (12 h 24) ; « Le pétrole recule alors que les craintes d’excédents mondiaux l’emportent sur le regain de tensions au Moyen-Orient » (10 h 12).",
+    "en": "WTI oil is down (−1.71%). Related headlines: “Oil prices edge lower, shaking off US strike on Cuba” (12 h 24); “Oil slips as global surplus fears outweigh renewed Middle East tensions” (10 h 12).",
     "src": [
      [
-      "CNBC : Des paris sur l’IA aux chocs pétroliers : une année 2026 mouvementée e",
-      "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+      "Investing.com : Les prix du pétrole baissent légèrement, ébranlant la grève américaine",
+      "https://www.investing.com/news/commodities-news/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions-5104234"
      ],
      [
-      "Investing.com : Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines",
-      "https://www.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5104295"
+      "Investing.com : Le pétrole recule alors que les craintes d’excédents mondiaux l’emport",
+      "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
      ]
     ],
     "auto": true
    },
    "btcusd": {
-    "move": "−1,32 %",
-    "fr": "Le bitcoin recule (−1,32 %). Manchettes liées : « La stratégie suspend l'achat de Bitcoin et rachète pour 243 millions de dollars d'actions privilégiées » (10 h 23) ; « Pourquoi l’action américaine Bitcoin baisse-t-elle aujourd’hui ? » (08 h 27).",
-    "en": "Bitcoin is down (−1.32%). Related headlines: “Strategy pauses Bitcoin buying, repurchases $243M of preferred shares” (10 h 23); “Why is American Bitcoin stock sliding today?” (08 h 27).",
+    "move": "−1,37 %",
+    "fr": "Le bitcoin recule (−1,37 %). Manchettes liées : « La stratégie suspend l'achat de Bitcoin et rachète pour 243 millions de dollars d'actions privilégiées » (10 h 23) ; « Pourquoi l’action américaine Bitcoin baisse-t-elle aujourd’hui ? » (08 h 27).",
+    "en": "Bitcoin is down (−1.37%). Related headlines: “Strategy pauses Bitcoin buying, repurchases $243M of preferred shares” (10 h 23); “Why is American Bitcoin stock sliding today?” (08 h 27).",
     "src": [
      [
       "Investing.com : La stratégie suspend l'achat de Bitcoin et rachète pour 243 millions d",
@@ -39145,9 +39150,9 @@
     "auto": true
    },
    "eurusd": {
-    "move": "−0,28 %",
-    "fr": "EUR/USD recule (−0,28 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
-    "en": "EUR/USD is down (−0.28%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
+    "move": "−0,29 %",
+    "fr": "EUR/USD recule (−0,29 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
+    "en": "EUR/USD is down (−0.29%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines",
@@ -39157,9 +39162,9 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,42 %",
-    "fr": "USD/JPY monte (+0,42 %). Manchettes liées : « Le ministre japonais de l’Éducation démissionne en raison d’un scandale de collecte de fonds » (02 h 25) ; « Les actions japonaises sont en baisse à la clôture des échanges ; Le Nikkei 225 en baisse de 0,38% » (02 h 05).",
-    "en": "USD/JPY is up (+0.42%). Related headlines: “Japan’s education minister resigns amid fundraising scandal” (02 h 25); “Japan stocks lower at close of trade; Nikkei 225 down 0.38%” (02 h 05).",
+    "move": "+0,45 %",
+    "fr": "USD/JPY monte (+0,45 %). Manchettes liées : « Le ministre japonais de l’Éducation démissionne en raison d’un scandale de collecte de fonds » (02 h 25) ; « Les actions japonaises sont en baisse à la clôture des échanges ; Le Nikkei 225 en baisse de 0,38% » (02 h 05).",
+    "en": "USD/JPY is up (+0.45%). Related headlines: “Japan’s education minister resigns amid fundraising scandal” (02 h 25); “Japan stocks lower at close of trade; Nikkei 225 down 0.38%” (02 h 05).",
     "src": [
      [
       "Investing.com : Le ministre japonais de l’Éducation démissionne en raison d’un scandal",
@@ -39173,9 +39178,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,13 %",
-    "fr": "USD/CAD monte (+0,13 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00).",
-    "en": "USD/CAD is up (+0.13%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00).",
+    "move": "+0,17 %",
+    "fr": "USD/CAD monte (+0,17 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00).",
+    "en": "USD/CAD is up (+0.17%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00).",
     "src": [
      [
       "CNBC : Trump pourrait augmenter les droits de douane sur les véhicules et piè",
@@ -39185,60 +39190,65 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,17 %",
-    "fr": "GBP/USD recule (−0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is down (−0.17%). No related headline in today’s feed.",
+    "move": "−0,21 %",
+    "fr": "GBP/USD recule (−0,21 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is down (−0.21%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "audusd": {
-    "move": "−0,08 %",
-    "fr": "AUD/USD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,11 %",
+    "fr": "AUD/USD recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is down (−0.11%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,23 %",
-    "fr": "USD/CHF monte (+0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.23%). No related headline in today’s feed.",
+    "move": "+0,29 %",
+    "fr": "USD/CHF monte (+0,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.29%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,29 %",
-    "fr": "NZD/USD recule (−0,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is down (−0.29%). No related headline in today’s feed.",
+    "move": "−0,35 %",
+    "fr": "NZD/USD recule (−0,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.35%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−0,48 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,48 %). Manchettes liées : « Explication – Voici ce que contient le projet de loi chinois sur les restrictions sur les puces que Trump laissera devenir loi » (11 h 42) ; « Pourquoi l’action NVIDIA baisse-t-elle aujourd’hui ? » (09 h 53).",
-    "en": "The SOX (chips) is down (−0.48%). Related headlines: “Explainer-Here’s what’s in the China chip curbs bill Trump will let become law” (11 h 42); “Why is NVIDIA stock sliding today?” (09 h 53).",
+    "move": "−0,93 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−0,93 %). Manchettes liées : « Nvidia est peut-être un ressort hélicoïdal. Voici comment Mike Khouw l'échange » (11 h 59) ; « Explication – Voici ce que contient le projet de loi chinois sur les restrictions sur les puces que Trump laissera devenir loi » (11 h 42).",
+    "en": "The SOX (chips) is down (−0.93%). Related headlines: “Nvidia may be a coiled spring. Here's how Mike Khouw is trading it” (11 h 59); “Explainer-Here’s what’s in the China chip curbs bill Trump will let become law” (11 h 42).",
     "src": [
+     [
+      "CNBC : Nvidia est peut-être un ressort hélicoïdal. Voici comment Mike Khouw l",
+      "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+     ],
      [
       "Investing.com : Explication – Voici ce que contient le projet de loi chinois sur les r",
       "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law-5104868"
-     ],
-     [
-      "Investing.com : Pourquoi l’action NVIDIA baisse-t-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5104769"
      ]
     ],
     "auto": true
    },
    "gdx": {
-    "move": "−1,78 %",
-    "fr": "Le GDX (mines d’or) recule (−1,78 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GDX (gold miners) is down (−1.78%). No related headline in today’s feed.",
-    "src": [],
+    "move": "−1,86 %",
+    "fr": "Le GDX (mines d’or) recule (−1,86 %). Manchettes liées : « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (02 h 14).",
+    "en": "GDX (gold miners) is down (−1.86%). Related headlines: “Gold prices slip as Fed rate hike bets, firm dollar weigh” (02 h 14).",
+    "src": [
+     [
+      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
+      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
+     ]
+    ],
     "auto": true
    },
    "eurcad": {
-    "move": "−0,15 %",
-    "fr": "EUR/CAD recule (−0,15 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00) ; « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
-    "en": "EUR/CAD is down (−0.15%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00); “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
+    "move": "−0,12 %",
+    "fr": "EUR/CAD recule (−0,12 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00) ; « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
+    "en": "EUR/CAD is down (−0.12%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00); “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
     "src": [
      [
       "CNBC : Trump pourrait augmenter les droits de douane sur les véhicules et piè",
@@ -39252,9 +39262,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,10 %",
-    "fr": "EUR/GBP recule (−0,10 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
-    "en": "EUR/GBP is down (−0.10%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
+    "move": "−0,08 %",
+    "fr": "EUR/GBP recule (−0,08 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
+    "en": "EUR/GBP is down (−0.08%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines",
@@ -39264,9 +39274,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,16 %",
-    "fr": "EUR/JPY monte (+0,16 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03) ; « Le ministre japonais de l’Éducation démissionne en raison d’un scandale de collecte de fonds » (02 h 25).",
-    "en": "EUR/JPY is up (+0.16%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03); “Japan’s education minister resigns amid fundraising scandal” (02 h 25).",
+    "move": "+0,17 %",
+    "fr": "EUR/JPY monte (+0,17 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03) ; « Le ministre japonais de l’Éducation démissionne en raison d’un scandale de collecte de fonds » (02 h 25).",
+    "en": "EUR/JPY is up (+0.17%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03); “Japan’s education minister resigns amid fundraising scandal” (02 h 25).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines",
@@ -39280,9 +39290,9 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,04 %",
-    "fr": "EUR/CHF est stable (−0,04 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
-    "en": "EUR/CHF is flat (−0.04%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
+    "move": "−0,01 %",
+    "fr": "EUR/CHF est stable (−0,01 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
+    "en": "EUR/CHF is flat (−0.01%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines",
@@ -39292,9 +39302,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,18 %",
-    "fr": "EUR/AUD recule (−0,18 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
-    "en": "EUR/AUD is down (−0.18%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
+    "move": "−0,17 %",
+    "fr": "EUR/AUD recule (−0,17 %). Manchettes liées : « Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines sous l’effet des frictions technologiques et du ralentissement du pétrole. » (05 h 03).",
+    "en": "EUR/AUD is down (−0.17%). Related headlines: “Euro yields ease off 3-week highs as tech friction and softer oil buoy” (05 h 03).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro s’éloignent de leurs plus hauts de 3 semaines",
@@ -39304,9 +39314,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,08 %",
-    "fr": "GBP/AUD recule (−0,08 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is down (−0.08%). No related headline in today’s feed.",
+    "move": "−0,09 %",
+    "fr": "GBP/AUD recule (−0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is down (−0.09%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
