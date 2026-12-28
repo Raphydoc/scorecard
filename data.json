@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T22:00:18Z",
+ "updatedAt": "2026-12-28T23:00:48Z",
  "econ": {
   "values": {
    "adp": {
@@ -21091,7 +21091,7 @@
     "rsi": 32.2,
     "mom": "bear",
     "macd": "bull+",
-    "macdHist": 2.7e-05,
+    "macdHist": 0.000027,
     "vol": "normal",
     "volAnn": 6.7,
     "volPct": 78,
@@ -39002,11 +39002,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-28T22:00:18Z",
+  "asOf": "2026-12-28T23:00:48Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : l’argent −1,57 %, le bitcoin −1,20 %, l’or −1,08 %, le pétrole WTI −1,04 %. À surveiller : « Trump considère la Fed comme le plus grand ennemi de l’Amérique. Voici pourquoi – et pourquoi il ne peut pas arrêter les hausses de taux. » ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse ».",
-   "en": "Biggest moves today: silver −1.57%, bitcoin −1.20%, gold −1.08%, WTI oil −1.04%. Watch: “Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.”; “Gold prices slip as Fed rate hike bets, firm dollar weigh”.",
+   "fr": "Plus fortes variations du jour : le bitcoin −1,42 %, le SOX (semi-conducteurs) +0,84 %, l’argent +0,49 %, le Russell 2000 −0,34 %. À surveiller : « Trump considère la Fed comme le plus grand ennemi de l’Amérique. Voici pourquoi – et pourquoi il ne peut pas arrêter les hausses de taux. » ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse ».",
+   "en": "Biggest moves today: bitcoin −1.42%, the SOX (chips) +0.84%, silver +0.49%, the Russell 2000 −0.34%. Watch: “Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.”; “Gold prices slip as Fed rate hike bets, firm dollar weigh”.",
    "src": [
     [
      "MarketWatch",
@@ -39020,9 +39020,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "−1,08 %",
-    "fr": "L’or recule (−1,08 %). Manchettes liées : « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (13 h 34).",
-    "en": "Gold is down (−1.08%). Related headlines: “Gold prices slip as Fed rate hike bets, firm dollar weigh” (13 h 34).",
+    "move": "+0,11 %",
+    "fr": "L’or monte (+0,11 %). Manchettes liées : « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (13 h 34).",
+    "en": "Gold is up (+0.11%). Related headlines: “Gold prices slip as Fed rate hike bets, firm dollar weigh” (13 h 34).",
     "src": [
      [
       "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
@@ -39032,40 +39032,40 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−1,57 %",
-    "fr": "L’argent recule (−1,57 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.57%). No related headline in today’s feed.",
+    "move": "+0,49 %",
+    "fr": "L’argent monte (+0,49 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+0.49%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
     "move": "−0,28 %",
-    "fr": "Le Nasdaq 100 recule (−0,28 %). Manchettes liées : « Oracle et Tesla parmi les acteurs de la capitalisation boursière lundi » (14 h 01) ; « Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 millions de dollars de produits criminels présumés » (12 h 16).",
-    "en": "The Nasdaq 100 is down (−0.28%). Related headlines: “Oracle, Tesla among market cap stock movers on Monday” (14 h 01); “Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds” (12 h 16).",
+    "fr": "Le Nasdaq 100 recule (−0,28 %). Manchettes liées : « Entreprise risquée : le prétendu accord de prêt de puces de 80 milliards de dollars entre Amazon et Nvidia devrait être ouvert » (17 h 12) ; « Oracle et Tesla parmi les acteurs de la capitalisation boursière lundi » (14 h 01).",
+    "en": "The Nasdaq 100 is down (−0.28%). Related headlines: “Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open” (17 h 12); “Oracle, Tesla among market cap stock movers on Monday” (14 h 01).",
     "src": [
+     [
+      "Investing.com : Entreprise risquée : le prétendu accord de prêt de puces de 80 milliar",
+      "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281"
+     ],
      [
       "Investing.com : Oracle et Tesla parmi les acteurs de la capitalisation boursière lundi",
       "https://www.investing.com/news/stock-market-news/oracle-tesla-among-market-cap-stock-movers-on-monday-93CH-5104998"
-     ],
-     [
-      "CNBC : Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 mi",
-      "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "−0,16 %",
-    "fr": "Le S&P 500 recule (−0,16 %). Manchettes liées : « Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/BMV IPC en hausse de 0,47% » (16 h 30) ; « Les « Dogs of the Dow » sont à la traîne du S&P 500 depuis des années. Cette stratégie de premier ordre fait mieux. » (14 h 31).",
-    "en": "The S&P 500 is down (−0.16%). Related headlines: “Mexico stocks higher at close of trade; S&P/BMV IPC up 0.47%” (16 h 30); “The &#x2018;Dogs of the Dow&#x2019; have lagged the S&P 500 for years. This blue-chip strategy does better.” (14 h 31).",
+    "fr": "Le S&P 500 recule (−0,16 %). Manchettes liées : « Pourquoi le titre IONQ grimpe-t-il aujourd’hui ? » (17 h 39) ; « Axiom Solutions rejoint le S&P 500 alors qu'IonQ entre dans le MidCap 400 dans le cadre d'un remaniement de l'indice » (17 h 32).",
+    "en": "The S&P 500 is down (−0.16%). Related headlines: “Why is IONQ stock climbing today?” (17 h 39); “Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle” (17 h 32).",
     "src": [
      [
-      "Investing.com : Les actions du Mexique sont en hausse à la clôture des échanges ; S&P/",
-      "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-047-5105179"
+      "Investing.com : Pourquoi le titre IONQ grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-ionq-stock-climbing-today-93CH-5105354"
      ],
      [
-      "MarketWatch : Les « Dogs of the Dow » sont à la traîne du S&P 500 depuis des années.",
-      "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
+      "Investing.com : Axiom Solutions rejoint le S&P 500 alors qu'IonQ entre dans le MidCap ",
+      "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
      ]
     ],
     "auto": true
@@ -39099,9 +39099,9 @@
     "auto": true
    },
    "usd": {
-    "move": "+0,25 %",
-    "fr": "Le dollar (DXY) monte (+0,25 %). Manchettes liées : « Trump considère la Fed comme le plus grand ennemi de l’Amérique. Voici pourquoi – et pourquoi il ne peut pas arrêter les hausses de taux. » (15 h 59) ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (13 h 34).",
-    "en": "The dollar (DXY) is up (+0.25%). Related headlines: “Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.” (15 h 59); “Gold prices slip as Fed rate hike bets, firm dollar weigh” (13 h 34).",
+    "move": "−0,01 %",
+    "fr": "Le dollar (DXY) est stable (−0,01 %). Manchettes liées : « Trump considère la Fed comme le plus grand ennemi de l’Amérique. Voici pourquoi – et pourquoi il ne peut pas arrêter les hausses de taux. » (15 h 59) ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (13 h 34).",
+    "en": "The dollar (DXY) is flat (−0.01%). Related headlines: “Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.” (15 h 59); “Gold prices slip as Fed rate hike bets, firm dollar weigh” (13 h 34).",
     "src": [
      [
       "MarketWatch : Trump considère la Fed comme le plus grand ennemi de l’Amérique. Voici",
@@ -39115,9 +39115,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "−1,04 %",
-    "fr": "Le pétrole WTI recule (−1,04 %). Manchettes liées : « Mercuria s'apprête à importer du pétrole en Argentine pour la première fois depuis 2018 - Bloomberg » (13 h 50) ; « Les prix du pétrole baissent légèrement, ébranlant la grève américaine contre Cuba » (12 h 24).",
-    "en": "WTI oil is down (−1.04%). Related headlines: “Mercuria set to bring first oil imports to Argentina since 2018 - Bloomberg” (13 h 50); “Oil prices edge lower, shaking off US strike on Cuba” (12 h 24).",
+    "move": "+0,29 %",
+    "fr": "Le pétrole WTI monte (+0,29 %). Manchettes liées : « Mercuria s'apprête à importer du pétrole en Argentine pour la première fois depuis 2018 - Bloomberg » (13 h 50) ; « Les prix du pétrole baissent légèrement, ébranlant la grève américaine contre Cuba » (12 h 24).",
+    "en": "WTI oil is up (+0.29%). Related headlines: “Mercuria set to bring first oil imports to Argentina since 2018 - Bloomberg” (13 h 50); “Oil prices edge lower, shaking off US strike on Cuba” (12 h 24).",
     "src": [
      [
       "Investing.com : Mercuria s'apprête à importer du pétrole en Argentine pour la première",
@@ -39131,9 +39131,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,20 %",
-    "fr": "Le bitcoin recule (−1,20 %). Manchettes liées : « Zones de support et de résistance du Bitcoin alors que le BTC s'échange à près de 48 600 $ » (12 h 46) ; « La stratégie suspend l'achat de Bitcoin et rachète pour 243 millions de dollars d'actions privilégiées » (10 h 23).",
-    "en": "Bitcoin is down (−1.20%). Related headlines: “Bitcoin support and resistance zones as BTC trades near $48,600” (12 h 46); “Strategy pauses Bitcoin buying, repurchases $243M of preferred shares” (10 h 23).",
+    "move": "−1,42 %",
+    "fr": "Le bitcoin recule (−1,42 %). Manchettes liées : « Zones de support et de résistance du Bitcoin alors que le BTC s'échange à près de 48 600 $ » (12 h 46) ; « La stratégie suspend l'achat de Bitcoin et rachète pour 243 millions de dollars d'actions privilégiées » (10 h 23).",
+    "en": "Bitcoin is down (−1.42%). Related headlines: “Bitcoin support and resistance zones as BTC trades near $48,600” (12 h 46); “Strategy pauses Bitcoin buying, repurchases $243M of preferred shares” (10 h 23).",
     "src": [
      [
       "Investing.com : Zones de support et de résistance du Bitcoin alors que le BTC s'échang",
@@ -39147,23 +39147,23 @@
     "auto": true
    },
    "eurusd": {
-    "move": "−0,28 %",
-    "fr": "EUR/USD recule (−0,28 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/USD is down (−0.28%). No related headline in today’s feed.",
+    "move": "+0,05 %",
+    "fr": "EUR/USD est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/USD is flat (+0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdjpy": {
-    "move": "0,00 %",
-    "fr": "USD/JPY est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is flat (0.00%). No related headline in today’s feed.",
+    "move": "−0,01 %",
+    "fr": "USD/JPY est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is flat (−0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdcad": {
-    "move": "0,00 %",
-    "fr": "USD/CAD est stable (0,00 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00).",
-    "en": "USD/CAD is flat (0.00%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00).",
+    "move": "+0,02 %",
+    "fr": "USD/CAD est stable (+0,02 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00).",
+    "en": "USD/CAD is flat (+0.02%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00).",
     "src": [
      [
       "CNBC : Trump pourrait augmenter les droits de douane sur les véhicules et piè",
@@ -39173,45 +39173,45 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,11 %",
-    "fr": "GBP/USD recule (−0,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/USD is down (−0.11%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "GBP/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/USD is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "audusd": {
-    "move": "+0,03 %",
-    "fr": "AUD/USD est stable (+0,03 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is flat (+0.03%). No related headline in today’s feed.",
+    "move": "−0,01 %",
+    "fr": "AUD/USD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is flat (−0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "0,00 %",
-    "fr": "USD/CHF est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is flat (0.00%). No related headline in today’s feed.",
+    "move": "+0,02 %",
+    "fr": "USD/CHF est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is flat (+0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,22 %",
-    "fr": "NZD/USD recule (−0,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is down (−0.22%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "NZD/USD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
     "move": "+0,84 %",
-    "fr": "Le SOX (semi-conducteurs) monte (+0,84 %). Manchettes liées : « Les « Dogs of the Dow » sont à la traîne du S&P 500 depuis des années. Cette stratégie de premier ordre fait mieux. » (14 h 31) ; « Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 millions de dollars de produits criminels présumés » (12 h 16).",
-    "en": "The SOX (chips) is up (+0.84%). Related headlines: “The &#x2018;Dogs of the Dow&#x2019; have lagged the S&P 500 for years. This blue-chip strategy does better.” (14 h 31); “Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds” (12 h 16).",
+    "fr": "Le SOX (semi-conducteurs) monte (+0,84 %). Manchettes liées : « Entreprise risquée : le prétendu accord de prêt de puces de 80 milliards de dollars entre Amazon et Nvidia devrait être ouvert » (17 h 12) ; « Les « Dogs of the Dow » sont à la traîne du S&P 500 depuis des années. Cette stratégie de premier ordre fait mieux. » (14 h 31).",
+    "en": "The SOX (chips) is up (+0.84%). Related headlines: “Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open” (17 h 12); “The &#x2018;Dogs of the Dow&#x2019; have lagged the S&P 500 for years. This blue-chip strategy does better.” (14 h 31).",
     "src": [
+     [
+      "Investing.com : Entreprise risquée : le prétendu accord de prêt de puces de 80 milliar",
+      "https://www.investing.com/news/stock-market-news/risky-business-amazons-purported-80b-chip-loan-deal-with-nvidia-set-to-open-5105281"
+     ],
      [
       "MarketWatch : Les « Dogs of the Dow » sont à la traîne du S&P 500 depuis des années.",
       "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories"
-     ],
-     [
-      "CNBC : Singapour accuse Megaspeed, ancien client de Nvidia, de plus de 162 mi",
-      "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
      ]
     ],
     "auto": true
@@ -39229,9 +39229,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "0,00 %",
-    "fr": "EUR/CAD est stable (0,00 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00).",
-    "en": "EUR/CAD is flat (0.00%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00).",
+    "move": "+0,05 %",
+    "fr": "EUR/CAD est stable (+0,05 %). Manchettes liées : « Trump pourrait augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 50 % le 1er janvier » (08 h 00).",
+    "en": "EUR/CAD is flat (+0.05%). Related headlines: “Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1” (08 h 00).",
     "src": [
      [
       "CNBC : Trump pourrait augmenter les droits de douane sur les véhicules et piè",
@@ -39241,37 +39241,37 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,19 %",
-    "fr": "EUR/GBP recule (−0,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/GBP is down (−0.19%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "EUR/GBP est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/GBP is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurjpy": {
-    "move": "0,00 %",
-    "fr": "EUR/JPY est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/JPY is flat (0.00%). No related headline in today’s feed.",
+    "move": "+0,05 %",
+    "fr": "EUR/JPY est stable (+0,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/JPY is flat (+0.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurchf": {
-    "move": "0,00 %",
-    "fr": "EUR/CHF est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (0.00%). No related headline in today’s feed.",
+    "move": "−0,04 %",
+    "fr": "EUR/CHF est stable (−0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is flat (−0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "0,00 %",
-    "fr": "EUR/AUD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is flat (0.00%). No related headline in today’s feed.",
+    "move": "+0,01 %",
+    "fr": "EUR/AUD est stable (+0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is flat (+0.01%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,13 %",
-    "fr": "GBP/AUD recule (−0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "GBP/AUD is down (−0.13%). No related headline in today’s feed.",
+    "move": "+0,02 %",
+    "fr": "GBP/AUD est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "GBP/AUD is flat (+0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    }
