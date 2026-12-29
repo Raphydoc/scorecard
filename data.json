@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:30:38Z",
+ "updatedAt": "2026-12-29T18:30:38Z",
  "econ": {
   "values": {
    "adp": {
@@ -21091,7 +21091,7 @@
     "rsi": 31.3,
     "mom": "bear",
     "macd": "bull",
-    "macdHist": 3.4e-05,
+    "macdHist": 0.000034,
     "vol": "high",
     "volAnn": 6.9,
     "volPct": 80,
@@ -39040,11 +39040,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-29T17:30:38Z",
+  "asOf": "2026-12-29T18:30:38Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −1,67 %, le SOX (semi-conducteurs) −1,61 %, le pétrole WTI −0,93 %, l’or −0,87 %. À surveiller : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » ; « Le dollar recule dans des échanges tendus à l'approche des minutes de la Fed ».",
-   "en": "Biggest moves today: bitcoin −1.67%, the SOX (chips) −1.61%, WTI oil −0.93%, gold −0.87%. Watch: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion”; “Dollar slips in thin trading as Fed minutes loom”.",
+   "fr": "Plus fortes variations du jour : le bitcoin −2,40 %, le SOX (semi-conducteurs) −1,71 %, l’or −1,11 %, l’argent −1,05 %. À surveiller : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » ; « Le dollar recule dans des échanges tendus à l'approche des minutes de la Fed ».",
+   "en": "Biggest moves today: bitcoin −2.40%, the SOX (chips) −1.71%, gold −1.11%, silver −1.05%. Watch: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion”; “Dollar slips in thin trading as Fed minutes loom”.",
    "src": [
     [
      "Investing.com",
@@ -39058,9 +39058,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "−0,87 %",
-    "fr": "L’or recule (−0,87 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « L’or pourrait atteindre son plus bas bien avant que la Fed n’arrête de relever ses taux – si ce n’est pas déjà fait » (09 h 41).",
-    "en": "Gold is down (−0.87%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Gold could bottom well before the Fed stops raising rates &#x2014; if it hasn&#x2019;t already” (09 h 41).",
+    "move": "−1,11 %",
+    "fr": "L’or recule (−1,11 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « L’or pourrait atteindre son plus bas bien avant que la Fed n’arrête de relever ses taux – si ce n’est pas déjà fait » (09 h 41).",
+    "en": "Gold is down (−1.11%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Gold could bottom well before the Fed stops raising rates &#x2014; if it hasn&#x2019;t already” (09 h 41).",
     "src": [
      [
       "Investing.com : Les prix de l'or chutent alors que le dollar ferme et les attentes de ",
@@ -39074,62 +39074,62 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−0,57 %",
-    "fr": "L’argent recule (−0,57 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−0.57%). No related headline in today’s feed.",
+    "move": "−1,05 %",
+    "fr": "L’argent recule (−1,05 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.05%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "−0,43 %",
-    "fr": "Le Nasdaq 100 recule (−0,43 %). Manchettes liées : « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18) ; « Les actions Amazon font quelque chose d'inhabituel » (11 h 55).",
-    "en": "The Nasdaq 100 is down (−0.43%). Related headlines: “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18); “Amazon shares are doing something unusual” (11 h 55).",
+    "move": "−0,55 %",
+    "fr": "Le Nasdaq 100 recule (−0,55 %). Manchettes liées : « Wall Street chute alors que le vol de code de l'IA de Google et les tensions à Cuba pèsent sur les actions » (13 h 04) ; « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18).",
+    "en": "The Nasdaq 100 is down (−0.55%). Related headlines: “Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks” (13 h 04); “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18).",
     "src": [
+     [
+      "Investing.com : Wall Street chute alors que le vol de code de l'IA de Google et les te",
+      "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
+     ],
      [
       "Investing.com : L’emprise de Nvidia sur le marché de l’IA se relâche alors que les pro",
       "https://www.investing.com/news/stock-market-news/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist-5106307"
-     ],
-     [
-      "CNBC : Les actions Amazon font quelque chose d'inhabituel",
-      "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html"
      ]
     ],
     "auto": true
    },
    "spx500": {
-    "move": "−0,41 %",
-    "fr": "Le S&P 500 recule (−0,41 %). Manchettes liées : « Wall Street a accueilli les grèves à Cuba sans hésiter. Que faudrait-il pour qu’un choc de marché fasse basculer les États-Unis dans la récession ? » (07 h 28) ; « Les investisseurs d’Aptiv reçoivent encore de mauvaises nouvelles. Wall Street pense toujours que le titre peut décoller. » (12 h 26).",
-    "en": "The S&P 500 is down (−0.41%). Related headlines: “Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?” (07 h 28); “Aptiv investors get more bad news. Wall Street still thinks the stock can take off.” (12 h 26).",
+    "move": "−0,45 %",
+    "fr": "Le S&P 500 recule (−0,45 %). Manchettes liées : « Wall Street a accueilli les grèves à Cuba sans hésiter. Que faudrait-il pour qu’un choc de marché fasse basculer les États-Unis dans la récession ? » (07 h 28) ; « Wall Street chute alors que le vol de code de l'IA de Google et les tensions à Cuba pèsent sur les actions » (13 h 04).",
+    "en": "The S&P 500 is down (−0.45%). Related headlines: “Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?” (07 h 28); “Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks” (13 h 04).",
     "src": [
      [
       "MarketWatch : Wall Street a accueilli les grèves à Cuba sans hésiter. Que faudrait-i",
       "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories"
      ],
      [
-      "MarketWatch : Les investisseurs d’Aptiv reçoivent encore de mauvaises nouvelles. Wal",
-      "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories"
+      "Investing.com : Wall Street chute alors que le vol de code de l'IA de Google et les te",
+      "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "−0,13 %",
-    "fr": "Le Dow Jones recule (−0,13 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is down (−0.13%). No related headline in today’s feed.",
+    "move": "−0,16 %",
+    "fr": "Le Dow Jones recule (−0,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is down (−0.16%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "−0,23 %",
-    "fr": "Le Russell 2000 recule (−0,23 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is down (−0.23%). No related headline in today’s feed.",
+    "move": "−0,38 %",
+    "fr": "Le Russell 2000 recule (−0,38 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−0.38%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,26 %",
-    "fr": "Le dollar (DXY) monte (+0,26 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « Le dollar recule dans des échanges tendus à l'approche des minutes de la Fed » (09 h 48).",
-    "en": "The dollar (DXY) is up (+0.26%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Dollar slips in thin trading as Fed minutes loom” (09 h 48).",
+    "move": "+0,31 %",
+    "fr": "Le dollar (DXY) monte (+0,31 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « Le dollar recule dans des échanges tendus à l'approche des minutes de la Fed » (09 h 48).",
+    "en": "The dollar (DXY) is up (+0.31%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Dollar slips in thin trading as Fed minutes loom” (09 h 48).",
     "src": [
      [
       "Investing.com : Les prix de l'or chutent alors que le dollar ferme et les attentes de ",
@@ -39143,9 +39143,9 @@
     "auto": true
    },
    "usoil": {
-    "move": "−0,93 %",
-    "fr": "Le pétrole WTI recule (−0,93 %). Manchettes liées : « Les prix du pétrole restent stables, même si les attaques contre les pétroliers d'Ormuz ravivent les inquiétudes en matière d'approvisionnement » (08 h 54) ; « FTSE 100 aujourd'hui : les actions augmentent après les vacances de Noël alors que les sociétés pétrolières » (03 h 22).",
-    "en": "WTI oil is down (−0.93%). Related headlines: “Oil prices steady, though Hormuz tanker attacks revive supply concerns” (08 h 54); “FTSE 100 today: Stocks rise after Christmas break as oil firms” (03 h 22).",
+    "move": "−0,90 %",
+    "fr": "Le pétrole WTI recule (−0,90 %). Manchettes liées : « Les prix du pétrole restent stables, même si les attaques contre les pétroliers d'Ormuz ravivent les inquiétudes en matière d'approvisionnement » (08 h 54) ; « FTSE 100 aujourd'hui : les actions augmentent après les vacances de Noël alors que les sociétés pétrolières » (03 h 22).",
+    "en": "WTI oil is down (−0.90%). Related headlines: “Oil prices steady, though Hormuz tanker attacks revive supply concerns” (08 h 54); “FTSE 100 today: Stocks rise after Christmas break as oil firms” (03 h 22).",
     "src": [
      [
       "Investing.com : Les prix du pétrole restent stables, même si les attaques contre les p",
@@ -39159,16 +39159,16 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,67 %",
-    "fr": "Le bitcoin recule (−1,67 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−1.67%). No related headline in today’s feed.",
+    "move": "−2,40 %",
+    "fr": "Le bitcoin recule (−2,40 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−2.40%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurusd": {
-    "move": "−0,26 %",
-    "fr": "EUR/USD recule (−0,26 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les rendements de l'euro augmentent légèrement vers des sommets d'un mois alors que les risques liés à Cuba s'estompent » (04 h 34).",
-    "en": "EUR/USD is down (−0.26%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Euro yields edge higher Toward 1-month peaks as Cuba risks fades” (04 h 34).",
+    "move": "−0,35 %",
+    "fr": "EUR/USD recule (−0,35 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les rendements de l'euro augmentent légèrement vers des sommets d'un mois alors que les risques liés à Cuba s'estompent » (04 h 34).",
+    "en": "EUR/USD is down (−0.35%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Euro yields edge higher Toward 1-month peaks as Cuba risks fades” (04 h 34).",
     "src": [
      [
       "Investing.com : Infineon pourrait atteindre son objectif de sécurité quantique d'un mi",
@@ -39194,9 +39194,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,33 %",
-    "fr": "USD/CAD monte (+0,33 %). Manchettes liées : « Les contrats à terme canadiens reculent alors que les actions rouvrent après les vacances ; Des rendements de 5%, les frappes à Cuba pèsent » (07 h 33).",
-    "en": "USD/CAD is up (+0.33%). Related headlines: “Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh” (07 h 33).",
+    "move": "+0,36 %",
+    "fr": "USD/CAD monte (+0,36 %). Manchettes liées : « Les contrats à terme canadiens reculent alors que les actions rouvrent après les vacances ; Des rendements de 5%, les frappes à Cuba pèsent » (07 h 33).",
+    "en": "USD/CAD is up (+0.36%). Related headlines: “Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh” (07 h 33).",
     "src": [
      [
       "Investing.com : Les contrats à terme canadiens reculent alors que les actions rouvrent",
@@ -39206,9 +39206,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,25 %",
-    "fr": "GBP/USD recule (−0,25 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’hui ? » (09 h 53).",
-    "en": "GBP/USD is down (−0.25%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Why is British American Tobacco ADR stock slipping today?” (09 h 53).",
+    "move": "−0,31 %",
+    "fr": "GBP/USD recule (−0,31 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’hui ? » (09 h 53).",
+    "en": "GBP/USD is down (−0.31%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Why is British American Tobacco ADR stock slipping today?” (09 h 53).",
     "src": [
      [
       "Investing.com : Livre sterling aujourd'hui : la livre sterling s'apprécie alors que le",
@@ -39222,9 +39222,9 @@
     "auto": true
    },
    "audusd": {
-    "move": "−0,09 %",
-    "fr": "AUD/USD recule (−0,09 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30).",
-    "en": "AUD/USD is down (−0.09%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30).",
+    "move": "−0,16 %",
+    "fr": "AUD/USD recule (−0,16 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30).",
+    "en": "AUD/USD is down (−0.16%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
@@ -39234,23 +39234,23 @@
     "auto": true
    },
    "usdchf": {
-    "move": "+0,43 %",
-    "fr": "USD/CHF monte (+0,43 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.43%). No related headline in today’s feed.",
+    "move": "+0,50 %",
+    "fr": "USD/CHF monte (+0,50 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.50%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,26 %",
-    "fr": "NZD/USD recule (−0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is down (−0.26%). No related headline in today’s feed.",
+    "move": "−0,30 %",
+    "fr": "NZD/USD recule (−0,30 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.30%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−1,61 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−1,61 %). Manchettes liées : « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18) ; « Pourquoi l’action de Micron Technology baisse-t-elle aujourd’hui ? » (10 h 28).",
-    "en": "The SOX (chips) is down (−1.61%). Related headlines: “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18); “Why is Micron Technology stock sliding today?” (10 h 28).",
+    "move": "−1,71 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−1,71 %). Manchettes liées : « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18) ; « Pourquoi l’action de Micron Technology baisse-t-elle aujourd’hui ? » (10 h 28).",
+    "en": "The SOX (chips) is down (−1.71%). Related headlines: “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18); “Why is Micron Technology stock sliding today?” (10 h 28).",
     "src": [
      [
       "Investing.com : L’emprise de Nvidia sur le marché de l’IA se relâche alors que les pro",
@@ -39264,9 +39264,9 @@
     "auto": true
    },
    "gdx": {
-    "move": "−1,36 %",
-    "fr": "Le GDX (mines d’or) recule (−1,36 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « L’or pourrait atteindre son plus bas bien avant que la Fed n’arrête de relever ses taux – si ce n’est pas déjà fait » (09 h 41).",
-    "en": "GDX (gold miners) is down (−1.36%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Gold could bottom well before the Fed stops raising rates &#x2014; if it hasn&#x2019;t already” (09 h 41).",
+    "move": "−1,65 %",
+    "fr": "Le GDX (mines d’or) recule (−1,65 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « L’or pourrait atteindre son plus bas bien avant que la Fed n’arrête de relever ses taux – si ce n’est pas déjà fait » (09 h 41).",
+    "en": "GDX (gold miners) is down (−1.65%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Gold could bottom well before the Fed stops raising rates &#x2014; if it hasn&#x2019;t already” (09 h 41).",
     "src": [
      [
       "Investing.com : Les prix de l'or chutent alors que le dollar ferme et les attentes de ",
@@ -39280,9 +39280,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "+0,08 %",
-    "fr": "EUR/CAD monte (+0,08 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les contrats à terme canadiens reculent alors que les actions rouvrent après les vacances ; Des rendements de 5%, les frappes à Cuba pèsent » (07 h 33).",
-    "en": "EUR/CAD is up (+0.08%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh” (07 h 33).",
+    "move": "+0,05 %",
+    "fr": "EUR/CAD est stable (+0,05 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les contrats à terme canadiens reculent alors que les actions rouvrent après les vacances ; Des rendements de 5%, les frappes à Cuba pèsent » (07 h 33).",
+    "en": "EUR/CAD is flat (+0.05%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh” (07 h 33).",
     "src": [
      [
       "Investing.com : Infineon pourrait atteindre son objectif de sécurité quantique d'un mi",
@@ -39296,9 +39296,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,03 %",
-    "fr": "EUR/GBP est stable (−0,03 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
-    "en": "EUR/GBP is flat (−0.03%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
+    "move": "−0,07 %",
+    "fr": "EUR/GBP recule (−0,07 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
+    "en": "EUR/GBP is down (−0.07%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
     "src": [
      [
       "Investing.com : Livre sterling aujourd'hui : la livre sterling s'apprécie alors que le",
@@ -39312,9 +39312,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,25 %",
-    "fr": "EUR/JPY recule (−0,25 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les rendements de l'euro augmentent légèrement vers des sommets d'un mois alors que les risques liés à Cuba s'estompent » (04 h 34).",
-    "en": "EUR/JPY is down (−0.25%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Euro yields edge higher Toward 1-month peaks as Cuba risks fades” (04 h 34).",
+    "move": "−0,32 %",
+    "fr": "EUR/JPY recule (−0,32 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les rendements de l'euro augmentent légèrement vers des sommets d'un mois alors que les risques liés à Cuba s'estompent » (04 h 34).",
+    "en": "EUR/JPY is down (−0.32%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Euro yields edge higher Toward 1-month peaks as Cuba risks fades” (04 h 34).",
     "src": [
      [
       "Investing.com : Infineon pourrait atteindre son objectif de sécurité quantique d'un mi",
@@ -39328,9 +39328,9 @@
     "auto": true
    },
    "eurchf": {
-    "move": "0,00 %",
-    "fr": "EUR/CHF est stable (0,00 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les rendements de l'euro augmentent légèrement vers des sommets d'un mois alors que les risques liés à Cuba s'estompent » (04 h 34).",
-    "en": "EUR/CHF is flat (0.00%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Euro yields edge higher Toward 1-month peaks as Cuba risks fades” (04 h 34).",
+    "move": "−0,01 %",
+    "fr": "EUR/CHF est stable (−0,01 %). Manchettes liées : « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23) ; « Les rendements de l'euro augmentent légèrement vers des sommets d'un mois alors que les risques liés à Cuba s'estompent » (04 h 34).",
+    "en": "EUR/CHF is flat (−0.01%). Related headlines: “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23); “Euro yields edge higher Toward 1-month peaks as Cuba risks fades” (04 h 34).",
     "src": [
      [
       "Investing.com : Infineon pourrait atteindre son objectif de sécurité quantique d'un mi",
@@ -39360,9 +39360,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,10 %",
-    "fr": "GBP/AUD recule (−0,10 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’hui ? » (09 h 53).",
-    "en": "GBP/AUD is down (−0.10%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Why is British American Tobacco ADR stock slipping today?” (09 h 53).",
+    "move": "−0,08 %",
+    "fr": "GBP/AUD recule (−0,08 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’hui ? » (09 h 53).",
+    "en": "GBP/AUD is down (−0.08%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Why is British American Tobacco ADR stock slipping today?” (09 h 53).",
     "src": [
      [
       "Investing.com : Livre sterling aujourd'hui : la livre sterling s'apprécie alors que le",
