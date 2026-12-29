@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T19:30:39Z",
+ "updatedAt": "2026-12-29T20:30:42Z",
  "econ": {
   "values": {
    "adp": {
@@ -21091,7 +21091,7 @@
     "rsi": 30.5,
     "mom": "bear",
     "macd": "bear+",
-    "macdHist": -5.2e-05,
+    "macdHist": -0.000052,
     "vol": "high",
     "volAnn": 7,
     "volPct": 80,
@@ -39040,11 +39040,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-29T19:30:39Z",
+  "asOf": "2026-12-29T20:30:42Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le bitcoin −2,46 %, le SOX (semi-conducteurs) −2,10 %, le pétrole WTI −1,45 %, l’argent −1,43 %. À surveiller : « Les minutes du FOMC et les stocks de pétrole parmi les données clés attendues mercredi » ; « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot ».",
-   "en": "Biggest moves today: bitcoin −2.46%, the SOX (chips) −2.10%, WTI oil −1.45%, silver −1.43%. Watch: “FOMC minutes and oil inventories among key data due Wednesday”; “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion”.",
+   "fr": "Plus fortes variations du jour : le bitcoin −2,22 %, le SOX (semi-conducteurs) −1,91 %, le pétrole WTI −1,39 %, l’argent −1,35 %. À surveiller : « Les minutes du FOMC et les stocks de pétrole parmi les données clés attendues mercredi » ; « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot ».",
+   "en": "Biggest moves today: bitcoin −2.22%, the SOX (chips) −1.91%, WTI oil −1.39%, silver −1.35%. Watch: “FOMC minutes and oil inventories among key data due Wednesday”; “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion”.",
    "src": [
     [
      "Investing.com",
@@ -39074,16 +39074,16 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−1,43 %",
-    "fr": "L’argent recule (−1,43 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.43%). No related headline in today’s feed.",
+    "move": "−1,35 %",
+    "fr": "L’argent recule (−1,35 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.35%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "−0,78 %",
-    "fr": "Le Nasdaq 100 recule (−0,78 %). Manchettes liées : « Wall Street chute alors que le vol de code de l'IA de Google et les tensions à Cuba pèsent sur les actions » (13 h 04) ; « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18).",
-    "en": "The Nasdaq 100 is down (−0.78%). Related headlines: “Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks” (13 h 04); “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18).",
+    "move": "−0,62 %",
+    "fr": "Le Nasdaq 100 recule (−0,62 %). Manchettes liées : « Wall Street chute alors que le vol de code de l'IA de Google et les tensions à Cuba pèsent sur les actions » (13 h 04) ; « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18).",
+    "en": "The Nasdaq 100 is down (−0.62%). Related headlines: “Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks” (13 h 04); “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18).",
     "src": [
      [
       "Investing.com : Wall Street chute alors que le vol de code de l'IA de Google et les te",
@@ -39097,39 +39097,44 @@
     "auto": true
    },
    "spx500": {
-    "move": "−0,52 %",
-    "fr": "Le S&P 500 recule (−0,52 %). Manchettes liées : « Wall Street a accueilli les grèves à Cuba sans hésiter. Que faudrait-il pour qu’un choc de marché fasse basculer les États-Unis dans la récession ? » (07 h 28) ; « Pourquoi l’action Under Armour gagne-t-elle aujourd’hui ? » (13 h 48).",
-    "en": "The S&P 500 is down (−0.52%). Related headlines: “Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?” (07 h 28); “Why is Under Armour stock gaining today?” (13 h 48).",
+    "move": "−0,34 %",
+    "fr": "Le S&P 500 recule (−0,34 %). Manchettes liées : « Wall Street a accueilli les grèves à Cuba sans hésiter. Que faudrait-il pour qu’un choc de marché fasse basculer les États-Unis dans la récession ? » (07 h 28) ; « Le Dow et le S&P 500 sont sur la bonne voie pour leurs premiers « croisements de la mort » depuis avril 2025 » (14 h 41).",
+    "en": "The S&P 500 is down (−0.34%). Related headlines: “Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?” (07 h 28); “Dow and S&P 500 are on track for their first &#x2018;death crosses&#x2019; since April 2025” (14 h 41).",
     "src": [
      [
       "MarketWatch : Wall Street a accueilli les grèves à Cuba sans hésiter. Que faudrait-i",
       "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories"
      ],
      [
-      "Investing.com : Pourquoi l’action Under Armour gagne-t-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-under-armour-stock-gaining-today-93CH-5106387"
+      "MarketWatch : Le Dow et le S&P 500 sont sur la bonne voie pour leurs premiers « croi",
+      "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "−0,17 %",
-    "fr": "Le Dow Jones recule (−0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is down (−0.17%). No related headline in today’s feed.",
-    "src": [],
+    "move": "+0,01 %",
+    "fr": "Le Dow Jones est stable (+0,01 %). Manchettes liées : « Le Dow et le S&P 500 sont sur la bonne voie pour leurs premiers « croisements de la mort » depuis avril 2025 » (14 h 41).",
+    "en": "The Dow is flat (+0.01%). Related headlines: “Dow and S&P 500 are on track for their first &#x2018;death crosses&#x2019; since April 2025” (14 h 41).",
+    "src": [
+     [
+      "MarketWatch : Le Dow et le S&P 500 sont sur la bonne voie pour leurs premiers « croi",
+      "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+     ]
+    ],
     "auto": true
    },
    "rut": {
-    "move": "−0,49 %",
-    "fr": "Le Russell 2000 recule (−0,49 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is down (−0.49%). No related headline in today’s feed.",
+    "move": "−0,29 %",
+    "fr": "Le Russell 2000 recule (−0,29 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−0.29%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,33 %",
-    "fr": "Le dollar (DXY) monte (+0,33 %). Manchettes liées : « Les minutes du FOMC et les stocks de pétrole parmi les données clés attendues mercredi » (14 h 00) ; « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06).",
-    "en": "The dollar (DXY) is up (+0.33%). Related headlines: “FOMC minutes and oil inventories among key data due Wednesday” (14 h 00); “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06).",
+    "move": "+0,36 %",
+    "fr": "Le dollar (DXY) monte (+0,36 %). Manchettes liées : « Les minutes du FOMC et les stocks de pétrole parmi les données clés attendues mercredi » (14 h 00) ; « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06).",
+    "en": "The dollar (DXY) is up (+0.36%). Related headlines: “FOMC minutes and oil inventories among key data due Wednesday” (14 h 00); “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06).",
     "src": [
      [
       "Investing.com : Les minutes du FOMC et les stocks de pétrole parmi les données clés at",
@@ -39143,32 +39148,32 @@
     "auto": true
    },
    "usoil": {
-    "move": "−1,45 %",
-    "fr": "Le pétrole WTI recule (−1,45 %). Manchettes liées : « Les minutes du FOMC et les stocks de pétrole parmi les données clés attendues mercredi » (14 h 00) ; « Les prix du pétrole chutent alors que les risques d’Ormuz entrent en conflit avec les perspectives d’excédent d’offre pour 2027 » (13 h 41).",
-    "en": "WTI oil is down (−1.45%). Related headlines: “FOMC minutes and oil inventories among key data due Wednesday” (14 h 00); “Oil prices fall as Hormuz risks clash with 2027 supply surplus outlook” (13 h 41).",
+    "move": "−1,39 %",
+    "fr": "Le pétrole WTI recule (−1,39 %). Manchettes liées : « Les minutes du FOMC et les stocks de pétrole parmi les données clés attendues mercredi » (14 h 00) ; « Actions boursières canadiennes : les actions pétrolières grimpent alors que les sociétés minières d'or et les noms du cannabis reculent » (14 h 50).",
+    "en": "WTI oil is down (−1.39%). Related headlines: “FOMC minutes and oil inventories among key data due Wednesday” (14 h 00); “Canadian stock movers: oil shares climb as gold miners and cannabis names retreat” (14 h 50).",
     "src": [
      [
       "Investing.com : Les minutes du FOMC et les stocks de pétrole parmi les données clés at",
       "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393"
      ],
      [
-      "Investing.com : Les prix du pétrole chutent alors que les risques d’Ormuz entrent en c",
-      "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627"
+      "Investing.com : Actions boursières canadiennes : les actions pétrolières grimpent alor",
+      "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420"
      ]
     ],
     "auto": true
    },
    "btcusd": {
-    "move": "−2,46 %",
-    "fr": "Le bitcoin recule (−2,46 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−2.46%). No related headline in today’s feed.",
+    "move": "−2,22 %",
+    "fr": "Le bitcoin recule (−2,22 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−2.22%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurusd": {
-    "move": "−0,39 %",
-    "fr": "EUR/USD recule (−0,39 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
-    "en": "EUR/USD is down (−0.39%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
+    "move": "−0,40 %",
+    "fr": "EUR/USD recule (−0,40 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
+    "en": "EUR/USD is down (−0.40%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
     "src": [
      [
       "Investing.com : Le blé d'Euronext augmente alors que l'euro atteint son plus bas nivea",
@@ -39182,17 +39187,21 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "+0,02 %",
-    "fr": "USD/JPY est stable (+0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/JPY is flat (+0.02%). No related headline in today’s feed.",
+    "move": "+0,04 %",
+    "fr": "USD/JPY est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is flat (+0.04%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdcad": {
-    "move": "+0,43 %",
-    "fr": "USD/CAD monte (+0,43 %). Manchettes liées : « Les contrats à terme canadiens reculent alors que les actions rouvrent après les vacances ; Des rendements de 5%, les frappes à Cuba pèsent » (07 h 33).",
-    "en": "USD/CAD is up (+0.43%). Related headlines: “Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh” (07 h 33).",
+    "move": "+0,41 %",
+    "fr": "USD/CAD monte (+0,41 %). Manchettes liées : « Actions boursières canadiennes : les actions pétrolières grimpent alors que les sociétés minières d'or et les noms du cannabis reculent » (14 h 50) ; « Les contrats à terme canadiens reculent alors que les actions rouvrent après les vacances ; Des rendements de 5%, les frappes à Cuba pèsent » (07 h 33).",
+    "en": "USD/CAD is up (+0.41%). Related headlines: “Canadian stock movers: oil shares climb as gold miners and cannabis names retreat” (14 h 50); “Canada futures slip as stocks reopen after holiday; 5% yields, Cuba strikes weigh” (07 h 33).",
     "src": [
+     [
+      "Investing.com : Actions boursières canadiennes : les actions pétrolières grimpent alor",
+      "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420"
+     ],
      [
       "Investing.com : Les contrats à terme canadiens reculent alors que les actions rouvrent",
       "https://www.investing.com/news/stock-market-news/canada-futures-slip-as-stocks-reopen-after-holiday-5-yields-cuba-strikes-weigh-5105948"
@@ -39201,17 +39210,17 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,36 %",
-    "fr": "GBP/USD recule (−0,36 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’hui ? » (09 h 53).",
-    "en": "GBP/USD is down (−0.36%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Why is British American Tobacco ADR stock slipping today?” (09 h 53).",
+    "move": "−0,34 %",
+    "fr": "GBP/USD recule (−0,34 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (14 h 30).",
+    "en": "GBP/USD is down (−0.34%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “UK watchdog tells consumers not to share bank details with AI agents” (14 h 30).",
     "src": [
      [
       "Investing.com : Livre sterling aujourd'hui : la livre sterling s'apprécie alors que le",
       "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836"
      ],
      [
-      "Investing.com : Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’",
-      "https://www.investing.com/news/stock-market-news/why-is-british-american-tobacco-adr-stock-slipping-today-93CH-5106158"
+      "Investing.com : L'organisme de surveillance britannique dit aux consommateurs de ne pa",
+      "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520"
      ]
     ],
     "auto": true
@@ -39224,23 +39233,23 @@
     "auto": true
    },
    "usdchf": {
-    "move": "+0,52 %",
-    "fr": "USD/CHF monte (+0,52 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.52%). No related headline in today’s feed.",
+    "move": "+0,55 %",
+    "fr": "USD/CHF monte (+0,55 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is up (+0.55%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,30 %",
-    "fr": "NZD/USD recule (−0,30 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is down (−0.30%). No related headline in today’s feed.",
+    "move": "−0,32 %",
+    "fr": "NZD/USD recule (−0,32 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.32%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−2,10 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−2,10 %). Manchettes liées : « Micron et Arm parmi les acteurs de la capitalisation boursière mardi » (14 h 06) ; « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18).",
-    "en": "The SOX (chips) is down (−2.10%). Related headlines: “Micron, Arm among market cap stock movers on Tuesday” (14 h 06); “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18).",
+    "move": "−1,91 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−1,91 %). Manchettes liées : « Micron et Arm parmi les acteurs de la capitalisation boursière mardi » (14 h 06) ; « L’emprise de Nvidia sur le marché de l’IA se relâche alors que les problèmes de Huang persistent » (12 h 18).",
+    "en": "The SOX (chips) is down (−1.91%). Related headlines: “Micron, Arm among market cap stock movers on Tuesday” (14 h 06); “Nvidia’s grip on AI market loosens as Huang’s troubles persist” (12 h 18).",
     "src": [
      [
       "Investing.com : Micron et Arm parmi les acteurs de la capitalisation boursière mardi",
@@ -39254,9 +39263,9 @@
     "auto": true
    },
    "gdx": {
-    "move": "−1,72 %",
-    "fr": "Le GDX (mines d’or) recule (−1,72 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « L’or pourrait atteindre son plus bas bien avant que la Fed n’arrête de relever ses taux – si ce n’est pas déjà fait » (09 h 41).",
-    "en": "GDX (gold miners) is down (−1.72%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Gold could bottom well before the Fed stops raising rates &#x2014; if it hasn&#x2019;t already” (09 h 41).",
+    "move": "−1,68 %",
+    "fr": "Le GDX (mines d’or) recule (−1,68 %). Manchettes liées : « Les prix de l'or chutent alors que le dollar ferme et les attentes de hausse des taux de la Fed pèsent sur le lingot » (10 h 06) ; « L’or pourrait atteindre son plus bas bien avant que la Fed n’arrête de relever ses taux – si ce n’est pas déjà fait » (09 h 41).",
+    "en": "GDX (gold miners) is down (−1.68%). Related headlines: “Gold prices fall as firm dollar, Fed rate hike expectations weigh on bullion” (10 h 06); “Gold could bottom well before the Fed stops raising rates &#x2014; if it hasn&#x2019;t already” (09 h 41).",
     "src": [
      [
       "Investing.com : Les prix de l'or chutent alors que le dollar ferme et les attentes de ",
@@ -39270,41 +39279,41 @@
     "auto": true
    },
    "eurcad": {
-    "move": "+0,06 %",
-    "fr": "EUR/CAD monte (+0,06 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
-    "en": "EUR/CAD is up (+0.06%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
+    "move": "+0,03 %",
+    "fr": "EUR/CAD est stable (+0,03 %). Manchettes liées : « Actions boursières canadiennes : les actions pétrolières grimpent alors que les sociétés minières d'or et les noms du cannabis reculent » (14 h 50) ; « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03).",
+    "en": "EUR/CAD is flat (+0.03%). Related headlines: “Canadian stock movers: oil shares climb as gold miners and cannabis names retreat” (14 h 50); “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03).",
     "src": [
+     [
+      "Investing.com : Actions boursières canadiennes : les actions pétrolières grimpent alor",
+      "https://www.investing.com/news/stock-market-news/canadian-stock-movers-oil-shares-climb-as-gold-miners-and-cannabis-names-retreat-5106420"
+     ],
      [
       "Investing.com : Le blé d'Euronext augmente alors que l'euro atteint son plus bas nivea",
       "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395"
-     ],
-     [
-      "Investing.com : Infineon pourrait atteindre son objectif de sécurité quantique d'un mi",
-      "https://www.investing.com/news/stock-market-news/infineon-could-hit-1-billion-euro-quantum-security-goal-a-year-early-analyst-5106197"
      ]
     ],
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,04 %",
-    "fr": "EUR/GBP est stable (−0,04 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03).",
-    "en": "EUR/GBP is flat (−0.04%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03).",
+    "move": "−0,09 %",
+    "fr": "EUR/GBP recule (−0,09 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (14 h 30).",
+    "en": "EUR/GBP is down (−0.09%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “UK watchdog tells consumers not to share bank details with AI agents” (14 h 30).",
     "src": [
      [
       "Investing.com : Livre sterling aujourd'hui : la livre sterling s'apprécie alors que le",
       "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836"
      ],
      [
-      "Investing.com : Le blé d'Euronext augmente alors que l'euro atteint son plus bas nivea",
-      "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395"
+      "Investing.com : L'organisme de surveillance britannique dit aux consommateurs de ne pa",
+      "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520"
      ]
     ],
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,35 %",
-    "fr": "EUR/JPY recule (−0,35 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
-    "en": "EUR/JPY is down (−0.35%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
+    "move": "−0,34 %",
+    "fr": "EUR/JPY recule (−0,34 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
+    "en": "EUR/JPY is down (−0.34%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
     "src": [
      [
       "Investing.com : Le blé d'Euronext augmente alors que l'euro atteint son plus bas nivea",
@@ -39318,9 +39327,9 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,01 %",
-    "fr": "EUR/CHF est stable (−0,01 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
-    "en": "EUR/CHF is flat (−0.01%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
+    "move": "0,00 %",
+    "fr": "EUR/CHF est stable (0,00 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
+    "en": "EUR/CHF is flat (0.00%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
     "src": [
      [
       "Investing.com : Le blé d'Euronext augmente alors que l'euro atteint son plus bas nivea",
@@ -39334,9 +39343,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,16 %",
-    "fr": "EUR/AUD recule (−0,16 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
-    "en": "EUR/AUD is down (−0.16%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
+    "move": "−0,18 %",
+    "fr": "EUR/AUD recule (−0,18 %). Manchettes liées : « Le blé d'Euronext augmente alors que l'euro atteint son plus bas niveau depuis 21 mois face au dollar » (14 h 03) ; « Infineon pourrait atteindre son objectif de sécurité quantique d'un milliard d'euros un an plus tôt, selon un analyste » (10 h 23).",
+    "en": "EUR/AUD is down (−0.18%). Related headlines: “Euronext wheat rises as euro hits 21-month low vs dollar” (14 h 03); “Infineon could hit 1 billion euro quantum security goal a year early: analyst” (10 h 23).",
     "src": [
      [
       "Investing.com : Le blé d'Euronext augmente alors que l'euro atteint son plus bas nivea",
@@ -39350,17 +39359,17 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,08 %",
-    "fr": "GBP/AUD recule (−0,08 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’hui ? » (09 h 53).",
-    "en": "GBP/AUD is down (−0.08%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “Why is British American Tobacco ADR stock slipping today?” (09 h 53).",
+    "move": "−0,05 %",
+    "fr": "GBP/AUD est stable (−0,05 %). Manchettes liées : « Livre sterling aujourd'hui : la livre sterling s'apprécie alors que les perspectives de la Fed et les tensions mondiales limitent les gains » (05 h 34) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (14 h 30).",
+    "en": "GBP/AUD is flat (−0.05%). Related headlines: “Sterling today: Pound inches up as Fed outlook and global tensions cap gains” (05 h 34); “UK watchdog tells consumers not to share bank details with AI agents” (14 h 30).",
     "src": [
      [
       "Investing.com : Livre sterling aujourd'hui : la livre sterling s'apprécie alors que le",
       "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836"
      ],
      [
-      "Investing.com : Pourquoi le stock ADR de British American Tobacco baisse-t-il aujourd’",
-      "https://www.investing.com/news/stock-market-news/why-is-british-american-tobacco-adr-stock-slipping-today-93CH-5106158"
+      "Investing.com : L'organisme de surveillance britannique dit aux consommateurs de ne pa",
+      "https://www.investing.com/news/stock-market-news/uk-watchdog-tells-consumers-not-to-share-bank-details-with-ai-agents-5105520"
      ]
     ],
     "auto": true
