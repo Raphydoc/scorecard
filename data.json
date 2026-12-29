@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:30:17Z",
+ "updatedAt": "2026-12-29T09:30:17Z",
  "econ": {
   "values": {
    "adp": {
@@ -39040,74 +39040,70 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-29T08:30:17Z",
+  "asOf": "2026-12-29T09:30:17Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : l’argent +2,19 %, le pétrole WTI +0,86 %, le SOX (semi-conducteurs) +0,84 %, l’or +0,80 %. À surveiller : « Les actions européennes oscillent à leur plus haut niveau depuis 7 semaines dans un contexte de prudence technologique, selon la Fed » ; « L’or progresse dans un contexte de risques géopolitiques, mais les paris sur une hausse de la Fed plafonnent la hausse ».",
-   "en": "Biggest moves today: silver +2.19%, WTI oil +0.86%, the SOX (chips) +0.84%, gold +0.80%. Watch: “European shares hover at 7-week highs amid tech caution, Fed cues”; “Gold edges higher amid geopolitical risks, but Fed hike bets cap upside”.",
+   "fr": "Plus fortes variations du jour : l’argent +2,38 %, le pétrole WTI +1,30 %, le SOX (semi-conducteurs) +0,84 %, l’or +0,64 %. À surveiller : « Les rendements du Trésor augmentent alors que les investisseurs attendent les minutes de la Fed » ; « Les actions européennes oscillent à leur plus haut niveau depuis 7 semaines dans un contexte de prudence technologique, selon la Fed ».",
+   "en": "Biggest moves today: silver +2.38%, WTI oil +1.30%, the SOX (chips) +0.84%, gold +0.64%. Watch: “Treasury yields rise as investors await Fed Minutes”; “European shares hover at 7-week highs amid tech caution, Fed cues”.",
    "src": [
     [
-     "Investing.com",
-     "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789"
+     "CNBC",
+     "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
     ],
     [
      "Investing.com",
-     "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690"
+     "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "+0,80 %",
-    "fr": "L’or monte (+0,80 %). Manchettes liées : « L’or progresse dans un contexte de risques géopolitiques, mais les paris sur une hausse de la Fed plafonnent la hausse » (20 h 49) ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (13 h 34).",
-    "en": "Gold is up (+0.80%). Related headlines: “Gold edges higher amid geopolitical risks, but Fed hike bets cap upside” (20 h 49); “Gold prices slip as Fed rate hike bets, firm dollar weigh” (13 h 34).",
+    "move": "+0,64 %",
+    "fr": "L’or monte (+0,64 %). Manchettes liées : « L’or progresse dans un contexte de risques géopolitiques, mais les paris sur une hausse de la Fed plafonnent la hausse » (20 h 49).",
+    "en": "Gold is up (+0.64%). Related headlines: “Gold edges higher amid geopolitical risks, but Fed hike bets cap upside” (20 h 49).",
     "src": [
      [
       "Investing.com : L’or progresse dans un contexte de risques géopolitiques, mais les par",
       "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690"
-     ],
-     [
-      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
-      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
      ]
     ],
     "auto": true
    },
    "xagusd": {
-    "move": "+2,19 %",
-    "fr": "L’argent monte (+2,19 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is up (+2.19%). No related headline in today’s feed.",
+    "move": "+2,38 %",
+    "fr": "L’argent monte (+2,38 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is up (+2.38%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
     "move": "−0,28 %",
-    "fr": "Le Nasdaq 100 recule (−0,28 %). Manchettes liées : « Un juge américain clôture un fonds de 40 millions de dollars provenant de Musk et du règlement Tesla SEC » (23 h 38) ; « Singapour accuse Megaspeed de contrebande présumée de puces Nvidia » (21 h 15).",
-    "en": "The Nasdaq 100 is down (−0.28%). Related headlines: “U.S. judge closes $40 million fund from Musk, Tesla SEC settlement” (23 h 38); “Singapore charges Megaspeed over alleged Nvidia chip smuggling” (21 h 15).",
+    "fr": "Le Nasdaq 100 recule (−0,28 %). Manchettes liées : « Pourquoi l’action Getech augmente-t-elle aujourd’hui ? » (03 h 39) ; « Un juge américain clôture un fonds de 40 millions de dollars provenant de Musk et du règlement Tesla SEC » (23 h 38).",
+    "en": "The Nasdaq 100 is down (−0.28%). Related headlines: “Why is Getech stock surging today?” (03 h 39); “U.S. judge closes $40 million fund from Musk, Tesla SEC settlement” (23 h 38).",
     "src": [
+     [
+      "Investing.com : Pourquoi l’action Getech augmente-t-elle aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798"
+     ],
      [
       "Investing.com : Un juge américain clôture un fonds de 40 millions de dollars provenant",
       "https://www.investing.com/news/stock-market-news/us-judge-closes-40-million-fund-from-musk-tesla-sec-settlement-5105740"
-     ],
-     [
-      "Investing.com : Singapour accuse Megaspeed de contrebande présumée de puces Nvidia",
-      "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701"
      ]
     ],
     "auto": true
    },
    "spx500": {
     "move": "−0,16 %",
-    "fr": "Le S&P 500 recule (−0,16 %). Manchettes liées : « FTSE 100 aujourd'hui : les actions augmentent après les vacances de Noël alors que les sociétés pétrolières » (03 h 22) ; « Pourquoi l’action SK Hynix rebondit-elle aujourd’hui ? » (01 h 44).",
-    "en": "The S&P 500 is down (−0.16%). Related headlines: “FTSE 100 today: Stocks rise after Christmas break as oil firms” (03 h 22); “Why is SK Hynix stock rallying today?” (01 h 44).",
+    "fr": "Le S&P 500 recule (−0,16 %). Manchettes liées : « Pourquoi le titre Entain grimpe-t-il aujourd’hui ? » (04 h 01) ; « Pourquoi l’action Cadeler rebondit-elle aujourd’hui ? » (03 h 41).",
+    "en": "The S&P 500 is down (−0.16%). Related headlines: “Why is Entain stock climbing today?” (04 h 01); “Why is Cadeler stock rallying today?” (03 h 41).",
     "src": [
      [
-      "Investing.com : FTSE 100 aujourd'hui : les actions augmentent après les vacances de No",
-      "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-after-christmas-break-as-oil-firms-5105794"
+      "Investing.com : Pourquoi le titre Entain grimpe-t-il aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-entain-stock-climbing-today-93CH-5105806"
      ],
      [
-      "Investing.com : Pourquoi l’action SK Hynix rebondit-elle aujourd’hui ?",
-      "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-rallying-today-93CH-5105771"
+      "Investing.com : Pourquoi l’action Cadeler rebondit-elle aujourd’hui ?",
+      "https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801"
      ]
     ],
     "auto": true
@@ -39136,25 +39132,25 @@
     "auto": true
    },
    "usd": {
-    "move": "−0,06 %",
-    "fr": "Le dollar (DXY) recule (−0,06 %). Manchettes liées : « Les actions européennes oscillent à leur plus haut niveau depuis 7 semaines dans un contexte de prudence technologique, selon la Fed » (03 h 19) ; « L’or progresse dans un contexte de risques géopolitiques, mais les paris sur une hausse de la Fed plafonnent la hausse » (20 h 49).",
-    "en": "The dollar (DXY) is down (−0.06%). Related headlines: “European shares hover at 7-week highs amid tech caution, Fed cues” (03 h 19); “Gold edges higher amid geopolitical risks, but Fed hike bets cap upside” (20 h 49).",
+    "move": "−0,05 %",
+    "fr": "Le dollar (DXY) est stable (−0,05 %). Manchettes liées : « Les rendements du Trésor augmentent alors que les investisseurs attendent les minutes de la Fed » (04 h 23) ; « Les actions européennes oscillent à leur plus haut niveau depuis 7 semaines dans un contexte de prudence technologique, selon la Fed » (03 h 19).",
+    "en": "The dollar (DXY) is flat (−0.05%). Related headlines: “Treasury yields rise as investors await Fed Minutes” (04 h 23); “European shares hover at 7-week highs amid tech caution, Fed cues” (03 h 19).",
     "src": [
+     [
+      "CNBC : Les rendements du Trésor augmentent alors que les investisseurs attend",
+      "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+     ],
      [
       "Investing.com : Les actions européennes oscillent à leur plus haut niveau depuis 7 sem",
       "https://www.investing.com/news/stock-market-news/european-shares-hover-at-7week-highs-amid--tech-caution-fed-cues-5105789"
-     ],
-     [
-      "Investing.com : L’or progresse dans un contexte de risques géopolitiques, mais les par",
-      "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "+0,86 %",
-    "fr": "Le pétrole WTI monte (+0,86 %). Manchettes liées : « FTSE 100 aujourd'hui : les actions augmentent après les vacances de Noël alors que les sociétés pétrolières » (03 h 22) ; « Le pétrole augmente légèrement alors que les attaques d'Ormuz attisent les inquiétudes sur l'offre » (20 h 48).",
-    "en": "WTI oil is up (+0.86%). Related headlines: “FTSE 100 today: Stocks rise after Christmas break as oil firms” (03 h 22); “Oil edges up as Hormuz attacks stoke supply concern” (20 h 48).",
+    "move": "+1,30 %",
+    "fr": "Le pétrole WTI monte (+1,30 %). Manchettes liées : « FTSE 100 aujourd'hui : les actions augmentent après les vacances de Noël alors que les sociétés pétrolières » (03 h 22) ; « Le pétrole augmente légèrement alors que les attaques d'Ormuz attisent les inquiétudes sur l'offre » (20 h 48).",
+    "en": "WTI oil is up (+1.30%). Related headlines: “FTSE 100 today: Stocks rise after Christmas break as oil firms” (03 h 22); “Oil edges up as Hormuz attacks stoke supply concern” (20 h 48).",
     "src": [
      [
       "Investing.com : FTSE 100 aujourd'hui : les actions augmentent après les vacances de No",
@@ -39168,9 +39164,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,78 %",
-    "fr": "Le bitcoin recule (−0,78 %). Manchettes liées : « La guerre en Iran a testé la cryptographie. Voici comment Dubaï et Bitcoin se sont comportés » (19 h 21).",
-    "en": "Bitcoin is down (−0.78%). Related headlines: “The Iran war tested crypto. Here's how Dubai and bitcoin fared” (19 h 21).",
+    "move": "−0,49 %",
+    "fr": "Le bitcoin recule (−0,49 %). Manchettes liées : « La guerre en Iran a testé la cryptographie. Voici comment Dubaï et Bitcoin se sont comportés » (19 h 21).",
+    "en": "Bitcoin is down (−0.49%). Related headlines: “The Iran war tested crypto. Here's how Dubai and bitcoin fared” (19 h 21).",
     "src": [
      [
       "CNBC : La guerre en Iran a testé la cryptographie. Voici comment Dubaï et Bit",
@@ -39187,9 +39183,9 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,06 %",
-    "fr": "USD/JPY recule (−0,06 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 1,31% » (02 h 00) ; « Change Asie : le yen s'approche du seuil d'intervention alors que les frappes cubaines renforcent la demande en dollars » (23 h 12).",
-    "en": "USD/JPY is down (−0.06%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 1.31%” (02 h 00); “Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand” (23 h 12).",
+    "move": "+0,04 %",
+    "fr": "USD/JPY est stable (+0,04 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 1,31% » (02 h 00) ; « Change Asie : le yen s'approche du seuil d'intervention alors que les frappes cubaines renforcent la demande en dollars » (23 h 12).",
+    "en": "USD/JPY is flat (+0.04%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 1.31%” (02 h 00); “Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand” (23 h 12).",
     "src": [
      [
       "Investing.com : Les actions japonaises sont en hausse à la clôture des échanges ; Nikk",
@@ -39203,16 +39199,16 @@
     "auto": true
    },
    "usdcad": {
-    "move": "+0,10 %",
-    "fr": "USD/CAD monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CAD is up (+0.10%). No related headline in today’s feed.",
+    "move": "−0,02 %",
+    "fr": "USD/CAD est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CAD is flat (−0.02%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "gbpusd": {
-    "move": "+0,14 %",
-    "fr": "GBP/USD monte (+0,14 %). Manchettes liées : « L'organisme de surveillance britannique met en garde contre le partage des mots de passe bancaires avec des agents IA » (23 h 17) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (19 h 18).",
-    "en": "GBP/USD is up (+0.14%). Related headlines: “UK watchdog warns against sharing bank passwords with AI agents” (23 h 17); “UK watchdog tells consumers not to share bank details with AI agents” (19 h 18).",
+    "move": "+0,22 %",
+    "fr": "GBP/USD monte (+0,22 %). Manchettes liées : « L'organisme de surveillance britannique met en garde contre le partage des mots de passe bancaires avec des agents IA » (23 h 17) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (19 h 18).",
+    "en": "GBP/USD is up (+0.22%). Related headlines: “UK watchdog warns against sharing bank passwords with AI agents” (23 h 17); “UK watchdog tells consumers not to share bank details with AI agents” (19 h 18).",
     "src": [
      [
       "Investing.com : L'organisme de surveillance britannique met en garde contre le partage",
@@ -39226,9 +39222,9 @@
     "auto": true
    },
    "audusd": {
-    "move": "+0,21 %",
-    "fr": "AUD/USD monte (+0,21 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30) ; « L'Australie s'oppose aux frappes américaines contre Cuba et appelle à la diplomatie » (23 h 17).",
-    "en": "AUD/USD is up (+0.21%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30); “Australia opposes U.S. strikes on Cuba, urges diplomacy” (23 h 17).",
+    "move": "+0,24 %",
+    "fr": "AUD/USD monte (+0,24 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30) ; « L'Australie s'oppose aux frappes américaines contre Cuba et appelle à la diplomatie » (23 h 17).",
+    "en": "AUD/USD is up (+0.24%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30); “Australia opposes U.S. strikes on Cuba, urges diplomacy” (23 h 17).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
@@ -39242,16 +39238,16 @@
     "auto": true
    },
    "usdchf": {
-    "move": "+0,07 %",
-    "fr": "USD/CHF monte (+0,07 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "USD/CHF is up (+0.07%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "USD/CHF est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/CHF is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,09 %",
-    "fr": "NZD/USD monte (+0,09 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is up (+0.09%). No related headline in today’s feed.",
+    "move": "+0,18 %",
+    "fr": "NZD/USD monte (+0,18 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is up (+0.18%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39273,31 +39269,27 @@
    },
    "gdx": {
     "move": "−1,36 %",
-    "fr": "Le GDX (mines d’or) recule (−1,36 %). Manchettes liées : « L’or progresse dans un contexte de risques géopolitiques, mais les paris sur une hausse de la Fed plafonnent la hausse » (20 h 49) ; « Les prix de l'or chutent alors que la Fed prévoit une hausse des taux et que le dollar ferme pèse » (13 h 34).",
-    "en": "GDX (gold miners) is down (−1.36%). Related headlines: “Gold edges higher amid geopolitical risks, but Fed hike bets cap upside” (20 h 49); “Gold prices slip as Fed rate hike bets, firm dollar weigh” (13 h 34).",
+    "fr": "Le GDX (mines d’or) recule (−1,36 %). Manchettes liées : « L’or progresse dans un contexte de risques géopolitiques, mais les paris sur une hausse de la Fed plafonnent la hausse » (20 h 49).",
+    "en": "GDX (gold miners) is down (−1.36%). Related headlines: “Gold edges higher amid geopolitical risks, but Fed hike bets cap upside” (20 h 49).",
     "src": [
      [
       "Investing.com : L’or progresse dans un contexte de risques géopolitiques, mais les par",
       "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690"
-     ],
-     [
-      "Investing.com : Les prix de l'or chutent alors que la Fed prévoit une hausse des taux ",
-      "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
      ]
     ],
     "auto": true
    },
    "eurcad": {
-    "move": "+0,20 %",
-    "fr": "EUR/CAD monte (+0,20 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is up (+0.20%). No related headline in today’s feed.",
+    "move": "+0,10 %",
+    "fr": "EUR/CAD monte (+0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is up (+0.10%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "eurgbp": {
-    "move": "−0,07 %",
-    "fr": "EUR/GBP recule (−0,07 %). Manchettes liées : « L'organisme de surveillance britannique met en garde contre le partage des mots de passe bancaires avec des agents IA » (23 h 17) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (19 h 18).",
-    "en": "EUR/GBP is down (−0.07%). Related headlines: “UK watchdog warns against sharing bank passwords with AI agents” (23 h 17); “UK watchdog tells consumers not to share bank details with AI agents” (19 h 18).",
+    "move": "−0,17 %",
+    "fr": "EUR/GBP recule (−0,17 %). Manchettes liées : « L'organisme de surveillance britannique met en garde contre le partage des mots de passe bancaires avec des agents IA » (23 h 17) ; « L'organisme de surveillance britannique dit aux consommateurs de ne pas partager leurs coordonnées bancaires avec des agents IA » (19 h 18).",
+    "en": "EUR/GBP is down (−0.17%). Related headlines: “UK watchdog warns against sharing bank passwords with AI agents” (23 h 17); “UK watchdog tells consumers not to share bank details with AI agents” (19 h 18).",
     "src": [
      [
       "Investing.com : L'organisme de surveillance britannique met en garde contre le partage",
@@ -39311,9 +39303,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "+0,03 %",
-    "fr": "EUR/JPY est stable (+0,03 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 1,31% » (02 h 00) ; « Change Asie : le yen s'approche du seuil d'intervention alors que les frappes cubaines renforcent la demande en dollars » (23 h 12).",
-    "en": "EUR/JPY is flat (+0.03%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 1.31%” (02 h 00); “Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand” (23 h 12).",
+    "move": "+0,13 %",
+    "fr": "EUR/JPY monte (+0,13 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 1,31% » (02 h 00) ; « Change Asie : le yen s'approche du seuil d'intervention alors que les frappes cubaines renforcent la demande en dollars » (23 h 12).",
+    "en": "EUR/JPY is up (+0.13%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 1.31%” (02 h 00); “Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand” (23 h 12).",
     "src": [
      [
       "Investing.com : Les actions japonaises sont en hausse à la clôture des échanges ; Nikk",
@@ -39327,16 +39319,16 @@
     "auto": true
    },
    "eurchf": {
-    "move": "0,00 %",
-    "fr": "EUR/CHF est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CHF is flat (0.00%). No related headline in today’s feed.",
+    "move": "−0,06 %",
+    "fr": "EUR/CHF recule (−0,06 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CHF is down (−0.06%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "euraud": {
-    "move": "−0,11 %",
-    "fr": "EUR/AUD recule (−0,11 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30) ; « L'Australie s'oppose aux frappes américaines contre Cuba et appelle à la diplomatie » (23 h 17).",
-    "en": "EUR/AUD is down (−0.11%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30); “Australia opposes U.S. strikes on Cuba, urges diplomacy” (23 h 17).",
+    "move": "−0,18 %",
+    "fr": "EUR/AUD recule (−0,18 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30) ; « L'Australie s'oppose aux frappes américaines contre Cuba et appelle à la diplomatie » (23 h 17).",
+    "en": "EUR/AUD is down (−0.18%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30); “Australia opposes U.S. strikes on Cuba, urges diplomacy” (23 h 17).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
@@ -39350,9 +39342,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "−0,04 %",
-    "fr": "GBP/AUD est stable (−0,04 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30) ; « L'organisme de surveillance britannique met en garde contre le partage des mots de passe bancaires avec des agents IA » (23 h 17).",
-    "en": "GBP/AUD is flat (−0.04%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30); “UK watchdog warns against sharing bank passwords with AI agents” (23 h 17).",
+    "move": "+0,03 %",
+    "fr": "GBP/AUD est stable (+0,03 %). Manchettes liées : « Les actions australiennes sont en hausse à la clôture des échanges ; S&P/ASX 200 en hausse de 0,57% » (00 h 30) ; « L'organisme de surveillance britannique met en garde contre le partage des mots de passe bancaires avec des agents IA » (23 h 17).",
+    "en": "GBP/AUD is flat (+0.03%). Related headlines: “Australia stocks higher at close of trade; S&P/ASX 200 up 0.57%” (00 h 30); “UK watchdog warns against sharing bank passwords with AI agents” (23 h 17).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en hausse à la clôture des échanges ; S",
