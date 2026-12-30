@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:30:53Z",
+ "updatedAt": "2026-12-30T16:30:52Z",
  "econ": {
   "values": {
    "adp": {
@@ -21091,7 +21091,7 @@
     "rsi": 29.8,
     "mom": "oversold",
     "macd": "bull",
-    "macdHist": 2.3e-05,
+    "macdHist": 0.000023,
     "vol": "normal",
     "volAnn": 6.8,
     "volPct": 78,
@@ -21466,7 +21466,7 @@
     "rsi": 28.9,
     "mom": "oversold",
     "macd": "bull+",
-    "macdHist": 1.5e-05,
+    "macdHist": 0.000015,
     "vol": "normal",
     "volAnn": 5.6,
     "volPct": 31,
@@ -22341,7 +22341,7 @@
     "rsi": 43.5,
     "mom": "bear",
     "macd": "bear+",
-    "macdHist": -1.1e-05,
+    "macdHist": -0.000011,
     "vol": "normal",
     "volAnn": 3.2,
     "volPct": 53,
@@ -39048,11 +39048,11 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-30T15:30:53Z",
+  "asOf": "2026-12-30T16:30:52Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le pétrole WTI −2,55 %, le bitcoin +1,69 %, le Russell 2000 −0,57 %, AUD/USD −0,40 %. À surveiller : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » ; « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX ».",
-   "en": "Biggest moves today: WTI oil −2.55%, bitcoin +1.69%, the Russell 2000 −0.57%, AUD/USD −0.40%. Watch: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes”; “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally”.",
+   "fr": "Plus fortes variations du jour : le pétrole WTI −2,70 %, le bitcoin +1,49 %, l’argent −1,43 %, le Russell 2000 −1,25 %. À surveiller : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » ; « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX ».",
+   "en": "Biggest moves today: WTI oil −2.70%, bitcoin +1.49%, silver −1.43%, the Russell 2000 −1.25%. Watch: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes”; “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally”.",
    "src": [
     [
      "Investing.com",
@@ -39066,9 +39066,9 @@
   },
   "items": {
    "xauusd": {
-    "move": "−0,14 %",
-    "fr": "L’or recule (−0,14 %). Manchettes liées : « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
-    "en": "Gold is down (−0.14%). Related headlines: “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
+    "move": "−0,58 %",
+    "fr": "L’or recule (−0,58 %). Manchettes liées : « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
+    "en": "Gold is down (−0.58%). Related headlines: “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
     "src": [
      [
       "Investing.com : Quelle est la prochaine étape pour les marchés ? Un analyste partage s",
@@ -39078,16 +39078,16 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−0,10 %",
-    "fr": "L’argent recule (−0,10 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−0.10%). No related headline in today’s feed.",
+    "move": "−1,43 %",
+    "fr": "L’argent recule (−1,43 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−1.43%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "+0,07 %",
-    "fr": "Le Nasdaq 100 monte (+0,07 %). Manchettes liées : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » (09 h 36) ; « Explainer-What we know about the hack that hit Google’s AI models » (10 h 12).",
-    "en": "The Nasdaq 100 is up (+0.07%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Explainer-What we know about the hack that hit Google’s AI models” (10 h 12).",
+    "move": "−0,51 %",
+    "fr": "Le Nasdaq 100 recule (−0,51 %). Manchettes liées : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » (09 h 36) ; « Explainer-What we know about the hack that hit Google’s AI models » (10 h 12).",
+    "en": "The Nasdaq 100 is down (−0.51%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Explainer-What we know about the hack that hit Google’s AI models” (10 h 12).",
     "src": [
      [
       "Investing.com : S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
@@ -39101,39 +39101,39 @@
     "auto": true
    },
    "spx500": {
-    "move": "−0,14 %",
-    "fr": "Le S&P 500 recule (−0,14 %). Manchettes liées : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » (09 h 36) ; « Why is Akamai Technologies stock rallying today? » (10 h 09).",
-    "en": "The S&P 500 is down (−0.14%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Why is Akamai Technologies stock rallying today?” (10 h 09).",
+    "move": "−0,58 %",
+    "fr": "Le S&P 500 recule (−0,58 %). Manchettes liées : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » (09 h 36) ; « EHang stock rises after receiving first eVTOL operator cert abroad » (10 h 53).",
+    "en": "The S&P 500 is down (−0.58%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “EHang stock rises after receiving first eVTOL operator cert abroad” (10 h 53).",
     "src": [
      [
       "Investing.com : S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
       "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes-5107465"
      ],
      [
-      "Investing.com : Why is Akamai Technologies stock rallying today?",
-      "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515"
+      "Investing.com : EHang stock rises after receiving first eVTOL operator cert abroad",
+      "https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570"
      ]
     ],
     "auto": true
    },
    "us30": {
-    "move": "−0,25 %",
-    "fr": "Le Dow Jones recule (−0,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is down (−0.25%). No related headline in today’s feed.",
+    "move": "−0,65 %",
+    "fr": "Le Dow Jones recule (−0,65 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is down (−0.65%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "−0,57 %",
-    "fr": "Le Russell 2000 recule (−0,57 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is down (−0.57%). No related headline in today’s feed.",
+    "move": "−1,25 %",
+    "fr": "Le Russell 2000 recule (−1,25 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−1.25%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,06 %",
-    "fr": "Le dollar (DXY) monte (+0,06 %). Manchettes liées : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » (09 h 36) ; « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54).",
-    "en": "The dollar (DXY) is up (+0.06%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54).",
+    "move": "+0,09 %",
+    "fr": "Le dollar (DXY) monte (+0,09 %). Manchettes liées : « S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes » (09 h 36) ; « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54).",
+    "en": "The dollar (DXY) is up (+0.09%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54).",
     "src": [
      [
       "Investing.com : S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
@@ -39147,21 +39147,16 @@
     "auto": true
    },
    "usoil": {
-    "move": "−2,55 %",
-    "fr": "Le pétrole WTI recule (−2,55 %). Manchettes liées : « Les prix du pétrole chutent malgré les nouvelles frappes des Houthis contre les installations énergétiques saoudiennes » (21 h 06).",
-    "en": "WTI oil is down (−2.55%). Related headlines: “Oil prices dip despite fresh Houthi strikes on Saudi energy facilities” (21 h 06).",
-    "src": [
-     [
-      "Investing.com : Les prix du pétrole chutent malgré les nouvelles frappes des Houthis c",
-      "https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009"
-     ]
-    ],
+    "move": "−2,70 %",
+    "fr": "Le pétrole WTI recule (−2,70 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "WTI oil is down (−2.70%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "btcusd": {
-    "move": "+1,69 %",
-    "fr": "Le bitcoin monte (+1,69 %). Manchettes liées : « Une décision de justice explosive annule l’une des transactions les plus en vogue de la cryptographie » (08 h 15) ; « Les prévisions Bitcoin les plus audacieuses pour 2026 sont de 25 000 $ à 150 000 $. » (01 h 06).",
-    "en": "Bitcoin is up (+1.69%). Related headlines: “Bombshell court ruling takes down one of crypto’s hottest trades” (08 h 15); “The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000” (01 h 06).",
+    "move": "+1,49 %",
+    "fr": "Le bitcoin monte (+1,49 %). Manchettes liées : « Une décision de justice explosive annule l’une des transactions les plus en vogue de la cryptographie » (08 h 15) ; « Les prévisions Bitcoin les plus audacieuses pour 2026 sont de 25 000 $ à 150 000 $. » (01 h 06).",
+    "en": "Bitcoin is up (+1.49%). Related headlines: “Bombshell court ruling takes down one of crypto’s hottest trades” (08 h 15); “The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000” (01 h 06).",
     "src": [
      [
       "CNBC : Une décision de justice explosive annule l’une des transactions les pl",
@@ -39175,9 +39170,9 @@
     "auto": true
    },
    "eurusd": {
-    "move": "−0,03 %",
-    "fr": "EUR/USD est stable (−0,03 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
-    "en": "EUR/USD is flat (−0.03%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
+    "move": "−0,12 %",
+    "fr": "EUR/USD recule (−0,12 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/USD is down (−0.12%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39187,9 +39182,9 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,30 %",
-    "fr": "USD/JPY recule (−0,30 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 0,48% » (02 h 05) ; « Change asiatique : le yen se rapproche des niveaux d'intervention alors que le dollar se dirige vers sa meilleure année de la décennie » (23 h 30).",
-    "en": "USD/JPY is down (−0.30%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 0.48%” (02 h 05); “Asian FX: Yen nears intervention levels as dollar heads for decade-best year” (23 h 30).",
+    "move": "−0,22 %",
+    "fr": "USD/JPY recule (−0,22 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 0,48% » (02 h 05) ; « Change asiatique : le yen se rapproche des niveaux d'intervention alors que le dollar se dirige vers sa meilleure année de la décennie » (23 h 30).",
+    "en": "USD/JPY is down (−0.22%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 0.48%” (02 h 05); “Asian FX: Yen nears intervention levels as dollar heads for decade-best year” (23 h 30).",
     "src": [
      [
       "Investing.com : Les actions japonaises sont en hausse à la clôture des échanges ; Nikk",
@@ -39203,9 +39198,9 @@
     "auto": true
    },
    "usdcad": {
-    "move": "−0,03 %",
-    "fr": "USD/CAD est stable (−0,03 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54).",
-    "en": "USD/CAD is flat (−0.03%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54).",
+    "move": "+0,05 %",
+    "fr": "USD/CAD est stable (+0,05 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54).",
+    "en": "USD/CAD is flat (+0.05%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54).",
     "src": [
      [
       "Investing.com : Les contrats à terme sur le Canada sont stables avant les minutes de l",
@@ -39215,9 +39210,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,13 %",
-    "fr": "GBP/USD recule (−0,13 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32).",
-    "en": "GBP/USD is down (−0.13%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32).",
+    "move": "−0,22 %",
+    "fr": "GBP/USD recule (−0,22 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32).",
+    "en": "GBP/USD is down (−0.22%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre sterling atteint son plus bas",
@@ -39227,9 +39222,9 @@
     "auto": true
    },
    "audusd": {
-    "move": "−0,40 %",
-    "fr": "AUD/USD recule (−0,40 %). Manchettes liées : « Les actions australiennes sont en baisse à la clôture des échanges ; Le S&P/ASX 200 en baisse de 0,02% » (00 h 30).",
-    "en": "AUD/USD is down (−0.40%). Related headlines: “Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%” (00 h 30).",
+    "move": "−0,47 %",
+    "fr": "AUD/USD recule (−0,47 %). Manchettes liées : « Les actions australiennes sont en baisse à la clôture des échanges ; Le S&P/ASX 200 en baisse de 0,02% » (00 h 30).",
+    "en": "AUD/USD is down (−0.47%). Related headlines: “Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%” (00 h 30).",
     "src": [
      [
       "Investing.com : Les actions australiennes sont en baisse à la clôture des échanges ; L",
@@ -39239,9 +39234,9 @@
     "auto": true
    },
    "usdchf": {
-    "move": "−0,14 %",
-    "fr": "USD/CHF recule (−0,14 %). Manchettes liées : « Swiss bank Julius Baer settles Madoff-linked legal dispute » (10 h 06).",
-    "en": "USD/CHF is down (−0.14%). Related headlines: “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
+    "move": "0,00 %",
+    "fr": "USD/CHF est stable (0,00 %). Manchettes liées : « Swiss bank Julius Baer settles Madoff-linked legal dispute » (10 h 06).",
+    "en": "USD/CHF is flat (0.00%). Related headlines: “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
     "src": [
      [
       "Investing.com : Swiss bank Julius Baer settles Madoff-linked legal dispute",
@@ -39251,16 +39246,16 @@
     "auto": true
    },
    "nzdusd": {
-    "move": "+0,04 %",
-    "fr": "NZD/USD est stable (+0,04 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is flat (+0.04%). No related headline in today’s feed.",
+    "move": "−0,17 %",
+    "fr": "NZD/USD recule (−0,17 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.17%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−0,37 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−0,37 %). Manchettes liées : « Les actions asiatiques sont mitigées alors que les préoccupations liées à l'IA pèsent sur les fabricants de puces ; Les minutes de la Fed sont en vue » (22 h 36) ; « Oracle cherche à emprunter jusqu'à 16 milliards de dollars pour acheter les puces d'OpenAI - The Information » (22 h 06).",
-    "en": "The SOX (chips) is down (−0.37%). Related headlines: “Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed” (22 h 36); “Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information” (22 h 06).",
+    "move": "−1,08 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−1,08 %). Manchettes liées : « Les actions asiatiques sont mitigées alors que les préoccupations liées à l'IA pèsent sur les fabricants de puces ; Les minutes de la Fed sont en vue » (22 h 36) ; « Oracle cherche à emprunter jusqu'à 16 milliards de dollars pour acheter les puces d'OpenAI - The Information » (22 h 06).",
+    "en": "The SOX (chips) is down (−1.08%). Related headlines: “Asia stocks mixed as AI concerns weigh on chipmakers; Fed minutes eyed” (22 h 36); “Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information” (22 h 06).",
     "src": [
      [
       "Investing.com : Les actions asiatiques sont mitigées alors que les préoccupations liée",
@@ -39274,9 +39269,9 @@
     "auto": true
    },
    "gdx": {
-    "move": "+0,01 %",
-    "fr": "Le GDX (mines d’or) est stable (+0,01 %). Manchettes liées : « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
-    "en": "GDX (gold miners) is flat (+0.01%). Related headlines: “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
+    "move": "−0,70 %",
+    "fr": "Le GDX (mines d’or) recule (−0,70 %). Manchettes liées : « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
+    "en": "GDX (gold miners) is down (−0.70%). Related headlines: “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
     "src": [
      [
       "Investing.com : Quelle est la prochaine étape pour les marchés ? Un analyste partage s",
@@ -39286,9 +39281,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,09 %",
-    "fr": "EUR/CAD recule (−0,09 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54) ; « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
-    "en": "EUR/CAD is down (−0.09%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54); “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
+    "move": "−0,11 %",
+    "fr": "EUR/CAD recule (−0,11 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54) ; « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/CAD is down (−0.11%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54); “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : Les contrats à terme sur le Canada sont stables avant les minutes de l",
@@ -39318,9 +39313,9 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,38 %",
-    "fr": "EUR/JPY recule (−0,38 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 0,48% » (02 h 05).",
-    "en": "EUR/JPY is down (−0.38%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Japan stocks higher at close of trade; Nikkei 225 up 0.48%” (02 h 05).",
+    "move": "−0,41 %",
+    "fr": "EUR/JPY recule (−0,41 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 0,48% » (02 h 05).",
+    "en": "EUR/JPY is down (−0.41%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Japan stocks higher at close of trade; Nikkei 225 up 0.48%” (02 h 05).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39334,9 +39329,9 @@
     "auto": true
    },
    "eurchf": {
-    "move": "−0,24 %",
-    "fr": "EUR/CHF recule (−0,24 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Swiss bank Julius Baer settles Madoff-linked legal dispute » (10 h 06).",
-    "en": "EUR/CHF is down (−0.24%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
+    "move": "−0,21 %",
+    "fr": "EUR/CHF recule (−0,21 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Swiss bank Julius Baer settles Madoff-linked legal dispute » (10 h 06).",
+    "en": "EUR/CHF is down (−0.21%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39350,9 +39345,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "+0,21 %",
-    "fr": "EUR/AUD monte (+0,21 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Les actions australiennes sont en baisse à la clôture des échanges ; Le S&P/ASX 200 en baisse de 0,02% » (00 h 30).",
-    "en": "EUR/AUD is up (+0.21%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%” (00 h 30).",
+    "move": "+0,20 %",
+    "fr": "EUR/AUD monte (+0,20 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Les actions australiennes sont en baisse à la clôture des échanges ; Le S&P/ASX 200 en baisse de 0,02% » (00 h 30).",
+    "en": "EUR/AUD is up (+0.20%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%” (00 h 30).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39366,9 +39361,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "+0,31 %",
-    "fr": "GBP/AUD monte (+0,31 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32) ; « Les actions australiennes sont en baisse à la clôture des échanges ; Le S&P/ASX 200 en baisse de 0,02% » (00 h 30).",
-    "en": "GBP/AUD is up (+0.31%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32); “Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%” (00 h 30).",
+    "move": "+0,30 %",
+    "fr": "GBP/AUD monte (+0,30 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32) ; « Les actions australiennes sont en baisse à la clôture des échanges ; Le S&P/ASX 200 en baisse de 0,02% » (00 h 30).",
+    "en": "GBP/AUD is up (+0.30%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32); “Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%” (00 h 30).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre sterling atteint son plus bas",
