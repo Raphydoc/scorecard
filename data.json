@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:31:10Z",
+ "updatedAt": "2026-12-30T20:31:23Z",
  "econ": {
   "values": {
    "adp": {
@@ -120,8 +120,8 @@
    "cotLong": 41.04,
    "cotChange": -5.67,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 56,
-   "uCrowd": "2026-12-30T14:01:08Z"
+   "crowdLong": 57,
+   "uCrowd": "2026-12-30T20:31:23Z"
   },
   "us30": {
    "season": "neutral",
@@ -129,8 +129,8 @@
    "seasonPeriod": "août à octobre",
    "cotLong": 51.24,
    "cotChange": -4,
-   "crowdLong": 58,
-   "uCrowd": "2026-12-30T17:02:53Z",
+   "crowdLong": 59,
+   "uCrowd": "2026-12-30T20:31:23Z",
    "uCot": "2026-12-24T15:00:47Z"
   },
   "usd": {
@@ -140,8 +140,8 @@
    "cotLong": 69.59,
    "cotChange": 2.13,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 32,
-   "uCrowd": "2026-12-30T17:02:53Z"
+   "crowdLong": 33,
+   "uCrowd": "2026-12-30T20:31:23Z"
   },
   "xagusd": {
    "season": "bear",
@@ -180,8 +180,8 @@
    "cotLong": 36.3,
    "cotChange": -9.85,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 66,
-   "uCrowd": "2026-12-30T17:02:53Z"
+   "crowdLong": 67,
+   "uCrowd": "2026-12-30T20:31:23Z"
   },
   "eurusd": {
    "season": "bear",
@@ -190,8 +190,8 @@
    "cotLong": 42.04,
    "cotChange": -0.21,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 68,
-   "uCrowd": "2026-12-30T17:02:53Z"
+   "crowdLong": 67,
+   "uCrowd": "2026-12-30T20:31:23Z"
   },
   "usdjpy": {
    "season": "bear",
@@ -250,8 +250,8 @@
    "cotLong": 26.02,
    "cotChange": -0.58,
    "uCot": "2026-12-24T15:00:47Z",
-   "crowdLong": 71,
-   "uCrowd": "2026-12-30T17:02:53Z"
+   "crowdLong": 70,
+   "uCrowd": "2026-12-30T20:31:23Z"
   }
  },
  "history": [
@@ -21091,7 +21091,7 @@
     "rsi": 28.9,
     "mom": "oversold",
     "macd": "bear+",
-    "macdHist": -7.7e-05,
+    "macdHist": -0.000077,
     "vol": "normal",
     "volAnn": 7,
     "volPct": 78,
@@ -22341,7 +22341,7 @@
     "rsi": 44.8,
     "mom": "bear",
     "macd": "bull",
-    "macdHist": 2.3e-05,
+    "macdHist": 0.000023,
     "vol": "normal",
     "volAnn": 3.1,
     "volPct": 53,
@@ -39048,30 +39048,30 @@
   ]
  },
  "why": {
-  "asOf": "2026-12-30T19:31:10Z",
+  "asOf": "2026-12-30T20:31:23Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le pétrole WTI −2,91 %, le SOX (semi-conducteurs) −1,99 %, l’argent −1,67 %, le Russell 2000 −1,65 %. À surveiller : « Les responsables de la Fed prévoient de nouvelles hausses de taux à venir, certains étant ouverts à des mouvements plus importants, selon le procès-verbal » ; « Wall Street chute, mettant en danger le rassemblement du Père Noël ; les yeux rivés sur les prochaines minutes de la Fed ».",
-   "en": "Biggest moves today: WTI oil −2.91%, the SOX (chips) −1.99%, silver −1.67%, the Russell 2000 −1.65%. Watch: “Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show”; “Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes”.",
+   "fr": "Plus fortes variations du jour : le pétrole WTI −3,27 %, l’argent −2,16 %, le Russell 2000 −1,85 %, le SOX (semi-conducteurs) −1,62 %. À surveiller : « L'or maintient ses pertes après que les minutes de la Fed montrent que de nouvelles hausses de taux d'intérêt sont probables » ; « Les responsables de la Fed prévoient de nouvelles hausses de taux à venir, certains étant ouverts à des mouvements plus importants, selon le procès-verbal ».",
+   "en": "Biggest moves today: WTI oil −3.27%, silver −2.16%, the Russell 2000 −1.85%, the SOX (chips) −1.62%. Watch: “Gold holds losses after Fed minutes show more interest rate hikes likely”; “Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show”.",
    "src": [
+    [
+     "Investing.com",
+     "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
+    ],
     [
      "CNBC",
      "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-    ],
-    [
-     "Investing.com",
-     "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
     ]
    ]
   },
   "items": {
    "xauusd": {
-    "move": "−0,68 %",
-    "fr": "L’or recule (−0,68 %). Manchettes liées : « L'or est en hausse après une glissade de deux séances ; Focus sur les minutes de la Fed » (01 h 06) ; « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
-    "en": "Gold is down (−0.68%). Related headlines: “Gold edges higher after two-session slide; Fed minutes in focus” (01 h 06); “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
+    "move": "−0,89 %",
+    "fr": "L’or recule (−0,89 %). Manchettes liées : « L'or maintient ses pertes après que les minutes de la Fed montrent que de nouvelles hausses de taux d'intérêt sont probables » (14 h 26) ; « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
+    "en": "Gold is down (−0.89%). Related headlines: “Gold holds losses after Fed minutes show more interest rate hikes likely” (14 h 26); “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
     "src": [
      [
-      "Investing.com : L'or est en hausse après une glissade de deux séances ; Focus sur les ",
+      "Investing.com : L'or maintient ses pertes après que les minutes de la Fed montrent que",
       "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
      ],
      [
@@ -39082,16 +39082,16 @@
     "auto": true
    },
    "xagusd": {
-    "move": "−1,67 %",
-    "fr": "L’argent recule (−1,67 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Silver is down (−1.67%). No related headline in today’s feed.",
+    "move": "−2,16 %",
+    "fr": "L’argent recule (−2,16 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Silver is down (−2.16%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "nasdaq": {
-    "move": "−1,27 %",
-    "fr": "Le Nasdaq 100 recule (−1,27 %). Manchettes liées : « Le S&P 500 et le Nasdaq ouvrent en hausse alors que les actions de l'IA se redressent avant les minutes de la Fed » (09 h 36) ; « Exclusive-Anthropic a constaté des tentatives de piratage infructueuses à peu près au même moment où la violation de l'IA de Google, selon une source » (13 h 48).",
-    "en": "The Nasdaq 100 is down (−1.27%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says” (13 h 48).",
+    "move": "−0,90 %",
+    "fr": "Le Nasdaq 100 recule (−0,90 %). Manchettes liées : « Le S&P 500 et le Nasdaq ouvrent en hausse alors que les actions de l'IA se redressent avant les minutes de la Fed » (09 h 36) ; « Exclusive-Anthropic a constaté des tentatives de piratage infructueuses à peu près au même moment où la violation de l'IA de Google, selon une source » (13 h 48).",
+    "en": "The Nasdaq 100 is down (−0.90%). Related headlines: “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36); “Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says” (13 h 48).",
     "src": [
      [
       "Investing.com : Le S&P 500 et le Nasdaq ouvrent en hausse alors que les actions de l'I",
@@ -39105,9 +39105,9 @@
     "auto": true
    },
    "spx500": {
-    "move": "−1,19 %",
-    "fr": "Le S&P 500 recule (−1,19 %). Manchettes liées : « Wall Street chute, mettant en danger le rassemblement du Père Noël ; les yeux rivés sur les prochaines minutes de la Fed » (13 h 01) ; « Le S&P 500 et le Nasdaq ouvrent en hausse alors que les actions de l'IA se redressent avant les minutes de la Fed » (09 h 36).",
-    "en": "The S&P 500 is down (−1.19%). Related headlines: “Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes” (13 h 01); “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36).",
+    "move": "−0,93 %",
+    "fr": "Le S&P 500 recule (−0,93 %). Manchettes liées : « Wall Street chute, mettant en danger le rassemblement du Père Noël ; les yeux rivés sur les prochaines minutes de la Fed » (13 h 01) ; « Le S&P 500 et le Nasdaq ouvrent en hausse alors que les actions de l'IA se redressent avant les minutes de la Fed » (09 h 36).",
+    "en": "The S&P 500 is down (−0.93%). Related headlines: “Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes” (13 h 01); “S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes” (09 h 36).",
     "src": [
      [
       "Investing.com : Wall Street chute, mettant en danger le rassemblement du Père Noël ; l",
@@ -39121,39 +39121,39 @@
     "auto": true
    },
    "us30": {
-    "move": "−1,11 %",
-    "fr": "Le Dow Jones recule (−1,11 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is down (−1.11%). No related headline in today’s feed.",
+    "move": "−0,99 %",
+    "fr": "Le Dow Jones recule (−0,99 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is down (−0.99%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "rut": {
-    "move": "−1,65 %",
-    "fr": "Le Russell 2000 recule (−1,65 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Russell 2000 is down (−1.65%). No related headline in today’s feed.",
+    "move": "−1,85 %",
+    "fr": "Le Russell 2000 recule (−1,85 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−1.85%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usd": {
-    "move": "+0,07 %",
-    "fr": "Le dollar (DXY) monte (+0,07 %). Manchettes liées : « Les responsables de la Fed prévoient de nouvelles hausses de taux à venir, certains étant ouverts à des mouvements plus importants, selon le procès-verbal » (14 h 13) ; « Wall Street chute, mettant en danger le rassemblement du Père Noël ; les yeux rivés sur les prochaines minutes de la Fed » (13 h 01).",
-    "en": "The dollar (DXY) is up (+0.07%). Related headlines: “Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show” (14 h 13); “Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes” (13 h 01).",
+    "move": "+0,15 %",
+    "fr": "Le dollar (DXY) monte (+0,15 %). Manchettes liées : « L'or maintient ses pertes après que les minutes de la Fed montrent que de nouvelles hausses de taux d'intérêt sont probables » (14 h 26) ; « Les responsables de la Fed prévoient de nouvelles hausses de taux à venir, certains étant ouverts à des mouvements plus importants, selon le procès-verbal » (14 h 13).",
+    "en": "The dollar (DXY) is up (+0.15%). Related headlines: “Gold holds losses after Fed minutes show more interest rate hikes likely” (14 h 26); “Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show” (14 h 13).",
     "src": [
+     [
+      "Investing.com : L'or maintient ses pertes après que les minutes de la Fed montrent que",
+      "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
+     ],
      [
       "CNBC : Les responsables de la Fed prévoient de nouvelles hausses de taux à ve",
       "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-     ],
-     [
-      "Investing.com : Wall Street chute, mettant en danger le rassemblement du Père Noël ; l",
-      "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
      ]
     ],
     "auto": true
    },
    "usoil": {
-    "move": "−2,91 %",
-    "fr": "Le pétrole WTI recule (−2,91 %). Manchettes liées : « Le pétrole en baisse de plus de 2% alors que les stocks américains augmentent, les prix restent en forte hausse cette année » (12 h 00) ; « Comment Trump utilise le pétrole du Venezuela pour promouvoir un changement de régime à Cuba » (11 h 35).",
-    "en": "WTI oil is down (−2.91%). Related headlines: “Oil down more than 2% as US inventories rise, prices still up sharply for year” (12 h 00); “How Trump is wielding Venezuela's oil to push for regime change in Cuba” (11 h 35).",
+    "move": "−3,27 %",
+    "fr": "Le pétrole WTI recule (−3,27 %). Manchettes liées : « Le pétrole en baisse de plus de 2% alors que les stocks américains augmentent, les prix restent en forte hausse cette année » (12 h 00) ; « Comment Trump utilise le pétrole du Venezuela pour promouvoir un changement de régime à Cuba » (11 h 35).",
+    "en": "WTI oil is down (−3.27%). Related headlines: “Oil down more than 2% as US inventories rise, prices still up sharply for year” (12 h 00); “How Trump is wielding Venezuela's oil to push for regime change in Cuba” (11 h 35).",
     "src": [
      [
       "Investing.com : Le pétrole en baisse de plus de 2% alors que les stocks américains aug",
@@ -39167,9 +39167,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "+0,40 %",
-    "fr": "Le bitcoin monte (+0,40 %). Manchettes liées : « La Corée du Sud bloque le rachat par Naver de l’opérateur d’échange de crypto pour 11 milliards de dollars » (13 h 36) ; « Une décision de justice explosive annule l’une des transactions les plus en vogue de la cryptographie » (08 h 15).",
-    "en": "Bitcoin is up (+0.40%). Related headlines: “South Korea blocks Naver’s $11 billion takeover of crypto exchange operator” (13 h 36); “Bombshell court ruling takes down one of crypto’s hottest trades” (08 h 15).",
+    "move": "+0,70 %",
+    "fr": "Le bitcoin monte (+0,70 %). Manchettes liées : « La Corée du Sud bloque le rachat par Naver de l’opérateur d’échange de crypto pour 11 milliards de dollars » (13 h 36) ; « Une décision de justice explosive annule l’une des transactions les plus en vogue de la cryptographie » (08 h 15).",
+    "en": "Bitcoin is up (+0.70%). Related headlines: “South Korea blocks Naver’s $11 billion takeover of crypto exchange operator” (13 h 36); “Bombshell court ruling takes down one of crypto’s hottest trades” (08 h 15).",
     "src": [
      [
       "Investing.com : La Corée du Sud bloque le rachat par Naver de l’opérateur d’échange de",
@@ -39183,9 +39183,9 @@
     "auto": true
    },
    "eurusd": {
-    "move": "−0,13 %",
-    "fr": "EUR/USD recule (−0,13 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
-    "en": "EUR/USD is down (−0.13%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
+    "move": "−0,18 %",
+    "fr": "EUR/USD recule (−0,18 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/USD is down (−0.18%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39195,21 +39195,16 @@
     "auto": true
    },
    "usdjpy": {
-    "move": "−0,29 %",
-    "fr": "USD/JPY recule (−0,29 %). Manchettes liées : « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 0,48% » (02 h 05).",
-    "en": "USD/JPY is down (−0.29%). Related headlines: “Japan stocks higher at close of trade; Nikkei 225 up 0.48%” (02 h 05).",
-    "src": [
-     [
-      "Investing.com : Les actions japonaises sont en hausse à la clôture des échanges ; Nikk",
-      "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114"
-     ]
-    ],
+    "move": "−0,26 %",
+    "fr": "USD/JPY recule (−0,26 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "USD/JPY is down (−0.26%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usdcad": {
-    "move": "+0,08 %",
-    "fr": "USD/CAD monte (+0,08 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54).",
-    "en": "USD/CAD is up (+0.08%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54).",
+    "move": "+0,10 %",
+    "fr": "USD/CAD monte (+0,10 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54).",
+    "en": "USD/CAD is up (+0.10%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54).",
     "src": [
      [
       "Investing.com : Les contrats à terme sur le Canada sont stables avant les minutes de l",
@@ -39219,9 +39214,9 @@
     "auto": true
    },
    "gbpusd": {
-    "move": "−0,28 %",
-    "fr": "GBP/USD recule (−0,28 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32).",
-    "en": "GBP/USD is down (−0.28%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32).",
+    "move": "−0,29 %",
+    "fr": "GBP/USD recule (−0,29 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32).",
+    "en": "GBP/USD is down (−0.29%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre sterling atteint son plus bas",
@@ -39231,16 +39226,16 @@
     "auto": true
    },
    "audusd": {
-    "move": "−0,55 %",
-    "fr": "AUD/USD recule (−0,55 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "AUD/USD is down (−0.55%). No related headline in today’s feed.",
+    "move": "−0,53 %",
+    "fr": "AUD/USD recule (−0,53 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "AUD/USD is down (−0.53%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "usdchf": {
-    "move": "+0,01 %",
-    "fr": "USD/CHF est stable (+0,01 %). Manchettes liées : « La banque suisse Julius Baer règle le litige lié à Madoff » (10 h 06).",
-    "en": "USD/CHF is flat (+0.01%). Related headlines: “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
+    "move": "+0,09 %",
+    "fr": "USD/CHF monte (+0,09 %). Manchettes liées : « La banque suisse Julius Baer règle le litige lié à Madoff » (10 h 06).",
+    "en": "USD/CHF is up (+0.09%). Related headlines: “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
     "src": [
      [
       "Investing.com : La banque suisse Julius Baer règle le litige lié à Madoff",
@@ -39250,16 +39245,16 @@
     "auto": true
    },
    "nzdusd": {
-    "move": "−0,24 %",
-    "fr": "NZD/USD recule (−0,24 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "NZD/USD is down (−0.24%). No related headline in today’s feed.",
+    "move": "−0,30 %",
+    "fr": "NZD/USD recule (−0,30 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "NZD/USD is down (−0.30%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
    "sox": {
-    "move": "−1,99 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−1,99 %). Manchettes liées : « Amazon continue d'augmenter le loyer des puces Nvidia, mais pas seul » (11 h 21).",
-    "en": "The SOX (chips) is down (−1.99%). Related headlines: “Amazon keeps raising the rent on Nvidia’s chips, but not on its own” (11 h 21).",
+    "move": "−1,62 %",
+    "fr": "Le SOX (semi-conducteurs) recule (−1,62 %). Manchettes liées : « Amazon continue d'augmenter le loyer des puces Nvidia, mais pas seul » (11 h 21).",
+    "en": "The SOX (chips) is down (−1.62%). Related headlines: “Amazon keeps raising the rent on Nvidia’s chips, but not on its own” (11 h 21).",
     "src": [
      [
       "Investing.com : Amazon continue d'augmenter le loyer des puces Nvidia, mais pas seul",
@@ -39269,12 +39264,12 @@
     "auto": true
    },
    "gdx": {
-    "move": "−1,03 %",
-    "fr": "Le GDX (mines d’or) recule (−1,03 %). Manchettes liées : « L'or est en hausse après une glissade de deux séances ; Focus sur les minutes de la Fed » (01 h 06) ; « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
-    "en": "GDX (gold miners) is down (−1.03%). Related headlines: “Gold edges higher after two-session slide; Fed minutes in focus” (01 h 06); “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
+    "move": "−1,19 %",
+    "fr": "Le GDX (mines d’or) recule (−1,19 %). Manchettes liées : « L'or maintient ses pertes après que les minutes de la Fed montrent que de nouvelles hausses de taux d'intérêt sont probables » (14 h 26) ; « Quelle est la prochaine étape pour les marchés ? Un analyste partage ses perspectives pour les actions, le forex et l'or » (06 h 31).",
+    "en": "GDX (gold miners) is down (−1.19%). Related headlines: “Gold holds losses after Fed minutes show more interest rate hikes likely” (14 h 26); “What’s next for markets? Analyst shares his outlook for stocks, forex, gold” (06 h 31).",
     "src": [
      [
-      "Investing.com : L'or est en hausse après une glissade de deux séances ; Focus sur les ",
+      "Investing.com : L'or maintient ses pertes après que les minutes de la Fed montrent que",
       "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
      ],
      [
@@ -39285,9 +39280,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,04 %",
-    "fr": "EUR/CAD est stable (−0,04 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54) ; « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
-    "en": "EUR/CAD is flat (−0.04%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54); “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
+    "move": "−0,10 %",
+    "fr": "EUR/CAD recule (−0,10 %). Manchettes liées : « Les contrats à terme sur le Canada sont stables avant les minutes de la Fed ; teste le rallye annuel de 12 % du TSX » (07 h 54) ; « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/CAD is down (−0.10%). Related headlines: “Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally” (07 h 54); “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : Les contrats à terme sur le Canada sont stables avant les minutes de l",
@@ -39301,9 +39296,9 @@
     "auto": true
    },
    "eurgbp": {
-    "move": "+0,02 %",
-    "fr": "EUR/GBP est stable (+0,02 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32) ; « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
-    "en": "EUR/GBP is flat (+0.02%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32); “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
+    "move": "−0,01 %",
+    "fr": "EUR/GBP est stable (−0,01 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32) ; « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/GBP is flat (−0.01%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32); “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre sterling atteint son plus bas",
@@ -39317,25 +39312,21 @@
     "auto": true
    },
    "eurjpy": {
-    "move": "−0,46 %",
-    "fr": "EUR/JPY recule (−0,46 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « Les actions japonaises sont en hausse à la clôture des échanges ; Nikkei 225 en hausse de 0,48% » (02 h 05).",
-    "en": "EUR/JPY is down (−0.46%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Japan stocks higher at close of trade; Nikkei 225 up 0.48%” (02 h 05).",
+    "move": "−0,48 %",
+    "fr": "EUR/JPY recule (−0,48 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/JPY is down (−0.48%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
       "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181"
-     ],
-     [
-      "Investing.com : Les actions japonaises sont en hausse à la clôture des échanges ; Nikk",
-      "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-048-5107114"
      ]
     ],
     "auto": true
    },
    "eurchf": {
-    "move": "−0,19 %",
-    "fr": "EUR/CHF recule (−0,19 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « La banque suisse Julius Baer règle le litige lié à Madoff » (10 h 06).",
-    "en": "EUR/CHF is down (−0.19%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
+    "move": "−0,17 %",
+    "fr": "EUR/CHF recule (−0,17 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12) ; « La banque suisse Julius Baer règle le litige lié à Madoff » (10 h 06).",
+    "en": "EUR/CHF is down (−0.17%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12); “Swiss bank Julius Baer settles Madoff-linked legal dispute” (10 h 06).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39349,9 +39340,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "+0,27 %",
-    "fr": "EUR/AUD monte (+0,27 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
-    "en": "EUR/AUD is up (+0.27%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
+    "move": "+0,21 %",
+    "fr": "EUR/AUD monte (+0,21 %). Manchettes liées : « Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois, plafonnant une année 2026 marquée par l’inflation » (05 h 12).",
+    "en": "EUR/AUD is up (+0.21%). Related headlines: “Euro yields hover near 1-month highs, capping inflation-scarred 2026” (05 h 12).",
     "src": [
      [
       "Investing.com : Les rendements de l’euro se rapprochent de leurs plus hauts d’un mois,",
@@ -39361,9 +39352,9 @@
     "auto": true
    },
    "gbpaud": {
-    "move": "+0,31 %",
-    "fr": "GBP/AUD monte (+0,31 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32).",
-    "en": "GBP/AUD is up (+0.31%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32).",
+    "move": "+0,29 %",
+    "fr": "GBP/AUD monte (+0,29 %). Manchettes liées : « La livre sterling aujourd'hui : la livre sterling atteint son plus bas niveau depuis 52 semaines alors que le dollar se redresse grâce aux paris sur une hausse de la Fed » (05 h 32).",
+    "en": "GBP/AUD is up (+0.29%). Related headlines: “Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets” (05 h 32).",
     "src": [
      [
       "Investing.com : La livre sterling aujourd'hui : la livre sterling atteint son plus bas",
