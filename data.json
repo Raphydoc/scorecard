@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:30:31Z",
+ "updatedAt": "2027-01-01T19:30:19Z",
  "econ": {
   "values": {
    "adp": {
@@ -21305,7 +21305,7 @@
     "rsi": 64.1,
     "mom": "bull",
     "macd": "bear",
-    "macdHist": -7.5e-05,
+    "macdHist": -0.000075,
     "vol": "high",
     "volAnn": 4.8,
     "volPct": 80,
@@ -38882,12 +38882,17 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-01T18:30:31Z",
+  "asOf": "2027-01-01T19:30:19Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %.",
-   "en": "Biggest moves today: WTI oil +5.61%, silver +4.86%, the SOX (chips) −1.60%, gold +1.56%.",
-   "src": []
+   "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %. À surveiller : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi ».",
+   "en": "Biggest moves today: WTI oil +5.61%, silver +4.86%, the SOX (chips) −1.60%, gold +1.56%. Watch: “Manufacturing PMI and Fed’s Barr among economic events due Monday”.",
+   "src": [
+    [
+     "Investing.com",
+     "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714"
+    ]
+   ]
   },
   "items": {
    "xauusd": {
@@ -38944,9 +38949,14 @@
    },
    "usd": {
     "move": "−0,02 %",
-    "fr": "Le dollar (DXY) est stable (−0,02 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The dollar (DXY) is flat (−0.02%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le dollar (DXY) est stable (−0,02 %). Manchettes liées : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi » (14 h 00).",
+    "en": "The dollar (DXY) is flat (−0.02%). Related headlines: “Manufacturing PMI and Fed’s Barr among economic events due Monday” (14 h 00).",
+    "src": [
+     [
+      "Investing.com : L’indice PMI manufacturier et Barr de la Fed parmi les événements écon",
+      "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714"
+     ]
+    ],
     "auto": true
    },
    "usoil": {
@@ -38957,9 +38967,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,63 %",
-    "fr": "Le bitcoin recule (−0,63 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−0.63%). No related headline in today’s feed.",
+    "move": "−0,61 %",
+    "fr": "Le bitcoin recule (−0,61 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.61%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
