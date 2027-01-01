@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T20:30:19Z",
+ "updatedAt": "2027-01-01T21:30:17Z",
  "econ": {
   "values": {
    "adp": {
@@ -21305,7 +21305,7 @@
     "rsi": 64.1,
     "mom": "bull",
     "macd": "bear",
-    "macdHist": -7.5e-05,
+    "macdHist": -0.000075,
     "vol": "high",
     "volAnn": 4.8,
     "volPct": 80,
@@ -35363,7 +35363,7 @@
   }
  },
  "ts": {
-  "asOf": "2026-12-31T21:30:28Z",
+  "asOf": "2027-01-01T21:30:17Z",
   "bankcalls": [
    {
     "bank": "ING",
@@ -36731,6 +36731,42 @@
    }
   ],
   "recaps": [
+   {
+    "date": "2027-01-01",
+    "session": "ny",
+    "auto": true,
+    "title": "Journée du 1 janvier : le pétrole WTI +5,61 %",
+    "title_en": "January 1: WTI oil +5.61%",
+    "body": "Bilan automatique de la journée (variations depuis la clôture d’hier). Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le bitcoin −2,92 %, le SOX (semi-conducteurs) −1,60 %. À surveiller : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi ». Grosses manchettes : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi » (Investing.com) ; « 6 actions qui semblent attractives parce qu’elles sont battues par les ventes à perte fiscale » (MarketWatch) ; « L'action Cisco Dow 30 la plus performante de 2026, tandis que Nike est la pire » (Investing.com).",
+    "body_en": "Automatic daily summary (changes since yesterday’s close). Biggest moves today: WTI oil +5.61%, silver +4.86%, bitcoin −2.92%, the SOX (chips) −1.60%. Watch: “Manufacturing PMI and Fed’s Barr among economic events due Monday”. Top headlines: “Manufacturing PMI and Fed’s Barr among economic events due Monday” (Investing.com); “6 stocks that look attractive because they are beaten down by tax-loss selling” (MarketWatch); “Cisco best performing Dow 30 stock of 2026, while Nike is the worst” (Investing.com).",
+    "sections": {
+     "indices": {
+      "fr": "Le Nasdaq 100 −1,06 %, le S&P 500 −0,90 %, le Dow Jones −0,88 %, le Russell 2000 −0,90 %, le SOX (semi-conducteurs) −1,60 %.",
+      "en": "The Nasdaq 100 −1.06%, the S&P 500 −0.90%, the Dow −0.88%, the Russell 2000 −0.90%, the SOX (chips) −1.60%."
+     },
+     "metals": {
+      "fr": "L’or +1,56 %, l’argent +4,86 %, le GDX (mines d’or) +1,32 %.",
+      "en": "Gold +1.56%, silver +4.86%, GDX (gold miners) +1.32%."
+     },
+     "forex": {
+      "fr": "Le dollar (DXY) −0,02 %, EUR/USD +0,14 %, USD/JPY −0,24 %, GBP/USD −0,07 %, USD/CAD +0,01 %, AUD/USD 0,00 %.",
+      "en": "The dollar (DXY) −0.02%, EUR/USD +0.14%, USD/JPY −0.24%, GBP/USD −0.07%, USD/CAD +0.01%, AUD/USD 0.00%."
+     },
+     "crypto": {
+      "fr": "Le bitcoin −2,92 %.",
+      "en": "Bitcoin −2.92%."
+     },
+     "energy": {
+      "fr": "Le pétrole WTI +5,61 %.",
+      "en": "WTI oil +5.61%."
+     }
+    },
+    "sources": [
+     "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+     "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+     "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
+    ]
+   },
    {
     "date": "2026-12-31",
     "session": "ny",
@@ -38178,44 +38214,6 @@
     ],
     "title": "Tokyo : la tech propulse l’Asie, le Kospi bondit de 3,6 % et le Nikkei frôle 59 500",
     "title_en": "Tokyo: tech lifts Asia as the Kospi jumps 3.6% and the Nikkei nears 59,500"
-   },
-   {
-    "body": "Les Bourses américaines étaient fermées jeudi pour l’Action de grâce et rouvriront vendredi pour une séance écourtée; les contrats à terme sur le S&P 500 et le Dow gagnaient 0,3 % et 0,2 % en matinée (AP). Sans données américaines au programme, le dollar a à peine bougé : l’EUR/USD a cédé 0,15 %, l’USD/JPY a pris 0,05 % et l’USD/CAD 0,11 % pendant la séance. L’or au comptant restait sous pression vers 3 564 $ (−0,5 % à 11 h 11 GMT), l’inflation sous-jacente d’octobre confortant l’attente d’une hausse de la Fed le 9 décembre (Reuters, via Kitco). Le bitcoin s’est stabilisé autour de 60 800 $ malgré des sorties record de 5,39 G$ des FNB au comptant en novembre (CoinDesk).",
-    "body_en": "U.S. stock markets were closed Thursday for Thanksgiving and reopen Friday for a shortened session; S&P 500 and Dow futures were up 0.3% and 0.2% in the morning (AP). With no U.S. data on the calendar, the dollar barely moved: EUR/USD slipped 0.15%, USD/JPY gained 0.05% and USD/CAD 0.11% over the session. Spot gold stayed under pressure near $3,564 (−0.5% at 1111 GMT), as October’s underlying inflation reinforced bets on a Fed hike on December 9 (Reuters, via Kitco). Bitcoin steadied around $60,800 despite record November outflows of $5.39 billion from spot ETFs (CoinDesk).",
-    "date": "2026-11-26",
-    "sections": {
-     "crypto": {
-      "en": "Bitcoin dipped 0.16% over the session to around $60,700, after a $57,500 low on Wednesday; spot bitcoin ETFs saw a seventh straight day of outflows ($453 million), for a record monthly total of $5.39 billion (CoinDesk).",
-      "fr": "Le bitcoin a reculé de 0,16 % pendant la séance, autour de 60 700 $, après un creux de 57 500 $ mercredi; les FNB bitcoin au comptant ont subi une septième journée de sorties (453 M$), pour un record mensuel de 5,39 G$ (CoinDesk)."
-     },
-     "energy": {
-      "en": "Oil rose on supply concerns after Iran claimed mine strikes on ships (CNBC); in the morning, Brent was up 0.2% at $90.79 and WTI up 0.4% at $84.10 (AP).",
-      "fr": "Le pétrole montait sur des craintes pour l’offre après que l’Iran a revendiqué des frappes de mines contre des navires (CNBC); en matinée, le Brent gagnait 0,2 % à 90,79 $ et le WTI 0,4 % à 84,10 $ (AP)."
-     },
-     "forex": {
-      "en": "Thin liquidity: EUR/USD slipped 0.15% to about 1.0972, USD/JPY rose 0.05% to about 159.27 and USD/CAD 0.11% to about 1.4248 during the New York session; Scotiabank called the euro’s November slide “very stretched”.",
-      "fr": "Liquidité mince : l’EUR/USD a cédé 0,15 % vers 1,0972, l’USD/JPY a pris 0,05 % vers 159,27 et l’USD/CAD 0,11 % vers 1,4248 pendant la séance new-yorkaise; Scotiabank juge la glissade de l’euro en novembre « très étirée »."
-     },
-     "indices": {
-      "en": "Wall Street was closed; S&P 500 (+0.3%) and Dow (+0.2%) futures were higher in the morning, after Wednesday’s close down 0.3% for the S&P 500 and 0.6% for the Nasdaq, which had fallen as much as 4.6% intraday (AP).",
-      "fr": "Wall Street était fermée; les contrats à terme sur le S&P 500 (+0,3 %) et le Dow (+0,2 %) progressaient en matinée, après une clôture mercredi en baisse de 0,3 % pour le S&P 500 et de 0,6 % pour le Nasdaq, qui avait chuté jusqu’à 4,6 % en séance (AP)."
-     },
-     "metals": {
-      "en": "Spot gold was down 0.5% at $3,564.06 an ounce at 1111 GMT, after briefly dipping below $3,500 on Wednesday for the first time since September 2025, while silver rose 0.6% to $41.47 (Reuters, via Kitco).",
-      "fr": "L’or au comptant reculait de 0,5 % à 3 564,06 $ l’once à 11 h 11 GMT, après être passé brièvement sous 3 500 $ mercredi pour la première fois depuis septembre 2025, tandis que l’argent gagnait 0,6 % à 41,47 $ (Reuters, via Kitco)."
-     }
-    },
-    "session": "ny",
-    "sources": [
-     "https://www.bnnbloomberg.ca/markets/2026/11/26/world-shares-push-higher-while-markets-in-us-will-be-closed-for-thanksgiving/",
-     "https://www.kitco.com/news/off-the-wire/2026-11-26/gold-drifts-lower-fed-rate-hike-fears-loom",
-     "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-     "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
-     "https://www.cnbc.com/2026/11/26/oil-wti-brent-hormuz-iran-saudi-arabia.html",
-     "https://www.fxstreet.com/news/euro-seasonal-rebound-possible-against-us-dollar-scotiabank-202611261740"
-    ],
-    "title": "Wall Street fermée pour l’Action de grâce : séance figée, l’or reste près de ses creux de 15 mois",
-    "title_en": "Wall Street shut for Thanksgiving: a frozen session as gold hovers near 15-month lows"
    }
   ],
   "research": [
@@ -38882,11 +38880,11 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-01T20:30:19Z",
+  "asOf": "2027-01-01T21:30:17Z",
   "auto": true,
   "summary": {
-   "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %. À surveiller : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi ».",
-   "en": "Biggest moves today: WTI oil +5.61%, silver +4.86%, the SOX (chips) −1.60%, gold +1.56%. Watch: “Manufacturing PMI and Fed’s Barr among economic events due Monday”.",
+   "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le bitcoin −2,92 %, le SOX (semi-conducteurs) −1,60 %. À surveiller : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi ».",
+   "en": "Biggest moves today: WTI oil +5.61%, silver +4.86%, bitcoin −2.92%, the SOX (chips) −1.60%. Watch: “Manufacturing PMI and Fed’s Barr among economic events due Monday”.",
    "src": [
     [
      "Investing.com",
@@ -38967,9 +38965,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,93 %",
-    "fr": "Le bitcoin recule (−0,93 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−0.93%). No related headline in today’s feed.",
+    "move": "−2,92 %",
+    "fr": "Le bitcoin recule (−2,92 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−2.92%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
