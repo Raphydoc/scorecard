@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T17:30:16Z",
+ "updatedAt": "2027-01-01T18:30:31Z",
  "econ": {
   "values": {
    "adp": {
@@ -170,8 +170,8 @@
    "cotLong": 49.85,
    "cotChange": -1.81,
    "uCot": "2026-12-30T21:01:11Z",
-   "crowdLong": 61,
-   "uCrowd": "2027-01-01T15:00:54Z"
+   "crowdLong": 62,
+   "uCrowd": "2027-01-01T18:30:31Z"
   },
   "rut": {
    "season": "bear",
@@ -250,8 +250,8 @@
    "cotLong": 28.34,
    "cotChange": 2.32,
    "uCot": "2026-12-30T21:01:11Z",
-   "crowdLong": 69,
-   "uCrowd": "2027-01-01T01:35:01Z"
+   "crowdLong": 71,
+   "uCrowd": "2027-01-01T18:30:31Z"
   }
  },
  "history": [
@@ -21305,7 +21305,7 @@
     "rsi": 64.1,
     "mom": "bull",
     "macd": "bear",
-    "macdHist": -7.5e-05,
+    "macdHist": -0.000075,
     "vol": "high",
     "volAnn": 4.8,
     "volPct": 80,
@@ -38882,7 +38882,7 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-01T17:30:16Z",
+  "asOf": "2027-01-01T18:30:31Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %.",
@@ -38925,9 +38925,14 @@
    },
    "us30": {
     "move": "−0,88 %",
-    "fr": "Le Dow Jones recule (−0,88 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The Dow is down (−0.88%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le Dow Jones recule (−0,88 %). Manchettes liées : « L'action Cisco Dow 30 la plus performante de 2026, tandis que Nike est la pire » (12 h 54).",
+    "en": "The Dow is down (−0.88%). Related headlines: “Cisco best performing Dow 30 stock of 2026, while Nike is the worst” (12 h 54).",
+    "src": [
+     [
+      "Investing.com : L'action Cisco Dow 30 la plus performante de 2026, tandis que Nike est",
+      "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
+     ]
+    ],
     "auto": true
    },
    "rut": {
@@ -38952,9 +38957,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,15 %",
-    "fr": "Le bitcoin recule (−0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−0.15%). No related headline in today’s feed.",
+    "move": "−0,63 %",
+    "fr": "Le bitcoin recule (−0,63 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.63%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
