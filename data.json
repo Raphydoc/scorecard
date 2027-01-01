@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T04:30:46Z",
+ "updatedAt": "2027-01-01T05:00:43Z",
  "econ": {
   "values": {
    "adp": {
@@ -120,8 +120,8 @@
    "cotLong": 38.55,
    "cotChange": -2.49,
    "uCot": "2026-12-30T21:01:11Z",
-   "crowdLong": 58,
-   "uCrowd": "2027-01-01T01:35:01Z"
+   "crowdLong": 57,
+   "uCrowd": "2027-01-01T05:00:43Z"
   },
   "us30": {
    "season": "neutral",
@@ -210,8 +210,8 @@
    "cotLong": 81.71,
    "cotChange": 0.49,
    "uCot": "2026-12-30T21:01:11Z",
-   "crowdLong": 48,
-   "uCrowd": "2026-12-31T22:30:28Z"
+   "crowdLong": 47,
+   "uCrowd": "2027-01-01T05:00:43Z"
   },
   "gbpusd": {
    "season": "neutral",
@@ -230,8 +230,8 @@
    "cotLong": 27.46,
    "cotChange": -0.09,
    "uCot": "2026-12-30T21:01:11Z",
-   "crowdLong": 67,
-   "uCrowd": "2027-01-01T01:35:01Z"
+   "crowdLong": 68,
+   "uCrowd": "2027-01-01T05:00:43Z"
   },
   "usdchf": {
    "season": "bull",
@@ -1840,42 +1840,6 @@
   }
  ],
  "calendar": [
-  {
-   "ai": false,
-   "assets": {
-    "nasdaq": 1,
-    "spx500": 1
-   },
-   "date": "2026-12-01",
-   "epsA": 0.34,
-   "epsF": 0.31,
-   "id": null,
-   "kind": "earn",
-   "move": -8.9,
-   "name": "Résultats CrowdStrike (CRWD)",
-   "note": "Après la clôture",
-   "revA": 1.583,
-   "revF": 1.528,
-   "time": "16:05"
-  },
-  {
-   "ai": true,
-   "assets": {
-    "nasdaq": 1,
-    "spx500": 1
-   },
-   "date": "2026-12-01",
-   "epsA": 1.11,
-   "epsF": 1.1,
-   "id": null,
-   "kind": "earn",
-   "move": -3.7,
-   "name": "Résultats Marvell (MRVL)",
-   "note": "Après la clôture · Date à confirmer",
-   "revA": 3.155,
-   "revF": 3.15,
-   "time": "16:05"
-  },
   {
    "ai": true,
    "assets": {
