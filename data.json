@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T01:35:01Z",
+ "updatedAt": "2027-01-01T02:30:29Z",
  "econ": {
   "values": {
    "adp": {
@@ -21341,7 +21341,7 @@
     "rsi": 64.1,
     "mom": "bull",
     "macd": "bear",
-    "macdHist": -7.5e-05,
+    "macdHist": -0.000075,
     "vol": "high",
     "volAnn": 4.8,
     "volPct": 80,
@@ -21466,7 +21466,7 @@
     "rsi": 27,
     "mom": "oversold",
     "macd": "bear+",
-    "macdHist": -9.2e-05,
+    "macdHist": -0.000092,
     "vol": "normal",
     "volAnn": 5.6,
     "volPct": 37,
@@ -39046,7 +39046,7 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-01T01:30:27Z",
+  "asOf": "2027-01-01T02:30:29Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %. À surveiller : « Trump augmente les tarifs automobiles au Canada à 35% » ; « Trump impose des droits de douane de 15 % sur les importations de cuivre raffiné ».",
@@ -39128,14 +39128,9 @@
    },
    "rut": {
     "move": "−0,90 %",
-    "fr": "Le Russell 2000 recule (−0,90 %). Manchettes liées : « L'action Caris Life Sciences bondit suite à l'ajout au S&P SmallCap 600 » (06 h 43).",
-    "en": "The Russell 2000 is down (−0.90%). Related headlines: “Caris Life Sciences stock jumps on S&P SmallCap 600 addition” (06 h 43).",
-    "src": [
-     [
-      "Investing.com : L'action Caris Life Sciences bondit suite à l'ajout au S&P SmallCap 60",
-      "https://www.investing.com/news/stock-market-news/caris-life-sciences-stock-jumps-on-sp-smallcap-600-addition-93CH-5108652"
-     ]
-    ],
+    "fr": "Le Russell 2000 recule (−0,90 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Russell 2000 is down (−0.90%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "usd": {
@@ -39171,15 +39166,10 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,40 %",
-    "fr": "Le bitcoin recule (−0,40 %). Manchettes liées : « Une décision explosive du tribunal annule l’une des transactions les plus en vogue de la cryptographie » (07 h 27).",
-    "en": "Bitcoin is down (−0.40%). Related headlines: “Bombshell court ruling takes down one of crypto’s hottest trades” (07 h 27).",
-    "src": [
-     [
-      "CNBC : Une décision explosive du tribunal annule l’une des transactions les p",
-      "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
-     ]
-    ],
+    "move": "−0,33 %",
+    "fr": "Le bitcoin recule (−0,33 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.33%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "eurusd": {
@@ -39258,16 +39248,12 @@
    },
    "gdx": {
     "move": "+1,32 %",
-    "fr": "Le GDX (mines d’or) monte (+1,32 %). Manchettes liées : « Les prix de l'or connaissent leur pire année depuis 2013, avec des prix au comptant en baisse de 36 % par rapport à leur niveau record. » (17 h 01) ; « Acteurs avant commercialisation : les mineurs de cuivre et les actions de cybersécurité se redressent lors de la dernière séance de 2026 » (07 h 00).",
-    "en": "GDX (gold miners) is up (+1.32%). Related headlines: “Gold prices see worst year since 2013, with spot prices down 36% from record high” (17 h 01); “Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session” (07 h 00).",
+    "fr": "Le GDX (mines d’or) monte (+1,32 %). Manchettes liées : « Les prix de l'or connaissent leur pire année depuis 2013, avec des prix au comptant en baisse de 36 % par rapport à leur niveau record. » (17 h 01).",
+    "en": "GDX (gold miners) is up (+1.32%). Related headlines: “Gold prices see worst year since 2013, with spot prices down 36% from record high” (17 h 01).",
     "src": [
      [
       "Investing.com : Les prix de l'or connaissent leur pire année depuis 2013, avec des pri",
       "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418"
-     ],
-     [
-      "Investing.com : Acteurs avant commercialisation : les mineurs de cuivre et les actions",
-      "https://www.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5108669"
      ]
     ],
     "auto": true
