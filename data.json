@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:30:53Z",
+ "updatedAt": "2027-01-01T17:30:16Z",
  "econ": {
   "values": {
    "adp": {
@@ -21305,7 +21305,7 @@
     "rsi": 64.1,
     "mom": "bull",
     "macd": "bear",
-    "macdHist": -7.5e-05,
+    "macdHist": -0.000075,
     "vol": "high",
     "volAnn": 4.8,
     "volPct": 80,
@@ -38882,7 +38882,7 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-01T16:30:53Z",
+  "asOf": "2027-01-01T17:30:16Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %.",
@@ -38913,9 +38913,14 @@
    },
    "spx500": {
     "move": "−0,90 %",
-    "fr": "Le S&P 500 recule (−0,90 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "The S&P 500 is down (−0.90%). No related headline in today’s feed.",
-    "src": [],
+    "fr": "Le S&P 500 recule (−0,90 %). Manchettes liées : « Moderna est de loin la meilleure performance boursière du S&P 500 en 2026, Fair Isaac en tête des perdants » (11 h 36).",
+    "en": "The S&P 500 is down (−0.90%). Related headlines: “Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers” (11 h 36).",
+    "src": [
+     [
+      "Investing.com : Moderna est de loin la meilleure performance boursière du S&P 500 en 2",
+      "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706"
+     ]
+    ],
     "auto": true
    },
    "us30": {
@@ -38947,9 +38952,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,43 %",
-    "fr": "Le bitcoin recule (−0,43 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "Bitcoin is down (−0.43%). No related headline in today’s feed.",
+    "move": "−0,15 %",
+    "fr": "Le bitcoin recule (−0,15 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "Bitcoin is down (−0.15%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
