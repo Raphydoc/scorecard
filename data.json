@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T05:51:29Z",
+ "updatedAt": "2027-01-02T09:00:29Z",
  "econ": {
   "values": {
    "adp": {
@@ -160,8 +160,8 @@
    "cotLong": 54.79,
    "cotChange": 3.39,
    "uCot": "2026-12-30T21:01:11Z",
-   "crowdLong": 85,
-   "uCrowd": "2027-01-02T01:00:46Z"
+   "crowdLong": 84,
+   "uCrowd": "2027-01-02T09:00:29Z"
   },
   "usoil": {
    "season": "bull",
@@ -1840,42 +1840,6 @@
   }
  ],
  "calendar": [
-  {
-   "ai": true,
-   "assets": {
-    "nasdaq": 1,
-    "spx500": 1,
-    "us30": 1
-   },
-   "date": "2026-12-02",
-   "epsA": 4.14,
-   "epsF": 3.45,
-   "id": null,
-   "kind": "earn",
-   "move": -10,
-   "name": "Résultats Salesforce (CRM)",
-   "note": "Après la clôture · Date à confirmer",
-   "revA": 11.63,
-   "revF": 11.46,
-   "time": "16:05"
-  },
-  {
-   "ai": true,
-   "assets": {
-    "nasdaq": 1
-   },
-   "date": "2026-12-02",
-   "epsA": 0.57,
-   "epsF": 0.6,
-   "id": null,
-   "kind": "earn",
-   "move": 8.6,
-   "name": "Résultats Snowflake (SNOW)",
-   "note": "Après la clôture",
-   "revA": 1.735,
-   "revF": 1.65,
-   "time": "16:05"
-  },
   {
    "ai": true,
    "assets": {
@@ -38880,7 +38844,7 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-02T05:51:29Z",
+  "asOf": "2027-01-02T09:00:29Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %. À surveiller : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi ».",
@@ -38916,26 +38880,16 @@
    },
    "spx500": {
     "move": "−0,90 %",
-    "fr": "Le S&P 500 recule (−0,90 %). Manchettes liées : « Moderna est de loin la meilleure performance boursière du S&P 500 en 2026, Fair Isaac en tête des perdants » (11 h 36).",
-    "en": "The S&P 500 is down (−0.90%). Related headlines: “Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers” (11 h 36).",
-    "src": [
-     [
-      "Investing.com : Moderna est de loin la meilleure performance boursière du S&P 500 en 2",
-      "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706"
-     ]
-    ],
+    "fr": "Le S&P 500 recule (−0,90 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The S&P 500 is down (−0.90%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "us30": {
     "move": "−0,88 %",
-    "fr": "Le Dow Jones recule (−0,88 %). Manchettes liées : « L'action Cisco Dow 30 la plus performante de 2026, tandis que Nike est la pire » (12 h 54).",
-    "en": "The Dow is down (−0.88%). Related headlines: “Cisco best performing Dow 30 stock of 2026, while Nike is the worst” (12 h 54).",
-    "src": [
-     [
-      "Investing.com : L'action Cisco Dow 30 la plus performante de 2026, tandis que Nike est",
-      "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
-     ]
-    ],
+    "fr": "Le Dow Jones recule (−0,88 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The Dow is down (−0.88%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "rut": {
@@ -38974,9 +38928,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−1,25 %",
-    "fr": "Le bitcoin recule (−1,25 %). Manchettes liées : « Les prix du pétrole grimpent et le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes contre l'Iran » (19 h 57).",
-    "en": "Bitcoin is down (−1.25%). Related headlines: “Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran” (19 h 57).",
+    "move": "−0,93 %",
+    "fr": "Le bitcoin recule (−0,93 %). Manchettes liées : « Les prix du pétrole grimpent et le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes contre l'Iran » (19 h 57).",
+    "en": "Bitcoin is down (−0.93%). Related headlines: “Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran” (19 h 57).",
     "src": [
      [
       "MarketWatch : Les prix du pétrole grimpent et le bitcoin chute alors que les États-U",
