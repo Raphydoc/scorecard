@@ -50,22 +50,21 @@
   }
  },
  "igAt": "2027-01-01T22:00:21Z",
- "lastRun": "2027-01-02T00:00:44Z",
+ "lastRun": "2027-01-02T00:30:43Z",
  "lastLog": [
   "claims : source muette",
   "pmi_mfg : source muette",
   "pmi_srv : source muette",
-  "ca_cpi : source muette",
   "au_cpi : source muette",
   "au_jobs : source muette",
   "au_unemp : source muette",
   "cn_pmi : source muette",
+  "pourquoi ça bouge : 24 actifs",
   "FRED erreur The operation was aborted due to timeout ICSA",
   "FRED erreur The operation was aborted due to timeout ICSA",
   "ISM mfg : texte introuvable · PMI&#174; Reports Find Local Chapter Contact Us Join Now Login Entire Site News &amp; Publications {{result}} Cart (0) Supply Chain News &amp; Reports News &amp",
   "ISM srv : texte introuvable · PMI&#174; Report function OptanonWrapper() { } (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });",
   "EIA : Release Date: 12/30/2026 · 423309 → 428269",
-  "StatCan erreur The operation was aborted due to timeout",
   "HTTP 503 https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M3.3.1599.20.AUS.M?startPeriod=2025-01&format",
   "HTTP 503 https://data.api.abs.gov.au/rest/data/ABS,LF/M13.3.1599.20.AUS.M?startPeriod=2025-01&forma",
@@ -75,57 +74,57 @@
   "eu_core": {
    "p": "2026-11-01",
    "v": 2.4,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "eu_gdp": {
    "p": "2026-07-01",
    "v": 0.4,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "gb_cpi": {
    "p": "2026-11-01",
    "v": 3.6,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "gb_unemp": {
    "p": "2026-10-01",
    "v": 4.7,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "ca_cpi": {
    "p": "2026-11-01",
    "v": 169.3,
-   "at": 1798846233008
+   "at": 1798849843974
   },
   "ca_jobs": {
    "p": "2026-11-01",
    "v": 21124,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "ca_unemp": {
    "p": "2026-11-01",
    "v": 6.4,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "ca_gdp": {
    "p": "2026-10-01",
    "v": 2390916,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "eu_cpi": {
    "p": "2026-11-01",
    "v": 3.7,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "eu_unemp": {
    "p": "2026-10-01",
    "v": 6.6,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "gb_gdp": {
    "p": "2026-10-01",
    "v": 0,
-   "at": 1798848044324
+   "at": 1798849843974
   },
   "au_cpi": {
    "p": "2026-10-01",
@@ -155,7 +154,7 @@
   "jp_unemp": {
    "p": "2026-11-01",
    "v": 2.5,
-   "at": 1798828231570
+   "at": 1798849843974
   },
   "jp_gdp": {
    "p": "2026-07-01",
@@ -170,7 +169,7 @@
   "jp_tokyo": {
    "p": "2026-12-01",
    "v": 3.1,
-   "at": 1798828231570
+   "at": 1798849843974
   },
   "cn_pmi": {
    "p": "2026-11-01",
