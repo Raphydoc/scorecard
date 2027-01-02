@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T04:30:47Z",
+ "updatedAt": "2027-01-02T05:51:29Z",
  "econ": {
   "values": {
    "adp": {
@@ -38880,7 +38880,7 @@
   ]
  },
  "why": {
-  "asOf": "2027-01-02T04:30:47Z",
+  "asOf": "2027-01-02T05:51:29Z",
   "auto": true,
   "summary": {
    "fr": "Plus fortes variations du jour : le pétrole WTI +5,61 %, l’argent +4,86 %, le SOX (semi-conducteurs) −1,60 %, l’or +1,56 %. À surveiller : « L’indice PMI manufacturier et Barr de la Fed parmi les événements économiques attendus lundi ».",
@@ -38959,9 +38959,13 @@
    },
    "usoil": {
     "move": "+5,61 %",
-    "fr": "Le pétrole WTI monte (+5,61 %). Manchettes liées : « Les prix du pétrole grimpent et le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes contre l'Iran » (19 h 57).",
-    "en": "WTI oil is up (+5.61%). Related headlines: “Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran” (19 h 57).",
+    "fr": "Le pétrole WTI monte (+5,61 %). Manchettes liées : « De nouvelles attaques contre l’Iran exercent une nouvelle pression à la hausse sur les prix du pétrole » (23 h 30) ; « Les prix du pétrole grimpent et le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes contre l'Iran » (19 h 57).",
+    "en": "WTI oil is up (+5.61%). Related headlines: “Renewed attacks on Iran put fresh upward pressure on oil prices” (23 h 30); “Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran” (19 h 57).",
     "src": [
+     [
+      "Investing.com : De nouvelles attaques contre l’Iran exercent une nouvelle pression à l",
+      "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730"
+     ],
      [
       "MarketWatch : Les prix du pétrole grimpent et le bitcoin chute alors que les États-U",
       "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
@@ -38970,9 +38974,9 @@
     "auto": true
    },
    "btcusd": {
-    "move": "−0,48 %",
-    "fr": "Le bitcoin recule (−0,48 %). Manchettes liées : « Les prix du pétrole grimpent et le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes contre l'Iran » (19 h 57).",
-    "en": "Bitcoin is down (−0.48%). Related headlines: “Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran” (19 h 57).",
+    "move": "−1,25 %",
+    "fr": "Le bitcoin recule (−1,25 %). Manchettes liées : « Les prix du pétrole grimpent et le bitcoin chute alors que les États-Unis et Israël lancent de nouvelles frappes contre l'Iran » (19 h 57).",
+    "en": "Bitcoin is down (−1.25%). Related headlines: “Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran” (19 h 57).",
     "src": [
      [
       "MarketWatch : Les prix du pétrole grimpent et le bitcoin chute alors que les États-U",
@@ -39032,14 +39036,9 @@
    },
    "sox": {
     "move": "−1,60 %",
-    "fr": "Le SOX (semi-conducteurs) recule (−1,60 %). Manchettes liées : « Les restrictions américaines sur les puces à l'encontre de la Chine devraient devenir une loi, risquant de raviver les tensions commerciales » (09 h 36).",
-    "en": "The SOX (chips) is down (−1.60%). Related headlines: “US chip curbs on China set to become law, risking renewed trade tensions” (09 h 36).",
-    "src": [
-     [
-      "Investing.com : Les restrictions américaines sur les puces à l'encontre de la Chine de",
-      "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685"
-     ]
-    ],
+    "fr": "Le SOX (semi-conducteurs) recule (−1,60 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "The SOX (chips) is down (−1.60%). No related headline in today’s feed.",
+    "src": [],
     "auto": true
    },
    "gdx": {
@@ -39050,9 +39049,9 @@
     "auto": true
    },
    "eurcad": {
-    "move": "−0,01 %",
-    "fr": "EUR/CAD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/CAD is flat (−0.01%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "EUR/CAD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/CAD is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
@@ -39078,9 +39077,9 @@
     "auto": true
    },
    "euraud": {
-    "move": "−0,01 %",
-    "fr": "EUR/AUD est stable (−0,01 %). Aucune manchette liée dans le fil d’aujourd’hui.",
-    "en": "EUR/AUD is flat (−0.01%). No related headline in today’s feed.",
+    "move": "0,00 %",
+    "fr": "EUR/AUD est stable (0,00 %). Aucune manchette liée dans le fil d’aujourd’hui.",
+    "en": "EUR/AUD is flat (0.00%). No related headline in today’s feed.",
     "src": [],
     "auto": true
    },
